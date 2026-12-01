@@ -60,6 +60,34 @@ const questions = [
 [6,5,'单选','外派家庭方案对比','教育补贴','住房补贴按随任人数核定，教育补贴只覆盖随任子女在当地就学，岗位和期限不变则服务奖励不变。从全家外派改为员工独自外派，如何调整？','只调整服务奖励|三项都沿用|复核住房补贴、取消教育补贴、保留服务奖励|取消住房补贴和服务奖励、保留教育补贴'],
 [6,5,'单选','外派回任与经验传承','回任','外派经理即将回国。公司既希望他顺利回任，也希望其他海外团队借鉴他的供应商沟通和交接经验。哪项安排最合适？','提前确定岗位，回国后提交个人总结归档|提前明确岗位和职责，回国后复盘并区分可推广和需因地调整的做法|回国后先分享再定岗位|交接后把当地做法直接推广到所有地区']
 ];
+const references = [
+ ['chapter1.html?slide=12','第1章第12页 · 文化的概念'],
+ ['chapter1.html?slide=15','第1章第15页 · 洋葱模型'],
+ ['chapter1.html?slide=14','第1章第14页 · 文化的特征'],
+ ['chapter2.html?slide=9','第2章第9页 · 权力距离'],
+ ['chapter2.html?slide=13','第2章第13页 · 个人与群体'],
+ ['chapter2.html?slide=5','第2章第5页 · 六维度总览'],
+ ['chapter3.html?slide=20','第3章第26页 · 高语境与低语境'],
+ ['chapter3.html?slide=34','第3章第42页 · 非语言沟通'],
+ ['chapter3.html?slide=26','第3章第32页 · 费德勒权变模型'],
+ ['chapter4.html?slide=19','第4章第20页 · 三种跨文化团队'],
+ ['chapter4.html?slide=30','第4章第31页 · 四种整合模式'],
+ ['chapter5.html?slide=12','第5章尽职调查 · 三大模块'],
+ ['chapter6.html?slide=7','第6章第7页 · 国际人员分类'],
+ ['haiwai-xinchoubao.html?step=2','外派薪酬包设计 · 薪酬构成'],
+ ['chapter3.html?slide=40','第3章第48页 · 身体距离测试'],
+ ['chapter3.html?slide=54','第3章第59页 · 文化智商测试'],
+ ['chapter4.html?slide=10','第4章第10页 · 贝尔宾团队角色测试'],
+ ['chapter3.html?slide=26','第3章第32页 · LPC测评'],
+ ['chapter1.html?slide=2','第1章第2页 · 盈塑工业案例'],
+ ['T-company/T-company.html#startScreen','T公司 · 首场「波士顿·接机之惑」'],
+ ['pingfanglunyi/pingfang.html#startScreen','平方轮椅 · 首场「莫斯科·酒桌信任」'],
+ ['chapter6.html?slide=5','第6章第5页 · 思和科技案例'],
+ ['chapter3.html?slide=23','第3章第29页 · 书面确认与沟通'],
+ ['chapter5.html?slide=27','相关材料 · 第5章培训与发展'],
+ ['haiwai-xinchoubao.html?step=3','外派薪酬包设计 · 家庭情况'],
+ ['chapter6.html?slide=7','第6章第7页 · 回任与安置']
+];
 const groups = [
  ['基础知识回顾',14,50,'按章节回顾概念、模型、分类和规则。可以查阅课件和笔记。'],
  ['课堂材料回顾',8,30,'回看测评记录和课堂案例。个人测评勾选不计分，勾选后继续回答同页计分题。'],
@@ -140,9 +168,9 @@ function render() {
  }
  const n = item.n;
  const q = questions[n];
- const [chapter,points,type,title,reference,prompt,options,recall]=q;
+ const [chapter,points,type,title,,prompt,options,recall]=q;
  const selection = state.drafts[n] || state.answers[n] || [];
- page.innerHTML = `<div class="actions"><p class="muted">第${chapter}章 · ${type} · ${points}分</p><button id="reference" class="reference">↗ 回看课件${typeof reference==='number'?' · 第'+reference+'页':''}</button></div><h2 id="heading" tabindex="-1">${n+1}．${title}</h2>${recall?`<div class="recall"><label for="recallSelect">回顾个人测评（不计分）</label><br><select id="recallSelect"><option value="">请选择</option>${(recall+'|未记录或记不清').split('|').map(t=>`<option>${t}</option>`).join('')}</select></div>`:''}<p>${prompt}</p><div class="options" role="group" aria-label="作答选项">${options.split('|').map((option,i)=>`<label><input type="${type==='多选'?'checkbox':'radio'}" name="answer" value="${i}" ${selection.includes(i)?'checked':''}><span>${type==='判断'?'':letters[i]+'. '}${option}</span></label>`).join('')}</div><div class="actions"><button id="confirm" class="primary">确认本题</button><span id="feedback" role="status"></span></div>`;
+ page.innerHTML = `<div class="actions"><p class="muted">第${chapter}章 · ${type} · ${points}分</p><button id="reference" class="reference">↗ 回看课件 · ${references[n][1]}</button></div><h2 id="heading" tabindex="-1">${n+1}．${title}</h2>${recall?`<div class="recall"><label for="recallSelect">回顾个人测评（不计分）</label><br><select id="recallSelect"><option value="">请选择</option>${(recall+'|未记录或记不清').split('|').map(t=>`<option>${t}</option>`).join('')}</select></div>`:''}<p>${prompt}</p><div class="options" role="group" aria-label="作答选项">${options.split('|').map((option,i)=>`<label><input type="${type==='多选'?'checkbox':'radio'}" name="answer" value="${i}" ${selection.includes(i)?'checked':''}><span>${type==='判断'?'':letters[i]+'. '}${option}</span></label>`).join('')}</div><div class="actions"><button id="confirm" class="primary">确认本题</button><span id="feedback" role="status"></span></div>`;
  const sync = ()=>{
   const checked=Array.from(page.querySelectorAll('input:checked'),input=>Number(input.value));
   const ready=Boolean(checked.length && (!recall || state.recalls[n]));
@@ -169,26 +197,14 @@ function render() {
   $('progressLabel').textContent=`已确认 ${$('progress').value} / 26 题`;
   if(live) queueSave();
  };
- $('reference').onclick=()=>openReference(chapter,reference,title);
+ $('reference').onclick=()=>openReference(n);
  sync();
 }
-function openReference(chapter,reference,title){
- const url=`chapters/chapter${chapter}.html`;
- $('readerTitle').textContent=`第${chapter}章 · ${title}`;
+function openReference(n){
+ const [path,label]=references[n];
+ const url=new URL('chapters/'+path,location.href).href;
+ $('readerTitle').textContent=label;
  $('external').href=url;
- $('frame').onload=()=>{
-  try {
-   const doc=$('frame').contentDocument;
-   const select=doc.querySelector('#pageSelect,#pageJump');
-   if(!select)return;
-   const slides=[...doc.querySelectorAll('.slide')];
-   const page=typeof reference==='number'?reference-1:slides.findIndex(slide=>[...slide.querySelectorAll('h1,h2,.section-label')].some(heading=>heading.textContent.includes(reference)));
-   if(page>=0 && [...select.options].some(option=>option.value===String(page))){
-    select.value=String(page);
-    select.dispatchEvent(new Event('change',{bubbles:true}));
-   }
-  } catch {}
- };
  $('frame').src=url;
  $('reader').showModal();
 }
@@ -258,7 +274,7 @@ function renderStudent(){
    const article=document.createElement('article');
    const correct=[...result.keys[n]].map(letter=>letters.indexOf(letter));
    article.innerHTML=`<strong>${n+1}．${q[3]} · ${result.scores[n]} / ${q[1]}分</strong><p>我的作答 ${optionNames(q,result.answers[n])} · 参考答案 ${optionNames(q,correct)}</p><p>${result.explanations[n]}</p><button class="reference">↗ 回看课件</button>`;
-   article.querySelector('button').onclick=()=>openReference(q[0],q[4],q[3]);
+   article.querySelector('button').onclick=()=>openReference(n);
    $('page').querySelector('.exam-report').append(article);
   });
   return;
