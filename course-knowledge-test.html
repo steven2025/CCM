@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>课程基础知识测试</title>
+<style>
+:root{color-scheme:light;--ink:#152948;--muted:#50647b;--line:#d6e2ed;--blue:#164db1}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#e7f2ff,#f8fafb 55%,#e4f5f0);color:var(--ink);font:18px/1.55 "Microsoft YaHei",system-ui,sans-serif;min-height:100vh}
+main{width:min(1040px,calc(100% - 28px));margin:auto;padding:28px 0}header,footer,.actions,.dialog-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}h1,h2,p{margin:0 0 12px}h1{font-size:clamp(24px,4vw,34px)}h2{font-size:clamp(23px,4vw,32px)}small,.muted{color:var(--muted)}progress{width:100%;height:12px;accent-color:#167e79}section{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(17px,4vw,36px);margin:16px 0;box-shadow:0 14px 36px #14395f12}
+button,a.link{font:inherit;font-weight:650;border:1px solid #b9cce0;background:#fff;color:var(--ink);border-radius:12px;padding:8px 15px;cursor:pointer;text-decoration:none}button:disabled{opacity:.45;cursor:default}.primary,.reference{background:linear-gradient(135deg,#144caf,#087675);color:white;border-color:transparent;box-shadow:0 3px 0 #143e71}.reference{font-size:16px}.options{display:grid;gap:9px;margin:14px 0}.options label{display:flex;align-items:flex-start;gap:10px;border:1px solid var(--line);border-radius:12px;padding:10px 13px;cursor:pointer}.options label:has(:checked){background:#e9f6ff;border-color:#427abd}input{accent-color:var(--blue);width:20px;height:20px;flex:none;margin-top:4px}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b06416;outline-offset:3px}.recall{background:#eef8f4;border-radius:12px;padding:12px 16px;margin:14px 0}.recall select{font:inherit;max-width:100%;border:1px solid #71969b;border-radius:8px;padding:5px}.preview-list{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}.missing{color:#943719;background:#fff4e8}dialog{padding:0;border:1px solid #b9cce0;border-radius:17px;width:min(1100px,94vw);height:80dvh;max-width:98vw;max-height:96dvh;overflow:auto;resize:both}dialog::backdrop{background:#102030a6}.dialog-bar{padding:10px;background:#eef5fb;font-size:15px}.dialog-bar button,.dialog-bar a{padding:5px 8px}iframe{display:block;width:100%;border:0;flex:1;min-height:0}.dialog-body{display:flex;height:100%;flex-direction:column}.wide{width:98vw!important;height:96dvh!important}.compact{width:min(720px,94vw)!important;height:60dvh!important}.progress-label{margin:0;font-size:16px}@media(max-width:550px){body{font-size:16px}.reference{width:100%}}
+.dialog-body:fullscreen{background:#fff}
+.identity{margin:0 0 6px;color:var(--muted);overflow-wrap:anywhere}.exam-toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}.exam-toolbar select,.exam-toolbar input[type=number]{font:inherit;padding:8px;border:1px solid var(--line);border-radius:9px;width:auto;height:auto}.exam-table{overflow:auto}.exam-table table{border-collapse:collapse;width:100%;text-align:left}.exam-table td,.exam-table th{padding:8px;border-bottom:1px solid var(--line)}.exam-report article{padding:12px 0;border-bottom:1px solid var(--line)}.exam-report meter{width:min(200px,100%);margin:0 8px}.notice{color:#784709;min-height:1.4em}.exam-shell[hidden],footer[hidden]{display:none}
+.quiz-clock{margin:0 0 10px auto;display:flex;align-items:center;gap:10px;padding:6px 13px;border:1px solid #a7c6db;border-radius:14px;color:#fff;background:linear-gradient(120deg,#173766,#105d65);box-shadow:0 4px 12px #16395724}
+.clock-face{position:relative;width:24px;height:24px;border:2px solid #a8e3db;border-radius:50%;flex:none}
+.clock-face::before,.clock-face::after{content:"";position:absolute;left:9px;top:9px;width:2px;border-radius:2px;background:#fff;transform-origin:50% 1px}
+.clock-face::before{height:7px;transform:rotate(var(--hour,0deg))}
+.clock-face::after{height:9px;transform:rotate(var(--minute,0deg))}
+.quiz-clock small{display:block;color:#c5e4ef;font-size:12px;line-height:1.2}
+.quiz-clock time{display:block;font-variant-numeric:tabular-nums;font-size:22px;letter-spacing:1px;line-height:1.25}
+@media(max-width:550px){.quiz-clock{margin-left:0}.quiz-clock time{font-size:19px}}
+</style>
+</head>
+<body>
+<main>
+<header><div><a id="back" href="index.html" hidden>← 返回主菜单</a><h1>课程基础知识测试</h1><p id="identity" class="identity"></p></div><div class="quiz-clock"><span id="clockFace" class="clock-face" aria-hidden="true"></span><div><small id="clockLabel">本机时间</small><time id="localClock"></time></div></div><button id="preview">预览作答</button></header>
+<div id="progressShell"><p id="progressLabel" class="progress-label"></p><progress id="progress" max="26" value="0" aria-labelledby="progressLabel"></progress></div>
+<p id="notice" class="notice" role="status" hidden></p>
+<section id="page" aria-labelledby="heading"></section>
+<footer><button id="prev">← 上一页</button><span id="position"></span><button id="next" class="primary">下一页 →</button></footer>
+</main>
+<dialog id="reader" aria-labelledby="readerTitle"><div class="dialog-body"><div class="dialog-bar"><strong id="readerTitle">回看课件</strong><div class="actions"><button data-size="compact">缩小</button><button data-size="normal">恢复</button><button data-size="wide">铺满屏幕</button><a id="external" class="link" target="_blank" rel="noopener">新标签页 ↗</a><button id="closeReader">关闭</button></div></div><iframe id="frame" title="章节课件"></iframe></div></dialog>
+<script src="assets/vendor/xlsx.full.min.js" defer></script>
+<script>
+const questions = [
+[1,4,'单选','文化的形成与传递','文化的','下列哪项最符合课程对文化的理解？','文化主要由正式制度构成|文化包含群体成员共同习得、共享和传递的意义与行为方式|文化主要是与生俱来的性格|文化只包括传统节庆'],
+[1,4,'单选','文化洋葱模型','洋葱','哪一项最适合放在文化洋葱模型靠近核心的位置？','接待来客的问候语|庆祝项目完成的仪式|组织内部经常讲述的故事|成员认为集体责任应优先于个人便利'],
+[1,1,'判断','群体文化与个体差异','文化','了解一个群体的文化特点以后，可以据此确定该群体每位成员的价值观。','对|错'],
+[2,4,'单选','权力距离','权力距离','哪项最准确地说明了权力距离？','在一个文化群体中，最没有权力的那部分群体对权力不平等的接受程度|掌权者愿意让渡多少权力|上下级之间的收入差距|一个组织管理层级的数量'],
+[2,4,'单选','个人主义与集体主义','个人主义','这个维度主要回答什么问题？','如何接受规则不明确|如何平衡眼前回报与长期投入|更强调个人自主与责任，还是群体义务与归属|如何接受上下级权力不平等'],
+[2,4,'多选','其余四项文化维度','不确定性规避','哪些配对正确？','不确定性规避——面对模糊和未知时的不安及应对|长期导向——优先眼前利益|男性化与女性化——竞争成就与关怀、合作、生活质量的价值取向|放纵与克制——社会对享受生活和满足欲望的容许程度'],
+[3,4,'单选','高语境与低语境沟通','高语境','两种沟通方式主要在哪一点上有差异？','主要用口语还是书面语|信息依赖共同背景、关系和现场线索的程度|是否使用正式称谓|是否具备讨论专业问题的能力'],
+[3,4,'单选','跨文化沟通中的非语言线索','非语言','哪组都属于非语言沟通线索？','会议纪要、书面承诺、合同条款|邮件称谓、措辞、段落顺序|口头承诺、翻译文本、会议议题|目光接触、身体朝向、手势'],
+[3,3,'单选','领导情境中的任务结构','费德勒','按费德勒权变模型，哪一项最直接反映任务结构？','工作步骤和验收标准是否明确|是否有权调配资源|团队成员是否信任负责人|负责人LPC得分高低'],
+[4,2,'单选','跨文化团队类型','跨文化团队类型','甲组9人，8人同一文化背景、1人来自另一背景。乙组两种文化背景各5人。丙组四种文化背景各3人。甲、乙、丙分别是哪种团队？','双文化、多文化、象征性文化|多文化、象征性文化、双文化|象征性文化、双文化、多文化|双文化、象征性文化、多文化'],
+[4,4,'多选','并购后的文化整合模式','四种模式','按第4章四象限，哪些配对正确？','被并购方放弃原有文化并采用收购方做法——同化|双方形成新的共同文化——隔离|双方各自保留原有文化且几乎不交流——隔离|被并购方既未保留原有文化也未融入另一方文化——边缘化'],
+[5,4,'多选','跨国并购中的人力资源尽职调查','尽职调查','签约前，哪些资料适合列入人力资源尽职调查？','关键岗位及人员流失风险|劳动合同、福利承诺和潜在争议|庆祝活动的场地设计|管理层和关键员工对交易的顾虑'],
+[6,4,'单选','国际人员配置','东道国员工','中国总部企业在泰国设子公司，从印度尼西亚聘用员工赴泰担任区域经理。他属于哪类人员？','母国人员|东道国人员|第三国人员|回任人员'],
+[6,4,'单选','外派薪酬构成','薪酬构成','公司为鼓励员工接受海外任命，在基本工资之外发放与房租、生活成本和子女教育无关的奖励。该奖励属于哪项？','基本工资|出国服务奖励|住房补贴|生活成本补贴'],
+[3,4,'单选','你的身体距离测试',48,'如果你对熟悉同事的拥抱较自在，对初次见面的同事则倾向口头问候，哪项解读最符合测评用途？','我的偏好代表同国同事|见面时应按熟人方式问候|结果反映我在不同关系和场合对身体接触的舒适程度|结果能判定别人希望保持的距离','在多数情境中较自在|视对象和场合而定|倾向较少身体接触'],
+[3,4,'单选','文化智商测试',59,'会前写下对对方沟通方式的假设，会后对照实际反应修正假设。主要体现哪个维度？','元认知|认知|动机|行为','元认知|认知|动机|行为'],
+[4,4,'单选','贝尔宾团队角色测试',10,'交稿前细查问题、发现遗漏并推动修正，是哪个团队角色的典型贡献？','协调者|智多星|外交家|完成者','智多星|审议员|专业师|外交家|协调者|凝聚者|鞭策者|执行者|完成者'],
+[3,4,'单选','LPC测评',32,'回看自己的作答过程。LPC测评要求被测者评价谁？','最欣赏的领导者|最不愿共事或最难合作的同事|绩效最低的成员|最熟悉的搭档','偏任务导向|偏关系导向|中间或未形成明确结论'],
+[1,4,'多选','盈塑工业案例','盈塑工业','如果要引用案例说明规则为何遇到执行阻力，哪些记录最有用？','总部希望实现的管理目标|当地人员说明的执行困难|仅凭国籍推断员工不喜欢约束|规则与现场工作条件冲突的环节'],
+[3,4,'单选','T公司案例','T公司','回看「波士顿·接机之惑」。严经理作出选择前，哪项是页面给出的已知事实？','Daniel当面拒绝礼盒|Daniel已确认次日详细安排|Daniel没有亲自接机，安排了一辆Uber|Daniel说明了对接待礼仪的看法'],
+[3,4,'单选','平方轮椅案例','平方轮椅','回看「莫斯科·酒桌信任」的两种路径。朱剑在哪一种路径中更顺利地推进了合作？','借着酒意立即提出合作框架|先聊天建立信任，等待安德烈主动开口| 约定回办公室再见，当晚结束交流|宴请一开始就请安德烈确认合作条款'],
+[6,2,'判断','思和科技案例','思和科技','回顾案例时，可以从员工待遇变化、对评价规则的理解和处理异议的方式三个角度，分析员工接受或质疑新制度的原因。','对|错'],
+[3,5,'多选','跨文化会议','沟通','跨国小组经常快速达成口头共识，部分成员会后才发现理解不同。哪些方式可以改善下次会议？','提高发言速度|会前发简短议题和待定问题|书面确认任务、负责人和期限|允许书面提交问题或会后补充'],
+[6,5,'单选','外派前培训','培训','两人派往同一国家，一人负责设备维护和协调工程师，另一人负责客户谈判。哪项安排最合理？','共用当地概况培训，分别练习交接和客户会谈|两人只上同样的文化常识课|只训练谈判人员|以礼仪笔试代替练习'],
+[6,5,'单选','外派家庭方案对比','教育补贴','住房补贴按随任人数核定，教育补贴只覆盖随任子女在当地就学，岗位和期限不变则服务奖励不变。从全家外派改为员工独自外派，如何调整？','只调整服务奖励|三项都沿用|复核住房补贴、取消教育补贴、保留服务奖励|取消住房补贴和服务奖励、保留教育补贴'],
+[6,5,'单选','外派回任与经验传承','回任','外派经理即将回国。公司既希望他顺利回任，也希望其他海外团队借鉴他的供应商沟通和交接经验。哪项安排最合适？','提前确定岗位，回国后提交个人总结归档|提前明确岗位和职责，回国后复盘并区分可推广和需因地调整的做法|回国后先分享再定岗位|交接后把当地做法直接推广到所有地区']
+];
+const groups = [
+ ['基础知识回顾',14,50,'按章节回顾概念、模型、分类和规则。可以查阅课件和笔记。'],
+ ['课堂材料回顾',8,30,'回看测评记录和课堂案例。个人测评勾选不计分，勾选后继续回答同页计分题。'],
+ ['综合应用',4,20,'根据题干条件，把课内方法用于管理判断。']
+];
+const pages = [];
+groups.forEach((group,i)=>{
+ pages.push({group});
+ const start = [0,14,22][i];
+ for(let n=start;n<start+group[1];n++) pages.push({n});
+});
+pages.push({preview:true});
+const $ = id=>document.getElementById(id);
+const live = new URLSearchParams(location.search).get('platform') === '1';
+const apiUrl = 'https://1311686407-1ngfs1nlvf.ap-guangzhou.tencentscf.com';
+let cloud, clockDelta=0, auth, teacherClass='', requestPending=false, saveQueue=Promise.resolve();
+const clockFormat = new Intl.DateTimeFormat('zh-CN',{hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'});
+function updateClock(){
+ const now = new Date();
+ const clock = $('localClock');
+ const session=cloud?.session;
+ if(live && session && !session.finished){
+  const seconds=Math.max(0,Math.ceil((session.deadline-Date.now()-clockDelta)/1000));
+  $('clockLabel').textContent='剩余时间';
+  clock.removeAttribute('datetime');
+  clock.textContent=`${String(Math.floor(seconds/60)).padStart(2,'0')}:${String(seconds%60).padStart(2,'0')}`;
+  return;
+ }
+ $('clockLabel').textContent='本机时间';
+ clock.textContent = clockFormat.format(now);
+ clock.dateTime = now.toISOString();
+ $('clockFace').style.setProperty('--hour',`${180 + now.getHours()*30 + now.getMinutes()/2}deg`);
+ $('clockFace').style.setProperty('--minute',`${180 + now.getMinutes()*6 + now.getSeconds()/10}deg`);
+}
+updateClock();
+setInterval(updateClock,1000);
+let key = 'ccm-knowledge-review-local-preview-v1';
+let state = {answers:{},recalls:{},drafts:{},index:0};
+try { const saved = JSON.parse(sessionStorage.getItem(key)); if(saved) state = saved; } catch {}
+const save = ()=>{try {sessionStorage.setItem(key,JSON.stringify(state));} catch {}};
+const letters = 'ABCDE';
+function jump(index) {
+ state.index = Math.max(0,Math.min(index,pages.length-1));
+ save();
+ render();
+ $('heading').focus();
+}
+function render() {
+ const item = pages[state.index];
+ const page = $('page');
+ $('progress').value = Object.keys(state.answers).length;
+ $('progressLabel').textContent = `已确认 ${$('progress').value} / 26 题`;
+ $('position').textContent = item.n===undefined?(item.preview?'提交前预览':'大题说明'):`第 ${item.n+1} 题 / 26 题`;
+ $('prev').disabled = state.index===0;
+ $('prev').textContent = pages[state.index-1]?.n===undefined?'← 上一页':'← 上一题';
+ $('next').textContent = pages[state.index+1]?.n===undefined?'下一页 →':'下一题 →';
+ $('next').hidden = Boolean(item.preview);
+ function updateNext(){ $('next').disabled = item.n!==undefined && (!state.answers[item.n] || Boolean(state.drafts[item.n])); }
+ updateNext();
+ if(item.group){
+  const [title,count,points,description]=item.group;
+  page.innerHTML = `<p class="muted">${count} 题 · ${points} 分</p><h2 id="heading" tabindex="-1">${title}</h2><p>${description}</p><p>每题选择后点击「确认本题」。多选全对得满分，少选且没有错选得一半分，错选或未答得0分。</p>`;
+  return;
+ }
+ if(item.preview){
+  const missing = Object.keys(state.drafts).length;
+  page.innerHTML = `<h2 id="heading" tabindex="-1">预览作答</h2><p>这里显示已确认的作答。点题号可返回修改。${missing?` 还有 ${missing} 题有待确认的更改。`:''}</p><div class="preview-list"></div><p class="muted">${live?'交卷成功后，本场作答将锁定。':'本地预览模式'}</p><button id="submitExam" class="primary" ${live && !missing?'':'disabled'}>提交测验</button>`;
+  if(live) $('submitExam').onclick=submitExam;
+  questions.forEach((q,n)=>{
+   const button = document.createElement('button');
+   const answer = state.answers[n];
+   button.textContent = `${n+1}. ${state.drafts[n]?'待确认':answer?answer.map(i=>q[2]==='判断'?q[6].split('|')[i]:letters[i]).join('、'):'未答'}`;
+   button.classList.toggle('missing',!answer || Boolean(state.drafts[n]));
+   button.onclick = ()=>jump(pages.findIndex(item=>item.n===n));
+   page.querySelector('.preview-list').append(button);
+  });
+  return;
+ }
+ const n = item.n;
+ const q = questions[n];
+ const [chapter,points,type,title,reference,prompt,options,recall]=q;
+ const selection = state.drafts[n] || state.answers[n] || [];
+ page.innerHTML = `<div class="actions"><p class="muted">第${chapter}章 · ${type} · ${points}分</p><button id="reference" class="reference">↗ 回看课件${typeof reference==='number'?' · 第'+reference+'页':''}</button></div><h2 id="heading" tabindex="-1">${n+1}．${title}</h2>${recall?`<div class="recall"><label for="recallSelect">回顾个人测评（不计分）</label><br><select id="recallSelect"><option value="">请选择</option>${(recall+'|未记录或记不清').split('|').map(t=>`<option>${t}</option>`).join('')}</select></div>`:''}<p>${prompt}</p><div class="options" role="group" aria-label="作答选项">${options.split('|').map((option,i)=>`<label><input type="${type==='多选'?'checkbox':'radio'}" name="answer" value="${i}" ${selection.includes(i)?'checked':''}><span>${type==='判断'?'':letters[i]+'. '}${option}</span></label>`).join('')}</div><div class="actions"><button id="confirm" class="primary">确认本题</button><span id="feedback" role="status"></span></div>`;
+ const sync = ()=>{
+  const checked=Array.from(page.querySelectorAll('input:checked'),input=>Number(input.value));
+  const ready=Boolean(checked.length && (!recall || state.recalls[n]));
+  $('confirm').disabled=!ready;
+  $('feedback').textContent=state.drafts[n]?'有改动待确认':state.answers[n]?'已确认':recall&&!state.recalls[n]?'请先选择个人测评回顾结果':'请选择答案后确认';
+  updateNext();
+  return checked;
+ };
+ page.querySelector('.options').onchange=()=>{
+  state.drafts[n]=Array.from(page.querySelectorAll('input:checked'),input=>Number(input.value));
+  save();
+  sync();
+ };
+ if(recall){
+  $('recallSelect').value=state.recalls[n]||'';
+  $('recallSelect').onchange=e=>{state.recalls[n]=e.target.value; if(state.answers[n]) state.drafts[n]=state.drafts[n]||state.answers[n];save();sync();};
+ }
+ $('confirm').onclick=()=>{
+  state.answers[n]=sync();
+  delete state.drafts[n];
+  save();
+  sync();
+  $('progress').value=Object.keys(state.answers).length;
+  $('progressLabel').textContent=`已确认 ${$('progress').value} / 26 题`;
+  if(live) queueSave();
+ };
+ $('reference').onclick=()=>openReference(chapter,reference,title);
+ sync();
+}
+function openReference(chapter,reference,title){
+ const url=`chapters/chapter${chapter}.html`;
+ $('readerTitle').textContent=`第${chapter}章 · ${title}`;
+ $('external').href=url;
+ $('frame').onload=()=>{
+  try {
+   const doc=$('frame').contentDocument;
+   const select=doc.querySelector('#pageSelect,#pageJump');
+   if(!select)return;
+   const slides=[...doc.querySelectorAll('.slide')];
+   const page=typeof reference==='number'?reference-1:slides.findIndex(slide=>[...slide.querySelectorAll('h1,h2,.section-label')].some(heading=>heading.textContent.includes(reference)));
+   if(page>=0 && [...select.options].some(option=>option.value===String(page))){
+    select.value=String(page);
+    select.dispatchEvent(new Event('change',{bubbles:true}));
+   }
+  } catch {}
+ };
+ $('frame').src=url;
+ $('reader').showModal();
+}
+document.querySelectorAll('[data-size]').forEach(button=>button.onclick=async()=>{
+ const dialog=$('reader');
+ const body=dialog.querySelector('.dialog-body');
+ dialog.removeAttribute('style');
+ dialog.className=button.dataset.size==='normal'?'':button.dataset.size;
+ if(button.dataset.size==='wide'){
+  try { await body.requestFullscreen(); } catch {}
+ } else if(document.fullscreenElement===body){
+  await document.exitFullscreen();
+ }
+});
+$('closeReader').onclick=()=>$('reader').close();
+$('reader').onclose=()=>{if($('reader').contains(document.fullscreenElement))document.exitFullscreen();$('frame').onload=null;$('frame').src='about:blank';};
+$('prev').onclick=()=>jump(state.index-1);
+$('next').onclick=()=>jump(state.index+1);
+$('preview').onclick=()=>jump(pages.length-1);
+function notice(text){
+ $('notice').textContent=text;
+ $('notice').hidden=!text;
+}
+async function api(action,data={}){
+ const response=await fetch(apiUrl,{method:'POST',cache:'no-store',headers:{'Content-Type':'application/json'},
+  body:JSON.stringify({...data,action:'knowledge-test-'+action,id:auth.id,inviteCode:localStorage.getItem('ccm_invite_code')||''})});
+ const result=await response.json();
+ if(!response.ok || !result.ok) throw Error(result.message||'测验服务暂时不可用');
+ if(result.now) clockDelta=result.now-Date.now();
+ return result;
+}
+function showAssessment(visible){
+ for(const element of [$('preview'),$('progressShell'),document.querySelector('footer')]) element.hidden=!visible;
+}
+function queueSave(){
+ const payload={sessionId:cloud.session.id,answers:JSON.parse(JSON.stringify(state.answers))};
+ saveQueue=saveQueue.catch(()=>{}).then(async()=>{
+  await api('save',payload);
+  notice('');
+ }).catch(error=>notice('云端保存未成功，答案仍保存在本机。可重试确认或交卷。'+error.message));
+}
+async function submitExam(){
+ const missing=26-Object.keys(state.answers).length;
+ if(!confirm(missing ? `还有 ${missing} 题未作答，确认交卷？` : '确认提交？提交成功后将锁定作答。'))return;
+ $('submitExam').disabled=true;
+ submitting=true;
+ try{
+  await saveQueue;
+  cloud=await api('submit',{sessionId:cloud.session.id,answers:state.answers});
+  notice('');
+  renderStudent();
+ }catch(error){ notice(error.message); const button=$('submitExam'); if(button)button.disabled=false; }
+ finally{submitting=false;}
+}
+const total = scores => (scores||[]).reduce((sum,n)=>sum+n,0);
+const optionNames = (q,indices) => (indices||[]).map(n=>q[2]==='判断'?q[6].split('|')[n]:letters[n]).join('、')||'未答';
+function renderStudent(){
+ const {profile,session,result,submitted,submittedAt}=cloud;
+ $('identity').textContent=[profile.name,profile.className].filter(Boolean).join(' · ');
+ const active=session && !session.finished && !submitted;
+ showAssessment(Boolean(active));
+ updateClock();
+ if(active){render();return;}
+ if(result){
+  $('page').innerHTML=`<h2>个人成绩 · ${total(result.scores)} / 100</h2><div class="exam-report"></div>`;
+  questions.forEach((q,n)=>{
+   const article=document.createElement('article');
+   const correct=[...result.keys[n]].map(letter=>letters.indexOf(letter));
+   article.innerHTML=`<strong>${n+1}．${q[3]} · ${result.scores[n]} / ${q[1]}分</strong><p>我的作答 ${optionNames(q,result.answers[n])} · 参考答案 ${optionNames(q,correct)}</p><p>${result.explanations[n]}</p><button class="reference">↗ 回看课件</button>`;
+   article.querySelector('button').onclick=()=>openReference(q[0],q[4],q[3]);
+   $('page').querySelector('.exam-report').append(article);
+  });
+  return;
+ }
+ $('page').innerHTML=!session
+  ? '<h2>尚未到测试时间</h2><p>教师发起本班测验后，页面会自动开放作答。</p><p>可先复习第1–6章课件与个人笔记。</p>'
+  : submitted
+   ? '<h2>提交成功</h2><p id="receipt"></p><p>本场测验结束并开放解析后，可在此查看成绩和逐题解析。</p>'
+   : session.revealed ? '<h2>本场已结束</h2><p>本场没有收到你的有效作答。</p>'
+    : '<h2>本场已收卷</h2><p>请等待教师开放答案解析。</p>';
+ if(submittedAt && $('receipt'))$('receipt').textContent='交卷时间 '+new Date(submittedAt).toLocaleString('zh-CN');
+}
+function teacherResults(result){
+ const {rows,keys}=result;
+ const report=$('teacherReport');
+ report.replaceChildren();
+ if(!keys)return;
+ const graded=rows.filter(row=>row.scores);
+ const scores=graded.map(row=>total(row.scores));
+ const average=scores.length?(total(scores)/scores.length).toFixed(1):'—';
+ const overview=document.createElement('p');
+ overview.textContent=`计分 ${scores.length} 人 · 平均 ${average} 分 · 最高 ${scores.length?Math.max(...scores):'—'} 分 · 缺考 ${rows.length-scores.length} 人`;
+ report.append(overview);
+ const distribution=[['0–59',0,60],['60–69',60,70],['70–79',70,80],['80–89',80,90],['90–100',90,101]];
+ const chart=document.createElement('article');
+ chart.innerHTML='<strong>分数分布</strong>'+distribution.map(([label,min,max])=>{
+  const count=scores.filter(score=>score>=min&&score<max).length;
+  return `<div>${label} <meter min="0" max="${scores.length||1}" value="${count}"></meter> ${count} 人</div>`;
+ }).join('');
+ report.append(chart);
+ const chapterSummary=document.createElement('article');
+ chapterSummary.innerHTML='<strong>各章平均得分率</strong>'+[1,2,3,4,5,6].map(chapter=>{
+  const ids=questions.map((q,n)=>q[0]===chapter?n:-1).filter(n=>n>=0);
+  const max=ids.reduce((sum,n)=>sum+questions[n][1],0);
+  const earned=graded.reduce((sum,row)=>sum+ids.reduce((subtotal,n)=>subtotal+row.scores[n],0),0);
+  const rate=graded.length?(100*earned/(max*graded.length)).toFixed(1):0;
+  return `<div>第${chapter}章 <meter min="0" max="100" value="${rate}"></meter> ${graded.length?rate+'%':'—'}</div>`;
+ }).join('');
+ report.append(chapterSummary);
+ const stats=questions.map((q,n)=>{
+  const answered=graded.filter(row=>row.answers[n]?.length);
+  const full=answered.filter(row=>row.scores[n]===q[1]).length;
+  const partial=answered.filter(row=>row.scores[n]>0&&row.scores[n]<q[1]).length;
+  const counts=q[6].split('|').map((_,i)=>answered.filter(row=>row.answers[n].includes(i)).length);
+  const rate=count=>answered.length?Math.round(count*1000/answered.length)/10:0;
+  const article=document.createElement('article');
+  article.innerHTML=`<strong>${n+1}．${q[3]}</strong><p>作答 ${answered.length} 人 · 未答 ${graded.length-answered.length} 人 · ${q[2]==='多选'?'全对率':'正确率'} ${rate(full)}%${q[2]==='多选'?' · 部分得分率 '+rate(partial)+'%':''}</p>`+
+   q[6].split('|').map((option,i)=>`<div>${letters[i]} · ${option}${keys[n].includes(letters[i])?' ✓':''} <meter min="0" max="100" value="${rate(counts[i])}"></meter> ${counts[i]} 人 · ${rate(counts[i])}%</div>`).join('');
+  report.append(article);
+  return [n+1,q[0],q[3],answered.length,graded.length-answered.length,rate(full),rate(partial),
+   ...counts.map((count,i)=>`${letters[i]} · ${count} 人 · ${rate(count)}%`)];
+ });
+ const wrap=document.createElement('div');
+ wrap.className='exam-table';
+ const table=document.createElement('table');
+ wrap.append(table);
+ const header=table.createTHead().insertRow();
+ ['学号','姓名','状态','总分'].forEach(value=>{const cell=document.createElement('th');cell.textContent=value;header.append(cell);});
+ const tbody=table.createTBody();
+ for(const row of rows){
+  const tr=tbody.insertRow();
+  [row.id,row.name,row.status,row.scores?total(row.scores):'—'].forEach(value=>tr.insertCell().textContent=value);
+ }
+ report.prepend(wrap);
+ $('exportExam').hidden=false;
+ $('exportExam').onclick=()=>{
+  if(!window.XLSX){notice('Excel组件尚未加载，请重试。');return;}
+  const workbook=XLSX.utils.book_new();
+  const studentRows=rows.map(row=>[row.id,row.name,row.status,row.at?new Date(row.at).toLocaleString('zh-CN'):'',
+   row.scores?total(row.scores):'',...[[0,14],[14,22],[22,26]].map(([a,b])=>row.scores?total(row.scores.slice(a,b)):''),
+   ...(row.scores||[])]);
+  XLSX.utils.book_append_sheet(workbook,XLSX.utils.aoa_to_sheet([
+   ['学号','姓名','状态','作答记录时间','总分',...groups.map(group=>group[0]),...questions.map((_,i)=>'第'+(i+1)+'题')],...studentRows]),'全班成绩');
+  XLSX.utils.book_append_sheet(workbook,XLSX.utils.aoa_to_sheet([
+   ['题号','章节','考点','作答人数','未答人数','正确率（%）','部分得分率（%）','选项A','选项B','选项C','选项D'],...stats]),'逐题统计');
+  XLSX.writeFile(workbook,'课程基础知识测试-'+result.profile.className+'.xlsx');
+ };
+}
+function renderTeacher(result){
+ const {session,rows=[]}=result;
+ const running=session&&!session.finished;
+ const submitted=rows.filter(row=>row.status==='已交卷').length;
+ $('teacherStatus').textContent=!session?'尚未发起测验':running?`已交卷 ${submitted} / ${rows.length}${submitted===rows.length?' · 全部已交卷，可结束测验':''}`:'本场已收卷';
+ $('startExam').disabled=Boolean(running || !teacherClass);
+ $('endExam').hidden=!running;
+ $('releaseExam').hidden=!(session?.finished&&!session.revealed);
+ $('exportExam').hidden=true;
+ if(!session?.finished)$('teacherReport').replaceChildren();
+ else teacherResults(result);
+ updateClock();
+}
+let submitting=false;
+async function refresh(action='status',data={}){
+ if(requestPending || submitting)return;
+ requestPending=true;
+ const requestedClass=teacherClass;
+ const previouslyActive=cloud?.session&&!cloud.session.finished&&!cloud.submitted;
+ const previousSession=cloud?.session?.id;
+ try{
+  const next=await api(action,auth.role==='teacher'?{classId:teacherClass,...data}:data);
+  if(!next.profile || (action==='status' && (requestedClass!==teacherClass || submitting)))return;
+  cloud=next;
+  notice('');
+  if(next.profile.role==='teacher'){renderTeacher(next);return;}
+  if(next.session && previousSession!==next.session.id){
+   key='ccm-knowledge-test:'+auth.id+':'+next.session.id;
+   state={answers:next.draft||{},recalls:{},drafts:{},index:0};
+   try {
+    const saved=JSON.parse(sessionStorage.getItem(key));
+    if(saved)state=saved;
+   }catch{}
+  }
+  const stillActive=next.session&&!next.session.finished&&!next.submitted;
+  if(!previouslyActive || !stillActive || previousSession!==next.session?.id)renderStudent();
+ }catch(error){
+  notice(error.message);
+ }finally{
+  requestPending=false;
+ }
+}
+async function setup(){
+ if(!live){render();return;}
+ showAssessment(false);
+ $('back').hidden=false;
+ if(new URLSearchParams(location.search).has('source'))$('back').href='../index.html';
+ try{auth=JSON.parse(localStorage.getItem('ccm_auth_user_v2')||'null');}catch{}
+ if(!auth?.id || auth.role==='observer' || auth.readOnly || auth.id==='stest'){
+  $('page').innerHTML='<h2>请通过主菜单登录课程账号</h2>';
+  return;
+ }
+ $('identity').textContent=[auth.name||auth.id,auth.className].filter(Boolean).join(' · ');
+ if(auth.role==='teacher'){
+  $('page').innerHTML='<h2>场次管理</h2><div class="exam-toolbar"><label>班级 <select id="examClass"></select></label><label>时长（分钟） <input id="examMinutes" type="number" min="1" max="180" value="40"></label><label><input id="manualRelease" type="checkbox"> 收卷后手动开放解析</label></div><div class="exam-toolbar"><button id="startExam" class="primary" disabled>开始测验</button><button id="endExam" hidden>结束测验</button><button id="releaseExam" hidden>开放解析</button><button id="exportExam" hidden>下载全班成绩 Excel</button></div><p id="teacherStatus"></p><div id="teacherReport" class="exam-report"></div>';
+  const loadClasses=async()=>{
+   const data=await api('classes');
+   $('examClass').append(new Option('请选择班级',''),...data.classes.map(c=>new Option(c.name,c.classId)));
+   $('examClass').onchange=()=>{
+    teacherClass=$('examClass').value;
+    cloud=null;
+    renderTeacher({});
+    if(teacherClass)refresh();
+   };
+  };
+  try{await loadClasses();}catch(error){notice(error.message);return;}
+  $('startExam').onclick=()=>{if(confirm('为所选班级开启新场次？'))refresh('start',{minutes:Number($('examMinutes').value),manual:$('manualRelease').checked});};
+  $('endExam').onclick=()=>{if(confirm('结束本场测验并收卷？'))refresh('end',{sessionId:cloud.session.id});};
+  $('releaseExam').onclick=()=>refresh('release',{sessionId:cloud.session.id});
+ }else{
+  $('page').innerHTML='<h2>正在查询本班测验状态</h2>';
+  await refresh();
+ }
+ setInterval(()=>{if(auth.role!=='teacher'||teacherClass)refresh();},5000);
+}
+setup();
+</script>
+</body>
+</html>

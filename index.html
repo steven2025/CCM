@@ -1740,6 +1740,10 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
         <div class="card-btn-title">第六章</div>
         <div class="card-btn-sub">Chapter 6</div>
       </div>
+      <div class="card-btn" data-role="knowledge-test">
+        <div class="card-btn-title">课程基础知识测试</div>
+        <div class="card-btn-sub">Course Knowledge Test</div>
+      </div>
       <div class="card-btn" data-role="final-task">
         <div class="card-btn-title">期末任务</div>
         <div class="card-btn-sub">Final Task</div>
@@ -3843,6 +3847,7 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
       'chapter-5': '第五章 / Chapter 5',
       'chapter-6': '第六章 / Chapter 6',
       'final-task': '期末任务项目库 / Final Task Project Library',
+      'knowledge-test': '课程基础知识测试 / Course Knowledge Test',
       'about-course': 'AI工具与APPs / AI Tools & APPs'
     };
     return labels[moduleKey] || moduleKey;
@@ -3850,7 +3855,7 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
 
   function getDefaultAccessSettings() {
     const modules = {};
-    ['chapter-1','chapter-2','chapter-3','chapter-4','chapter-5','chapter-6','final-task','about-course'].forEach(key => {
+    ['chapter-1','chapter-2','chapter-3','chapter-4','chapter-5','chapter-6','final-task','about-course','knowledge-test'].forEach(key => {
       modules[key] = true;
     });
     const resources = {};
@@ -5512,7 +5517,7 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
       return;
     }
     const settings = getAccessSettings();
-    const moduleKeys = ['chapter-1','chapter-2','chapter-3','chapter-4','chapter-5','chapter-6','final-task','about-course'];
+    const moduleKeys = ['chapter-1','chapter-2','chapter-3','chapter-4','chapter-5','chapter-6','final-task','about-course','knowledge-test'];
     const win = document.createElement('div');
     win.className = 'floating-window settings-window';
     win.setAttribute('data-tool', 'system-settings');
@@ -5538,7 +5543,7 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
     });
     accessHtml += '</div>';
 
-    moduleKeys.filter(key => key !== 'about-course').forEach(key => {
+    moduleKeys.filter(key => key !== 'about-course' && key !== 'knowledge-test').forEach(key => {
       const entries = getResourceEntriesForModule(key);
       accessHtml += '<div class="settings-section"><div class="settings-section-title">' + escapeHtml(getModuleLabel(key)) + '：资料开放</div><div class="settings-resource-grid">';
       entries.forEach(entry => {
@@ -6527,6 +6532,8 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
         chapterView.style.display = 'block';
         closeAllFloatingWindows();
         openOpcFinalTask();
+      } else if (role === 'knowledge-test') {
+        window.location.href = 'course-knowledge-test.html?platform=1';
       } else if (role === 'about-course') {
         openAboutCourseApps();
       } else {
