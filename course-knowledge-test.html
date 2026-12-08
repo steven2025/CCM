@@ -12,6 +12,8 @@ button,a.link{font:inherit;font-weight:650;border:1px solid #b9cce0;background:#
 .dialog-body:fullscreen{background:#fff}
 .report-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin:22px 0 0;padding:14px 18px;background:linear-gradient(120deg,#173766,#105d65);color:#fff;border-radius:16px 16px 0 0}
 .report-head strong{font-size:1.08em}.report-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.report-controls button,.report-controls select{font:inherit;font-size:15px;border-radius:9px;padding:7px 10px;background:#fff;color:#173766;border:1px solid #c5d6e8}.report-controls select{max-width:min(240px,100%);min-width:0}.report-panel{padding:clamp(14px,3vw,24px);background:#f4f8fc;border:1px solid #d6e2ed;border-top:0;border-radius:0 0 16px 16px}.report-panel article{border:0}.report-panel article div{padding:7px 0}.report-panel meter{accent-color:#167e79}.report-panel th{background:#e6eff8}.report-panel tbody tr:nth-child(even){background:#fff}
+.report-head{display:grid;grid-template-columns:minmax(0,1fr) auto}.report-head strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.report-controls select{width:clamp(115px,22vw,240px)}.report-panel{box-sizing:border-box;height:clamp(280px,48dvh,520px);overflow:auto;scrollbar-gutter:stable;overscroll-behavior:contain}
+@media(max-width:720px){.report-head{grid-template-columns:minmax(0,1fr)}.report-controls{display:grid;grid-template-columns:auto minmax(0,1fr) auto}.report-controls select{width:100%;max-width:none}}
 .identity{margin:0 0 6px;color:var(--muted);overflow-wrap:anywhere}.exam-toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}.exam-toolbar select,.exam-toolbar input[type=number]{font:inherit;padding:8px;border:1px solid var(--line);border-radius:9px;width:auto;height:auto}.exam-table{overflow:auto}.exam-table table{border-collapse:collapse;width:100%;text-align:left}.exam-table td,.exam-table th{padding:8px;border-bottom:1px solid var(--line)}.exam-report article{padding:12px 0;border-bottom:1px solid var(--line)}.exam-report meter{width:min(200px,100%);margin:0 8px}.notice{color:#784709;min-height:1.4em}.exam-shell[hidden],footer[hidden]{display:none}
 .quiz-clock{margin:0 0 10px auto;display:flex;align-items:center;gap:10px;padding:6px 13px;border:1px solid #a7c6db;border-radius:14px;color:#fff;background:linear-gradient(120deg,#173766,#105d65);box-shadow:0 4px 12px #16395724}
 .clock-face{position:relative;width:24px;height:24px;border:2px solid #a8e3db;border-radius:50%;flex:none}
@@ -369,6 +371,7 @@ function teacherResults(result){
   previous.disabled=index===0;
   next.disabled=index===panels.length-1;
   panel.replaceChildren(content);
+  panel.scrollTop=0;
  }
  previous.onclick=()=>show(Number(select.value)-1);
  next.onclick=()=>show(Number(select.value)+1);
