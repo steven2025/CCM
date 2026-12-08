@@ -10,6 +10,8 @@
 main{width:min(1040px,calc(100% - 28px));margin:auto;padding:28px 0}header,footer,.actions,.dialog-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}h1,h2,p{margin:0 0 12px}h1{font-size:clamp(24px,4vw,34px)}h2{font-size:clamp(23px,4vw,32px)}small,.muted{color:var(--muted)}progress{width:100%;height:12px;accent-color:#167e79}section{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(17px,4vw,36px);margin:16px 0;box-shadow:0 14px 36px #14395f12}
 button,a.link{font:inherit;font-weight:650;border:1px solid #b9cce0;background:#fff;color:var(--ink);border-radius:12px;padding:8px 15px;cursor:pointer;text-decoration:none}button:disabled{opacity:.45;cursor:default}.primary,.reference{background:linear-gradient(135deg,#144caf,#087675);color:white;border-color:transparent;box-shadow:0 3px 0 #143e71}.reference{font-size:16px}.options{display:grid;gap:9px;margin:14px 0}.options label{display:flex;align-items:flex-start;gap:10px;border:1px solid var(--line);border-radius:12px;padding:10px 13px;cursor:pointer}.options label:has(:checked){background:#e9f6ff;border-color:#427abd}input{accent-color:var(--blue);width:20px;height:20px;flex:none;margin-top:4px}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b06416;outline-offset:3px}.recall{background:#eef8f4;border-radius:12px;padding:12px 16px;margin:14px 0}.recall select{font:inherit;max-width:100%;border:1px solid #71969b;border-radius:8px;padding:5px}.preview-list{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}.missing{color:#943719;background:#fff4e8}dialog{padding:0;border:1px solid #b9cce0;border-radius:17px;width:min(1100px,94vw);height:80dvh;max-width:98vw;max-height:96dvh;overflow:auto;resize:both}dialog::backdrop{background:#102030a6}.dialog-bar{padding:10px;background:#eef5fb;font-size:15px}.dialog-bar button,.dialog-bar a{padding:5px 8px}iframe{display:block;width:100%;border:0;flex:1;min-height:0}.dialog-body{display:flex;height:100%;flex-direction:column}.wide{width:98vw!important;height:96dvh!important}.compact{width:min(720px,94vw)!important;height:60dvh!important}.progress-label{margin:0;font-size:16px}@media(max-width:550px){body{font-size:16px}.reference{width:100%}}
 .dialog-body:fullscreen{background:#fff}
+.report-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin:22px 0 0;padding:14px 18px;background:linear-gradient(120deg,#173766,#105d65);color:#fff;border-radius:16px 16px 0 0}
+.report-head strong{font-size:1.08em}.report-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.report-controls button,.report-controls select{font:inherit;font-size:15px;border-radius:9px;padding:7px 10px;background:#fff;color:#173766;border:1px solid #c5d6e8}.report-controls select{max-width:min(240px,100%);min-width:0}.report-panel{padding:clamp(14px,3vw,24px);background:#f4f8fc;border:1px solid #d6e2ed;border-top:0;border-radius:0 0 16px 16px}.report-panel article{border:0}.report-panel article div{padding:7px 0}.report-panel meter{accent-color:#167e79}.report-panel th{background:#e6eff8}.report-panel tbody tr:nth-child(even){background:#fff}
 .identity{margin:0 0 6px;color:var(--muted);overflow-wrap:anywhere}.exam-toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}.exam-toolbar select,.exam-toolbar input[type=number]{font:inherit;padding:8px;border:1px solid var(--line);border-radius:9px;width:auto;height:auto}.exam-table{overflow:auto}.exam-table table{border-collapse:collapse;width:100%;text-align:left}.exam-table td,.exam-table th{padding:8px;border-bottom:1px solid var(--line)}.exam-report article{padding:12px 0;border-bottom:1px solid var(--line)}.exam-report meter{width:min(200px,100%);margin:0 8px}.notice{color:#784709;min-height:1.4em}.exam-shell[hidden],footer[hidden]{display:none}
 .quiz-clock{margin:0 0 10px auto;display:flex;align-items:center;gap:10px;padding:6px 13px;border:1px solid #a7c6db;border-radius:14px;color:#fff;background:linear-gradient(120deg,#173766,#105d65);box-shadow:0 4px 12px #16395724}
 .clock-face{position:relative;width:24px;height:24px;border:2px solid #a8e3db;border-radius:50%;flex:none}
@@ -287,24 +289,30 @@ function renderStudent(){
     : '<h2>本场已收卷</h2><p>请等待教师开放答案解析。</p>';
  if(submittedAt && $('receipt'))$('receipt').textContent='交卷时间 '+new Date(submittedAt).toLocaleString('zh-CN');
 }
+let lastReport = '';
 function teacherResults(result){
  const {rows,keys}=result;
  const report=$('teacherReport');
+ const snapshot=JSON.stringify([result.session.id,result.profile.className,keys,rows]);
+ if(snapshot===lastReport && report.childElementCount){$('exportExam').hidden=false;return;}
+ lastReport=snapshot;
+ const previousIndex=report.dataset.session===result.session.id ? Number(report.querySelector('select')?.value || 0) : 0;
+ report.dataset.session=result.session.id;
  report.replaceChildren();
  if(!keys)return;
+ const panels=[];
  const graded=rows.filter(row=>row.scores);
  const scores=graded.map(row=>total(row.scores));
  const average=scores.length?(total(scores)/scores.length).toFixed(1):'—';
  const overview=document.createElement('p');
  overview.textContent=`计分 ${scores.length} 人 · 平均 ${average} 分 · 最高 ${scores.length?Math.max(...scores):'—'} 分 · 缺考 ${rows.length-scores.length} 人`;
- report.append(overview);
  const distribution=[['0–59',0,60],['60–69',60,70],['70–79',70,80],['80–89',80,90],['90–100',90,101]];
  const chart=document.createElement('article');
  chart.innerHTML='<strong>分数分布</strong>'+distribution.map(([label,min,max])=>{
   const count=scores.filter(score=>score>=min&&score<max).length;
   return `<div>${label} <meter min="0" max="${scores.length||1}" value="${count}"></meter> ${count} 人</div>`;
  }).join('');
- report.append(chart);
+ panels.push(['分数分布',chart]);
  const chapterSummary=document.createElement('article');
  chapterSummary.innerHTML='<strong>各章平均得分率</strong>'+[1,2,3,4,5,6].map(chapter=>{
   const ids=questions.map((q,n)=>q[0]===chapter?n:-1).filter(n=>n>=0);
@@ -313,7 +321,7 @@ function teacherResults(result){
   const rate=graded.length?(100*earned/(max*graded.length)).toFixed(1):0;
   return `<div>第${chapter}章 <meter min="0" max="100" value="${rate}"></meter> ${graded.length?rate+'%':'—'}</div>`;
  }).join('');
- report.append(chapterSummary);
+ panels.push(['各章平均得分率',chapterSummary]);
  const stats=questions.map((q,n)=>{
   const answered=graded.filter(row=>row.answers[n]?.length);
   const full=answered.filter(row=>row.scores[n]===q[1]).length;
@@ -323,7 +331,7 @@ function teacherResults(result){
   const article=document.createElement('article');
   article.innerHTML=`<strong>${n+1}．${q[3]}</strong><p>作答 ${answered.length} 人 · 未答 ${graded.length-answered.length} 人 · ${q[2]==='多选'?'全对率':'正确率'} ${rate(full)}%${q[2]==='多选'?' · 部分得分率 '+rate(partial)+'%':''}</p>`+
    q[6].split('|').map((option,i)=>`<div>${letters[i]} · ${option}${keys[n].includes(letters[i])?' ✓':''} <meter min="0" max="100" value="${rate(counts[i])}"></meter> ${counts[i]} 人 · ${rate(counts[i])}%</div>`).join('');
-  report.append(article);
+  panels.push([`第 ${n+1} 题 · ${q[3]}`,article]);
   return [n+1,q[0],q[3],answered.length,graded.length-answered.length,rate(full),rate(partial),
    ...counts.map((count,i)=>`${letters[i]} · ${count} 人 · ${rate(count)}%`)];
  });
@@ -338,7 +346,40 @@ function teacherResults(result){
   const tr=tbody.insertRow();
   [row.id,row.name,row.status,row.scores?total(row.scores):'—'].forEach(value=>tr.insertCell().textContent=value);
  }
- report.prepend(wrap);
+ const rosterPanel=document.createElement('div');
+ rosterPanel.append(overview,wrap);
+ panels.unshift(['全班学生成绩表',rosterPanel]);
+ const navigation=document.createElement('div');
+ navigation.className='report-head';
+ navigation.innerHTML='<strong id="reportPageTitle" aria-live="polite"></strong><div class="report-controls"><button type="button" data-move="-1">↑ 上一页</button><select aria-label="跳转成绩报告页面"></select><button type="button" data-move="1">↓ 下一页</button></div>';
+ const select=navigation.querySelector('select');
+ const previous=navigation.querySelector('[data-move="-1"]');
+ const next=navigation.querySelector('[data-move="1"]');
+ select.append(...panels.map(([title],i)=>new Option(title,i)));
+ const panel=document.createElement('div');
+ panel.className='report-panel';
+ panel.tabIndex=0;
+ panel.setAttribute('role','region');
+ panel.setAttribute('aria-labelledby','reportPageTitle');
+ function show(index){
+  if(index<0 || index>=panels.length)return;
+  const [title,content]=panels[index];
+  navigation.querySelector('strong').textContent=`${title} · ${index+1}/${panels.length}`;
+  select.value=String(index);
+  previous.disabled=index===0;
+  next.disabled=index===panels.length-1;
+  panel.replaceChildren(content);
+ }
+ previous.onclick=()=>show(Number(select.value)-1);
+ next.onclick=()=>show(Number(select.value)+1);
+ select.onchange=()=>show(Number(select.value));
+ report.onkeydown=event=>{
+  if(event.target.closest('select,input,textarea') || !['ArrowUp','ArrowDown'].includes(event.key))return;
+  event.preventDefault();
+  show(Number(select.value)+(event.key==='ArrowUp'?-1:1));
+ };
+ report.append(navigation,panel);
+ show(previousIndex);
  $('exportExam').hidden=false;
  $('exportExam').onclick=()=>{
   if(!window.XLSX){notice('Excel组件尚未加载，请重试。');return;}
