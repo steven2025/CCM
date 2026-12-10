@@ -40,7 +40,6 @@
  }else host.append(box);panes[0].b.click();
  });
  const submit=document.getElementById('onionSubmit');if(submit)submit.textContent='核对分类并试错 / Check & Retry';
- const status=document.getElementById('onionStatus');if(status)status.textContent='先独立分类，核对反馈后可改选；参考分类出现后，请在章节笔记解释一项修正。';
  const natural=document.querySelector('[data-slide="12"]');if(natural)natural.querySelectorAll('svg text').forEach(t=>{if(t.textContent.includes('Creation of nations, corporations, legal systems'))t.textContent='▸ Innate needs for food, rest and safety';if(t.textContent.includes('创建国家、公司和法律制度'))t.textContent='对食物、休息与安全的基本需求';});
 })();
 

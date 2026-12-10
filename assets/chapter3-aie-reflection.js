@@ -14,7 +14,10 @@
   }
   function close() { if (dialog.open) dialog.close(); }
   launch.addEventListener('click', () => {
-    frame.src = new URL(launch.dataset.aieUrl, location.href).href;
+    const activityUrl = new URL(launch.dataset.aieUrl, location.href);
+    const language = document.documentElement.dataset.c3Language;
+    if (['th','fr','id','lo','ur'].includes(language)) activityUrl.searchParams.set('lang',language);
+    frame.src = activityUrl.href;
     dialog.showModal();
     // Stop any chapter media while the activity has focus.
     document.querySelectorAll('audio,video').forEach(media => media.pause());

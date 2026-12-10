@@ -1,0 +1,101 @@
+.c3-pair {
+  display:block;
+  min-inline-size:0;
+  max-inline-size:100%;
+  line-height:1.32;
+}
+.c3-line {
+  display:block;
+  min-inline-size:0;
+  white-space:normal;
+  overflow-wrap:anywhere;
+}
+.c3-pair [lang="zh-CN"] {
+  font-size:.9em;
+  margin-block-start:.08em;
+}
+.section-label .c3-pair,
+.topbar .c3-pair,
+button .c3-pair {
+  line-height:1.18;
+}
+.slide :is(td,th,button,.choice-opt,.match-item) .c3-pair {
+  font-size:.96em;
+}
+.topbar select { min-inline-size:0; }
+.case-workshop-tabs button .c3-pair { text-align:center; }
+
+/* Chapter 3 keeps the English/Chinese DOM intact when another language is selected. */
+.c3-local-line,.c3-local-only { display:none; }
+:root[data-c3-language]:not([data-c3-language="zh-CN"]) :is(.c3-local-line,.c3-local-only) { display:block; }
+:root[data-c3-language]:not([data-c3-language="zh-CN"]) .c3-local-source { display:none!important; }
+:root[data-c3-language]:not([data-c3-language="zh-CN"]) .c3-local-line {
+  line-height:1.4;
+  font-size:.92em;
+  margin-block-start:.08em;
+  overflow-wrap:anywhere;
+  word-break:normal;
+}
+:root[data-c3-language]:not([data-c3-language="zh-CN"]) .topbar #navLabel { min-width:0; }
+:root[data-c3-language]:not([data-c3-language="zh-CN"]) .topbar #navLabel .c3-line { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+#chapter3Language {
+  min-inline-size:0;
+  max-inline-size:100%;
+  padding:.3rem .48rem;
+  border:1px solid var(--c-line);
+  border-radius:8px;
+  color:var(--c-text,#1f2937);
+  background:#fff;
+  font:inherit;
+}
+@media(max-width:760px){
+  #chapter3Language { grid-column:1; grid-row:4; width:100%; }
+}
+@media(max-width:480px){
+  #chapter3Language { grid-row:5; }
+}
+
+:root[data-c3-language]:not([data-c3-language="zh-CN"]) :is(#tableModal,#iwaoModal,#moonVideoModal,#readingModal) {
+  z-index:10040!important;
+}
+
+:root[data-c3-language]:not([data-c3-language="zh-CN"]) body[data-c3-aie] .sub-en,
+:root[data-c3-language]:not([data-c3-language="zh-CN"]) body[data-c3-aie] .home-title-en {
+  color:#f5e7d4;
+}
+:root[data-c3-language]:not([data-c3-language="zh-CN"]) body[data-c3-aie] .subtitle .c3-local-line {
+  color:#f5d9a8;
+  font-size:clamp(14px,2.6vw,20px);
+}
+
+.c3-local-line[lang="th"] {
+  font-family:"Leelawadee UI","Noto Sans Thai",Tahoma,sans-serif;
+  line-height:1.48;
+}
+.c3-local-line:is([lang="fr"],[lang="id"]) { hyphens:auto; overflow-wrap:anywhere; word-break:normal; }
+:root .c3-local-line[hidden],
+:root .c3-local-untranslated .c3-local-only { display:none!important; }
+:root[data-c3-language]:not([data-c3-language="zh-CN"]) .c3-local-untranslated .c3-local-source { display:block!important; }
+
+:root:is([data-c3-language="id"],[data-c3-language="lo"],[data-c3-language="ur"]) .topbar #navLabel .c3-pair .c3-line {
+  white-space:normal;
+  overflow-wrap:anywhere;
+  text-overflow:clip;
+}
+
+.c3-local-line[lang="lo"] {
+  font-family:"Lao UI","Leelawadee UI","Noto Sans Lao",Tahoma,sans-serif;
+  line-height:1.54;
+  overflow-wrap:anywhere;
+  word-break:normal;
+}
+
+:root[data-c3-language="ur"] .c3-local-line[lang="ur"] {
+  font-family:"Noto Sans Arabic","Urdu Typesetting","Segoe UI",Tahoma,sans-serif;
+  line-height:1.65;
+  unicode-bidi:isolate;
+  text-align:start;
+}
+:root[data-c3-language="ur"] :is(button,.subtitle,.slide-title,.section-label) .c3-local-line[lang="ur"] {
+  text-align:inherit;
+}

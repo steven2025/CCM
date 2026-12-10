@@ -1,10 +1,10 @@
-﻿<!DOCTYPE html>
-<html lang="zh-CN">
+<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <base href="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter3/T-company/">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>T公司严经理的跨文化沟通困惑 · 互动案例</title>
+<title>T Company Interactive Case | T公司严经理的跨文化沟通困惑 · 互动案例</title>
 <style>
   @property --border-angle {
     syntax: '<angle>';
@@ -101,8 +101,6 @@
   .overlay { position:absolute; inset:0; display:none; align-items:center; justify-content:center; flex-direction:column; background:rgba(0,0,0,0.55); backdrop-filter:blur(2px); z-index:10; padding:24px; }
   .overlay.show { display:flex; }
   .typewriter-text { font-size:18px; line-height:1.8; text-align:center; color:#fff; margin-bottom:28px; max-width:680px; min-height:60px; }
-  .typewriter-cursor { display:inline-block; width:2px; height:1.1em; background:#b8763a; vertical-align:middle; animation:blink 0.8s infinite; }
-  @keyframes blink { 0%,50% { opacity:1; } 51%,100% { opacity:0; } }
   .choice-3d { display:block; width:90%; max-width:520px; padding:18px 24px; margin:10px 0; border:none; border-radius:14px; font-size:16px; font-weight:600; color:#fff; cursor:pointer; text-align:center; transition:all .25s cubic-bezier(.2,.8,.3,1.2); position:relative; box-shadow:0 6px 20px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.2); }
   .choice-3d:hover { transform:translateY(-4px) scale(1.02); box-shadow:0 12px 30px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.3); }
   .choice-3d:active { transform:translateY(0) scale(0.98); }
@@ -149,46 +147,134 @@
 .letter-paper .footer-cta{text-align:center;margin-top:22px;padding-top:14px;border-top:1px dashed rgba(122,74,30,0.4);color:#7a4a1e;font-size:14.5px;font-family:'PingFang SC',sans-serif;}
 @keyframes butterflyFloat{0%,100%{transform:rotate(8deg) translateY(0)}50%{transform:rotate(12deg) translateY(-8px)}}
 @keyframes butterflyFly{0%,100%{transform:translate(0,0) rotate(-5deg)}33%{transform:translate(-50px,-40px) rotate(10deg)}66%{transform:translate(-90px,-80px) rotate(-8deg)}}
+
+  .start-screen { overflow:clip; }
+  .bi-en,.bi-zh { display:block; min-width:0; overflow-wrap:anywhere; }
+  .bi-en { font-family:system-ui,sans-serif; letter-spacing:normal; }
+  .bi-zh { margin-top:.12em; font-size:.92em; }
+  .start-screen h1 .bi-en { font-size:clamp(22px,4vw,42px); }
+  .start-screen h1 .bi-zh { font-size:clamp(22px,3.5vw,44px); }
+  .letter-paper p .bi-zh { margin-top:.3em; }
+  .choice-3d .bi-en,.typewriter-text .bi-en,.reflect-card .bi-en { line-height:1.35; }
+  .reflect-q label:has(input) { display:flex; align-items:flex-start; }
+  .reflect-q input { flex:none; margin-top:.3em; }
+  .overlay:has(.reflect-card) { padding:12px; }
+  .overlay:has(.reflect-card) .typewriter-text { margin-bottom:8px; min-height:0; }
+  .reflect-card { min-height:0; width:min(100%,640px); }
+  .subtitle-bar { width:min(90%,850px); max-width:90%; max-height:45%; overflow:auto; pointer-events:auto; font-size:clamp(11px,1.6vw,16px); line-height:1.35; }
+  .subtitle-bar:empty { display:none; }
+  @media (max-width:700px) {
+    .container { padding:10px; }
+    .main-layout { grid-template-columns:minmax(0,1fr); gap:10px; }
+    .nav-panel,.player-panel { min-width:0; padding:12px; }
+    #sceneNav { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px; }
+    .scene-nav-item { margin-bottom:0; padding:6px 8px; }
+    .marker-shelf { display:none; }
+    .player-controls { gap:6px; }
+    .ctrl-btn { padding:6px 10px; font-size:12px; }
+    .letter-paper { padding:36px 20px 24px; }
+    .reflect-card { padding:12px; }
+    .choice-3d { padding:8px 12px; font-size:clamp(12px,2.8vw,16px); }
+    .typewriter-text { font-size:clamp(14px,3.5vw,19px); }
+  }
+
+  #startScreen { padding:8px 12px 14px; }
+  #startScreen [data-cover-key] { white-space:pre-line; }
+  #startScreen p [dir="rtl"], #startScreen [data-cover-key="credits"][dir="rtl"] { text-align:right; }
+  .cover-toolbar { position:relative; z-index:1; display:flex; flex-direction:row-reverse; justify-content:space-between; align-items:flex-start; gap:10px; max-width:860px; margin:0 auto 4px; text-align:left; }
+  .cover-toolbar .language-picker { flex:0 0 auto; }
+  .cover-title { position:relative; z-index:1; max-width:860px; margin:0 auto; text-align:center; }
+  .start-screen .cover-title h1 { color:#482a13; line-height:1.15; }
+  .start-screen .cover-title h1 .bi-en { font-size:clamp(19px,3.4vw,30px); }
+  .start-screen .cover-title h1 .bi-zh { font:700 clamp(17px,2.7vw,25px)/1.2 'Microsoft YaHei',sans-serif; }
+  .cover-title p { margin-top:3px; color:#684628; font-size:clamp(12px,1.7vw,15px); line-height:1.25; }
+  .cover-ornament { display:block; width:96px; max-height:22px; object-fit:contain; margin:3px auto 0; opacity:.6; }
+  .cover-toolbar,.cover-title { max-width:1060px; }
+  .cover-content { position:relative; z-index:1; display:grid; grid-template-columns:minmax(0,1fr) minmax(240px,30%); align-items:start; gap:14px; max-width:1060px; margin:8px auto 0; }
+  .cover-reading { min-width:0; text-align:left; }
+  .cover-cards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+  .cover-cards > div { min-width:0; padding:14px 15px!important; }
+  .cover-guide { margin-top:10px; }
+  .cover-guide #guideBody > div > span { min-width:0; max-width:100%; }
+  .cover-actions { min-width:0; display:grid; justify-items:stretch; gap:12px; padding:14px; background:rgba(255,252,245,.65); border:1px solid #c9a96e; border-radius:12px; }
+  #stampBtn { display:flex; align-items:center; gap:9px; width:100%; min-width:0; padding:0; border:0; background:none; text-align:start; cursor:pointer; }
+  #stampBtn img { display:block; flex:none; width:70px; height:53px; object-fit:contain; }
+  #diaryLabel { min-width:0; color:#684628; font-size:12px; }
+  .cover-countdown { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:5px 8px; color:#6b4423; font-size:12px; }
+  .cover-start { display:grid; gap:7px; }
+  .cover-start #startBtn { width:100%; padding:10px 12px!important; letter-spacing:normal!important; }
+  @media (min-width:701px) and (max-width:900px) {
+    .cover-cards { grid-template-columns:minmax(0,1fr); }
+  }
+  @media (max-width:700px) {
+    .cover-content { grid-template-columns:minmax(0,1fr); gap:10px; }
+    .cover-cards { grid-template-columns:minmax(0,1fr); }
+    .cover-actions { justify-self:stretch; }
+  }
+  .scene-title { color:#321e0d; font-weight:750; line-height:1.25; }
+  .scene-heading { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:8px; align-items:start; }
+  .language-picker { display:grid; gap:3px; justify-items:end; color:#4e331e; font:600 12px system-ui,sans-serif; }
+  .language-picker[hidden],.subtitle-bar[hidden] { display:none; }
+  .language-picker select { min-width:0; width:100%; max-width:100%; padding:6px 8px; color:#422c1b; background:#fff8ed; border:1px solid #b8763a; border-radius:8px; font:inherit; }
+  .scene-heading [dir="rtl"],.reflect-card [dir="rtl"],.scene-nav-item [dir="rtl"] { text-align:start; }
+  .bi-zh[lang="ur"] { line-height:1.6; }
+  .bi-zh[lang="lo"],.bi-zh[lang="th"] { line-height:1.5; }
+  .subtitle-bar { bottom:12px; width:min(calc(100% - 120px),850px); max-height:52%; padding:6px 10px; }
+  .player-area:has(.subtitle-bar) .play-pause-btn { right:8px; }
+  @media(max-width:700px) {
+    .cover-toolbar { gap:7px; }
+    .cover-toolbar .language-picker { max-width:47%; }
+    .scene-heading { grid-template-columns:minmax(0,1fr) minmax(0,43%); }
+    .language-picker select { min-height:36px; }
+    .subtitle-bar { left:8px; transform:none; width:calc(100% - 67px); max-width:none; font-size:12px; }
+    .choice-3d { margin:5px 0; }
+    .player-controls { flex-wrap:wrap; }
+  }
+
+  .discussion-notes { margin-top:12px; padding:10px 12px; background:rgba(255,255,255,.08); border-radius:8px; }
+  .discussion-notes summary { color:#f7d6a3; cursor:pointer; }
+  .discussion-notes summary .bi-en { display:inline; }
+  .discussion-notes > div { margin-top:8px; }
 </style>
 </head>
 <body><div id="startBg" style="position:fixed;inset:0;background:linear-gradient(180deg,#f0e2c4 0%,#e8d5a8 50%,#f0e2c4 100%);z-index:-2;pointer-events:none;"></div><div id="sceneBg" style="position:fixed;inset:0;background-size:cover;background-position:center;opacity:0.6;display:none;;z-index:-1;pointer-events:none;"></div>
 <div class="letter-overlay" id="letterOverlay" onclick="if(event.target===this)closeLetter()">
   <div class="letter-paper">
-    <button class="close-x" onclick="closeLetter()" aria-label="关闭">×</button>
+    <button class="close-x" onclick="closeLetter()" aria-label="Close / 关闭">×</button>
     <div class="corner-stamp">AIR&nbsp;MAIL<br>BEIJING→BOSTON</div>
-    <h2>严经理的出差日记</h2>
-    <div class="entry"><h3>出发前夜 · 北京</h3>
-      <p>明天就要飞波士顿了。这是入职 T 公司后第一次带队出国——跟项目经理 Daniel 合作了半年，隔着屏幕聊过无数版方案，却还没见过一面。</p>
-      <p>刘工把家乡特产装进礼盒，认认真真包了三层。我翻来覆去想：见面怎么寒暄？聊些什么？礼盒什么时机送？</p>
-      <p>我想，节奏放慢些、热情些，应该没什么错。可又隐隐觉得——"入乡随俗"四个字，可能没那么简单。</p>
+    <h2><span class="bi-en" lang="en">Manager Yan’s Business Trip Diary</span><span class="bi-zh" lang="zh-CN">严经理的出差日记</span></h2>
+    <div class="entry"><h3><span class="bi-en" lang="en">The Night Before Departure · Beijing</span><span class="bi-zh" lang="zh-CN">出发前夜 · 北京</span></h3>
+      <p><span class="bi-en" lang="en">Tomorrow I fly to Boston. This is my first time leading a team abroad since joining T Company. Daniel, the project manager, and I have spent six months reviewing countless versions of the plans over calls, but we have never met in person.</span><span class="bi-zh" lang="zh-CN">明天就要飞波士顿了。这是入职 T 公司后第一次带队出国——跟项目经理 Daniel 合作了半年，隔着屏幕聊过无数版方案，却还没见过一面。</span></p>
+      <p><span class="bi-en" lang="en">Engineer Liu wrapped the box of hometown specialties in three careful layers. I kept wondering how to greet Daniel, what to talk about, and when to give him the gift.</span><span class="bi-zh" lang="zh-CN">刘工把家乡特产装进礼盒，认认真真包了三层。我翻来覆去想：见面怎么寒暄？聊些什么？礼盒什么时机送？</span></p>
+      <p><span class="bi-en" lang="en">I thought taking things slowly and being warm would be fine. Still, I suspected that ‘when in Rome, do as the Romans do’ might be easier said than done.</span><span class="bi-zh" lang="zh-CN">我想，节奏放慢些、热情些，应该没什么错。可又隐隐觉得——"入乡随俗"四个字，可能没那么简单。</span></p>
     </div>
-    <div class="entry"><h3>第一笔 · 波士顿落地</h3>
-      <p>下了飞机满心期待地等着接机。手机一亮，却是 Daniel 的消息：已为您叫了一辆 Uber，机场出口等候。</p>
-      <p>没有接机、没有接风宴，连人影都没见到。我愣在那儿，"入乡随俗"这四个字，第一次敲在心上。</p>
+    <div class="entry"><h3><span class="bi-en" lang="en">Entry 1 · Landing in Boston</span><span class="bi-zh" lang="zh-CN">第一笔 · 波士顿落地</span></h3>
+      <p><span class="bi-en" lang="en">I got off the plane looking forward to being met. My phone lit up with a message from Daniel saying he had booked an Uber to wait for me at the airport exit.</span><span class="bi-zh" lang="zh-CN">下了飞机满心期待地等着接机。手机一亮，却是 Daniel 的消息：已为您叫了一辆 Uber，机场出口等候。</span></p>
+      <p><span class="bi-en" lang="en">No one picked me up or took me out for a welcome dinner. I stood there, and for the first time I felt what it might mean to adapt to local customs.</span><span class="bi-zh" lang="zh-CN">没有接机、没有接风宴，连人影都没见到。我愣在那儿，"入乡随俗"这四个字，第一次敲在心上。</span></p>
     </div>
-    <div class="entry"><h3>第二笔 · 总部办公室</h3>
-      <p>第三天，隔壁会议室突然激烈起来。客户催货、产线要赶工，员工代表竟拿着 PPT 进去一条条据理力争。我以为会被驳回，结果——John 同意了员工的说法。</p>
-      <p>在国内，几乎没人敢这样跟领导讨价还价。我满脑子问号。</p>
+    <div class="entry"><h3><span class="bi-en" lang="en">Entry 2 · Headquarters Office</span><span class="bi-zh" lang="zh-CN">第二笔 · 总部办公室</span></h3>
+      <p><span class="bi-en" lang="en">On the third day, a heated debate broke out next door. A customer wanted an early delivery and the production line was under pressure. The employee representative came in with slides and made a case point by point. I expected John to reject it. He agreed with the employees.</span><span class="bi-zh" lang="zh-CN">第三天，隔壁会议室突然激烈起来。客户催货、产线要赶工，员工代表竟拿着 PPT 进去一条条据理力争。我以为会被驳回，结果——John 同意了员工的说法。</span></p>
+      <p><span class="bi-en" lang="en">Back home I had rarely seen anyone bargain with a manager like that. I had so many questions.</span><span class="bi-zh" lang="zh-CN">在国内，几乎没人敢这样跟领导讨价还价。我满脑子问号。</span></p>
     </div>
-    <div class="entry"><h3>第三笔 · 阿米尔</h3>
-      <p>阿米尔来汇合那天，见面第一句话就问我年薪多少。我以为听错了。后来找他帮个忙，他爽快解决，转身却提了个请求——麻烦你把这件事写成感谢信，抄送全组。</p>
-      <p>印度式沟通，到底是怎样的逻辑？</p>
+    <div class="entry"><h3><span class="bi-en" lang="en">Entry 3 · Amir</span><span class="bi-zh" lang="zh-CN">第三笔 · 阿米尔</span></h3>
+      <p><span class="bi-en" lang="en">When Amir arrived, the first thing he asked was my annual salary. I thought I had misheard him. Later he readily helped me with a problem, then asked me to write a thank-you note and copy the whole team.</span><span class="bi-zh" lang="zh-CN">阿米尔来汇合那天，见面第一句话就问我年薪多少。我以为听错了。后来找他帮个忙，他爽快解决，转身却提了个请求——麻烦你把这件事写成感谢信，抄送全组。</span></p>
+      <p><span class="bi-en" lang="en">What was behind this way of communicating, and how much of it was cultural?</span><span class="bi-zh" lang="zh-CN">印度式沟通，到底是怎样的逻辑？</span></p>
     </div>
-    <div class="entry"><h3>第四笔 · 项目例会</h3>
-      <p>轮到阿米尔汇报。数十页 PPT，声情并茂。他负责的进展我只做了六成，他台上讲出了九成。会后他发来消息得意地问：今天发挥得不错吧？</p>
-      <p>我一时不知怎么回复。</p>
+    <div class="entry"><h3><span class="bi-en" lang="en">Entry 4 · Project Meeting</span><span class="bi-zh" lang="zh-CN">第四笔 · 项目例会</span></h3>
+      <p><span class="bi-en" lang="en">Amir gave a lively presentation with dozens of slides. His part of the project was only about 60% complete, but he made it sound closer to 90%. Afterwards he sent me a message asking how well I thought he had done.</span><span class="bi-zh" lang="zh-CN">轮到阿米尔汇报。数十页 PPT，声情并茂。他负责的进展我只做了六成，他台上讲出了九成。会后他发来消息得意地问：今天发挥得不错吧？</span></p>
+      <p><span class="bi-en" lang="en">I did not know what to say.</span><span class="bi-zh" lang="zh-CN">我一时不知怎么回复。</span></p>
     </div>
-    <div class="entry"><h3>第五笔 · 年度大会</h3>
-      <p>公司年度总结大会，各国技术骨干齐聚。美国同事现场"开火"：安装流程有大问题！主持人转向亚洲区——全场安静，无人举手。</p>
-      <p>我握着笔，手心出汗。</p>
+    <div class="entry"><h3><span class="bi-en" lang="en">Entry 5 · Annual Conference</span><span class="bi-zh" lang="zh-CN">第五笔 · 年度大会</span></h3>
+      <p><span class="bi-en" lang="en">Technical leads from around the world gathered at the annual company conference. US colleagues spoke up about major installation problems. When the moderator turned to the Asia group, the room fell silent and no one raised a hand.</span><span class="bi-zh" lang="zh-CN">公司年度总结大会，各国技术骨干齐聚。美国同事现场"开火"：安装流程有大问题！主持人转向亚洲区——全场安静，无人举手。</span></p>
+      <p><span class="bi-en" lang="en">I gripped my pen, my palms sweating.</span><span class="bi-zh" lang="zh-CN">我握着笔，手心出汗。</span></p>
     </div>
-    <p>现在我从波士顿回到北京，桌上摊着三个月攒下的文件。这些当时让我手足无措的瞬间，慢慢有了答案。</p>
-    <p>这一次，让我们再走一遍——替我做一次选择。你会比我更懂"入乡随俗"吗？</p>
-    <div class="footer-cta">点击下方"开始案例"，跟我一起去美国</div>
+    <p><span class="bi-en" lang="en">Now I am back in Beijing with three months of documents spread across my desk. The moments that caught me off guard are starting to make more sense.</span><span class="bi-zh" lang="zh-CN">现在我从波士顿回到北京，桌上摊着三个月攒下的文件。这些当时让我手足无措的瞬间，慢慢有了答案。</span></p>
+    <p><span class="bi-en" lang="en">Let us go through the trip again. Make the choices for me this time. How would you adapt to unfamiliar customs?</span><span class="bi-zh" lang="zh-CN">这一次，让我们再走一遍——替我做一次选择。你会比我更懂"入乡随俗"吗？</span></p>
+    <div class="footer-cta"><span class="bi-en" lang="en">Click “Start the Case” to join me on the trip.</span><span class="bi-zh" lang="zh-CN">点击下方"开始案例"，跟我一起去美国</span></div>
   </div>
 </div>
 <div class="container">
-  <div class="start-screen" id="startScreen" style="padding:20px 16px;min-height:100vh;position:relative;">
+  <div class="start-screen" id="startScreen" style="min-height:100vh;position:relative;">
     <div style="position:absolute;top:30px;left:-80px;width:340px;opacity:0.35;transform:rotate(-25deg);pointer-events:none;z-index:0;"><img src="T-company/素材/cut_5.png" style="width:100%;"></div>
     <div style="position:absolute;top:-10px;left:20px;width:180px;opacity:0.5;transform:rotate(-10deg);pointer-events:none;z-index:0;"><img src="T-company/素材/cut_1.png" style="width:100%;"></div>
     <div style="position:absolute;top:10px;right:0;width:120px;opacity:0.6;transform:rotate(8deg);pointer-events:none;z-index:0;animation:butterflyFloat 6s ease-in-out infinite;"><img src="T-company/素材/cut_15.png" style="width:100%;"></div>
@@ -198,72 +284,87 @@
     <div style="position:absolute;top:380px;left:40px;width:100px;opacity:0.45;transform:rotate(-30deg);pointer-events:none;z-index:0;"><img src="T-company/素材/cut_5.png" style="width:100%;"></div>
     <div style="position:absolute;bottom:250px;right:30px;width:110px;opacity:0.5;transform:rotate(40deg);pointer-events:none;z-index:0;"><img src="T-company/素材/cut_18.png" style="width:100%;"></div>
     
-    <div style="position:relative;z-index:1;max-width:860px;margin:0 auto 8px;text-align:right;">
-      <div style="font-size:11px;line-height:1.7;color:#8b6914;">案例原文：荆竹翠、王茆、郭宏利、蔡沐（北京交通大学经济管理学院）<br>改编：段雨萱 · 重庆工商大学<br>指导：鄢清华 · 重庆工商大学</div>
+    <div class="cover-toolbar">
+        <label class="language-picker" id="languagePicker">
+          <span>Language / 语言</span>
+          <select id="sceneLanguage" aria-label="Case language">
+            <option value="zh-CN">English / 中文</option>
+            <option value="th" lang="th">English / ไทย</option>
+            <option value="fr" lang="fr">English / Français</option>
+            <option value="id" lang="id">English / Bahasa Indonesia</option>
+            <option value="lo" lang="lo">English / ລາວ</option>
+            <option value="ur" lang="ur">English / اردو</option>
+          </select>
+        </label>
+      <div style="font-size:11px;line-height:1.7;color:#8b6914;"><span class="bi-en" lang="en">Original case: Jing Zhucui, Wang Mao, Guo Hongli and Cai Mu (School of Economics and Management, Beijing Jiaotong University)<br>Adaptation: Duan Yuxuan · Chongqing Technology and Business University<br>Faculty adviser: Yan Qinghua · Chongqing Technology and Business University</span><span class="bi-zh" lang="zh-CN" data-cover-key="credits">案例原文：荆竹翠、王茆、郭宏利、蔡沐（北京交通大学经济管理学院）<br>改编：段雨萱 · 重庆工商大学<br>指导：鄢清华 · 重庆工商大学</span></div>
     </div>
-    <div style="position:relative;z-index:1;max-width:860px;margin:0 auto 4px;text-align:center;">
-      <h1 style="font-size:52px;font-family:Kaiti SC,STKaiti,楷体,serif;color:#4a2e10;letter-spacing:6px;text-shadow:0 2px 8px rgba(139,90,43,0.2);line-height:1.3;">"入乡随俗"有点难？</h1>
-      <p style="font-size:22px;font-family:Kaiti SC,STKaiti,楷体,serif;color:#7a4a20;letter-spacing:5px;margin-top:4px;">——T公司严经理的跨文化沟通困惑</p>
-      <img src="T-company/素材/cut_24.png" style="width:200px;margin:8px auto 0;display:block;opacity:0.6;">
+    <div class="cover-title">
+      <h1><span class="bi-en" lang="en">When in Rome: Easier Said Than Done?</span><span class="bi-zh" lang="zh-CN" data-cover-key="title">"入乡随俗"有点难？</span></h1>
+      <p><span class="bi-en" lang="en">Manager Yan’s Cross-Cultural Communication Dilemmas at T Company</span><span class="bi-zh" lang="zh-CN" data-cover-key="subtitle">——T公司严经理的跨文化沟通困惑</span></p>
+      <img class="cover-ornament" src="T-company/素材/cut_24.png" alt="">
     </div>
-    <div style="position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:860px;margin:20px auto 14px;text-align:left;">
-      <div style="position:relative;background:rgba(255,252,245,0.85);padding:20px 22px;border:1.5px solid #c9a96e;box-shadow:0 4px 16px rgba(100,60,20,0.1);">
-        <div style="position:absolute;top:-1px;left:-1px;width:18px;height:18px;border-top:3px solid #8b4513;border-left:3px solid #8b4513;"></div>
-        <div style="position:absolute;top:-1px;right:-1px;width:18px;height:18px;border-top:3px solid #8b4513;border-right:3px solid #8b4513;"></div>
-        <div style="position:absolute;bottom:-1px;left:-1px;width:18px;height:18px;border-bottom:3px solid #8b4513;border-left:3px solid #8b4513;"></div>
-        <div style="position:absolute;bottom:-1px;right:-1px;width:18px;height:18px;border-bottom:3px solid #8b4513;border-right:3px solid #8b4513;"></div>
-        <h3 style="font-size:15px;color:#8b4513;margin-bottom:10px;letter-spacing:2px;font-family:Kaiti SC,STKaiti,楷体,serif;">📖 案例背景</h3>
-        <p style="font-size:13px;line-height:1.9;color:#4a3728;">T公司医疗集团，总部位于美国波士顿，业务遍布全球100多个国家。严经理是北京研发中心的研发部经理，入职半年，第一次带队到美国总部出差三个月，跟进体外诊断设备跨国研发项目。</p>
-      </div>
-      <div style="position:relative;background:rgba(255,252,245,0.85);padding:20px 22px;border:1.5px solid #c9a96e;box-shadow:0 4px 16px rgba(100,60,20,0.1);">
-        <div style="position:absolute;top:-1px;left:-1px;width:18px;height:18px;border-top:3px solid #8b4513;border-left:3px solid #8b4513;"></div>
-        <div style="position:absolute;top:-1px;right:-1px;width:18px;height:18px;border-top:3px solid #8b4513;border-right:3px solid #8b4513;"></div>
-        <div style="position:absolute;bottom:-1px;left:-1px;width:18px;height:18px;border-bottom:3px solid #8b4513;border-left:3px solid #8b4513;"></div>
-        <div style="position:absolute;bottom:-1px;right:-1px;width:18px;height:18px;border-bottom:3px solid #8b4513;border-right:3px solid #8b4513;"></div>
-        <div style="position:absolute;top:-125px;right:-95px;width:250px;opacity:0.6;transform:rotate(75deg);pointer-events:none;z-index:0;overflow:hidden;"><img src="T-company/素材/cut_8.png" style="width:100%;"></div>
-        <h3 style="font-size:15px;color:#8b4513;margin-bottom:10px;letter-spacing:2px;font-family:Kaiti SC,STKaiti,楷体,serif;">👤 主人公</h3>
-        <p style="font-size:13px;line-height:1.9;color:#4a3728;"><strong style="color:#3a2e1f;font-size:14px;">严经理</strong> · 北京研发中心研发部经理<br>医疗诊断仪器研发专家，技术过硬，职场严谨。初到美国，在五个场景里遭遇五种不同的"沟通方式"。</p>
-      </div>
-    </div>
-    <div style="position:relative;z-index:1;max-width:860px;margin:0 auto 16px;text-align:left;">
-      <div id="guideHeader" onclick="toggleGuide()" style="position:relative;background:rgba(255,252,245,0.7);padding:12px 18px;border:1.5px solid #c9a96e;cursor:pointer;display:flex;justify-content:space-between;align-items:center;">
-        <span style="font-size:14px;color:#8b4513;letter-spacing:2px;font-family:Kaiti SC,STKaiti,楷体,serif;">🎮 操作指引</span>
-        <span id="guideArrow" style="color:#8b4513;transition:transform .3s;">▼</span>
-      </div>
-      <div id="guideBody" style="background:rgba(255,252,245,0.7);padding:0 18px;max-height:0;overflow:hidden;transition:max-height .4s ease, padding .3s ease;border:1.5px solid #c9a96e;border-top:none;">
-        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px 0;">
-          <span style="background:rgba(180,120,60,0.15);padding:5px 12px;border-radius:14px;font-size:12px;color:#8b5a2b;">① 观看引入段</span><span style="color:#8b6914;">→</span>
-          <span style="background:rgba(180,120,60,0.15);padding:5px 12px;border-radius:14px;font-size:12px;color:#8b5a2b;">② 替严经理选策略</span><span style="color:#8b6914;">→</span>
-          <span style="background:rgba(180,120,60,0.15);padding:5px 12px;border-radius:14px;font-size:12px;color:#8b5a2b;">③ 两条路径都看完</span><span style="color:#8b6914;">→</span>
-          <span style="background:rgba(180,120,60,0.15);padding:5px 12px;border-radius:14px;font-size:12px;color:#8b5a2b;">④ 反思题+截图</span><span style="color:#8b6914;">→</span>
-          <span style="background:rgba(180,120,60,0.15);padding:5px 12px;border-radius:14px;font-size:12px;color:#8b5a2b;">⑤ 下一场景</span>
+    <div class="cover-content">
+      <div class="cover-reading">
+        <div class="cover-cards">
+          <div style="position:relative;background:rgba(255,252,245,0.85);padding:20px 22px;border:1.5px solid #c9a96e;box-shadow:0 4px 16px rgba(100,60,20,0.1);">
+            <div style="position:absolute;top:-1px;left:-1px;width:18px;height:18px;border-top:3px solid #8b4513;border-left:3px solid #8b4513;"></div>
+            <div style="position:absolute;top:-1px;right:-1px;width:18px;height:18px;border-top:3px solid #8b4513;border-right:3px solid #8b4513;"></div>
+            <div style="position:absolute;bottom:-1px;left:-1px;width:18px;height:18px;border-bottom:3px solid #8b4513;border-left:3px solid #8b4513;"></div>
+            <div style="position:absolute;bottom:-1px;right:-1px;width:18px;height:18px;border-bottom:3px solid #8b4513;border-right:3px solid #8b4513;"></div>
+            <h3 style="font-size:15px;color:#8b4513;margin-bottom:10px;letter-spacing:2px;font-family:Kaiti SC,STKaiti,楷体,serif;"><span class="bi-en" lang="en">📖 Case Background</span><span class="bi-zh" lang="zh-CN" data-cover-key="backgroundHeading">📖 案例背景</span></h3>
+            <p style="font-size:13px;line-height:1.9;color:#4a3728;"><span class="bi-en" lang="en">T Company is a medical company headquartered in Boston and active in over 100 countries. Six months after joining as R&D manager at the Beijing center, Yan leads his first team trip to US headquarters. Over three months, he will follow up on a multinational project developing in vitro diagnostic equipment.</span><span class="bi-zh" lang="zh-CN" data-cover-key="background">T公司医疗集团，总部位于美国波士顿，业务遍布全球100多个国家。严经理是北京研发中心的研发部经理，入职半年，第一次带队到美国总部出差三个月，跟进体外诊断设备跨国研发项目。</span></p>
+          </div>
+          <div style="position:relative;background:rgba(255,252,245,0.85);padding:20px 22px;border:1.5px solid #c9a96e;box-shadow:0 4px 16px rgba(100,60,20,0.1);">
+            <div style="position:absolute;top:-1px;left:-1px;width:18px;height:18px;border-top:3px solid #8b4513;border-left:3px solid #8b4513;"></div>
+            <div style="position:absolute;top:-1px;right:-1px;width:18px;height:18px;border-top:3px solid #8b4513;border-right:3px solid #8b4513;"></div>
+            <div style="position:absolute;bottom:-1px;left:-1px;width:18px;height:18px;border-bottom:3px solid #8b4513;border-left:3px solid #8b4513;"></div>
+            <div style="position:absolute;bottom:-1px;right:-1px;width:18px;height:18px;border-bottom:3px solid #8b4513;border-right:3px solid #8b4513;"></div>
+            <div style="position:absolute;top:-125px;right:-95px;width:250px;opacity:0.6;transform:rotate(75deg);pointer-events:none;z-index:0;overflow:hidden;"><img src="T-company/素材/cut_8.png" style="width:100%;"></div>
+            <h3 style="font-size:15px;color:#8b4513;margin-bottom:10px;letter-spacing:2px;font-family:Kaiti SC,STKaiti,楷体,serif;"><span class="bi-en" lang="en">👤 Meet Manager Yan</span><span class="bi-zh" lang="zh-CN" data-cover-key="profileHeading">👤 主人公</span></h3>
+            <p style="font-size:13px;line-height:1.9;color:#4a3728;"><span class="bi-en" lang="en"><strong>Manager Yan</strong> · R&D Manager, Beijing R&D Center<br>A skilled and meticulous specialist in medical diagnostic instruments, he encounters five different communication situations on his first US visit.</span><span class="bi-zh" lang="zh-CN" data-cover-key="profile"><strong style="color:#3a2e1f;font-size:14px;">严经理</strong> · 北京研发中心研发部经理<br>医疗诊断仪器研发专家，技术过硬，职场严谨。初到美国，在五个场景里遭遇五种不同的"沟通方式"。</span></p>
+          </div>
+        </div>
+        <div class="cover-guide">
+          <div id="guideHeader" onclick="toggleGuide()" style="position:relative;background:rgba(255,252,245,0.7);padding:12px 18px;border:1.5px solid #c9a96e;cursor:pointer;display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-size:14px;color:#8b4513;letter-spacing:2px;font-family:Kaiti SC,STKaiti,楷体,serif;"><span class="bi-en" lang="en">🎮 How to Use This Case</span><span class="bi-zh" lang="zh-CN" data-cover-key="guide">🎮 操作指引</span></span>
+            <span id="guideArrow" style="color:#8b4513;transition:transform .3s;">▼</span>
+          </div>
+          <div id="guideBody" style="background:rgba(255,252,245,0.7);padding:0 18px;max-height:0;overflow:hidden;transition:max-height .4s ease, padding .3s ease;border:1.5px solid #c9a96e;border-top:none;">
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px 0;">
+              <span style="background:rgba(180,120,60,0.15);padding:5px 12px;border-radius:14px;font-size:12px;color:#8b5a2b;"><span class="bi-en" lang="en">① Watch the introduction</span><span class="bi-zh" lang="zh-CN" data-cover-key="intro">① 观看引入段</span></span><span style="color:#8b6914;">→</span>
+              <span style="background:rgba(180,120,60,0.15);padding:5px 12px;border-radius:14px;font-size:12px;color:#8b5a2b;"><span class="bi-en" lang="en">② Choose a strategy for Yan</span><span class="bi-zh" lang="zh-CN" data-cover-key="choice">② 替严经理选策略</span></span><span style="color:#8b6914;">→</span>
+              <span style="background:rgba(180,120,60,0.15);padding:5px 12px;border-radius:14px;font-size:12px;color:#8b5a2b;"><span class="bi-en" lang="en">③ Explore both paths</span><span class="bi-zh" lang="zh-CN" data-cover-key="paths">③ 两条路径都看完</span></span><span style="color:#8b6914;">→</span>
+              <span style="background:rgba(180,120,60,0.15);padding:5px 12px;border-radius:14px;font-size:12px;color:#8b5a2b;"><span class="bi-en" lang="en">④ Reflect and save a screenshot</span><span class="bi-zh" lang="zh-CN" data-cover-key="reflect">④ 反思题+截图</span></span><span style="color:#8b6914;">→</span>
+              <span style="background:rgba(180,120,60,0.15);padding:5px 12px;border-radius:14px;font-size:12px;color:#8b5a2b;"><span class="bi-en" lang="en">⑤ Continue to the next scene</span><span class="bi-zh" lang="zh-CN" data-cover-key="next">⑤ 下一场景</span></span>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-    <div style="position:relative;z-index:1;margin:10px 0;">
-      <div style="display:flex;align-items:center;justify-content:center;gap:14px;">
-        <span id="stampBtn" onclick="openLetter()" style="cursor:pointer;display:inline-block;">
-          <img src="T-company/素材/cut_2.png" style="width:100px;filter:drop-shadow(0 4px 12px rgba(100,50,20,0.3));transition:transform .3s;" onmouseover="this.style.transform='rotate(-5deg) scale(1.06)'" onmouseout="this.style.transform='rotate(0)'">
-        </span>
-        <span style="color:#8b6914;font-size:12px;letter-spacing:1px;">点击信封 · 阅读严经理的出差日记</span>
-      </div>
-    </div>
-    <div style="position:relative;z-index:1;font-size:13px;color:#6b4423;margin-bottom:12px;display:flex;align-items:center;justify-content:center;gap:6px;">
-      <span>了解案例背景</span>
-      <span class="countdown-ring" id="cdRing">
-        <svg width="54" height="54"><circle cx="27" cy="27" r="23" fill="none" stroke="rgba(180,120,60,0.2)" stroke-width="3"/><circle id="cdProgress" cx="27" cy="27" r="23" fill="none" stroke="#8b4513" stroke-width="3" stroke-dasharray="144.5" stroke-dashoffset="0" stroke-linecap="round"/></svg>
-        <span id="countdown" style="position:relative;z-index:1;color:#8b4513;">10</span>
+      <div class="cover-actions">
+        <div class="cover-diary">
+          <button type="button" id="stampBtn" onclick="openLetter()" aria-labelledby="diaryLabel">
+          <img alt="" src="T-company/素材/cut_2.png" style="width:100px;filter:drop-shadow(0 4px 12px rgba(100,50,20,0.3));transition:transform .3s;" onmouseover="this.style.transform='rotate(-5deg) scale(1.06)'" onmouseout="this.style.transform='rotate(0)'">
+          <span id="diaryLabel"><span class="bi-en" lang="en">Click the envelope to read Manager Yan’s diary (English / Chinese)</span><span class="bi-zh" lang="zh-CN" data-cover-key="diary">点击信封 · 阅读严经理的出差日记（英中）</span></span>
+          </button>
+        </div>
+        <div class="cover-countdown">
+          <span><span class="bi-en" lang="en">Read the case background</span><span class="bi-zh" lang="zh-CN" data-cover-key="read">了解案例背景</span></span>
+          <span class="countdown-ring" id="cdRing">
+          <svg width="54" height="54"><circle cx="27" cy="27" r="23" fill="none" stroke="rgba(180,120,60,0.2)" stroke-width="3"/><circle id="cdProgress" cx="27" cy="27" r="23" fill="none" stroke="#8b4513" stroke-width="3" stroke-dasharray="144.5" stroke-dashoffset="0" stroke-linecap="round"/></svg>
+          <span id="countdown" style="position:relative;z-index:1;color:#8b4513;">10</span>
       </span>
-      <span>秒</span>
-    </div>
-    <div style="position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:8px;">
-      <button class="btn" id="startBtn" onclick="startGame()" disabled style="opacity:0.4;cursor:not-allowed;padding:14px 52px;font-size:17px;font-family:Kaiti SC,STKaiti,楷体,serif;letter-spacing:3px;background:linear-gradient(135deg,#8b4513,#b8763a);">▶ 开始案例</button>
-      <div style="font-size:12px;color:#8b6914;">约15分钟 · 5个跨文化场景 · 学生自学</div>
+          <span><span class="bi-en" lang="en">seconds</span><span class="bi-zh" lang="zh-CN" data-cover-key="seconds">秒</span></span>
+        </div>
+        <div class="cover-start">
+          <button class="btn" id="startBtn" onclick="startGame()" disabled style="opacity:0.4;cursor:not-allowed;padding:14px 52px;font-size:17px;font-family:Kaiti SC,STKaiti,楷体,serif;letter-spacing:3px;background:linear-gradient(135deg,#8b4513,#b8763a);"><span class="bi-en" lang="en">▶ Start the Case</span><span class="bi-zh" lang="zh-CN" data-cover-key="start">▶ 开始案例</span></button>
+          <div style="font-size:12px;color:#8b6914;"><span class="bi-en" lang="en">About 15 minutes · 5 cross-cultural scenarios · Self-paced</span><span class="bi-zh" lang="zh-CN" data-cover-key="duration">约15分钟 · 5个跨文化场景 · 学生自学</span></div>
+        </div>
+      </div>
     </div>
   </div>
   <div class="main-layout" id="mainLayout" style="position:relative;">
     <div class="nav-panel" style="position:relative;z-index:1;">
-      <div style="font-size:12px;color:#666;margin-bottom:12px;">场景进度</div>
+      <div style="font-size:12px;color:#666;margin-bottom:12px;"><span class="bi-en" lang="en">Scene Progress</span><span class="bi-zh" lang="zh-CN">场景进度</span></div>
       <div id="sceneNav"></div><div class="marker-shelf" id="markerShelf">
   <svg class="marker marker-boston" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
     <defs>
@@ -339,41 +440,406 @@
 </div>
     </div>
     <div class="player-panel" style="position:relative;z-index:1;background:rgba(255,252,245,0.92);border-radius:12px;padding:20px;box-shadow:0 8px 32px rgba(100,60,20,0.15);">
-      <div class="scene-title" id="sceneTitle"></div>
-      <div class="scene-desc" id="sceneDesc"></div>
+      <div class="scene-heading" id="sceneHeader">
+        <div>
+          <div class="scene-title" id="sceneTitle"></div>
+          <div class="scene-desc" id="sceneDesc"></div>
+        </div>
+
+      </div>
       <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
       <div class="player-area" id="playerArea">
         <video id="videoPlayer" style="display:none;" controls playsinline></video>
         <div class="overlay" id="overlay"></div>
       </div>
       <div class="player-controls">
-        <button class="ctrl-btn" id="prevBtn">&#9668; 上一段</button>
+        <button class="ctrl-btn" id="prevBtn"><span class="bi-en" lang="en">◀ Previous Segment</span><span class="bi-zh" lang="zh-CN">上一段</span></button>
         <button class="ctrl-btn ctrl-speed" id="speedBtn">1x</button>
-        <button class="ctrl-btn" id="nextBtn">下一段 &#9658;</button>
+        <button class="ctrl-btn" id="nextBtn"><span class="bi-en" lang="en">Next Segment ▶</span><span class="bi-zh" lang="zh-CN">下一段</span></button>
       </div>
     </div>
   </div>
   <div class="summary-screen" id="summaryScreen">
-    <h2>案例完成</h2>
-    <p style="color:#a08060;line-height:1.8;max-width:600px;margin:0 auto 32px;">五个场景讲完了。严经理从困惑走向理解——跨文化沟通没有标准答案，但每一次选择背后，都是对另一种文化的理解与尊重。</p>
+    <h2><span class="bi-en" lang="en">Case Complete</span><span class="bi-zh" lang="zh-CN">案例完成</span></h2>
+    <p style="color:#a08060;line-height:1.8;max-width:600px;margin:0 auto 32px;"><span class="bi-en" lang="en">Across five scenes, Manager Yan moves from confusion toward understanding. Cross-cultural communication has no single right answer. Each choice is an opportunity to understand and respect a different perspective.</span><span class="bi-zh" lang="zh-CN">五个场景讲完了。严经理从困惑走向理解——跨文化沟通没有标准答案，但每一次选择背后，都是对另一种文化的理解与尊重。</span></p>
     <div style="text-align:left;max-width:600px;margin:0 auto;display:flex;flex-direction:column;gap:18px;">
       <div>
-        <div style="font-size:14px;color:#c0a888;margin-bottom:6px;">1. 五个场景中，哪个文化差异最出乎你意料？为什么？</div>
-        <textarea style="width:100%;height:50px;background:#2c2010;color:#e8d8c0;border:1px solid #5a4a3a;border-radius:6px;padding:8px;font-size:13px;box-sizing:border-box;" placeholder="（选填）"></textarea>
+        <div style="font-size:14px;color:#c0a888;margin-bottom:6px;"><span class="bi-en" lang="en">1. Which cultural difference surprised you most across the five scenes? Why?</span><span class="bi-zh" lang="zh-CN">1. 五个场景中，哪个文化差异最出乎你意料？为什么？</span></div>
+        <textarea style="width:100%;height:50px;background:#2c2010;color:#e8d8c0;border:1px solid #5a4a3a;border-radius:6px;padding:8px;font-size:13px;box-sizing:border-box;" placeholder="Optional / 选填"></textarea>
       </div>
       <div>
-        <div style="font-size:14px;color:#c0a888;margin-bottom:6px;">2. 如果你是严经理，重来一次，哪个场景的做法你会调整？怎么调？</div>
-        <textarea style="width:100%;height:50px;background:#2c2010;color:#e8d8c0;border:1px solid #5a4a3a;border-radius:6px;padding:8px;font-size:13px;box-sizing:border-box;" placeholder="（选填）"></textarea>
+        <div style="font-size:14px;color:#c0a888;margin-bottom:6px;"><span class="bi-en" lang="en">2. If you were Manager Yan and could try again, which choice would you change, and how?</span><span class="bi-zh" lang="zh-CN">2. 如果你是严经理，重来一次，哪个场景的做法你会调整？怎么调？</span></div>
+        <textarea style="width:100%;height:50px;background:#2c2010;color:#e8d8c0;border:1px solid #5a4a3a;border-radius:6px;padding:8px;font-size:13px;box-sizing:border-box;" placeholder="Optional / 选填"></textarea>
       </div>
       <div>
-        <div style="font-size:14px;color:#c0a888;margin-bottom:6px;">3. 跨文化沟通中，"入乡随俗"和"坚持自己的方式"，边界在哪？</div>
-        <textarea style="width:100%;height:50px;background:#2c2010;color:#e8d8c0;border:1px solid #5a4a3a;border-radius:6px;padding:8px;font-size:13px;box-sizing:border-box;" placeholder="（选填）"></textarea>
+        <div style="font-size:14px;color:#c0a888;margin-bottom:6px;"><span class="bi-en" lang="en">3. In cross-cultural communication, where would you draw the line between adapting to local customs and retaining your own approach?</span><span class="bi-zh" lang="zh-CN">3. 跨文化沟通中，"入乡随俗"和"坚持自己的方式"，边界在哪？</span></div>
+        <textarea style="width:100%;height:50px;background:#2c2010;color:#e8d8c0;border:1px solid #5a4a3a;border-radius:6px;padding:8px;font-size:13px;box-sizing:border-box;" placeholder="Optional / 选填"></textarea>
       </div>
     </div>
-    <button class="btn" style="margin-top:24px;" onclick="alert('感谢完成！你的思考已记录，课堂上老师会组织分享讨论。')">完成案例</button>
+    <button class="btn" style="margin-top:24px;" onclick="alert('Thank you for completing the case. Bring your reflections to the class discussion.\n感谢完成案例！请带着你的思考参与课堂讨论。')"><span class="bi-en" lang="en">Finish the Case</span><span class="bi-zh" lang="zh-CN">完成案例</span></button>
   </div>
 </div>
 <script>
+/* Each cue uses seconds on its own WAV: start, end, English, 中文, ไทย, Français, Indonesia, ລາວ, اردو. */
+const caseCues = {
+  s1_shot1: [
+    [0.54,5.55,"On the Beijing–Boston flight, Manager Yan looks out the window, excited.","从北京飞往波士顿的航班上，严经理望着窗外，心情激动。","บนเที่ยวบินปักกิ่ง–บอสตัน ผู้จัดการเหยียนมองออกไปนอกหน้าต่างด้วยความตื่นเต้น","Sur le vol Pékin–Boston, M. Yan regarde par le hublot, tout excité.","Dalam penerbangan Beijing–Boston, Manajer Yan menatap ke luar jendela dengan antusias.","ໃນຖ້ຽວບິນຈາກປັກກິ່ງໄປບອສຕັນ, ຜູ້ຈັດການຢຽນແນມອອກນອກປ່ອງຢ້ຽມດ້ວຍຄວາມຕື່ນເຕັ້ນ.","بیجنگ سے بوسٹن کی پرواز میں منیجر یان جوش سے کھڑکی کے باہر دیکھتے ہیں۔"],
+    [5.94,10.75,"It is his first overseas business trip with T Company, to US headquarters.","这是他入职T公司以来第一次海外出差，目的地是美国总部。","นี่เป็นการเดินทางไปทำงานต่างประเทศครั้งแรกของเขากับบริษัท T โดยไปสำนักงานใหญ่ในสหรัฐฯ","C’est son premier déplacement à l’étranger pour T Company, au siège américain.","Ini perjalanan dinas luar negeri pertamanya bersama T Company, menuju kantor pusat di AS.","ນີ້ແມ່ນການໄປວຽກຕ່າງປະເທດຄັ້ງທຳອິດຂອງລາວກັບບໍລິສັດ T, ໂດຍໄປສຳນັກງານໃຫຍ່ຢູ່ສະຫະລັດ.","کمپنی T کے ساتھ یہ ان کا پہلا بیرونِ ملک دفتری سفر ہے۔ منزل امریکی صدر دفتر ہے۔"],
+    [10.97,16.38,"He will meet Daniel, the project manager he has worked with remotely for six months.","他要见的是项目经理Daniel，两人已通过电话和视频合作半年。","เขาจะพบแดเนียล ผู้จัดการโครงการที่ร่วมงานทางโทรศัพท์และวิดีโอมาหกเดือน","Il va rencontrer Daniel, le chef de projet avec qui il travaille à distance depuis six mois.","Ia akan menemui Daniel, manajer proyek yang telah bekerja dengannya dari jarak jauh selama enam bulan.","ລາວຈະພົບແດນຽວ, ຜູ້ຈັດການໂຄງການທີ່ຮ່ວມວຽກທາງໄກກັນມາຫົກເດືອນ.","وہ منصوبے کے منیجر ڈینیئل سے ملیں گے، جن کے ساتھ چھ ماہ سے دور رہ کر کام کر رہے ہیں۔"]
+  ],
+  s1_shot2: [
+    [0.53,6.64,"Before landing, Yan asks Engineer Liu to get out the gift box for Daniel.","飞机落地前，严经理让刘工拿出礼盒，准备见面时送给Daniel。","ก่อนเครื่องลง เหยียนให้วิศวกรหลิวหยิบกล่องของขวัญออกมาเพื่อมอบให้แดเนียลตอนพบกัน","Avant l’atterrissage, Yan demande à l’ingénieur Liu de préparer le cadeau pour Daniel.","Sebelum mendarat, Yan meminta Insinyur Liu menyiapkan kotak hadiah untuk Daniel.","ກ່ອນຍົນລົງ, ຢຽນຂໍໃຫ້ວິສະວະກອນຫຼິວກຽມກ່ອງຂອງຂວັນໃຫ້ແດນຽວ.","اترنے سے پہلے یان انجینئر لیو سے ڈینیئل کے لیے تحفے کا ڈبہ نکالنے کو کہتے ہیں۔"],
+    [6.91,10.65,"But as soon as they land, Daniel sends a message.","然而飞机刚落地，Daniel就发来一条信息。","แต่ทันทีที่เครื่องลง แดเนียลก็ส่งข้อความมา","Mais dès l’atterrissage, Daniel envoie un message.","Namun begitu mereka mendarat, Daniel mengirim pesan.","ແຕ່ພໍຍົນລົງ, ແດນຽວກໍສົ່ງຂໍ້ຄວາມມາ.","لیکن جہاز اترتے ہی ڈینیئل کا پیغام آ جاتا ہے۔"],
+    [10.79,15.88,"Hello, Mr. Yan. I’ve booked an Uber for you. It’s waiting at the airport exit.","严先生您好，已为您叫好Uber，车在机场出口等候，请您查收。","สวัสดีครับคุณเหยียน ผมเรียก Uber ให้แล้ว รถรออยู่ที่ทางออกสนามบินครับ","Bonjour, M. Yan. J’ai commandé un Uber pour vous. Il vous attend à la sortie de l’aéroport.","Halo, Pak Yan. Saya sudah memesankan Uber. Mobilnya menunggu di pintu keluar bandara.","ສະບາຍດີ ທ່ານຢຽນ. ຂ້ອຍເອີ້ນ Uber ໃຫ້ແລ້ວ. ລົດລໍຖ້າຢູ່ທາງອອກສະໜາມບິນ.","سلام، جناب یان۔ میں نے آپ کے لیے اوبر بک کر دی ہے۔ گاڑی ہوائی اڈے کے باہر منتظر ہے۔"]
+  ],
+  s1_shot3: [
+    [0.42,6.05,"Yan is taken aback. No pickup, no welcome dinner, and no sign of Daniel.","严经理愣住了。没有接机，没有接风宴，连人影都没见到。","เหยียนอึ้งไป ไม่มีใครมารับ ไม่มีอาหารค่ำต้อนรับ และไม่เห็นแดเนียลเลย","Yan est déconcerté. Personne à l’aéroport, pas de dîner d’accueil, et Daniel est absent.","Yan tertegun. Tak ada penjemputan, tak ada jamuan penyambutan, dan Daniel tidak terlihat.","ຢຽນຕົກໃຈ. ບໍ່ມີຄົນມາຮັບ, ບໍ່ມີງານລ້ຽງຕ້ອນຮັບ ແລະບໍ່ເຫັນແດນຽວ.","یان حیران رہ گئے۔ نہ کوئی لینے آیا، نہ استقبالیہ کھانا، نہ ڈینیئل کا کہیں پتا۔"],
+    [6.42,10.3,"He asks Liu to put away the gift and takes the Uber straight to the hotel.","他让刘工把礼盒收起来，坐上Uber直奔酒店。","เขาให้หลิวเก็บของขวัญแล้วขึ้น Uber ตรงไปโรงแรม","Il demande à Liu de ranger le cadeau et prend l’Uber jusqu’à l’hôtel.","Ia meminta Liu menyimpan hadiah, lalu langsung naik Uber ke hotel.","ລາວໃຫ້ຫຼິວເກັບຂອງຂວັນ ແລ້ວຂຶ້ນ Uber ໄປໂຮງແຮມໂດຍກົງ.","وہ لیو سے تحفہ رکھنے کو کہتے ہیں اور اوبر سے سیدھے ہوٹل چلے جاتے ہیں۔"],
+    [10.60,17.28,"Watching Boston pass by, he thinks: adapting to local customs will take time.","望着窗外的波士顿街景，他想：入乡随俗，看来要慢慢适应。","เมื่อมองถนนในบอสตัน เขาคิดว่าคงต้องใช้เวลาปรับตัวให้เข้ากับธรรมเนียมท้องถิ่น","En regardant défiler les rues de Boston, il se dit qu’il lui faudra du temps pour s’adapter aux usages locaux.","Sambil memandang jalanan Boston, ia berpikir bahwa menyesuaikan diri dengan kebiasaan setempat perlu waktu.","ເມື່ອເບິ່ງຖະໜົນໃນບອສຕັນ, ລາວຄິດວ່າຄົງຕ້ອງໃຊ້ເວລາປັບຕົວເຂົ້າກັບທຳນຽມທ້ອງຖິ່ນ.","بوسٹن کی سڑکوں کو دیکھ کر وہ سوچتے ہیں کہ مقامی رسم و رواج سے مانوس ہونے میں وقت لگے گا۔"]
+  ],
+  s1a_1: [
+    [0.44,4.25,"At the hotel, Yan feels something is missing.","到了酒店，严经理越想越觉得少了点什么。","เมื่อถึงโรงแรม เหยียนรู้สึกเหมือนขาดอะไรบางอย่าง","À l’hôtel, Yan a l’impression qu’il manque quelque chose.","Di hotel, Yan merasa ada sesuatu yang kurang.","ຮອດໂຮງແຮມ, ຢຽນຮູ້ສຶກວ່າຍັງຂາດຫຍັງບາງຢ່າງ.","ہوٹل میں یان کو لگتا ہے کہ کوئی بات رہ گئی ہے۔"],
+    [4.60,8.40,"He calls Daniel: “Are you free this evening?”","他拨通Daniel的电话，热情地问：晚上有空吗？","เขาโทรหาแดเนียลด้วยความเป็นกันเองว่า «เย็นนี้ว่างไหมครับ»","Il appelle Daniel avec chaleur : « Vous êtes libre ce soir ? »","Ia menelepon Daniel dengan ramah: “Anda ada waktu malam ini?”","ລາວໂທຫາແດນຽວຢ່າງເປັນກັນເອງວ່າ: “ແລງນີ້ວ່າງບໍ?”","وہ ڈینیئل کو فون کر کے گرم جوشی سے پوچھتے ہیں: کیا آج شام آپ فارغ ہیں؟"],
+    [8.74,11.86,"“I brought some specialties from home and would like to give them to you in person.”","我带了点家乡特产，想当面送给你。","ผมนำของฝากจากบ้านเกิดมา อยากมอบให้คุณด้วยตัวเอง","« J’ai apporté des spécialités de chez moi et j’aimerais vous les remettre en personne. »","“Saya membawa oleh-oleh dari kampung halaman dan ingin memberikannya langsung.”","“ຂ້ອຍເອົາຂອງຝາກຈາກບ້ານເກີດມາ ແລະຢາກມອບໃຫ້ທ່ານດ້ວຍຕົນເອງ.”","میں اپنے علاقے کی کچھ خاص چیزیں لایا ہوں اور خود آپ کو دینا چاہتا ہوں۔"],
+    [12.34,17.50,"After a pause: “I already have plans tonight. See you at the office tomorrow.”","电话那头沉默了一下：今晚我有安排了，明天办公室见吧。","ปลายสายเงียบไปครู่หนึ่ง «คืนนี้ผมมีนัดแล้ว พรุ่งนี้เจอกันที่สำนักงานนะครับ»","Après un silence : « J’ai déjà quelque chose de prévu ce soir. À demain au bureau. »","Setelah jeda: “Saya sudah ada acara malam ini. Sampai besok di kantor.”","ອີກຝ່າຍງຽບໄປຄາວໜຶ່ງ: “ຄືນນີ້ຂ້ອຍມີນັດແລ້ວ. ມື້ອື່ນພົບກັນຢູ່ຫ້ອງການ.”","کچھ دیر خاموشی کے بعد جواب آیا: آج رات میرا پروگرام ہے۔ کل دفتر میں ملتے ہیں۔"]
+  ],
+  s1a_2: [
+    [0.56,6.20,"At the office next day, Daniel is polite but distant. He gets straight to work after a brief greeting.","第二天见面，Daniel客气而疏远，寒暄两句就直奔工作。","วันรุ่งขึ้นที่สำนักงาน แดเนียลสุภาพแต่ค่อนข้างห่างเหิน ทักทายสั้น ๆ แล้วเข้าเรื่องงานทันที","Le lendemain au bureau, Daniel est poli mais distant. Après un bref échange, il passe au travail.","Esoknya di kantor, Daniel sopan tetapi menjaga jarak. Setelah sapaan singkat, ia langsung membahas pekerjaan.","ມື້ຕໍ່ມາຢູ່ຫ້ອງການ, ແດນຽວສຸພາບແຕ່ຫ່າງເຫີນ. ທັກທາຍສັ້ນໆແລ້ວເຂົ້າເລື່ອງວຽກທັນທີ.","اگلے دن دفتر میں ڈینیئل شائستہ مگر قدرے بے تکلفی سے دور تھے۔ مختصر سلام کے بعد سیدھے کام پر آ گئے۔"],
+    [6.53,11.50,"Yan hands him the gift. Daniel thanks him, sets it on the desk and says no more about it.","严经理递上礼盒，Daniel道谢后把它放在桌上，没有再提。","เหยียนยื่นของขวัญให้ แดเนียลกล่าวขอบคุณ วางไว้บนโต๊ะ และไม่พูดถึงอีก","Yan lui tend le cadeau. Daniel le remercie, le pose sur son bureau et n’en reparle pas.","Yan menyerahkan hadiah. Daniel berterima kasih, menaruhnya di meja, dan tak membahasnya lagi.","ຢຽນຍື່ນຂອງຂວັນໃຫ້. ແດນຽວຂອບໃຈ, ວາງໄວ້ເທິງໂຕະ ແລະບໍ່ເວົ້າເຖິງອີກ.","یان تحفہ دیتے ہیں۔ ڈینیئل شکریہ ادا کرتے ہیں، اسے میز پر رکھتے ہیں اور پھر اس کا ذکر نہیں کرتے۔"]
+  ],
+  s1a_3: [
+    [0.20,5.55,"A week later, the gift box is still unopened on the corner of Daniel’s desk.","一周后，礼盒还在Daniel的办公桌角落，原封未动。","หนึ่งสัปดาห์ต่อมา กล่องของขวัญยังอยู่ที่มุมโต๊ะแดเนียลโดยไม่ถูกเปิด","Une semaine plus tard, le cadeau est toujours fermé, dans un coin du bureau de Daniel.","Seminggu kemudian, kotak hadiah masih belum dibuka di sudut meja Daniel.","ໜຶ່ງອາທິດຕໍ່ມາ, ກ່ອງຂອງຂວັນຍັງບໍ່ຖືກເປີດ ຢູ່ແຈໂຕະຂອງແດນຽວ.","ایک ہفتے بعد بھی تحفے کا ڈبہ ڈینیئل کی میز کے کونے پر بغیر کھلے رکھا ہے۔"],
+    [5.91,10.00,"Yan feels disappointed. His gesture seems to have missed the mark.","严经理有些失落：这份心意，好像没送到点上。","เหยียนรู้สึกผิดหวัง ดูเหมือนความหวังดีของเขาจะไม่สื่ออย่างที่ตั้งใจ","Yan est déçu. Son geste ne semble pas avoir eu l’effet escompté.","Yan kecewa. Niat baiknya tampaknya tidak tersampaikan seperti yang ia harapkan.","ຢຽນຮູ້ສຶກຜິດຫວັງ. ຄວາມຫວັງດີຂອງລາວຄືຈະສື່ບໍ່ເຖິງອີກຝ່າຍ.","یان مایوس ہیں۔ لگتا ہے ان کے تحفے سے وہ بات نہیں پہنچی جو وہ پہنچانا چاہتے تھے۔"]
+  ],
+  s1b_1: [
+    [0.26,4.60,"Yan packs away the gift and emails Daniel.","严经理把礼盒收进箱子，给Daniel回了一封邮件。","เหยียนเก็บของขวัญลงกระเป๋า แล้วตอบอีเมลแดเนียล","Yan range le cadeau dans sa valise et répond à Daniel par courriel.","Yan menyimpan hadiah di koper lalu membalas email Daniel.","ຢຽນເກັບຂອງຂວັນໃສ່ກະເປົາ ແລ້ວຕອບອີເມວຫາແດນຽວ.","یان تحفہ سوٹ کیس میں رکھ دیتے ہیں اور ڈینیئل کو ای میل کرتے ہیں۔"],
+    [4.97,10.40,"“Thanks for arranging the ride. I’m at the hotel and look forward to seeing you tomorrow.”","感谢您安排接机。我已到酒店，期待明天见面。","ขอบคุณที่จัดรถให้ครับ ผมถึงโรงแรมแล้ว หวังว่าจะได้พบคุณพรุ่งนี้ครับ","« Merci pour le trajet. Je suis bien arrivé à l’hôtel et me réjouis de vous voir demain. »","“Terima kasih sudah mengatur penjemputan. Saya sudah tiba di hotel dan menantikan pertemuan besok.”","“ຂອບໃຈທີ່ຈັດລົດໃຫ້. ຂ້ອຍຮອດໂຮງແຮມແລ້ວ ແລະຫວັງຈະໄດ້ພົບທ່ານມື້ອື່ນ.”","سواری کا انتظام کرنے کا شکریہ۔ میں ہوٹل پہنچ گیا ہوں۔ کل ملاقات کا منتظر ہوں۔"],
+    [10.80,15.00,"Daniel replies promptly: “Welcome! See you in the meeting room tomorrow at 10.”","Daniel很快回复：欢迎！明天上午十点，会议室见。","แดเนียลตอบทันที «ยินดีต้อนรับครับ! พรุ่งนี้สิบโมงเช้าเจอกันที่ห้องประชุม»","Daniel répond vite : « Bienvenue ! À demain, dix heures, en salle de réunion. »","Daniel segera membalas: “Selamat datang! Sampai besok pukul sepuluh di ruang rapat.”","ແດນຽວຕອບໄວ: “ຍິນດີຕ້ອນຮັບ! ມື້ອື່ນສິບໂມງເຊົ້າພົບກັນຢູ່ຫ້ອງປະຊຸມ.”","ڈینیئل فوراً جواب دیتے ہیں: خوش آمدید! کل صبح دس بجے میٹنگ روم میں ملتے ہیں۔"]
+  ],
+  s1b_2: [
+    [0.40,4.42,"Next day Daniel steps forward to shake hands: “Yan, we finally meet!”","第二天，Daniel主动上前握手：严，终于见面了！","วันรุ่งขึ้นแดเนียลเดินเข้ามาจับมือ «เหยียน ในที่สุดก็ได้เจอกัน!»","Le lendemain, Daniel s’avance pour lui serrer la main : « Yan, on se rencontre enfin ! »","Keesokan harinya Daniel menyambutnya dan menjabat tangannya: “Yan, akhirnya kita bertemu!”","ມື້ຕໍ່ມາ ແດນຽວເຂົ້າມາຈັບມື: “ຢຽນ, ໃນທີ່ສຸດກໍໄດ້ພົບກັນ!”","اگلے دن ڈینیئل آگے بڑھ کر ہاتھ ملاتے ہیں: یان، آخرکار ملاقات ہو گئی!"],
+    [4.66,7.80,"They spend the afternoon discussing the project and getting to know each other.","两人从项目聊到彼此，整整聊了一个下午。","ทั้งสองคุยเรื่องโครงการและทำความรู้จักกันตลอดช่วงบ่าย","Ils passent l’après-midi à parler du projet et à faire connaissance.","Mereka menghabiskan sore membahas proyek dan saling mengenal.","ທັງສອງລົມກັນຕະຫຼອດຕອນບ່າຍ ທັງເລື່ອງໂຄງການ ແລະເຮັດຄວາມຮູ້ຈັກກັນ.","وہ پوری دوپہر منصوبے پر بات کرتے ہیں اور ایک دوسرے کو جانتے ہیں۔"]
+  ],
+  s1b_3: [
+    [0.51,4.50,"As they part, Daniel says: “If you need anything, just ask.”","离开时Daniel说：需要什么，随时找我。","ก่อนแยกกัน แดเนียลบอกว่า «ต้องการอะไร ติดต่อผมได้เลยครับ»","En partant, Daniel lui dit : « Si vous avez besoin de quoi que ce soit, dites-le-moi. »","Saat berpisah, Daniel berkata: “Kalau butuh apa pun, hubungi saya.”","ກ່ອນແຍກກັນ, ແດນຽວບອກວ່າ: “ຖ້າຕ້ອງການຫຍັງ, ບອກຂ້ອຍໄດ້ເລີຍ.”","رخصت ہوتے وقت ڈینیئل کہتے ہیں: کسی چیز کی ضرورت ہو تو بلا جھجھک بتائیں۔"],
+    [4.88,8.50,"Yan realizes that a simple welcome was not indifference.","严经理忽然明白：简洁的接待不是冷淡。","เหยียนเข้าใจขึ้นมาว่าการต้อนรับแบบเรียบง่ายไม่ได้แปลว่าไม่ใส่ใจ","Yan comprend qu’un accueil simple n’était pas un signe d’indifférence.","Yan sadar bahwa sambutan yang sederhana bukan tanda sikap acuh.","ຢຽນເຂົ້າໃຈຂຶ້ນມາວ່າ ການຕ້ອນຮັບແບບລຽບງ່າຍບໍ່ໄດ້ໝາຍເຖິງການເມີນເສີຍ.","یان سمجھ جاتے ہیں کہ سادہ استقبال بے رخی کی علامت نہیں تھا۔"],
+    [8.79,13.18,"Here, setting aside time for their work is a way of showing respect.","把时间留给真正的工作，就是这里表达尊重的方式。","ที่นี่ การกันเวลาไว้ให้กับงานคือวิธีหนึ่งในการแสดงความเคารพ","Ici, réserver du temps au travail est une manière de témoigner du respect.","Di sini, menyisihkan waktu untuk pekerjaan adalah cara menunjukkan rasa hormat.","ຢູ່ບ່ອນນີ້, ການກັນເວລາໄວ້ໃຫ້ວຽກແມ່ນວິທີໜຶ່ງໃນການສະແດງຄວາມເຄົາລົບ.","یہاں کام کے لیے وقت نکالنا احترام ظاہر کرنے کا ایک طریقہ ہے۔"]
+  ]
+};
+/* Thai, French, Indonesian, Lao, Urdu. Chinese stays in the original case text. */
+const caseTranslations = {
+  "波士顿·接机之惑": ["บอสตัน · การรับที่สนามบิน","Boston · Accueil à l’aéroport","Boston · Penjemputan di Bandara","ບອສຕັນ · ການຮັບຢູ່ສະໜາມບິນ","بوسٹن · ہوائی اڈے پر استقبال"],
+  "场景一：波士顿 · 接机之惑": ["ฉากที่ 1: บอสตัน · การรับที่สนามบิน","Scène 1 : Boston · Accueil à l’aéroport","Adegan 1: Boston · Penjemputan di Bandara","ສາກທີ 1: ບອສຕັນ · ການຮັບຢູ່ສະໜາມບິນ","منظر ۱: بوسٹن · ہوائی اڈے پر استقبال"],
+  "Daniel不接机，只叫了一辆Uber。": ["แดเนียลเรียก Uber ให้ แต่ไม่ได้มารับเหยียนที่สนามบิน","Daniel commande un Uber, mais ne vient pas chercher Yan à l’aéroport.","Daniel memesankan Uber, tetapi tidak datang menjemput Yan di bandara.","ແດນຽວເອີ້ນ Uber ໃຫ້ ແຕ່ບໍ່ໄດ້ມາຮັບຢຽນຢູ່ສະໜາມບິນ.","ڈینیئل اوبر بک کرتے ہیں، مگر یان کو ہوائی اڈے پر لینے خود نہیں آتے۔"],
+  "场景进度": ["ความคืบหน้าของฉาก","Progression","Kemajuan Adegan","ຄວາມຄືບໜ້າຂອງສາກ","مناظر کی پیش رفت"],
+  "上一段": ["ช่วงก่อนหน้า","Segment précédent","Segmen Sebelumnya","ຊ່ວງກ່ອນໜ້າ","پچھلا حصہ"],
+  "下一段": ["ช่วงถัดไป","Segment suivant","Segmen Berikutnya","ຊ່ວງຕໍ່ໄປ","اگلا حصہ"],
+  "严经理接下来会选择哪种做法？": ["ผู้จัดการเหยียนควรทำอย่างไรต่อไป","Que devrait faire M. Yan maintenant ?","Apa yang sebaiknya dilakukan Manajer Yan selanjutnya?","ຜູ້ຈັດການຢຽນຄວນເຮັດແນວໃດຕໍ່ໄປ?","منیجر یان کو اب کیا کرنا چاہیے؟"],
+  "当晚约Daniel见面，把礼盒当面送出表接风之意": ["นัดพบแดเนียลเย็นนั้นเพื่อมอบของขวัญด้วยตนเอง","Proposer à Daniel de se voir le soir même et lui remettre le cadeau en personne.","Ajak Daniel bertemu malam itu untuk memberikan hadiah secara langsung.","ນັດພົບແດນຽວໃນຄືນນັ້ນ ເພື່ອມອບຂອງຂວັນດ້ວຍຕົນເອງ.","ڈینیئل سے اسی شام ملنے کو کہیں اور تحفہ خود دیں۔"],
+  "收起礼盒，发邮件致谢并确认次日工作安排": ["เก็บของขวัญไว้ ส่งอีเมลขอบคุณแดเนียลและยืนยันกำหนดการวันรุ่งขึ้น","Ranger le cadeau, remercier Daniel par courriel et confirmer le programme du lendemain.","Simpan hadiah, kirim email terima kasih kepada Daniel, lalu konfirmasikan agenda besok.","ເກັບຂອງຂວັນໄວ້, ສົ່ງອີເມວຂອບໃຈແດນຽວ ແລະຢືນຢັນກຳນົດການມື້ຕໍ່ໄປ.","تحفہ رکھ دیں، ڈینیئل کو ای میل پر شکریہ کہیں اور اگلے دن کے شیڈول کی تصدیق کریں۔"],
+  "这个做法带来了一些问题。我们再看看另一种做法会有什么结果。": ["วิธีนี้ทำให้เกิดปัญหาบางอย่าง ลองดูผลของอีกวิธีหนึ่ง","Cette approche a posé quelques difficultés. Voyons ce que donne l’autre.","Cara ini menimbulkan beberapa masalah. Lihat apa yang terjadi dengan cara lainnya.","ວິທີນີ້ເຮັດໃຫ້ມີບັນຫາບາງຢ່າງ. ລອງເບິ່ງຜົນຂອງອີກວິທີໜຶ່ງ.","اس طریقے سے کچھ مشکلات پیش آئیں۔ اب دوسرے طریقے کا نتیجہ دیکھیں۔"],
+  "这个做法让事情更顺利了。让我们再看看另一种做法会怎样。": ["วิธีนี้ทำให้เรื่องราบรื่นขึ้น ลองดูว่าอีกวิธีจะเป็นอย่างไร","Cette approche a facilité les choses. Voyons ce que donne l’autre.","Cara ini membuat keadaan lebih lancar. Lihat apa yang terjadi dengan cara lainnya.","ວິທີນີ້ຊ່ວຍໃຫ້ເລື່ອງລາບລື່ນຂຶ້ນ. ລອງເບິ່ງຜົນຂອງອີກວິທີໜຶ່ງ.","اس طریقے سے معاملات آسان ہوئے۔ اب دوسرے طریقے کا نتیجہ دیکھیں۔"],
+  "两种做法都看完了，你怎么看？": ["ดูทั้งสองวิธีแล้ว คุณคิดอย่างไร","Vous avez vu les deux approches. Qu’en pensez-vous ?","Anda telah melihat kedua pendekatan. Apa pendapat Anda?","ເຈົ້າໄດ້ເຫັນທັງສອງວິທີແລ້ວ. ເຈົ້າຄິດແນວໃດ?","آپ نے دونوں طریقے دیکھ لیے۔ آپ کی کیا رائے ہے؟"],
+  "场景反思": ["คำถามสะท้อนคิด","Réflexion sur la scène","Refleksi Adegan","ການໄຕ່ຕອງສາກ","منظر پر غور"],
+  "在美国商务接待中，Daniel不接机只叫Uber，最合适的理解是？（多选）": ["ในการต้อนรับทางธุรกิจครั้งนี้ในสหรัฐฯ เหยียนควรตีความอย่างไรที่แดเนียลเรียก Uber ให้แทนที่จะมารับเอง (เลือกทุกข้อที่เหมาะสม)","Dans ce contexte professionnel américain, comment Yan devrait-il interpréter le fait que Daniel commande un Uber au lieu de venir le chercher ? (Cochez toutes les réponses pertinentes.)","Dalam konteks bisnis di AS ini, bagaimana sebaiknya Yan menafsirkan keputusan Daniel memesan Uber alih-alih menjemputnya sendiri? (Pilih semua jawaban yang sesuai.)","ໃນການຕ້ອນຮັບທາງທຸລະກິດຄັ້ງນີ້ຢູ່ສະຫະລັດ, ຢຽນຄວນເຂົ້າໃຈແນວໃດທີ່ແດນຽວເອີ້ນ Uber ໃຫ້ແທນທີ່ຈະມາຮັບເອງ? (ເລືອກທຸກຂໍ້ທີ່ເໝາະສົມ.)","امریکہ میں اس کاروباری ملاقات کے تناظر میں، یان ڈینیئل کے خود آنے کے بجائے اوبر بک کرنے کو کیسے سمجھیں؟ (تمام مناسب جوابات منتخب کریں۔)"],
+  "美方觉得合作不重要，随便应付": ["ฝ่ายสหรัฐฯ ไม่เห็นความสำคัญของความร่วมมือ แดเนียลจึงต้อนรับแบบขอไปที","Daniel les expédie parce que l’équipe américaine juge la collaboration sans importance.","Daniel sekadar menggugurkan kewajiban karena tim AS menganggap kerja sama itu tidak penting.","ແດນຽວຕ້ອນຮັບແບບຂໍໄປທີ ເພາະທີມສະຫະລັດເຫັນວ່າການຮ່ວມມືບໍ່ສຳຄັນ.","ڈینیئل ٹال مٹول کر رہے ہیں کیونکہ امریکی ٹیم تعاون کو اہم نہیں سمجھتی۔"],
+  "高效务实是常态，接待从简不等于不重视": ["การต้อนรับแบบเรียบง่ายและเน้นความสะดวกไม่ได้แปลว่าให้ความสำคัญกับความร่วมมือน้อยลง","Un accueil simple et pratique ne signifie pas que la collaboration compte moins.","Sambutan yang sederhana dan praktis tidak berarti kerja sama kurang dihargai.","ການຕ້ອນຮັບແບບລຽບງ່າຍແລະເນັ້ນຄວາມສະດວກ ບໍ່ໄດ້ໝາຍວ່າໃຫ້ຄວາມສຳຄັນຕໍ່ການຮ່ວມມືໜ້ອຍລົງ.","سادہ اور عملی استقبال کا مطلب یہ نہیں کہ تعاون کم اہم ہے۔"],
+  "出差是自己的事，本来就不需要公司出面接待": ["ในการเดินทางเพื่อธุรกิจ ไม่จำเป็นต้องคาดหวังว่าบริษัทจะส่งคนมารับด้วยตนเองเสมอไป","Lors d’un déplacement professionnel, il n’est pas toujours attendu que l’entreprise envoie quelqu’un en personne à l’aéroport.","Dalam perjalanan dinas, perusahaan tidak selalu diharapkan mengirim seseorang untuk menjemput tamu secara langsung.","ໃນການໄປວຽກ, ບໍ່ຈຳເປັນຕ້ອງຄາດວ່າບໍລິສັດຈະສົ່ງຄົນມາຮັບດ້ວຍຕົນເອງສະເໝີໄປ.","دفتری سفر میں یہ ضروری نہیں کہ کمپنی کی طرف سے کوئی شخص لینے آئے۔"],
+  "其他（在讨论中补充）": ["อื่น ๆ (อธิบายในการอภิปราย)","Autre (à préciser pendant la discussion).","Lainnya (jelaskan saat diskusi).","ອື່ນໆ (ອະທິບາຍໃນການສົນທະນາ).","دیگر (بحث کے دوران وضاحت کریں)۔"],
+  "在这个案例中，Daniel把接待安排得简单务实，把时间留给双方要完成的工作，这也可以是表达尊重的方式。接风宴是严经理熟悉的做法，但他可以先了解当地期待，再判断是否适用。": ["ในกรณีนี้ แดเนียลจัดการต้อนรับอย่างเรียบง่ายเพื่อให้ทั้งสองฝ่ายมีเวลาทำงานร่วมกัน วิธีนี้อาจเป็นการแสดงความเคารพอย่างหนึ่ง เหยียนคุ้นเคยกับการเลี้ยงต้อนรับ แต่ควรทำความเข้าใจความคาดหวังของคนในพื้นที่ก่อนตัดสินใจว่าจะใช้วิธีนั้นหรือไม่","Dans ce cas, Daniel organise un accueil simple pour laisser du temps au travail commun. Cela peut être une marque de respect. Yan est habitué aux dîners d’accueil, mais il gagnerait à vérifier les attentes locales avant de supposer que cet usage s’applique ici.","Dalam kasus ini, Daniel menyiapkan sambutan sederhana agar kedua pihak punya waktu untuk bekerja bersama. Ini bisa menjadi cara menunjukkan rasa hormat. Yan terbiasa dengan jamuan penyambutan, tetapi sebaiknya ia memahami harapan setempat sebelum menganggap kebiasaan itu berlaku di sini.","ໃນກໍລະນີນີ້ ແດນຽວຈັດການຕ້ອນຮັບແບບລຽບງ່າຍ ເພື່ອເຫຼືອເວລາໃຫ້ວຽກທີ່ທັງສອງຝ່າຍຕ້ອງເຮັດຮ່ວມກັນ. ນີ້ອາດເປັນວິທີສະແດງຄວາມເຄົາລົບ. ຢຽນຄຸ້ນເຄີຍກັບງານລ້ຽງຕ້ອນຮັບ, ແຕ່ຄວນຮູ້ກ່ອນວ່າຄົນໃນທ້ອງຖິ່ນຄາດຫວັງຫຍັງ ກ່ອນຕັດສິນວ່າວິທີນັ້ນເໝາະສົມບໍ່.","اس مثال میں ڈینیئل استقبال سادہ رکھتے ہیں تاکہ دونوں فریق مل کر کام کرنے کے لیے وقت نکال سکیں۔ یہ بھی احترام ظاہر کرنے کا ایک طریقہ ہو سکتا ہے۔ یان استقبالیہ عشائیوں کے عادی ہیں، لیکن اس روایت کو یہاں مناسب سمجھنے سے پہلے مقامی توقعات جان لینا بہتر ہے۔"],
+  "提交答案": ["ส่งคำตอบ","Valider les réponses","Kirim Jawaban","ສົ່ງຄຳຕອບ","جوابات جمع کریں"],
+  "✓ 理解正确": ["✓ ถูกต้อง","✓ Bonne réponse","✓ Benar","✓ ຖືກຕ້ອງ","✓ درست"],
+  "✗ 再想想": ["✗ ลองทบทวนอีกครั้ง","✗ À revoir","✗ Coba Tinjau Kembali","✗ ລອງທົບທວນອີກຄັ້ງ","✗ دوبارہ غور کریں"],
+  "正确答案是第2、3项。": ["คำตอบที่ถูกต้อง: ข้อ 2 และ 3","Bonnes réponses : 2 et 3.","Jawaban benar: pilihan 2 dan 3.","ຄຳຕອບທີ່ຖືກ: ຂໍ້ 2 ແລະ 3.","درست جوابات: اختیار ۲ اور ۳۔"],
+  "📸 截图并下载学习记录": ["📸 ดาวน์โหลดภาพหน้าจอคำตอบ","📸 Télécharger une capture de vos réponses","📸 Unduh Tangkapan Layar Jawaban","📸 ດາວໂຫຼດຮູບຈັບໜ້າຈໍຄຳຕອບ","📸 اپنے جوابات کا اسکرین شاٹ ڈاؤن لوڈ کریں"],
+  "进入下一场景": ["ไปฉากถัดไป","Passer à la scène suivante","Lanjut ke Adegan Berikutnya","ໄປສາກຕໍ່ໄປ","اگلے منظر پر جائیں"]
+};
+
+// Scenes 2–5 use the same audio-relative cue format and language order as Scene 1.
+Object.assign(caseCues, {
+  "s2_shot1": [[0.248,6.343,"On his third day at headquarters, Yan hears a heated discussion in the next room while he is still getting his bearings.","到总部第三天，严经理还在熟悉环境，隔壁会议室里却传来一阵激烈的讨论。","ในวันที่สามของเขาที่สํานักงานใหญ่, ยานได้ยินการสนทนาร้อนแรงในห้องข้างหน้า","Le troisième jour de son séjour au siège, Yan entend une discussion animée dans la pièce d'à côté alors qu'il est encore en train de s'exprimer.","Pada hari ketiga di kantor pusat, Yan mendengar percakapan hangat di ruangan sebelah sementara ia masih mendapatkan sikapnya.","ໃນ ມື້ ທີ ສາມ ຂອງ ທ່ານ ຢູ່ ສໍານັກງານ ໃຫຍ່, ທ່ານ ຢຽນ ໄດ້ ຍິນ ການ ປຶກສາ ຫາລື ທີ່ ຮ້ອນ ຮ້ອນ ຢູ່ ໃນ ຫ້ອງຂ້າງ ໃນ ຂະນະ ທີ່ ທ່ານ ຍັງ ກໍາ ລັງ ຮັບ ຮູ້.","اپنے دفتر میں تیسرے دن، یان نے اگلے کمرے میں ایک گرم بحث سن لی ہے جبکہ وہ ابھی بھی اپنی رائے حاصل کر رہا ہے."],[6.808,12.237,"A major customer wants delivery within twelve days, five days earlier than planned.","大客户突然催单，要求十二天内交货，比预期提前了五天。","ลูกค้าใหญ่ต้องการส่งภายใน 12 วัน 5 วันก่อนกว่าที่วางแผน","Un client important veut la livraison dans les douze jours, cinq jours plus tôt que prévu.","Seorang pelanggan besar ingin pengiriman dalam waktu dua belas hari, lima hari lebih awal dari yang direncanakan.","ລູກຄ້າໃຫຍ່ຕ້ອງການສົ່ງພາຍໃນ 12 ມື້, 5 ມື້ກ່ອນແຜນການ.","ایک اہم کسٹمر 12 دن کے اندر ترسیل چاہتا ہے، منصوبہ بندی سے پانچ دن پہلے."],[12.802,18.7,"John, the production manager, proposes overtime and canceling the next two weekends off.","产线经理John提出让员工加班赶工，取消近两周的周末。","จอห์น ผู้จัดการการผลิต แนะนําให้ทํางานเสริม และยกเลิกวันหยุดสัปดาห์สองวันต่อไป","John, le directeur de production, propose des heures supplémentaires et l'annulation des deux week-ends suivants.","John, manajer produksi, mengusulkan jam kerja tambahan dan membatalkan dua akhir pekan berikutnya.","ຈອນ, ຜູ້ຄຸ້ມຄອງການຜະລິດ, ສະ ເຫນີ ໃຫ້ເຮັດວຽກເກີນເວລາແລະຍົກເລີກສອງທ້າຍອາທິດຕໍ່ໄປ.","جان، پروڈکشن منیجر، اضافی وقت اور اگلے دو ہفتے کے آخر میں چھٹی منسوخ کرنے کا مشورہ دیتا ہے."]],
+  "s2_shot2": [[0.43,4.351,"Worried production workers send a representative into the meeting room.","产线员工们愁容满面，派了代表走进会议室。","พนักงานผลิตที่กังวลส่งตัวแทนเข้ามาในห้องประชุม","Les travailleurs de la production inquiets envoient un représentant dans la salle de réunion.","Pekerja produksi yang khawatir mengirim perwakilan ke ruang pertemuan.","ພະນັກງານຜະລິດທີ່ກັງວົນສົ່ງຜູ້ຕາງຫນ້າເຂົ້າໄປໃນຫ້ອງປະຊຸມ.","پریشان پروڈکشن کارکنوں نے ایک نمائندہ کو اجلاس کے کمرے میں بھیج دیا."],[4.729,9.203,"The representative opens the slides and explains why they cannot meet the new deadline.","代表打开PPT，一条条列举无法按时完成的原因：根据职责规定，","ผู้แทน เปิดสไลด์ และอธิบายว่าทําไมพวกเขาไม่สามารถตอบสนองกําหนดเวลาใหม่ได้","Le représentant ouvre les diapositives et explique pourquoi ils ne peuvent pas respecter la nouvelle date limite.","Perwakilan membuka slide dan menjelaskan mengapa mereka tidak dapat memenuhi tenggat waktu baru.","ຜູ້ຕາງຫນ້າ ເປີດສະໄລດ໌ ແລະ ອະທິບາຍວ່າເປັນຫຍັງພວກເຂົາບໍ່ສາມາດບັນລຸກໍານົດເວລາໃຫມ່ໄດ້.","نمائندہ سلائیڈ کھولتا ہے اور وضاحت کرتا ہے کہ وہ نئی ڈیڈ لائن کو کیوں پورا نہیں کر سکتے۔"],[9.803,17.38,"“We have fulfilled our obligations. Rushing would put the product, the equipment, and the staff under unnecessary strain.”","我们已经完成了该做的工作；赶工对产品、机器、人力，都不是最佳决定。","\"เรา ได้ ทํา ตาม ที่ เรา มี ความ จํากัด. การ รีบ รีบ จะ ทํา ให้ ผลิตภัณฑ์, อุปกรณ์, และ พนักงาน มี ความ สบกพร่อง ไม่ จําเป็น ต้อง\".","\"Nous avons respecté nos obligations, et si nous nous précipitons, le produit, l'équipement et le personnel seront soumis à une pression inutile\".","\"Kami telah memenuhi kewajiban kami. Dengan terburu-buru, produk, peralatan, dan staf akan mengalami tekanan yang tidak perlu\".","\"ພວກ ເຮົາ ໄດ້ ປະຕິບັດ ຕາມ ພັນທະ ຂອງ ພວກ ເຮົາ. ການ ຮີບ ຮ້ອນ ຈະ ເຮັດ ໃຫ້ ຜະລິດ ຕະພັນ, ອຸປະກອນ ແລະ ພະນັກງານ ໄດ້ ຮັບ ຄວາມ ຫຍຸ້ງ ຍາກ ທີ່ ບໍ່ ຈໍາ ເປັນ\".","\"ہم نے اپنی ذمہ داریاں پوری کیں۔ جلدی کرنے سے مصنوعات، سازوسامان اور عملے کو غیر ضروری کشیدگی کا سامنا کرنا پڑے گا۔\""]],
+  "s2_shot3": [[0.41,7.53,"Yan expects John to dismiss the objections. Instead, John agrees and drops the overtime proposal.","严经理本以为员工会被驳回，结果出乎意料——John同意了员工的说法，不要求加班，","ยาน คาดหวัง ว่า จอห์น จะ ปฏิเสธ ข้อ ปฏิทิน แต่ จอห์ง ยอม และ เลิก ทํา งาน ชั่วโมง","Yan s'attend à ce que John rejette les objections.","Yan mengharapkan John untuk menolak keberatan mereka. Sebaliknya, John setuju dan melemparkan tawaran kerja lembur.","ທ່ານ ຢຽນ ຄາດ ວ່າ ທ່ານ ຈອນ ຈະ ປະຕິ ເສດ ຕໍ່ ການ ຄັດຄ້ານ ຂອງ ທ່ານ. ແທນ ທີ່ ນັ້ນ, ທ່ານ ຈອນ ຍອມ ຮັບ ແລະ ປະຕິ ເສດ.","یین جان سے متوقع ہے کہ وہ اعتراضات کو مسترد کرے۔ اس کے بجائے، جان متفق ہے اور اوور ٹائم کی تجویز کو چھوڑ دیتا ہے۔"],[7.714,10.237,"He decides to add production lines and improve efficiency.","改成增加生产线、提高效率。","เขาตัดสินใจเพิ่มสายการผลิต และปรับปรุงประสิทธิภาพ","Il décide d'ajouter des lignes de production et d'améliorer l'efficacité.","Dia memutuskan untuk menambahkan jalur produksi dan meningkatkan efisiensi.","ລາວຕັດສິນໃຈເພີ່ມສາຍການຜະລິດແລະເພີ່ມປະສິດທິພາບ.","وہ پیداوار لائنوں کو شامل کرنے اور کارکردگی کو بہتر بنانے کا فیصلہ کرتا ہے۔"],[10.615,15.8,"Yan can hardly believe it. Back home he has rarely seen employees negotiate so openly with a manager.","严经理不敢相信：在国内，几乎没有人敢和领导这样讨价还价。","ยานแทบไม่เชื่อเลย ที่บ้านเขาหายากจะเห็นพนักงานเจรจาอย่างเปิดเผยกับผู้จัดการ","Yan ne peut pas y croire, chez lui, il a rarement vu des employés négocier aussi ouvertement avec un manager.","Yan hampir tidak percaya. Di rumah dia jarang melihat karyawan bernegosiasi dengan manajer.","ຢຽນ ບໍ່ ສາ ມາດ ເຊື່ອ ໄດ້. ໃນ ບ້ານ ລາວ ລາວ ບໍ່ ເຄີຍ ເຫັນ ພະນັກງານ ເຈລະຈາ ຢ່າງ ເປີດ ເຜີຍ ກັບ ຜູ້ ບໍລິຫານ.","یان اس پر یقین نہیں کر سکتا۔ گھر میں اس نے اپنے ملازمین کو اپنے مینیجر کے ساتھ اتنے کھل کر بات چیت کرتے ہوئے کم ہی دیکھا ہے۔"]],
+  "s2_shot4": [[0.463,7.676,"A colleague says managers here welcome direct, well-reasoned disagreement.","同事告诉他：这里的领导很开明，觉得不妥可以直接沟通，言之有理就会被采纳。","เพื่อนร่วมงานบอกว่า ผู้บริหารที่นี่ ยินดีต้อนรับ ความแตกต่างโดยตรง","Un collègue dit que les gestionnaires ici accueillent les désaccords directs et bien motivés.","Seorang kolega mengatakan manajer di sini menyambut perbedaan pendapat langsung dan beralasan.","ເພື່ອນຮ່ວມງານເວົ້າວ່າ ຜູ້ຈັດການທີ່ນີ້ ຍິນດີຕ້ອນຮັບການຂັດແຍ່ງໂດຍກົງ, ທີ່ສົມເຫດສົມຜົນດີ.","ایک ساتھی کا کہنا ہے کہ یہاں کے مینیجر براہ راست، اچھی وجہ سے اختلافات کا خیر مقدم کرتے ہیں."],[8.108,12.075,"Yan decides to ask John about it over lunch.","严经理决定找John聊聊，约在午休时间。","ยานตัดสินใจถามจอห์นเกี่ยวกับเรื่องนี้ตอนอาหารกลางวัน","Yan décide de le demander à John au déjeuner.","Yan memutuskan untuk bertanya kepada John tentang hal itu saat makan siang.","ຢຽນ ຕັດສິນໃຈຖາມ ຈອນ ກ່ຽວກັບມັນໃນເວລາອາຫານທ່ຽງ.","یان نے دوپہر کے کھانے پر جان سے اس کے بارے میں پوچھنے کا فیصلہ کیا."],[12.631,20.921,"John agrees to meet, but talks only about the weather. Yan never gets an answer about work.","John平淡地接受了，却一路只谈天气不谈工作，严经理吃了闭门羹。","จอห์นยอมเจอกัน แต่พูดเรื่องอากาศเท่านั้น แยนไม่เคยตอบเรื่องงาน","John accepte de se rencontrer, mais il ne parle que de la météo.","John setuju untuk bertemu, tapi hanya berbicara tentang cuaca. Yan tidak pernah mendapatkan jawaban tentang pekerjaan.","ຈອນ ຕົກລົງທີ່ຈະພົບປະ, ແຕ່ເວົ້າພຽງແຕ່ກ່ຽວກັບສະພາບອາກາດ. ຢຽນ ບໍ່ໄດ້ຮັບ ຄໍາ ຕອບກ່ຽວກັບວຽກ.","جان ملنے پر اتفاق کرتا ہے، لیکن صرف موسم کے بارے میں بات کرتا ہے. یان کام کے بارے میں کبھی جواب نہیں ملتا."],[21.357,25.5,"Yan later realizes that people in this office generally leave work talk for working hours.","他后来才懂：非工作时间不谈工作，是这里心照不宣的规则。","ยาน ภายหลังพบว่า คนในออฟฟิศนี้มักจะทิ้งการพูดคุยเกี่ยวกับงานไปทํางาน","Yan réalise plus tard que les gens de ce bureau quittent généralement les discussions de travail pour les heures de travail.","Yang kemudian menyadari bahwa orang-orang di kantor ini biasanya meninggalkan pembicaraan kerja untuk jam kerja.","ຍານ ຫລັງ ຈາກ ນັ້ນ ໄດ້ ສັງ ເກດ ວ່າ ຄົນ ໃນ ຫ້ອງ ການ ນີ້ ມັກ ຈະ ອອກ ຈາກ ການ ເວົ້າ ກ່ຽວ ກັບ ວຽກ ເຮັດ ງານ ທໍາ ເພື່ອ ໃຊ້ ເວລາ ເຮັດ ວຽກ.","ین بعد میں محسوس کرتا ہے کہ اس دفتر میں لوگ عام طور پر کام کے اوقات کے لئے کام کی تقریر چھوڑ دیتے ہیں۔"]],
+  "s2a_1": [[0.468,3.494,"Yan finds a chance to ask John tactfully:","严经理找了个机会，委婉地对John说：","ยานเจอโอกาสที่จะถามจอห์นอย่างฉลาดว่า","Yan trouve l'occasion de demander tactément à John:","Yan menemukan kesempatan untuk bertanya kepada John dengan taktis:","ຢານ ໄດ້ ຊອກ ຫາ ໂອ ກາດ ເພື່ອ ຖາມ ຈອນ ຢ່າງ ລະ ອຽດ ວ່າ:","یان نے جان سے ہوشیار طریقے سے پوچھنے کا موقع ملا:"],[3.517,7.5,"“Could it undermine your authority if employees challenge you this directly?”","员工这样直接和领导争论，会不会影响管理权威？","\"มันอาจทําให้คุณขาดอํานาจได้หรือไม่ ถ้าพนักงานได้ท้าทายคุณโดยตรง?\"","\"Peut-il saper votre autorité si les employés vous contestent directement?\"","\"Bisakah itu merusak otoritas Anda jika karyawan menantang Anda secara langsung?\"","\"ມັນສາມາດເຮັດໃຫ້ອໍານາດຂອງທ່ານພົ້ນພົ້ນໄດ້ຖ້າພະນັກງານຂັດແຍ່ງທ່ານໂດຍກົງ?\"","\"کیا یہ آپ کی اتھارٹی کو کمزور کر سکتا ہے اگر ملازمین آپ کو براہ راست چیلنج کریں؟\""]],
+  "s2a_2": [[0.523,4.705,"Surprised, John asks, “Why would it undermine my authority?”","John有些意外：为什么会影响？","จอห์น ประหลาดใจ และ ถาม ว่า \"ทําไมมัน จะ ทําลายอํานาจ ของฉัน?\"","Surpris, il demande: \"Pourquoi cela va- t- il saper mon autorité?\"","Karena terkejut, John bertanya, \"Mengapa itu akan merusak otoritas saya?\"","\"ເປັນ ຫຍັງ ມັນ ຈະ ທໍາ ລາຍ ສິດ ອໍາ ນາດ ຂອງ ຂ້າພະ ເຈົ້າ?\"","اِس پر جان حیران ہو کر پوچھتا ہے، \"یہ میرے اختیار کو کیوں کمزور کرے گا؟\""],[4.897,8.395,"“They stated the facts. I accepted their suggestion because it made sense.”","他们说的是事实，我采纳的是合理的建议。","\"พวกเขา บอก ความ จริง ผม ตอบ คํา แนะ นํา ของ พวก เขา เพราะ มัน มี สติ\"","J'ai accepté leur suggestion parce qu'elle avait du sens. \"","\"Mereka menyatakan fakta-fakta. Saya menerima saran mereka karena masuk akal\".","\"ພວກ ເຂົາ ເຈົ້າ ໄດ້ ສະ ແດງ ຄວາມ ຈິງ. ຂ້ອຍ ຍອມ ຮັບ ຄໍາ ແນະ ນໍາ ຂອງ ເຂົາ ເຈົ້າ ເພາະວ່າ ມັນ ມີ ຄວາມ ຫມາຍ\".","\"انہوں نے حقائق بیان کیے۔ میں نے ان کا مشورہ قبول کیا کیونکہ یہ سمجھدار تھا۔\""],[8.875,13.8,"Yan starts to reply, then realizes he has brought assumptions from home into this workplace.","严经理张了张嘴，发现自己把国内的管理逻辑带到了这里。","ยานเริ่มตอบแล้ว กลับรู้ว่าเขาได้นําข้อเสนอจากบ้านมาทํางานนี้","Yan commence à répondre, puis se rend compte qu'il a apporté des hypothèses de chez lui dans ce lieu de travail.","Yan mulai menjawab, kemudian menyadari dia telah membawa asumsi dari rumah ke tempat kerja ini.","ຢຽນ ເລີ່ມຕອບ, ຫຼັງຈາກນັ້ນລາວຮູ້ວ່າລາວໄດ້ນໍາເອົາຂໍ້ຄິດຈາກບ້ານໄປສູ່ບ່ອນເຮັດວຽກນີ້.","یان نے جواب دینا شروع کیا، پھر اس کا احساس ہوا کہ اس نے اپنے گھر سے اس کام کی جگہ میں مفروضے لائے ہیں."]],
+  "s2a_3": [[0.51,5.766,"After that, John is still polite to Yan, but the warmth between them has faded.","那天之后，John对严经理依然客气，却少了几分自然的亲近。","หลังจากนั้น จอห์นยังเป็นสุภาพกับยาน แต่ความอบอุ่นระหว่างพวกเขาหายไป","Après cela, John est toujours poli à Yan, mais la chaleur entre eux s'est dissipée.","Setelah itu, John masih bersikap sopan terhadap Yan, tapi kehangatan antara mereka telah memudar.","ຫຼັງ ຈາກ ນັ້ນ, ຈອນ ຍັງ ມີ ຄວາມ ສະນັບ ບຸນ ຕໍ່ ຢຽນ, ແຕ່ ຄວາມ ອົບ ອຸ່ນ ລະ ຫວ່າງ ເຂົາ ເຈົ້າ ໄດ້ ຫາຍ ໄປ.","اس کے بعد ، جان ابھی بھی یان کے ساتھ ادب کرتا ہے ، لیکن ان کے مابین گرمی ختم ہوگئی ہے۔"],[6.231,11.5,"Yan realizes that questioning whether John should defend his authority made Yan seem unfamiliar with the norms here.","严经理意识到：在这里，提醒别人维护权威，反而显得自己不懂规矩。","ยานเข้าใจว่า การสงสัยว่า จอห์นควรปกป้องอํานาจของเขาหรือไม่ ทําให้ ยานดูเหมือนไม่คุ้นเคยกับมาตรฐานที่นี่","Yan se rend compte que la question de savoir si John devrait défendre son autorité a fait paraître Yan familière avec les normes ici.","Yan menyadari bahwa mempertanyakan apakah John harus mempertahankan otoritasnya membuat Yan tampak tidak akrab dengan norma-norma di sini.","ທ່ານ ຢຽນ ຮູ້ ວ່າ ການ ຖາມ ວ່າ ທ່ານ ຈອນ ຄວນ ປົກ ປ້ອງ ອໍານາດ ຂອງ ທ່ານ ຫຼື ບໍ່ ເຮັດ ໃຫ້ ທ່ານ ຢຽນ ເບິ່ງ ຄື ວ່າ ບໍ່ ຮູ້ ຈັກ ກັບ ນິຕິ ກໍາ ໃນ ບ່ອນ ນີ້.","یان کو احساس ہوتا ہے کہ جان کو اپنے اقتدار کا دفاع کرنا چاہیے یا نہیں اس پر سوال اٹھنے سے یان کو یہاں کے قوانین سے واقف نہیں لگتا۔"]],
+  "s2b_1": [[0.455,2.408,"Yan holds off on offering an opinion.","严经理没有急着发表看法。","ยานไม่ให้ความคิดเห็น","Yan s'arrête de donner son avis.","Yan menahan diri untuk memberikan pendapat.","ຢຽນ ຢຸດຕິການສະເຫນີຄວາມຄິດເຫັນ.","یان اپنی رائے پیش کرنے سے گریز کرتا ہے۔"],[2.945,10.0,"After lunch he asks a Chinese colleague with years of local experience whether employees can really challenge a manager that way.","午休过后，他找了一位在当地工作多年的中国同事，问：员工这样和领导争，真的没问题吗？","หลังจากอาหารกลางวัน เขาถามเพื่อนร่วมงานชาวจีนที่มีประสบการณ์ในพื้นที่หลายปี ว่าพนักงานสามารถท้าทายผู้บริหารได้อย่างไร","Après le déjeuner, il demande à un collègue chinois avec des années d'expérience locale si les employés peuvent vraiment défier un gestionnaire de cette façon.","Setelah makan siang, dia bertanya kepada rekan kerja Cina dengan pengalaman bertahun-tahun di lokal apakah karyawan benar-benar dapat menantang manajer dengan cara itu.","ຫຼັງຈາກອາຫານທ່ຽງລາວຖາມເພື່ອນຮ່ວມງານຈີນທີ່ມີປະສົບການໃນທ້ອງຖິ່ນຫຼາຍປີວ່າ ພະນັກງານສາມາດທ້າທາຍຜູ້ຈັດການໄດ້ແນວໃດ.","دوپہر کے کھانے کے بعد وہ ایک چینی ساتھی سے پوچھتا ہے جس کے پاس مقامی تجربے کے کئی سال ہیں کہ کیا ملازمین واقعی مینیجر کو اس طرح چیلنج کر سکتے ہیں۔"]],
+  "s2b_2": [[0.413,3.117,"The colleague smiles. “Here, we focus on the issue, not the person.”","同事笑了：这里讲究对事不对人。","ผู้ ร่วม งาน ยิ้ม \"ที่นี่ เรา มุ่ง ใส่ เรื่อง ไม่ใช่ คน\"","Le collègue sourit. \" Ici, nous nous concentrons sur le problème, pas sur la personne. \"","Teman kerja itu tersenyum. \"Di sini, kita fokus pada masalah, bukan pada orang itu\".","ຜູ້ ຮ່ວມ ງານ ມ່ວນ ຊື່ນ. \"ທີ່ ນີ້ ພວກ ເຮົາ ເອົາ ໃຈ ໃສ່ ເລື່ອງ ນີ້, ບໍ່ແມ່ນ ຄົນ ນັ້ນ\".","ساتھی مسکراتا ہے۔ \"یہاں، ہم مسئلے پر توجہ مرکوز کرتے ہیں، شخص پر نہیں۔\""],[3.72,10.0,"Managers listen to sound arguments and want people to flag problems early. Speaking up is not an insult.","员工言之有理，领导就会采纳；领导也希望大家及时反馈问题，这不算冒犯。","ผู้นําฟังข้อโต้เถียงที่ดี และต้องการให้ผู้คนระบุปัญหาให้เร็ว","Les gestionnaires écoutent de solides arguments et veulent que les gens identifient les problèmes plus tôt.","Manajer mendengarkan argumen yang masuk akal dan ingin orang mendeteksi masalah lebih awal.","ຜູ້ຈັດການຟັງການໂຕ້ຖຽງທີ່ສົມບູນ ແລະ ຢາກໃຫ້ປະຊາຊົນລະບຸບັນຫາໃນໄວ.","مینیجرز صحت مند دلائل کو سنتے ہیں اور چاہتے ہیں کہ لوگ مسائل کو ابتدائی طور پر نشان زد کریں۔"]],
+  "s2b_3": [[0.455,7.729,"The next afternoon, Yan asks John about the incident in his office. John explains why he made the decision.","第二天下午，严经理约John在办公室正式请教上午的事，John详细解释了决策的考量。","ยาน ถาม จอห์น เกี่ยว กับ เหตุการณ์ ที่ เกิด ขึ้น ใน สํานักงาน ของ เขา","L'après-midi suivant, Yan demande à John ce qui s'est passé dans son bureau et lui explique pourquoi il a pris cette décision.","Pada sore berikutnya, Yan bertanya kepada John tentang kejadian di kantornya.","ໃນ ຕອນ ທ່ຽງ ຕໍ່ ມາ, ຢານ ໄດ້ ຖາມ ຈອນ ກ່ຽວ ກັບ ເຫດການ ທີ່ ເກີດ ຂຶ້ນ ຢູ່ ຫ້ອງ ການ ແລະ ຈອນ ໄດ້ ອະທິບາຍ ເຫດຜົນ ທີ່ ເຮັດ ໃຫ້ ລາວ ຕັດສິນ ໃຈ ດັ່ງກ່າວ.","اگلے دن دوپہر کے وقت، یان نے جان سے اپنے دفتر میں ہونے والے واقعے کے بارے میں پوچھا۔ جان نے وضاحت کی کہ اس نے فیصلہ کیوں کیا تھا۔"],[8.003,14.3,"Yan finds the conversation more productive when he asks during work hours and focuses on the issue.","严经理发现：把问题留在工作时间，用对事不对人的方式沟通，反而聊得最透彻。","ยาน พบว่า การ สัมภาษณ์ มี ผล ที่ มาก ขึ้น เมื่อ เขา ถาม คําถาม ใน เวลา งาน และ เน้น เรื่อง","Yan trouve la conversation plus productive quand il pose des questions pendant les heures de travail et se concentre sur le sujet.","Yan menemukan percakapan lebih produktif ketika dia bertanya selama jam kerja dan memusatkan perhatian pada masalah itu.","ທ່ານ ຢຽນ ພົບ ເຫັນ ວ່າ ການ ສົນທະນາ ມີ ຜົນ ປະໂຫຍດ ຫຼາຍ ຂຶ້ນ ເມື່ອ ທ່ານ ຖາມ ໃນ ເວລາ ເຮັດ ວຽກ ແລະ ສຸມ ໃສ່ ບັນຫາ.","کام کے اوقات میں سوال پوچھیں اور موضوع پر توجہ مرکوز کریں"]],
+  "s3_shot1": [[0.447,3.803,"A week into the visit, their Indian colleague Amir joins the group.","到总部一周后，印度同事阿米尔也来汇合。","หนึ่งสัปดาห์หลังจากการท่องเที่ยว เพื่อนร่วมงานชาวอินเดียของพวกเขา อามิร เข้าร่วมกลุ่ม","Une semaine après la visite, leur collègue indien Amir rejoint le groupe.","Satu minggu setelah kunjungan, rekan India mereka Amir bergabung dengan kelompok.","ນຶ່ງອາທິດຫຼັງຈາກການຢ້ຽມຢາມ, ເພື່ອນຮ່ວມງານຊາວອິນເດຍ ອາມີ ໄດ້ເຂົ້າຮ່ວມກຸ່ມ.","دورے کے ایک ہفتے بعد ان کا ہندوستانی ساتھی امیر بھی اس گروپ میں شامل ہوتا ہے۔"],[4.196,11.0,"Amir leads the project’s software work. His first question catches Yan off guard: “Yan, what’s your annual salary?”","阿米尔是项目组的软件负责人，见面第一句话就让严经理措手不及：严，你年薪多少？","อามิรเป็นผู้นําของโครงการงานโปรแกรม และคําถามแรกของเขาทําให้ยานตกใจว่า \"ยาน เงินเดือนประจําปีของคุณคืออะไร?\"","Amir dirige le logiciel du projet. Sa première question surprend Yan: \"Yan, quel est ton salaire annuel?\"","Amir memimpin pekerjaan perangkat lunak proyek. pertanyaannya mengejutkan Yan: \"Yan, berapa gaji tahunan Anda?\"","ອາມີ ນໍາພາວຽກງານຊອບແວຂອງໂຄງການ. ຄໍາ ຖາມ ທໍາ ອິດຂອງລາວຈັບ ຢຽນ ໂດຍບໍ່ຮູ້ສຶກ: \"ຢຽນ, ເງິນເດືອນປະຈໍາປີຂອງທ່ານແມ່ນຫຍັງ?\"","امیر اس پروجیکٹ کے سافٹ ویئر کے کام کی قیادت کرتا ہے۔ اس کا پہلا سوال یان کو حیران کر دیتا ہے: \" یان، آپ کی سالانہ تنخواہ کتنی ہے؟\""]],
+  "s3_shot2": [[0.249,4.249,"Yan freezes. They have only just met, and Amir is already asking about his salary.","严经理愣了几秒。才认识几分钟，就问收入？","ยานแข็งตัว พวกเขาเพิ่งเจอกันแล้ว อามิรถามเรื่องเงินเดือนของเขาแล้ว","Ils viennent de se rencontrer, et Amir demande déjà son salaire.","Yan membeku, mereka baru saja bertemu, dan Amir sudah bertanya tentang gajinya.","ທ່ານ ຢຽນ ຫາຍເຢັນ. ເຂົາເຈົ້າຫາກໍ່ພົບກັນ, ແລະ ອາມີ ກໍາ ລັງຖາມກ່ຽວກັບເງິນເດືອນຂອງລາວແລ້ວ.","یان ٹھنڈا ہو جاتا ہے. وہ صرف ملاقات کی ہے, اور امیر پہلے ہی اس کی تنخواہ کے بارے میں پوچھ رہا ہے."],[4.637,9.88,"He gives a vague reply and wonders if this degree of directness is common among his Indian colleagues.","他含糊带过，心里直犯嘀咕：印度人交流，都这么直接吗？","เขาตอบอย่างไม่ชัดเจน และสงสัยว่า อัตราการตรงตรงตรงนี้เป็นธรรมดาไหมระหว่างเพื่อนร่วมงานชาวอินเดีย","Il donne une réponse vague et se demande si ce degré de directesse est commun chez ses collègues indiens.","Dia memberikan jawaban yang tidak jelas dan bertanya-tanya apakah tingkat langsung ini umum di antara rekan-rekannya India.","ລາວຕອບຢ່າງບໍ່ແນ່ນອນແລະສົງໄສວ່າຄວາມກົງໄປກົງໄປກົງກັນຂ້າມແບບນີ້ແມ່ນທົ່ວໄປໃນບັນດາເພື່ອນຮ່ວມງານອິນເດຍຂອງລາວບໍ.","وہ ایک مبہم جواب دیتا ہے اور سوچتا ہے کہ کیا ان کے ہندوستانی ساتھیوں میں اس طرح کی براہ راست بات عام ہے۔"]],
+  "s3_shot3": [[0.453,5.081,"Later, Yan runs into access restrictions and asks Amir for help.","后来严经理的访问权限受限，找阿米尔帮忙。","ภายหลัง ยานพบกับข้อจํากัดการเข้าถึง และขอความช่วยเหลือจาก อามิร","Plus tard, Yan rencontre des restrictions d'accès et demande de l'aide à Amir.","Kemudian, Yan menemukan pembatasan akses dan meminta Amir untuk membantu.","ຕໍ່ມາ, ຢຽນ ໄດ້ພົບກັບຂໍ້ຈໍາກັດໃນການເຂົ້າເຖິງ ແລະຂໍຄວາມຊ່ວຍເຫຼືອຈາກ ອາມີ.","بعد میں، یان رسائی کی پابندیوں سے گزرتا ہے اور امیر سے مدد مانگتا ہے."],[5.293,8.543,"Amir quickly fixes the issue and points him to a few useful websites.","阿米尔爽快解决，还告诉他几个常用网站。","อามิรแก้ไขปัญหาอย่างรวดเร็ว และชี้เขาไปยังเว็บไซต์ที่มีประโยชน์","Amir résout rapidement le problème et le pointe vers quelques sites Web utiles.","Amir dengan cepat memperbaiki masalah dan mengarahkan dia ke beberapa situs yang berguna.","ອາມີ ໄດ້ແກ້ໄຂບັນຫາຢ່າງໄວວາແລະຊີ້ໃຫ້ລາວໄປຫາເວັບໄຊທ໌ທີ່ເປັນປະໂຫຍດ ຈໍາ ນວນ ຫນຶ່ງ.","عامر نے فوری طور پر مسئلہ حل کیا اور اسے کچھ مفید ویب سائٹس کی طرف اشارہ کیا۔"],[9.141,12.684,"Just as Yan is about to thank him, Amir makes a request.","严经理正要道谢，阿米尔却提了个请求：","ขณะที่ยานกําลังจะขอบคุณเขา อามิรขอร้อง","Alors que Yan est sur le point de le remercier, Amir fait une demande.","Saat Yan akan berterima kasih kepadanya, Amir membuat permintaan.","Just ຢຽນ ແມ່ນກໍາລັງຈະຂອບໃຈເຂົາ, ອາມີ ເຮັດຄໍາຮ້ອງຂໍ.","جیسے ہی یان اس کا شکریہ ادا کرنے کے لئے جا رہا ہے، امیر ایک درخواست کرتا ہے."],[13.605,20.2,"“Please write a thank-you note to my boss and copy the whole team.”","麻烦你把这件事写成一封感谢信，发给我老板，抄送全组同事。","\"ขอเขียนจดหมายขอบคุณให้หัวหน้าของฉัน และสําเนาทีมทั้งหมด\"","\"S'il vous plaît, écrivez une lettre de remerciement à mon patron et faites une copie de l'équipe\".","\"Tulislah sebuah surat terima kasih kepada bos saya dan copaskan seluruh tim\".","ກະລຸນາຂຽນຂໍ້ຄວາມຂອບໃຈຕໍ່ຫົວຫນ້າຂອງຂ້ອຍແລະ ສໍາ ເນົາທີມທັງ ຫມົດ\".","\"براہ کرم میرے باس کو شکریہ کا نوٹ لکھیں اور پوری ٹیم کو کاپی کریں۔\""]],
+  "s3a_1": [[0.476,3.467,"Yan finds the request baffling, but agrees.","严经理虽然觉得匪夷所思，还是照做了。","ยานพบว่าคําขอนี้ไม่เหมาะสม แต่เขายอมรับ","Yan trouve la demande déroutante, mais elle est d'accord.","Yan merasa permintaan itu membingungkan, tapi setuju.","ທ່ານ ຢຽນ ເຫັນ ວ່າ ຄໍາ ຮ້ອງສະ ຫມັກ ແມ່ນ ຫນ້າ ແປກ ໃຈ, ແຕ່ ທ່ານ ເຫັນ ດີ.","یان نے درخواست کو الجھا ہوا پایا، لیکن اس سے اتفاق کیا."],[3.778,9.845,"Amir strengthens the wording. If the issue had gone unresolved, the note says, Yan could not have carried on with his work.","阿米尔又拿来修改，把措辞改得格外夸张：问题不解决将无法正常办公；","อามิร ยืนยันคําบรรยาย หากปัญหาไม่ถูกแก้ ป้ายบอกว่า ยานคงไม่สามารถดําเนินงานได้","Si la question n'avait pas été résolue, Yan n'aurait pas pu poursuivre son travail.","Amir memperkuat kata-kata. Jika masalah itu tidak teratasi, catatan itu mengatakan, Yan tidak bisa melanjutkan pekerjaannya.","ທ່ານ ອາມີ ໃຫ້ຄວາມເຂັ້ມແຂງຕໍ່ຂໍ້ຄວາມ. ຖ້າຫາກວ່າບັນຫານີ້ຍັງບໍ່ໄດ້ຮັບການແກ້ໄຂ, ຂໍ້ຄວາມກ່າວວ່າ, ທ່ານ ຢຽນ ບໍ່ສາມາດສືບຕໍ່ວຽກຂອງທ່ານໄດ້.","امیر نے الفاظ کو مضبوط کیا ہے۔ نوٹ میں کہا گیا ہے کہ اگر مسئلہ حل نہ ہوا ہوتا تو یان اپنے کام کو جاری نہیں رکھ سکتا تھا۔"],[9.958,15.8,"It describes a complex problem that took Amir considerable effort and patient, hands-on guidance to solve.","这是非常复杂难办的问题；阿米尔花费巨大功夫，耐心手把手指导。","มันอธิบายปัญหาที่ซับซ้อน ที่ใช้ความพยายามอย่างมาก และความอดทน และคําแนะนําที่ใช้มือในการแก้ไข","Il décrit un problème complexe qui a nécessité à Amir un effort considérable et des conseils pratiques et patients pour le résoudre.","Ini menggambarkan masalah yang kompleks yang membutuhkan Amir usaha yang cukup besar dan sabar, bimbingan praktis untuk menyelesaikannya.","ມັນອະທິບາຍກ່ຽວກັບບັນຫາທີ່ສັບສົນທີ່ ອາມີ ຕ້ອງໄດ້ຄວາມພະຍາຍາມຢ່າງຫຼວງຫຼາຍແລະຄວາມອົດທົນ, ຄໍາ ແນະ ນໍາທີ່ໃຊ້ເພື່ອແກ້ໄຂ.","اس میں ایک پیچیدہ مسئلہ بیان کیا گیا ہے جس کو حل کرنے کے لیے امیر کو کافی کوشش اور صبر اور عملی رہنمائی درکار تھی۔"]],
+  "s3a_2": [[0.427,4.334,"Yan reads the effusive praise and nervously sends the note.","严经理看着满屏的溢美之词，硬着头皮发了出去。","ยาน อ่านคําชื่นชมอย่างหนักแน่น และส่งหมายเลขไปด้วยความประสาท","Yan lit les louanges effusives et envoie nerveusement la note.","Yan membaca pujian yang keras dan dengan gugup mengirim catatan itu.","ຢຽນ ອ່ານຄໍາຊົມເຊີຍຢ່າງຮຸນແຮງແລະ nervously ສົ່ງຂໍ້ຄວາມ.","یان نے تعریف پڑھ لی اور گھبراہٹ سے نوٹ بھیجا۔"],[4.9,10.38,"Amir is delighted and pats him on the shoulder. “Yan, you’re a true friend!”","阿米尔非常高兴，拍着他的肩膀：严，你是个真诚的朋友！","อามิรตื่นเต้นและตีเขาบนไหล่ \"ยาน คุณเป็นเพื่อนจริง\"","Amir est ravi et lui donne des coups d'épaule. \"Yan, tu es un vrai ami!\"","Amir bersukacita dan menampar dia di bahu. \"Yan, kau teman sejati!\"","ອາມີ ມີຄວາມຍິນດີແລະແຕະລາວໃສ່ຄໍ. \"ຢຽນ, ທ່ານເປັນເພື່ອນທີ່ແທ້ຈິງ!\"","امیر بہت خوش ہے اور اس کے کندھے پر تھپڑ مارتا ہے۔ \"یان، آپ ایک سچے دوست ہیں!\""]],
+  "s3a_3": [[0.457,5.522,"Amir takes more initiative on the project and helps Yan overcome several difficulties.","此后阿米尔在项目上格外主动，帮严经理解决了不少难题。","อามิรเริ่มต้นโครงการมากขึ้น และช่วยยานเอาชนะความยากลําบากหลาย","Amir prend plus d'initiative sur le projet et aide Yan à surmonter plusieurs difficultés.","Amir mengambil lebih banyak inisiatif pada proyek dan membantu Yan mengatasi beberapa kesulitan.","ອາມີ ເອົາໃຈໃສ່ຫຼາຍຂຶ້ນໃນໂຄງການແລະຊ່ວຍ ຢຽນ ຜ່ານຜ່າຄວາມຫຍຸ້ງຍາກຫຼາຍຢ່າງ.","امیر اس منصوبے پر مزید پہل لیتا ہے اور یان کو کئی مشکلات پر قابو پانے میں مدد کرتا ہے۔"],[5.963,14.137,"Yan starts to understand how expressing thanks openly and making contributions visible can matter to his Indian colleague.","严经理慢慢明白：在印度同事的文化里，充分表达感谢、大方展示自己的价值，不是吹嘘，","ยานเริ่มเข้าใจว่า การแสดงความขอบคุณอย่างเปิดเผย และการให้ความร่วมมือเห็นได้ชัด สามารถมีความสําคัญต่อเพื่อนร่วมงานชาวอินเดียของเขาได้อย่างไร","Yan commence à comprendre comment exprimer ses remerciements ouvertement et faire des contributions visibles peut être important pour son collègue indien.","Yan mulai memahami betapa pentingnya mengucapkan terima kasih secara terbuka dan membuat kontribusi terlihat bagi rekan India.","ຢຽນ ເລີ່ມເຂົ້າໃຈວ່າການສະແດງຄວາມຂອບໃຈຢ່າງເປີດເຜີຍແລະເຮັດໃຫ້ການປະກອບສ່ວນເຫັນໄດ້ສາມາດມີຄວາມ ສໍາ ຄັນຕໍ່ເພື່ອນຮ່ວມງານອິນເດຍຂອງລາວໄດ້ແນວໃດ.","یان سمجھنے لگی ہے کہ کھل کر شکریہ ادا کرنا اور اپنی شراکت کو ظاہر کرنا انڈین ساتھی کے لیے کتنا اہم ہے۔"],[14.374,16.78,"He comes to see it as a sincere way to communicate.","而是正常而真诚的交流方式。","เขาเห็นว่ามันเป็นวิธีการสื่อสารที่จริงใจ","Il le considère comme un moyen sincère de communiquer.","Dia mulai melihatnya sebagai cara yang tulus untuk berkomunikasi.","ລາວເຫັນວ່າມັນເປັນວິທີທີ່ຈິງໃຈໃນການສື່ສານ.","اُس نے اِسے بات چیت کا ایک مخلص طریقہ سمجھا۔"]],
+  "s3b_1": [[0.482,7.072,"Yan says gently, “Amir, I really am grateful, but is the wording too strong?”","严经理委婉地说：阿米尔，感谢是真的，不过措辞是不是太夸张了？","ยานพูดอย่างอ่อนโยนว่า \"อามิร ฉันขอขอบคุณจริงๆ แต่คําพูดมันแข็งแรงเกินไปเหรอ?\"","Yan lui dit doucement: \"Amir, je suis vraiment reconnaissant, mais le mot est-il trop fort?\"","Yan berkata dengan lembut, \"Amir, saya sangat berterima kasih, tapi apakah kata-kata itu terlalu kuat?\"","ຢຽນ ເວົ້າຢ່າງອ່ອນໆວ່າ, \"ອາມີ, ຂ້ອຍຮູ້ສຶກຂອບໃຈແທ້ໆ, ແຕ່ ຄໍາ ເວົ້າແມ່ນເຂັ້ມແຂງເກີນໄປບໍ?\"","یان آہستہ آہستہ کہتا ہے، \"امیر، میں واقعی شکر گزار ہوں، لیکن کیا یہ الفاظ بہت مضبوط ہیں؟\""],[7.513,9.5,"“Could we just say what happened?”","还是如实写比较好吧？","\"เราบอกได้มั้ยว่าเกิดอะไรขึ้น?\"","\"Pourrions-nous simplement dire ce qui s'est passé?\"","\"Bisakah kita katakan apa yang terjadi?\"","\"ພວກເຮົາຍັງສາມາດເວົ້າໄດ້ວ່າເກີດຫຍັງຂຶ້ນບໍ?\"","\"کیا ہم صرف بتا سکتے ہیں کہ کیا ہوا؟\""]],
+  "s3b_2": [[0.462,6.447,"Amir’s smile fades. “Yan, I took a lot of time to help you. That work deserves to be seen.”","阿米尔脸上的笑容淡了：严，我花了很多时间帮你，这份功劳应该被看到。","ยิ้มของอามิรหายไป \"ยาน ฉันใช้เวลามากที่จะช่วยคุณ งานนั้นควรเห็น\"","Le sourire d'Amir s'estompe. \"Yan, j'ai pris beaucoup de temps pour t'aider. Ce travail mérite d'être vu\".","\"Yan, aku butuh banyak waktu untuk membantumu. Pekerjaan itu pantas dilihat\".","ອາມີ's smile fades. \"ຢຽນ, ຂ້າພະເຈົ້າໄດ້ໃຊ້ເວລາຫຼາຍທີ່ຈະຊ່ວຍທ່ານ. ການເຮັດວຽກທີ່ຄວນເບິ່ງ\".","امیر کی مسکراہٹ ختم ہو جاتی ہے۔ \" یان، میں نے آپ کی مدد کرنے میں بہت وقت لگا لیا۔ یہ کام دیکھنے کے قابل ہے۔\""],[6.993,10.0,"He drops the request, but his tone cools.","他不再坚持，语气却明显冷淡了。","เขาทิ้งคําขอ แต่เสียงของเขาเย็นลง","Il laisse tomber la demande, mais son ton se refroidit.","Dia menjatuhkan permintaan, tapi suaranya dingin.","ລາວບໍ່ຮ້ອງຂໍ, ແຕ່ສຽງຂອງລາວເຢັນລົງ.","وہ درخواست چھوڑ دیتا ہے، لیکن اس کا لہجہ ٹھنڈا ہوتا ہے."]],
+  "s3b_3": [[0.407,5.595,"After that, Amir stays polite to Yan, but he is less warm than before.","那之后，阿米尔对严经理依然客气，却少了最初的热情。","หลังจากนั้น อามิรยังเป็นสุภาพกับยาน แต่เขาไม่ค่อยอบอุ่นกว่าเดิม","Après cela, Amir reste poli à Yan, mais il est moins chaleureux qu'avant.","Setelah itu, Amir tetap sopan dengan Yan, tapi dia kurang hangat dari sebelumnya.","ຫຼັງຈາກນັ້ນ, ອາມີ ຍັງມີຄວາມເປັນກຽດຕໍ່ ຢຽນ, ແຕ່ລາວບໍ່ອົບອຸ່ນກວ່າກ່ອນ.","اس کے بعد ، امیر یان کے ساتھ آداب رکھتا ہے ، لیکن وہ پہلے سے زیادہ گرم نہیں ہے."],[6.364,16.097,"Yan later realizes that Amir sees making his work visible and seeking recognition as part of doing his job.","严经理后来才懂：在印度同事的文化里，主动展示价值、争取认可，是工作能力的一部分。","ยาน ภายหลังเข้าใจว่า อามิรเห็นการทําให้งานของเขาเห็นได้ชัด และมองหาการยอมรับเป็นส่วนหนึ่งของการทํางานของเขา","Plus tard, Yan se rend compte que Amir voit rendre son travail visible et chercher à être reconnu comme faisant partie de son travail.","Yan kemudian menyadari bahwa Amir melihat membuat pekerjaannya terlihat dan mencari pengakuan sebagai bagian dari melakukan pekerjaannya.","ຕໍ່ ມາ ທ່ານ ຢຽນ ໄດ້ ຮັບ ຮູ້ ວ່າ ອາມີ ເຫັນ ວ່າ ການ ເຮັດ ວຽກ ຂອງ ທ່ານ ໃຫ້ ເຫັນ ແລະ ຊອກ ຫາ ການ ຮັບ ຮູ້ ເປັນ ພາກສ່ວນ ຫນຶ່ງ ຂອງ ການ ເຮັດ ວຽກຂອງ ທ່ານ.","بعد میں یان کو احساس ہوتا ہے کہ عامر اپنے کام کو ظاہر کرنے اور پہچانے جانے کی تلاش کو اپنا کام کرنے کا حصہ سمجھتے ہیں۔"],[16.778,22.38,"Suggesting he downplay it made Amir feel disrespected.","他那句\"低调\"的建议，反而让对方觉得不被尊重。","แนะนําให้เขาลดลง ทําให้อามิรรู้สึกไม่เคารพ","Suggérer qu'il minimiser cela a fait Amir se sentir irrespectueux.","Mengharapkan dia meremehkannya membuat Amir merasa tidak dihormati.","ການແນະ ນໍາ ໃຫ້ລາວຫລຸດຜ່ອນມັນເຮັດໃຫ້ ອາມີ ຮູ້ສຶກບໍ່ເຄົາລົບ.","اس نے اس کو کم سے کم کرنے کا مشورہ دیا جس نے عامر کو بے عزتی محسوس کی."]],
+  "s4_shot1": [[0.447,2.798,"At the regular project meeting, it is Amir’s turn to present.","项目例会上，轮到阿米尔汇报。","ในการประชุมโครงการปกติแล้ว เป็นเวลาของอามิร","Lors de la réunion régulière du projet, c'est à Amir de présenter.","Pada pertemuan proyek reguler, giliran Amir untuk hadir.","ໃນກອງປະຊຸມໂຄງການປົກກະຕິ, ມັນເປັນເວລາຂອງ ອາມີ ເພື່ອ ນໍາ ສະ ເຫນີ.","پروجیکٹ کی باقاعدہ میٹنگ میں، یہ امیر کی باری ہے."],[3.312,10.6,"Yan worries Amir will be criticized. Just before the meeting, they were both struggling with a difficult technical issue.","严经理暗暗替他捏了把汗——上会前两人刚为一个棘手的技术问题发愁，严经理担心他要挨批评。","ยานกังวลว่าอามิรจะถูกวิจารณ์ ก่อนการประชุม พวกเขาสองคนกําลังต่อสู้กับปัญหาเทคนิคที่ยากลําบาก","Yan craint qu'Amir ne soit critiqué, juste avant la réunion, ils avaient tous les deux un problème technique difficile.","Yan khawatir Amir akan dikritik. sebelum pertemuan, mereka berdua berjuang dengan masalah teknis yang sulit.","ຢຽນ ກັງວົນວ່າ ອາມີ ຈະຖືກຕໍາຫນິຕິຕຽນ. ກ່ອນການພົບປະ, ພວກເຂົາທັງສອງ ກໍາ ລັງຕໍ່ສູ້ກັບບັນຫາເຕັກນິກທີ່ຫຍຸ້ງຍາກ.","یان کو خدشہ ہے کہ عامر پر تنقید کی جائے گی۔ ملاقات سے قبل ہی وہ دونوں ایک مشکل تکنیکی مسئلے سے جدوجہد کر رہے تھے۔"]],
+  "s4_shot2": [[0.531,3.51,"As soon as Amir starts speaking, the room goes quiet.","结果阿米尔一开口，全场就安静了。","ทันทีที่อามิรเริ่มพูด ห้องก็เงียบลง","Dès que Amir commence à parler, la pièce se calme.","Begitu Amir mulai berbicara, ruangan menjadi tenang.","ໃນທັນທີ ອາມີ ເລີ່ມເວົ້າ, ຫ້ອງໄດ້ງຽບລົງ.","جیسے ہی امیر بولنے لگتا ہے، کمرہ خاموش ہو جاتا ہے."],[4.203,12.228,"With dozens of slides, data and drawings, he presents the results clearly and tells a compelling story.","数十页PPT，大量的数据和图纸，他声情并茂像讲故事一样，把成果讲得清清楚楚，","ด้วยภาพสไลด์ ข้อมูล และภาพวาดหลายสิบอัน เขานําเสนอผลงานให้ชัดเจน และเล่าเรื่องที่น่าเชื่อถือ","Avec des dizaines de diapositives, de données et de dessins, il présente les résultats clairement et raconte une histoire convaincante.","Dengan lusinan slide, data dan gambar, ia menyajikan hasil dengan jelas dan menceritakan kisah yang menarik.","ດ້ວຍສະໄລດ໌, ຂໍ້ມູນແລະຮູບແຕ້ມຫຼາຍສິບ, ລາວສະແດງຜົນໄດ້ຢ່າງຈະແຈ້ງແລະບອກເລື່ອງທີ່ ຫນ້າ ສົນໃຈ.","اس نے درجنوں سلائیڈز، اعداد و شمار اور ڈرائنگ کے ساتھ نتائج کو واضح طور پر پیش کیا اور ایک دلکش کہانی سنائی۔"],[12.496,14.423,"He also proposes several new ideas.","还提出了几个创新设想。","เขายังเสนอแนวคิดใหม่หลายอย่าง","Il propose également plusieurs nouvelles idées.","Dia juga mengusulkan beberapa ide baru.","ທ່ານຍັງສະເຫນີແນວຄິດໃຫມ່ຫຼາຍຢ່າງ.","انہوں نے کئی نئے خیالات بھی پیش کیے ہیں۔"],[14.896,18.0,"He mentions the difficult issue only in passing.","至于那个棘手的问题，他只简单带过。","เขาพูดถึงเรื่องที่ยากลําบากเพียงแค่ผ่านไป","Il ne mentionne la question difficile qu'en passant.","Dia hanya menyebutkan masalah yang sulit hanya lewat.","ທ່ານກ່າວເຖິງບັນຫາທີ່ຫຍຸ້ງຍາກພຽງແຕ່ຜ່ານໄປ.","اس نے مشکل مسئلے کا ذکر صرف گزرتے ہوئے کیا۔"]],
+  "s4_shot3": [[0.492,6.227,"Yan knows Amir’s part is only about 60% complete, but the presentation makes it sound 90% done.","严经理心里清楚：阿米尔负责的进展实际只做到六成，台上却讲出了九成。","ยานรู้ว่าบทของอามิรมันเสร็จแค่ 60% เท่านั้น แต่การนําเสนอมันฟังดูเสร็จ 90%","Yan sait que la partie d'Amir n'est qu'environ 60% complète, mais la présentation le fait paraître 90% terminé.","Yan tahu bagian Amir hanya sekitar 60% selesai, tapi presentasi membuatnya terdengar 90% selesai.","ຢຽນ ຮູ້ ວ່າ ສ່ວນ ຂອງ ອາມີ ແມ່ນ ພຽງ ແຕ່ ປະມານ 60% ສໍາ ເລັດ, ແຕ່ ການ ນໍາ ສະ ເຫນີ ເຮັດ ໃຫ້ ມັນ ເບິ່ງ ຄື ວ່າ 90% ສໍາ ເລັດ.","یان جانتا ہے کہ امیر کا حصہ صرف 60 فیصد مکمل ہے، لیکن پریزنٹیشن سے یہ 90 فیصد مکمل لگتا ہے."],[6.648,12.332,"When Daniel asks for the software team’s data table, Amir says he has it even though he did not hear the details.","Daniel问他软件组的数据表格，他明明没听清，也先一口应下：有。","เมื่อเดเนียลถามตารางข้อมูลของทีมซอฟต์แวร์ อามิรบอกว่าเขามีมัน แม้ว่าเขาไม่ได้ยินรายละเอียด","Quand Daniel demande la table des données de l'équipe logicielle, Amir dit qu'il l'a bien qu'il n'ait pas entendu les détails.","Ketika Daniel meminta tabel data tim perangkat lunak, Amir mengatakan dia memilikinya meskipun dia tidak mendengar rincian.","ເມື່ອ ແດນຽວ ຖາມຕາຕະລາງຂໍ້ມູນຂອງທີມງານຊອບແວ, ອາມີ ກ່າວວ່າລາວມີມັນເຖິງແມ່ນວ່າລາວບໍ່ໄດ້ຍິນລາຍລະອຽດ.","جب ڈینیل نے سافٹ ویئر ٹیم کے ڈیٹا ٹیبل کے بارے میں پوچھا تو عامر نے کہا کہ اس کے پاس ہے حالانکہ اس نے تفصیلات نہیں سنی ہیں۔"],[12.823,16.6,"After the meeting, Amir privately messages Yan: “Which table did he ask for?”","会后悄悄发信息问严经理：刚刚问了什么表格？","หลังจากการประชุม อามิรได้ส่งข้อความลับไปยัง ยานว่า \"เขาขอโต๊ะอะไร?\"","Après la réunion, Amir envoie un message privé à Yan: \" Quelle table a- t- il demandé ? \"","Setelah pertemuan itu, Amir mengirim pesan pribadi kepada Yan: \"Mulau apa yang dia minta?\"","ຫຼັງຈາກກອງປະຊຸມ, ອາມີ ສົ່ງຂໍ້ຄວາມໂດຍສ່ວນຕົວ ຢຽນ: \"ລາວຂໍໂຕະໃດ?\"","ملاقات کے بعد، امیر نے خانہ کر کے یان کو پیغام بھیجا: \"اس نے کس میز کے لئے پوچھا؟\""]],
+  "s4_shot4": [[0.526,8.089,"Amir sends another message after the meeting. “We got through the hard part. I did pretty well, didn’t I?”","会后，阿米尔发来一条信息：难题总算过去了，你看我发挥得是不是还不错？","อามิรส่งข้อความอีกหนึ่งหลังจากการประชุม \"เราผ่านช่วงที่ยาก ฉันทําได้ดีมากใช่มั้ย\"","Amir envoie un autre message après la réunion. \"Nous avons traversé la partie difficile. J'ai fait assez bien, n'est-ce pas?\"","Amir mengirim pesan lain setelah pertemuan. \"Kami melewati bagian yang sulit. Saya melakukannya dengan cukup baik, bukan?\"","ອາມີ ສົ່ງຂໍ້ຄວາມອີກຄັ້ງຫຼັງຈາກກອງປະຊຸມ. \"ພວກເຮົາຍິນຜ່ານພາກທີ່ຫຍຸ້ງຍາກ. ຂ້ອຍເຮັດໄດ້ດີຫຼາຍ, ແມ່ນບໍ່?\"","امیر نے ملاقات کے بعد ایک اور پیغام بھیجا۔ \"ہم نے مشکل حصہ سے گزر لیا۔ میں نے کافی اچھی کارکردگی کا مظاہرہ کیا، ہے نا؟\""],[8.583,10.593,"He adds a self-satisfied emoji.","后面跟了一个得意的表情。","เขาเพิ่ม emoji ที่พอใจกับตัวเอง","Il ajoute un emoji satisfait.","Dia menambahkan emoji puas diri.","ລາວເພີ່ມ emoji ທີ່ພໍໃຈດ້ວຍຕົນເອງ.","وہ ایک خود مطمئن ایموجی شامل کرتا ہے."],[11.188,13.88,"Yan holds his phone, unsure how to reply.","严经理握着手机，一时不知怎么回复。","ยานถือโทรศัพท์ไม่แน่ใจว่าจะตอบยังไง","Yan tient son téléphone, ne sait pas comment répondre.","Yan memegang ponselnya, tidak yakin bagaimana menjawabnya.","ຢຽນ ຖືໂທລະສັບ, ບໍ່ແນ່ໃຈວ່າຈະຕອບແນວໃດ.","یان اپنا فون رکھتا ہے، اس بات کا یقین نہیں ہے کہ کس طرح جواب دینا ہے."]],
+  "s4a_1": [[0,2.807,"Yan thinks for a moment and sends an approving emoji.","严经理想了想，回了一个肯定的表情。","ยานคิดสักครู่ แล้วส่งอีโมจิที่เห็นชอบ","Yan réfléchit un instant et envoie un emoji d'approbation.","Yan berpikir sejenak dan mengirim emoji persetujuan.","ທ່ານ ຢຽນ ຄິດ ເປັນ ເວ ລາ ຫນຶ່ງ ແລະ ສົ່ງ ອີ ໂມ ຈີ ທີ່ ອະນຸມັດ.","یان ایک لمحے کے لئے سوچتا ہے اور ایک منظوری emoji بھیجتا ہے."],[3.32,7.0,"Amir immediately replies with a string of smiley faces. He is clearly delighted.","阿米尔秒回一连串笑脸，看得出是真的开心。","อามิร ตอบทันทีด้วยใบหน้ายิ้ม","Amir répond immédiatement avec une série de visages souriants.","Amir segera menjawab dengan serangkaian wajah tersenyum. Dia jelas senang.","ອາມີ ຕອບທັນທີດ້ວຍໃບຫນ້າທີ່ສວຍງາມ. ລາວມີຄວາມສຸກຢ່າງຈະແຈ້ງ.","امیر فوراً مسکراہٹ کے چہروں سے جواب دیتا ہے۔ وہ واضح طور پر خوش ہے۔"]],
+  "s4a_2": [[0.462,7.429,"The next day Amir brings up the technical issue and the two find a new approach together.","第二天，阿米尔主动和严经理讨论起那个棘手问题，两人一起梳理出了新思路。","ในวันถัดไป อามิรได้นําปัญหาเทคนิคมา และทั้งสองพบวิธีการใหม่ด้วยกัน","Le lendemain, Amir pose le problème technique et les deux trouvent ensemble une nouvelle approche.","Keesokan harinya Amir membawa masalah teknis dan keduanya menemukan pendekatan baru bersama.","ມື້ຕໍ່ມາ ອາມີ ນໍາເອົາບັນຫາດ້ານວິຊາການແລະສອງຄົນພົບເຫັນວິທີການ ໃຫມ່ ຮ່ວມກັນ.","اگلے دن امیر نے تکنیکی مسئلہ اٹھایا اور دونوں نے ایک ساتھ ایک نیا نقطہ نظر تلاش کیا۔"],[7.897,9.8,"“Yan, you get me!”","他说：严，你懂我！","\"ยาน จับฉัน!\"","\"Yan, tu me prends ! \"","\"Yan, kau menangkapku!\"","\"ຢານ, ຈັບຂ້ອຍ!\"","\"یان، تم مجھے پکڑو!\""]],
+  "s4a_3": [[0.382,8.1,"Yan realizes his Indian colleague sees making his work visible and seeking recognition as normal. Acknowledging his contribution can strengthen their cooperation.","严经理慢慢理解了：印度同事把自我展示和寻求认可当作正常表达，肯定对方的价值，就是最好的合作基础。","เหยียนเข้าใจว่าเพื่อนร่วมงานชาวอินเดียของเขามองว่าการแสดงผลงานและขอการยอมรับเป็นเรื่องปกติ การยอมรับผลงานของอีกฝ่ายช่วยให้ร่วมงานกันได้ดีขึ้น","Yan comprend que son collègue indien trouve naturel de mettre son travail en avant et de rechercher de la reconnaissance. Reconnaître sa contribution peut renforcer leur coopération.","Yan menyadari bahwa bagi rekan Indianya, menunjukkan hasil kerja dan mencari pengakuan adalah hal wajar. Mengakui kontribusi rekannya dapat memperkuat kerja sama mereka.","ຢຽນເຂົ້າໃຈວ່າ ສຳລັບເພື່ອນຮ່ວມງານຊາວອິນເດຍຂອງລາວ, ການສະແດງຜົນງານແລະຂໍການຍອມຮັບເປັນເລື່ອງປົກກະຕິ. ການຍອມຮັບຜົນງານຂອງອີກຝ່າຍຊ່ວຍໃຫ້ຮ່ວມວຽກກັນໄດ້ດີຂຶ້ນ.","یان سمجھتے ہیں کہ ان کے بھارتی ساتھی کے لیے اپنے کام کو نمایاں کرنا اور پذیرائی چاہنا معمول کی بات ہے۔ ان کی خدمات کو سراہنا باہمی تعاون کو مضبوط کر سکتا ہے۔"]],
+  "s4b_1": [[0.774,4.83,"Yan replies carefully: “Amir, that was a great presentation.”","严经理斟酌着回复：阿米尔，讲得确实精彩。","ยานตอบด้วยความรอบคอบว่า \"อามิร นั่นเป็นการนําเสนอที่ดีมาก\"","Yan répond avec attention: \"Amir, c'était une excellente présentation\".","Yan menjawab dengan hati-hati, \"Amir, itu adalah presentasi yang hebat\".","ທ່ານ ຢຽນ ຕອບ ຢ່າງ ລະມັດລະວັງ ວ່າ: \"ອາມີ, ນັ້ນ ແມ່ນ ການ ນໍາ ສະ ເຫນີ ທີ່ ດີ ເລີດ\".","یان نے احتیاط سے جواب دیا: \"امیر، یہ ایک بہت ہی عمدہ پریزنٹیشن تھی۔\""],[5.331,9.0,"“But could some of the figures be out of step with actual progress?”","不过有几处数据和实际进展，会不会有点出入？","\"แต่อาจมีตัวเลขบางส่วนไม่ตรงกับความก้าวหน้าจริง\"","\"Mais est-il possible que certains chiffres ne correspondent pas aux progrès réels?\"","\"Tapi mungkin beberapa angka tidak sejalan dengan kemajuan yang sebenarnya?\"","\"ແຕ່ບາງຕົວເລກອາດຈະບໍ່ທັນກັບຄວາມກ້າວ ຫນ້າ ທີ່ແທ້ຈິງບໍ?\"","\"لیکن کیا کچھ اعداد و شمار اصل ترقی کے ساتھ مطابقت نہیں رکھتے ہیں؟\""]],
+  "s4b_2": [[0.505,3.056,"Amir does not reply for a long time.","消息发出去，阿米尔很久没有回复。","อามิรไม่ตอบมานาน","Amir ne répond pas depuis longtemps.","Amir tidak menjawab untuk waktu yang lama.","ອາມີ ບໍ່ໄດ້ຕອບມາເປັນເວລາດົນ.","امیر طویل عرصے تک جواب نہیں دیتا."],[3.467,8.5,"The next day he greets Yan with a smile, but there is noticeably less warmth.","第二天见面，他依然笑着打招呼，那份热络却明显收了回去。","ในวันถัดไป เขาต้อนรับยาน ด้วยรอยยิ้ม แต่มีความอบอุ่นน้อยลง","Le lendemain, il salue Yan avec un sourire, mais il y a nettement moins de chaleur.","Keesokan harinya ia menyapa Yan dengan senyuman, tetapi ada sedikit kehangatan yang terlihat.","ໃນມື້ຕໍ່ມາລາວຕ້ອນຮັບ ຢຽນ ດ້ວຍຄວາມມ່ວນຊື່ນ, ແຕ່ມີຄວາມອົບອຸ່ນ ຫນ້ອຍ ລົງ.","اگلے دن وہ مسکراہٹ کے ساتھ یان کا استقبال کرتا ہے، لیکن گرمجوشی نمایاں طور پر کم ہے."]],
+  "s4b_3": [[0.481,6.833,"Yan later hears that Amir called him a good person who takes things too literally.","后来严经理听说，阿米尔在别的场合评价他：严是个好人，就是太较真。","ยานหลังจากนั้นได้ยินว่า อามิรเรียกเขาว่าเป็นคนดี ที่เอาเรื่องไปเป็นตัวจริงเกินไป","Yan apprend plus tard qu'Amir l'a appelé une bonne personne qui prend les choses trop littéralement.","Yan kemudian mendengar bahwa Amir menyebutnya orang baik yang mengambil hal-hal terlalu literal.","ຫລັງ ຈາກ ນັ້ນ ທ່ານ ຢຽນ ໄດ້ ຍິນ ວ່າ ອາມີ ເອີ້ນ ທ່ານ ວ່າ ເປັນ ຄົນ ດີ ທີ່ ເອົາ ສິ່ງ ບາງ ຢ່າງ ໄປ ຕາມ ຕົວ ຈິງ ເກີນ ໄປ.","ین بعد میں سنتا ہے کہ امیر نے اسے ایک اچھا شخص کہا ہے جو چیزوں کو بہت لفظی طور پر لیتا ہے."],[7.318,13.0,"Yan smiles wryly. Amir had wanted recognition, but Yan had given him a lesson in data.","严经理苦笑：他不过是想得到一句认可，我却给了他一堂数据课。","ยานยิ้มอย่างตลก อามิรอยากได้รับการยอมรับ แต่ยานได้สอนเขาเรื่องข้อมูล","Yann sourit de façon ironique. Amir avait voulu être reconnu, mais Yan lui avait donné une leçon de données.","Yan tersenyum aneh. Amir ingin diakui, tapi Yan telah memberinya pelajaran data.","ທ່ານ ຢຽນ ມີ ຄວາມ ມ່ວນ ຊື່ນ ທີ່ ຫນ້າ ຕື່ນຕາຕື່ນ. ທ່ານ ອາມີ ຢາກ ໄດ້ ຮັບ ການ ຮັບ ຮູ້, ແຕ່ ທ່ານ ຢຽນ ໄດ້ ໃຫ້ ບົດຮຽນ ໃນ ຂໍ້ ມູນ.","یان مسکراتا ہے۔ امیر نے تسلیم کرنا چاہا تھا، لیکن یان نے اسے اعداد و شمار کا سبق دیا تھا۔"]],
+  "s5_shot1": [[0.583,3.715,"Six weeks later, the company holds its annual conference.","一个半月后，公司年度总结大会召开。","ภายหลัง 6 สัปดาห์ บริษัทจะจัดประชุมประจําปี","Six semaines plus tard, la société tient sa conférence annuelle.","Enam minggu kemudian, perusahaan mengadakan konferensi tahunan.","ຫົກອາທິດຕໍ່ມາ, ບໍລິສັດຈັດກອງປະຊຸມປະຈໍາປີ.","چھ ہفتے بعد، کمپنی اپنی سالانہ کانفرنس منعقد کرتی ہے."],[4.166,12.6,"Yan joins the diagnostics session with technical leads from around the world. Some attend online.","严经理受邀参加诊断类业务专场，各国技术骨干齐聚一堂，还有同事通过线上方式同步参会。","ยานเข้าร่วมการประชุมทางการวินิจฉัย กับผู้นําทางเทคนิคจากทั่วโลก บางคนเข้าร่วมออนไลน์","Yan rejoint la séance de diagnostic avec des prospects techniques du monde entier.","Yan bergabung dengan sesi diagnostik dengan prospek teknis dari seluruh dunia.","ຢຽນ ເຂົ້າຮ່ວມກອງປະຊຸມການກວດພົບກັບຜູ້ ນໍາ ທາງດ້ານວິຊາການຈາກທົ່ວໂລກ. ບາງຄົນເຂົ້າຮ່ວມທາງອອນລາຍ.","یان دنیا بھر سے تکنیکی لیڈز کے ساتھ تشخیصی سیشن میں شامل ہوتا ہے۔ کچھ آن لائن شرکت کرتے ہیں۔"]],
+  "s5_shot2": [[0.454,6.507,"During Q&A, a US colleague speaks up about recent quality problems with parts in the equipment base.","问答环节，美国同事率先开火：前段时间设备底座零部件出现质量问题，","ระหว่างการสอบถามและตอบ เพื่อนร่วมงานชาวอเมริกันพูดคุยเกี่ยวกับปัญหาคุณภาพล่าสุดของชิ้นส่วนในฐานอุปกรณ์","Au cours des questions et réponses, un collègue américain parle des récents problèmes de qualité avec les pièces de la base de l'équipement.","Selama Q&A, seorang kolega AS berbicara tentang masalah kualitas baru-baru ini dengan bagian-bagian di basis peralatan.","ໃນລະຫວ່າງ Q&A, ເພື່ອນຮ່ວມງານສະຫະລັດເວົ້າກ່ຽວກັບບັນຫາຄຸນນະພາບຫຼ້າສຸດກັບສ່ວນໃນຖານອຸປະກອນ.","سوال و جواب کے دوران، ایک امریکی ساتھی سامان کی بنیاد میں اجزاء کے ساتھ حالیہ معیار کے مسائل کے بارے میں بات کرتا ہے."],[6.518,11.143,"Installation teams missed the problem. Checking machines one by one took the repair team a great deal of time.","安装环节也没注意，维修团队要一台一台检查，浪费了大量人力！","ทีมงานติดตั้งพลาดปัญหา การตรวจสอบเครื่องจักรหนึ่งต่อหนึ่ง ใช้เวลานานให้ทีมงานซ่อมบํารุง","Les équipes d'installation ont manqué le problème.","Tim pemasangan melewatkan masalah. Pemeriksaan mesin satu per satu membutuhkan banyak waktu untuk tim perbaikan.","ທີມງານຕິດຕັ້ງໄດ້ລືມບັນຫາ. ການກວດກາເຄື່ອງຈັກ ຫນຶ່ງ ຕໍ່ ຫນຶ່ງ ໄດ້ໃຊ້ເວລາດົນນານໃຫ້ທີມງານສ້ອມແປງ.","انسٹالیشن ٹیموں نے اس مسئلے کو نظر انداز کر دیا. مشینوں کو ایک ایک کرکے چیک کرنے میں مرمت کی ٹیم کو بہت وقت لگا."],[11.538,16.0,"Another US colleague adds, “Our installation process has serious problems too!”","另一位美国同事立刻附和：我们这边安装流程也有大问题！","เพื่อนร่วมงานชาวอเมริกันอีกคนหนึ่งเพิ่มเติมว่า \"กระบวนการติดตั้งของเรายังมีปัญหาอย่างหนักด้วย!\"","Un autre collègue américain ajoute: \"Notre processus d'installation a aussi de sérieux problèmes!\"","Kollega lain di AS menambahkan, \"Proses instalasi kami juga memiliki masalah serius!\"","ເພື່ອນຮ່ວມງານຄົນນຶ່ງຂອງສະຫະລັດ ກ່າວຕື່ມວ່າ \"ຂະບວນການຕິດຕັ້ງຂອງພວກເຮົາຍັງມີບັນຫາທີ່ຮ້າຍແຮງອີກ!\"","ایک اور امریکی ساتھی نے مزید کہا، \"ہمارے تنصیب کے عمل میں بھی سنگین مسائل ہیں!\""]],
+  "s5_shot3": [[0.241,5.201,"Yan is astonished. Can people really criticize things so openly at the conference?","严经理听得目瞪口呆：这样大胆的话，也能在大会上直接说？","ยานประหลาดใจ คนสามารถวิจารณ์อะไรได้อย่างเปิดเผยในงานประชุมได้หรือไม่","Yan est étonné. Est-ce que les gens peuvent vraiment critiquer les choses aussi ouvertement à la conférence?","Yan terkejut. Apakah orang benar-benar bisa mengkritik hal-hal dengan terbuka di konferensi?","ຢານປະຫລາດໃຈ. ປະຊາຊົນສາມາດຕໍາຫນິຕິຕຽນສິ່ງຕ່າງໆຢ່າງເປີດເຜີຍໃນກອງປະຊຸມໄດ້ບໍ?","یان حیران ہے۔ کیا لوگ واقعی کانفرنس میں ایسی کھل کر باتوں کی تنقید کر سکتے ہیں؟"],[5.389,8.405,"The technical experts take the concerns seriously and offer suggestions.","技术专家们却认真回应，一一给出建议。","ผู้เชี่ยวชาญทางเทคนิครับความเป็นห่วงจริงจัง และนําเสนอข้อเสนอ","Les experts techniques prennent les préoccupations au sérieux et proposent des suggestions.","Para ahli teknis mengambil masalah ini dengan serius dan memberikan saran.","ບັນດາຜູ້ຊ່ຽວຊານດ້ານເຕັກນິກເອົາຄວາມກັງວົນຢ່າງຈິງຈັງແລະສະ ເຫນີ ຄໍາ ແນະ ນໍາ.","تکنیکی ماہرین خدشات کو سنجیدگی سے لیتے ہیں اور تجویز پیش کرتے ہیں۔"],[8.804,13.0,"The moderator asks, “Is there anything colleagues working in Asian markets would like to raise?”","主持人转向亚洲区：亚洲市场这边，有什么需要说的吗？","ผู้ประกอบการถามว่า \"มีอะไรที่เพื่อนร่วมงานที่ทํางานในตลาดเอเชีย อยากจะนําเสนอ?\"","Le modérateur demande: \" Y a-t-il quelque chose que les collègues travaillant sur les marchés asiatiques aimeraient évoquer ? \"","Moderator bertanya, \"Apakah ada sesuatu rekan-rekan yang bekerja di pasar Asia ingin meningkatkan?\"","ຜູ້ຈັດການຖາມວ່າ, \"ມີບາງສິ່ງບາງຢ່າງທີ່ເພື່ອນຮ່ວມງານທີ່ເຮັດວຽກໃນຕະຫຼາດອາຊີຢາກຍົກຂຶ້ນ?\"","منتظم پوچھتا ہے، \"کیا ایشیائی منڈیوں میں کام کرنے والے ساتھیوں کو کوئی ایسی چیز پیش کرنا چاہتی ہے؟\""]],
+  "s5_shot4": [[0.756,3.754,"The room goes quiet. No one from the Asia group speaks, including Yan.","会场瞬间安静。包括严经理在内，没有一位亚洲同事开口。","ห้องพักเงียบ ไม่มีใครจากกลุ่มเอเชียพูด รวมถึงยาน","La salle est calme, personne ne parle, y compris Yan.","Ruang menjadi sepi, tidak ada yang bicara, termasuk Yan.","ຫ້ອງໄດ້ງຽບລົງ. ບໍ່ມີໃຜຈາກກຸ່ມອາຊີເວົ້າ, ລວມທັງ ຢຽນ.","کمرہ خاموش ہو جاتا ہے۔ ایشیا گروپ سے کوئی نہیں بولتا، جن میں یان بھی شامل ہے۔"],[4.314,10.372,"Then Engineer Wang, a Chinese colleague, asks in the online chat, “May I share something?”","片刻后，线上公屏出现一条留言：请问我可以进行分享吗？——是中国同事王工。","แล้ววิศวกรแวน (Wang) เพื่อนร่วมงานชาวจีน ถามในช็อตออนไลน์ว่า \"ฉันสามารถแบ่งปันอะไรได้มั้ย?\"","Puis l'ingénieur Wang, un collègue chinois, demande dans le chat en ligne: \" Puis-je partager quelque chose ? \"","Kemudian Insinyur Wang, seorang kolega Cina, bertanya dalam obrolan online, \"Bisakah saya berbagi sesuatu?\"","ຫຼັງຈາກນັ້ນ ວິສະວະກອນ Wang, ເພື່ອນຮ່ວມງານຈີນ, ຖາມໃນສົນທະນາອອນໄລນ໌, \"ຂ້ອຍສາມາດແບ່ງປັນບາງສິ່ງບາງຢ່າງໄດ້ບໍ?\"","پھر انجینئر وانگ، ایک چینی ساتھی، آن لائن چیٹ میں پوچھتا ہے، \"کیا میں کچھ شیئر کر سکتا ہوں؟\""],[10.725,15.5,"A US colleague sounds a little impatient: “No need to hold back. Go ahead.”","一位美国同事用略带不耐烦的语气说：不用拘谨，请直接讲吧！","เพื่อนร่วมงานชาวอเมริกันฟังดูไม่อดทนนิดหน่อย \"ไม่จําเป็นต้องยึดยั้ง ไปเลย\"","Un collègue américain semble un peu impatient: \" Pas besoin de se retenir.","Seorang kolega AS terdengar sedikit tidak sabar: \"Tidak perlu menahan diri.","ເພື່ອນຮ່ວມງານຄົນອາເມຣິກັນ ຄົນນຶ່ງເວົ້າວ່າ \"ບໍ່ຈໍາເປັນຕ້ອງຢ່າຢ່າຢ້ານ\".","ایک امریکی ساتھی تھوڑا سا بے صبری لگ رہا ہے: \"کوئی ضرورت نہیں ہے۔ آگے بڑھیں۔\""]],
+  "s5a_1": [[0.333,2.749,"Yan takes a deep breath and raises his hand.","严经理深吸一口气，举起了手。","ยานหายใจลึกๆ และยกมือ","Yan prend une profonde respiration et lève la main.","Yan mengambil napas dalam dan mengangkat tangannya.","ຢານຫາຍໃຈຢ່າງເລິກແລະຍົກມື.","یان گہری سانس لیتا ہے اور اپنا ہاتھ اٹھاتا ہے۔"],[3.24,11.18,"He asks in English where the data for smart equipment diagnostics should come from as maintenance services in City S go digital.","他用英语把自己的问题说清楚：S城维保的数字化转型，设备智能诊断的数据来源怎么设计？","เขาถามในภาษาอังกฤษ ว่าข้อมูลสําหรับการวินิจฉัยอุปกรณ์ฉลาดควรมาจากไหน เมื่อบริการซ่อมแซมในเมืองเอส","Il demande en anglais d'où viennent les données pour le diagnostic des équipements intelligents alors que les services d'entretien dans la ville S deviennent numériques.","Dia bertanya dalam bahasa Inggris dari mana data untuk diagnostik peralatan pintar harus berasal karena layanan pemeliharaan di Kota S menjadi digital.","ທ່ານຖາມໃນພາສາອັງກິດວ່າ ຂໍ້ມູນ ສໍາ ລັບການກວດສອບອຸປະກອນສະຫຼາດຄວນມາຈາກໃສໃນຂະນະທີ່ບໍລິການຮັກສາໃນເມືອງ S ກາຍເປັນດິຈິຕອນ.","وہ انگریزی میں پوچھتا ہے کہ سٹی ایس میں بحالی کی خدمات ڈیجیٹل ہونے کے بعد سمارٹ آلات کی تشخیص کے لیے ڈیٹا کہاں سے آنا چاہئے۔"]],
+  "s5a_2": [[0.732,5.234,"The expert listens carefully, suggests an approach on the spot, and compliments the question.","专家认真听完，现场给出了思路，还夸他问题提得好。","ผู้เชี่ยวชาญ ฟังอย่างรอบคอบ, แนะนําวิธีการในสถานที่, และชื่นชมคําถาม","L'expert écoute attentivement, suggère une approche sur place et félicite la question.","Para ahli mendengarkan dengan cermat, menyarankan pendekatan di tempatnya, dan memuji pertanyaan itu.","ຜູ້ ຊ່ຽວຊານ ໄດ້ ຮັບ ການ ຟັງ ຢ່າງ ລະມັດລະວັງ, ສະ ເຫນີ ວິທີ ແກ້ ໄຂ ກ່ຽວ ກັບ ເຫດການ, ແລະ ຊົມ ເຊີຍ ຄໍາ ຖາມ.","ماہر احتیاط سے سنتا ہے، موقع پر ایک نقطہ نظر تجویز کرتا ہے، اور سوال کی تعریف کرتا ہے."],[5.792,11.0,"After the session, several US colleagues exchange cards with Yan and tell him he made his point clearly.","散会后，几位美国同事主动过来和他交换名片：你讲得很清楚！","หลังจากการประชุมนี้ เพื่อนร่วมงานหลายคนในสหรัฐอเมริกาแลกเปลี่ยนบัตรกับยาน","Après la séance, plusieurs collègues américains ont échangé des cartes avec Yan et lui ont dit qu'il avait clairement exprimé son point de vue.","Setelah sesi, beberapa rekan AS bertukar kartu dengan Yan dan mengatakan kepadanya bahwa ia telah menjelaskan tujuannya dengan jelas.","ຫຼັງຈາກກອງປະຊຸມ, ບັນດາເພື່ອນຮ່ວມງານສະຫະລັດຫຼາຍຄົນໄດ້ແລກປ່ຽນບັດກັບ ຢຽນ ແລະບອກລາວວ່າລາວໄດ້ສະແດງຄວາມຄິດເຫັນຂອງລາວຢ່າງຈະແຈ້ງ.","سیشن کے بعد، کئی امریکی ساتھیوں نے یان کے ساتھ کارڈ کا تبادلہ کیا اور اسے بتایا کہ اس نے اپنی بات واضح طور پر بیان کی ہے۔"]],
+  "s5a_3": [[0.311,3.764,"Yan feels included in a way he has never felt before.","严经理感到一种从未有过的参与感。","ยานรู้สึกรวมตัวในแบบที่ไม่เคยรู้สึกมาก่อน","Yan se sent impliqué d'une manière qu'il n'a jamais ressentie auparavant.","Yan merasa terpengaruh dengan cara yang belum pernah dia rasakan sebelumnya.","ຢຽນ ຮູ້ສຶກວ່າມີສ່ວນຮ່ວມໃນວິທີທີ່ລາວບໍ່ເຄີຍມີມາກ່ອນ.","یان کو اس طرح شامل محسوس ہوتا ہے کہ وہ پہلے کبھی محسوس نہیں کرتا تھا."],[3.826,12.211,"The expert answered his question in the session, and two US colleagues came over afterwards to exchange cards.","他的问题被专家当场解答，散会后还有两位美国同事主动过来交换名片。","ผู้เชี่ยวชาญตอบคําถามของเขาในประชุม และเพื่อนร่วมงานชาวอเมริกันสองคนเข้ามาหลังจากนั้น เพื่อแลกเปลี่ยนบัตร","L'expert a répondu à sa question lors de la session, et deux collègues américains sont venus après pour échanger des cartes.","Pakar menjawab pertanyaannya di sesi, dan dua kolega AS datang setelah itu untuk bertukar kartu.","ຜູ້ຊ່ຽວຊານໄດ້ຕອບຄໍາຖາມຂອງທ່ານໃນກອງປະຊຸມ, ແລະສອງເພື່ອນຮ່ວມງານສະຫະລັດມາຫຼັງຈາກນັ້ນເພື່ອແລກປ່ຽນບັດ.","ماہر نے اجلاس میں اپنے سوال کا جواب دیا، اور اس کے بعد دو امریکی ساتھی کارڈ کا تبادلہ کرنے آئے۔"],[12.459,20.38,"Yan realizes that asking a question here can contribute to the discussion without imposing on others.","他意识到，在这个环境里，提问本身就是一种贡献——你不是在添麻烦，而是在推动对话。","ยาน เข้าใจ ว่า การ ถาม คํา ถาม ที่ นี้ สามารถ ส่ง ผล ต่อ การ พิจารณา โดย ไม่ จํากัด ให้ คน อื่น","Yan se rend compte que poser une question ici peut contribuer à la discussion sans l'imposer aux autres.","Yan menyadari bahwa mengajukan pertanyaan di sini dapat berkontribusi pada diskusi tanpa memaksakan pada orang lain.","ທ່ານ ຢຽນ ຮູ້ ວ່າ ການ ຖາມ ຢູ່ ທີ່ ນີ້ ສາມາດ ປະກອບສ່ວນ ເຂົ້າ ໃນ ການ ປຶກສາ ຫາລື ໄດ້ ໂດຍ ບໍ່ ຕ້ອງ ກົດ ດັນ ຕໍ່ ຄົນ ອື່ນ.","جان جانتی ہے کہ یہاں ایک سوال پوچھنا بحث میں حصہ ڈال سکتا ہے بغیر کسی کو مجبور کیے۔"]],
+  "s5b_1": [[0.505,1.69,"Yan keeps quiet.","严经理没有开口。","ยานเงียบอยู่","Yan est silencieux.","Yan diam saja.","ຢຽນ ຍັງງຽບ.","یان خاموش رہتا ہے."],[2.279,9.861,"He notes his question and later asks the technical expert privately about going digital in maintenance services.","他把想问的问题记在笔记本上，会后找到技术专家，私下请教了维保数字化转型的细节。","เขาบันทึกคําถามของเขา และหลังจากนั้นถามผู้เชี่ยวชาญทางเทคนิคเป็นส่วนตัวเกี่ยวกับการเข้าสู่ระบบดิจิตอลในบริการซ่อมแซม","Il prend note de sa question et demande plus tard en privé à l'expert technique d'aller vers le numérique dans les services d'entretien.","Dia mencatat pertanyaannya dan kemudian bertanya kepada ahli teknis secara pribadi tentang digital dalam layanan pemeliharaan.","ລາວສັງເກດ ຄໍາ ຖາມຂອງລາວແລະຕໍ່ມາຖາມຜູ້ຊ່ຽວຊານດ້ານວິຊາການໂດຍສ່ວນຕົວກ່ຽວກັບການເຂົ້າສູ່ລະບົບດິຈິຕອນໃນການບໍລິການຮັກສາ.","وہ اپنا سوال نوٹ کرتا ہے اور بعد میں تکنیکی ماہر سے ذاتی طور پر دیکھ بھال کی خدمات میں ڈیجیٹل ہونے کے بارے میں پوچھتا ہے۔"]],
+  "s5b_2": [[0.762,5.818,"The expert listens patiently. “That’s a worthwhile question. Why didn’t you ask in the session?”","专家很耐心：这个问题很有价值，刚才会上怎么不问？","ผู้เชี่ยวชาญฟังด้วยความอดทน \"นั่นคือคําถามที่คุ้มค่า ทําไมคุณไม่ถามในประชุม?\"","L'expert écoute patiemment. \" C'est une question utile. Pourquoi ne l'avez-vous pas posée à la séance ? \"","Ahli mendengarkan dengan sabar. \"Itu pertanyaan yang layak. Mengapa Anda tidak bertanya di sesi?\"","ຜູ້ຊ່ຽວຊານຟັງດ້ວຍຄວາມອົດທົນ. \"ມັນເປັນ ຄໍາ ຖາມທີ່ສົມຄວນ. ເປັນຫຍັງທ່ານບໍ່ໄດ້ຖາມໃນກອງປະຊຸມ?\"","ماہر صبر سے سنتا ہے۔ \"یہ ایک قابل سوال سوال ہے۔ آپ نے سیشن میں کیوں نہیں پوچھا؟\""],[6.218,9.5,"Yan smiles. “I’m more comfortable talking this way afterwards.”","严经理笑了笑：我更习惯会后这样交流。","ยานยิ้ม \"ฉันรู้สึกสบายใจกว่าที่จะพูดแบบนี้หลังจากนั้น\"","Yan sourit. \" Je suis plus à l'aise de parler ainsi après. \"","Yan tersenyum. \"Saya lebih nyaman berbicara dengan cara ini setelah itu\".","ຢານມ່ວນ. \"ຂ້ອຍຮູ້ສຶກສະດວກວ່າຈະເວົ້າແບບນີ້ຫຼັງຈາກນັ້ນ\".","یان مسکراتا ہے۔ \"میں اس کے بعد اس طرح بات کرنے میں زیادہ آرام دہ محسوس کرتا ہوں۔\""]],
+  "s5b_3": [[0.427,4.149,"Back at the hotel, Yan writes up the expert’s suggestions.","回到酒店，严经理把专家的建议整理成笔记。","กลับไปที่โรงแรม ยาน เขียนข้อเสนอจากผู้เชี่ยวชาญ","De retour à l'hôtel, Yan écrit les suggestions des experts.","Kembali ke hotel, Yan menuliskan saran para ahli.","ກັບຄືນໄປໂຮງແຮມ, ຢຽນ ຂຽນຂໍ້ສະເຫນີຂອງຜູ້ຊ່ຽວຊານ.","ہوٹل میں واپس، یان ماہرین کی تجاویز لکھتا ہے."],[4.818,8.663,"The private conversation felt more relaxed and gave him a chance to go into more detail.","私下交流确实从容，问题也聊得更透。","การ สัมภาษณ์ส่วนตัวรู้สึกผ่อนคลายมากขึ้น และทําให้เขามีโอกาสเข้าไปในรายละเอียดมากขึ้น","La conversation en privé s'est sentie plus détendue et lui a donné l'occasion d'entrer plus en détail.","Percakapan pribadi terasa lebih santai dan memberinya kesempatan untuk lebih rinci.","ການ ໂອ້ ລົມ ກັນ ໃນ ການ ເປັນ ເອກະ ຊົນ ໄດ້ ເຮັດ ໃຫ້ ລາວ ຮູ້ ສຶກ ອ່ອນ ແອ ຂຶ້ນ ແລະ ໄດ້ ໃຫ້ ໂອ ກາດ ໃຫ້ ລາວ ເຂົ້າ ໄປ ໃນ ລາຍ ລະອຽດ ຫລາຍ ຂຶ້ນ.","اُن کی ذاتی گفتگو زیادہ آرام دہ اور پرسکون محسوس ہوئی اور اُن کو مزید تفصیلات بتانے کا موقع ملا۔"],[9.261,16.63,"Yet by staying silent in the meeting, he missed a chance for the whole team to get to know him.","但他也意识到，刚才在会上沉默的那几分钟，错过了让整个团队认识自己的机会。","แต่ด้วยการเงียบในประชุม เขาพลาดโอกาสให้ทีมทั้งทีมรู้จักเขา","Pourtant, en restant silencieux lors de la réunion, il a raté l'occasion pour toute l'équipe de le connaître.","Namun, dengan diam di pertemuan, ia melewatkan kesempatan bagi seluruh tim untuk mengenal dirinya.","ເຖິງຢ່າງໃດກໍ່ຕາມ, ໂດຍບໍ່ເວົ້າໃນກອງປະຊຸມ, ລາວໄດ້ພາດໂອກາດ ສໍາ ລັບທີມທັງ ຫມົດ ທີ່ຈະຮູ້ຈັກລາວ.","لیکن اجلاس میں خاموش رہنے سے اس نے پوری ٹیم کو اس کے بارے میں جاننے کا موقع ضائع کردیا۔"],[17.137,25.2,"Both approaches can work. Yan wonders whether he could feel at ease and still raise his hand next time.","两种方式没有对错，只是他开始思考：下次，能不能既从容，又勇敢地举起手？","ยาน ถาม ว่า เขา จะ อ่อนโยน ได้ หรือ ไม่ และ จะ ยก มือ ต่อ ไป ได้","Yan se demande s'il pourrait se sentir à l'aise et lever la main la prochaine fois.","Kedua pendekatan bisa berhasil. Yan bertanya-tanya apakah ia bisa merasa nyaman dan masih mengangkat tangannya lain kali.","ທ່ານ ຢຽນ ໄດ້ ຖາມ ວ່າ ທ່ານ ຈະ ຮູ້ສຶກ ສະບາຍ ໃຈ ຫຼື ບໍ່ ແລະ ຈະ ຍົກ ມື ຂຶ້ນ ໃນ ຄັ້ງ ຕໍ່ ໄປ.","اِن دونوں طریقوں سے کام کر سکتا ہے۔ یان نے سوچا کہ کیا وہ اگلے بار بھی اپنا ہاتھ اُٹھا کر آرام کر سکتا ہے؟"]]
+});
+Object.assign(caseTranslations, {
+  "波士顿·办公室规则": ["บอสตัน · ธรรมเนียมในสำนักงาน","Boston · Les usages au bureau","Boston · Norma di Kantor","ບອສຕັນ · ທຳນຽມໃນຫ້ອງການ","بوسٹن · دفتر کے طور طریقے"],
+  "场景二：波士顿 · 办公室规则": ["ฉากที่ 2: บอสตัน · ธรรมเนียมในสำนักงาน","Scène 2 : Boston · Les usages au bureau","Adegan 2: Boston · Norma di Kantor","ສາກທີ 2: ບອສຕັນ · ທຳນຽມໃນຫ້ອງການ","منظر ۲: بوسٹن · دفتر کے طور طریقے"],
+  "员工敢跟领导讨价还价，午休却不谈工作。": ["พนักงานกล้าคัดค้านข้อเสนอของผู้จัดการ แต่เพื่อนร่วมงานไม่คุยเรื่องงานระหว่างพักกลางวัน","Les salariés contestent la proposition d’un responsable, mais leurs collègues évitent de parler du travail au déjeuner.","Karyawan menolak proposal manajer, tetapi rekan-rekan menghindari pembicaraan kerja di tengah-tengah makan siang.","ພະນັກງານກ້າຄັດຄ້ານຂໍ້ສະເໜີຂອງຜູ້ຈັດການ ແຕ່ເພື່ອນຮ່ວມງານຫຼີກລ້ຽງເວົ້າເລື່ອງວຽກໃນຊ່ວງພັກທ່ຽງ.","ملازمین مینیجر کی تجویز پر زور دیتے ہیں، لیکن ساتھی دوپہر کے کھانے کے دوران کام پر بات کرنے سے گریز کرتے ہیں۔"],
+  "找机会委婉提醒John\"员工这样挑战不妥\"": ["หาโอกาสบอกจอห์นอย่างสุภาพว่าเหยียนคิดว่าพนักงานไม่ควรโต้แย้งเขาตรง ๆ แบบนั้น","Trouver l’occasion de dire avec tact à John que, selon Yan, les salariés ne devraient pas le contredire aussi directement.","Cari kesempatan untuk dengan lembut memberitahu John bahwa karyawan tidak harus menantang dia seperti itu.","ຊອກຫາໂອກາດທີ່ຈະບອກ ຈອນ ຢ່າງອ່ອນໂຍນວ່າພະນັກງານບໍ່ຄວນທ້າທາຍລາວແບບນັ້ນ.","ایک موقع تلاش کریں تاکہ آپ جان کو آہستہ آہستہ بتائیں کہ ملازمین کو اسے اس طرح چیلنج نہیں کرنا چاہئے۔"],
+  "向当地同事请教理解，把疑问留到工作时间": ["ถามเพื่อนร่วมงานในพื้นที่ว่าเข้าใจสถานการณ์อย่างไร และเก็บคำถามไว้คุยในเวลางาน","Demandez aux collègues locaux comment ils l'interprètent, et gardez la question pour les heures de travail.","Tanyakan kepada rekan-rekan setempat bagaimana mereka menafsirkannya, dan simpan pertanyaan untuk jam kerja.","ຖາມເພື່ອນຮ່ວມງານໃນທ້ອງຖິ່ນວ່າພວກເຂົາອະທິບາຍມັນແນວໃດ, ແລະເກັບ ຄໍາ ຖາມ ສໍາ ລັບເວລາເຮັດວຽກ.","مقامی ساتھیوں سے پوچھیں کہ وہ اس کی تشریح کیسے کرتے ہیں، اور اس سوال کو کام کے اوقات کے لیے محفوظ رکھیں۔"],
+  "美国员工向领导\"据理力争\"、John最终接受，以及午休不谈工作，反映的是？（多选）": ["พนักงานอธิบายเหตุผลคัดค้านข้อเสนอของจอห์น จอห์นยอมรับเหตุผลของพวกเขา และเพื่อนร่วมงานไม่คุยเรื่องงานช่วงพักกลางวัน พฤติกรรมเหล่านี้อาจสะท้อนอะไรบ้าง (เลือกทุกข้อที่เหมาะสม)","Des salariés exposent leurs objections à John, qui accepte leurs arguments. À la pause déjeuner, les collègues évitent les sujets professionnels. Que peuvent refléter ces comportements ? (Cochez toutes les réponses pertinentes.)","Karyawan menyampaikan alasan keberatan kepada John, lalu John menerima alasan mereka. Saat makan siang, rekan kerja menghindari pembicaraan tentang pekerjaan. Apa yang dapat tercermin dari perilaku ini? (Pilih semua jawaban yang sesuai.)","ພະນັກງານຍົກເຫດຜົນຄັດຄ້ານຕໍ່ຈອນ, ຈອນຍອມຮັບເຫດຜົນຂອງພວກເຂົາ ແລະເພື່ອນຮ່ວມງານຫຼີກລ້ຽງເວົ້າເລື່ອງວຽກໃນເວລາພັກທ່ຽງ. ພຶດຕິກຳເຫຼົ່ານີ້ອາດສະທ້ອນຫຍັງ? (ເລືອກທຸກຂໍ້ທີ່ເໝາະສົມ.)","ملازمین جان کے سامنے اپنے اعتراضات کی وجوہ پیش کرتے ہیں اور وہ ان کی دلیل مان لیتے ہیں۔ دوپہر کے وقفے میں ساتھی کام کی بات سے گریز کرتے ہیں۔ ان رویوں سے کیا ظاہر ہو سکتا ہے؟ (تمام مناسب جوابات منتخب کریں۔)"],
+  "员工不服从管理，公司缺乏权威": ["พนักงานปฏิเสธที่จะปฏิบัติตามการบริหาร และบริษัทนั้นขาดอํานาจ","Les employés refusent de suivre la direction et l'entreprise manque d'autorité.","Karyawan menolak untuk mengikuti manajemen dan perusahaan tidak memiliki otoritas.","ພະນັກງານປະຕິເສດທີ່ຈະປະຕິບັດຕາມການບໍລິຫານແລະບໍລິສັດບໍ່ມີສິດອໍານາດ.","ملازمین انتظامیہ کی پیروی کرنے سے انکار کرتے ہیں اور کمپنی میں اتھارٹی کی کمی ہے۔"],
+  "平等沟通，言之有理即被采纳": ["พนักงานและผู้จัดการแลกเปลี่ยนความเห็นอย่างเท่าเทียม และข้อเสนอที่มีเหตุผลอาจได้รับการยอมรับ","Les salariés et les responsables peuvent débattre sur un pied d’égalité, et des propositions bien argumentées peuvent être retenues.","Karyawan dan manajer dapat membahas perbedaan secara setara, dan usulan yang beralasan dapat diterima.","ພະນັກງານແລະຜູ້ຈັດການສາມາດແລກປ່ຽນຄວາມເຫັນຢ່າງເທົ່າທຽມ ແລະຂໍ້ສະເໜີທີ່ມີເຫດຜົນອາດຖືກນຳໃຊ້.","ملازمین اور منیجر اختلاف پر برابر کی سطح پر بات کر سکتے ہیں اور مدلّل تجاویز قبول کی جا سکتی ہیں۔"],
+  "公私分明，尊重个人时间": ["แยกเวลางานออกจากเวลาส่วนตัวและเคารพเวลาพักกลางวัน","On distingue le temps de travail du temps personnel et on respecte la pause déjeuner.","Orang membedakan waktu kerja dari waktu pribadi dan menghormati jeda makan siang.","ແຍກເວລາເຮັດວຽກອອກຈາກເວລາສ່ວນຕົວ ແລະເຄົາລົບເວລາພັກທ່ຽງ.","لوگ کام اور ذاتی وقت میں فرق رکھتے ہیں اور دوپہر کے وقفے کا احترام کرتے ہیں۔"],
+  "John根据事实和理由调整了决定，这并不意味着他失去管理权威。他不愿在午休时谈工作，也反映了这个办公室对工作时间和个人时间的区分。": ["จอห์นพิจารณาข้อเท็จจริงและเหตุผลก่อนปรับการตัดสินใจ การปรับแผนไม่ได้หมายความว่าเขาสูญเสียอำนาจ การไม่คุยงานช่วงพักกลางวันยังสะท้อนเส้นแบ่งระหว่างเวลางานกับเวลาส่วนตัวในสำนักงานแห่งนี้","John examine les faits et les arguments avant de revoir sa décision. Cela ne lui fait pas perdre son autorité. Sa réticence à parler du travail pendant le déjeuner montre aussi que ce bureau distingue le temps de travail du temps personnel.","John menilai fakta dan alasan sebelum mengubah keputusannya. Perubahan itu tidak berarti ia kehilangan wewenang. Keengganannya membicarakan pekerjaan saat makan siang juga menunjukkan batas antara waktu kerja dan waktu pribadi di kantor itu.","ຈອນພິຈາລະນາຂໍ້ເທັດຈິງແລະເຫດຜົນກ່ອນປັບການຕັດສິນໃຈ. ການປ່ຽນແຜນບໍ່ໄດ້ໝາຍວ່າລາວເສຍອຳນາດ. ການບໍ່ຢາກເວົ້າເລື່ອງວຽກໃນຊ່ວງພັກທ່ຽງຍັງສະທ້ອນການແຍກເວລາເຮັດວຽກອອກຈາກເວລາສ່ວນຕົວ.","جان حقائق اور دلائل دیکھ کر فیصلہ بدلتے ہیں۔ اس کا مطلب یہ نہیں کہ ان کا اختیار ختم ہو گیا۔ دوپہر کے وقفے میں کام کی بات سے گریز اس دفتر میں کام اور ذاتی وقت کی حد بھی ظاہر کرتا ہے۔"],
+  "阿米尔·开门见山": ["อาเมียร์ · พูดตรงประเด็น","Amir · Aller droit au but","Amir · Langsung ke Pokok Persoalan","ອາມີ · ເຂົ້າປະເດັນທັນທີ","امیر · سیدھی بات"],
+  "场景三：阿米尔 · 开门见山": ["ฉากที่ 3: อาเมียร์ · พูดตรงประเด็น","Scène 3 : Amir · Aller droit au but","Adegan 3: Amir · Langsung ke Pokok Persoalan","ສາກທີ 3: ອາມີ · ເຂົ້າປະເດັນທັນທີ","منظر ۳: امیر · سیدھی بات"],
+  "一见面就问收入，帮忙后要求写夸张感谢信。": ["อาเมียร์ถามเรื่องรายได้ทันทีที่พบกัน หลังจากช่วยแก้ปัญหาแล้วขอจดหมายขอบคุณที่กล่าวชมอย่างมาก","Amir aborde le salaire dès la première rencontre. Après avoir aidé Yan, il demande une lettre de remerciement très élogieuse.","Amir langsung menanyakan gaji Yan saat bertemu. Setelah membantu Yan, ia meminta surat terima kasih yang sangat memuji kontribusinya.","ອາມີຖາມເລື່ອງລາຍໄດ້ທັນທີທີ່ພົບກັນ. ຫຼັງຈາກຊ່ວຍແລ້ວ ລາວຂໍຈົດໝາຍຂອບໃຈທີ່ຍ້ອງຍໍລາວຢ່າງຫຼາຍ.","عامر نے فوری طور پر یان کی تنخواہ کے بارے میں پوچھا اور بعد میں اس کی مدد کے لئے ایک بھرپور شکریہ کا نوٹ طلب کیا۔"],
+  "按阿米尔要求配合，把感谢信功劳写足": ["เขียนจดหมายขอบคุณตามที่อาเมียร์ขอและระบุผลงานของเขาให้ครบ","Écrivez la note de remerciement comme Amir le demande et accordez-lui tout le mérite.","Tulis surat terima kasih seperti yang diminta Amir dan sebutkan kontribusinya secara lengkap.","ຂຽນຈົດໝາຍຂອບໃຈຕາມທີ່ອາມີຂໍ ແລະລະບຸຜົນງານຂອງລາວໃຫ້ຄົບ.","امیر کی درخواست کے طور پر شکریہ کا نوٹ لکھیں اور اسے مکمل اعتبار دیں۔"],
+  "委婉建议\"还是如实写比较好\"": ["เสนออย่างสุภาพให้เขียนจดหมายตามข้อเท็จจริง","Suggérer avec tact de s’en tenir aux faits dans la lettre.","Sarankan dengan sopan agar isi surat tetap sesuai fakta.","ສະເໜີຢ່າງສຸພາບໃຫ້ຂຽນຈົດໝາຍຕາມຂໍ້ເທັດຈິງ.","نوٹ میں موجود حقائق پر دھیان دیں۔"],
+  "阿米尔一见面就问收入、帮忙后要求写夸张感谢信并抄送全组，在本案例中，可以怎样理解他的沟通方式？（多选）": ["อาเมียร์ถามเงินเดือนของเหยียนตั้งแต่พบกันครั้งแรก หลังจากช่วยแก้ปัญหา เขาขอให้เหยียนเขียนจดหมายขอบคุณที่เน้นผลงานของเขาอย่างมากและส่งสำเนาให้ทั้งทีม ในกรณีนี้เราตีความวิธีสื่อสารของเขาอย่างไรได้บ้าง (เลือกทุกข้อที่เหมาะสม)","Amir demande à Yan son salaire dès leur première rencontre. Après l’avoir aidé, il demande une lettre de remerciement très élogieuse, avec copie à toute l’équipe. Quelles interprétations sont pertinentes dans ce cas ? (Cochez toutes les réponses pertinentes.)","Amir menanyakan gaji Yan saat pertama kali bertemu. Setelah membantu Yan, ia meminta surat terima kasih dengan pujian yang kuat dan tembusan untuk seluruh tim. Bagaimana cara komunikasinya dapat ditafsirkan dalam kasus ini? (Pilih semua jawaban yang sesuai.)","ອາມີຖາມເງິນເດືອນຂອງຢຽນຕັ້ງແຕ່ພົບກັນຄັ້ງທຳອິດ. ຫຼັງຈາກຊ່ວຍແລ້ວ ລາວຂໍໃຫ້ຂຽນຈົດໝາຍຂອບໃຈທີ່ຍ້ອງຍໍຢ່າງຫຼາຍ ແລະສົ່ງສຳເນົາໃຫ້ທັງທີມ. ກໍລະນີນີ້ຄວນເຂົ້າໃຈວິທີສື່ສານຂອງລາວແນວໃດ? (ເລືອກທຸກຂໍ້ທີ່ເໝາະສົມ.)","امیر پہلی ملاقات میں یان کی تنخواہ پوچھتے ہیں۔ مدد کرنے کے بعد وہ بہت تعریفی شکریے کا خط لکھنے اور پوری ٹیم کو اس کی نقل بھیجنے کو کہتے ہیں۔ اس کیس میں ان کے اندازِ گفتگو کی کون سی تشریحات مناسب ہیں؟ (تمام مناسب جوابات منتخب کریں۔)"],
+  "说话直接，不绕弯子": ["พูดตรงไปตรงมาและเข้าประเด็นทันที","Il parle franchement et va droit au but.","Ia berbicara terus terang dan langsung ke pokok persoalan.","ລາວເວົ້າກົງໆ ແລະເຂົ້າປະເດັນທັນທີ.","وہ صاف اور سیدھی بات کرتے ہیں۔"],
+  "重视自我展示和获得认可": ["เขาต้องการให้คนเห็นและยอมรับผลงานของเขา","Il tient à ce que sa contribution soit visible et reconnue.","Ia ingin kontribusinya terlihat dan diakui.","ລາວຢາກໃຫ້ຄົນອື່ນເຫັນ ແລະຍອມຮັບຜົນງານຂອງລາວ.","وہ چاہتے ہیں کہ ان کے کام کو دیکھا اور سراہا جائے۔"],
+  "爱炫耀，不务实": ["เขากําลังแสดงตัวเอง และไม่สนใจในเรื่องการทํางาน","Il s'enfle et ne s'intéresse pas beaucoup à faire les choses.","Dia memamerkan diri dan tidak tertarik untuk menyelesaikan hal-hal.","ລາວ ກໍາ ລັງສະແດງຕົວແລະມີຄວາມສົນໃຈ ຫນ້ອຍ ໃນການເຮັດສິ່ງຕ່າງໆ.","وہ اپنے آپ کو دکھا رہا ہے اور کام کرنے میں بہت کم دلچسپی رکھتا ہے."],
+  "阿米尔询问薪资，体现了他在这次交流中的直接。不同人对这类问题是否合适可能有不同看法。他要求写信，是希望自己的贡献得到认可。严经理可以肯定他的帮助，同时在必要时商量怎样如实表述。": ["คำถามเรื่องเงินเดือนแสดงความตรงไปตรงมาของอาเมียร์ในการสนทนาครั้งนี้ แต่แต่ละคนอาจมองความเหมาะสมของคำถามต่างกัน การขอจดหมายสะท้อนว่าเขาต้องการให้ผลงานได้รับการยอมรับ เหยียนสามารถขอบคุณสำหรับความช่วยเหลือและหารือว่าจะใช้ถ้อยคำที่ตรงกับข้อเท็จจริงอย่างไร","La question sur le salaire illustre le franc-parler d’Amir dans cet échange, même si chacun peut juger différemment ce type de question. La lettre témoigne d’un besoin de reconnaissance. Yan peut reconnaître l’aide reçue et, si nécessaire, discuter d’une formulation fidèle aux faits.","Pertanyaan tentang gaji menunjukkan keterusterangan Amir dalam percakapan ini, meskipun orang dapat berbeda pendapat tentang kepantasan pertanyaan itu. Permintaan surat menunjukkan bahwa ia ingin kontribusinya diakui. Yan dapat menghargai bantuan Amir sambil membahas cara menyatakan fakta secara tepat jika diperlukan.","ຄຳຖາມເລື່ອງເງິນເດືອນສະແດງຄວາມກົງໄປກົງມາຂອງອາມີໃນການສົນທະນານີ້. ແຕ່ລະຄົນອາດຄິດຕ່າງກັນວ່າຄຳຖາມນີ້ເໝາະສົມບໍ່. ການຂໍຈົດໝາຍສະທ້ອນວ່າລາວຢາກໃຫ້ຜົນງານຖືກຍອມຮັບ. ຢຽນສາມາດຂອບໃຈການຊ່ວຍເຫຼືອ ແລະປຶກສາກັນວ່າຈະຂຽນໃຫ້ກົງກັບຂໍ້ເທັດຈິງແນວໃດ.","تنخواہ کا سوال اس گفتگو میں امیر کی صاف گوئی ظاہر کرتا ہے، مگر اس کی مناسبت پر لوگوں کی رائے مختلف ہو سکتی ہے۔ خط کی درخواست سے پتا چلتا ہے کہ وہ اپنے کام کی پذیرائی چاہتے ہیں۔ یان ان کی مدد کو سراہ سکتے ہیں اور ضرورت ہو تو حقائق کے مطابق عبارت پر بات کر سکتے ہیں۔"],
+  "阿米尔·例会表现": ["อาเมียร์ · ปรับปรุงโครงการ","Amir · Mise à jour du projet","Amir · Update Proyek","ອາມີ · ລາຍງານຄວາມຄືບໜ້າໂຄງການ","امیر · پروجیکٹ اپ ڈیٹ"],
+  "场景四：阿米尔 · 例会表现": ["ฉากที่ 4: อาเมียร์ · โครงการอัพเดท","Scène 4: Amir · Mise à jour du projet","Adegan 4: Amir · Update Proyek","ສາກທີ 4: ອາມີ · ລາຍງານຄວາມຄືບໜ້າໂຄງການ","منظر 4: امیر · پروجیکٹ اپ ڈیٹ"],
+  "六成进展讲出九成效果，会后主动要认可。": ["อาเมียร์นำเสนอให้ความคืบหน้า 60% ดูเหมือน 90% แล้วถามเหยียนว่าเขาคิดอย่างไรกับการนำเสนอ","Amir donne l’impression que le projet a avancé à 90 % alors que sa partie en est à 60 %. Après la réunion, il demande à Yan ce qu’il en a pensé.","Amir membuat 60% kemajuan terdengar seperti 90%, lalu bertanya kepada Yan apa yang dia pikirkan tentang presentasi.","ອາມີເວົ້າໃຫ້ຄວາມຄືບໜ້າ 60% ຟັງຄື 90% ແລ້ວຖາມຢຽນວ່າຄິດແນວໃດກັບການນຳສະເໜີ.","امیر 60 فیصد پیش رفت 90 فیصد کی طرح لگتا ہے، پھر ین سے پوچھتا ہے کہ وہ اس پریزنٹیشن کے بارے میں کیا سوچتا ہے."],
+  "回一个肯定的表情，认可他的表现": ["ตอบด้วยอีโมจิเชิงบวกเพื่อแสดงการยอมรับการนำเสนอ","Répondre par un emoji positif pour saluer sa présentation.","Balas dengan emoji positif untuk mengakui presentasi.","ຕອບດ້ວຍອີໂມຈິເຊີງບວກ ເພື່ອສະແດງການຍອມຮັບການນຳສະເໜີ.","پیشکش کو تسلیم کرنے کے لئے مثبت ایموجی کے ساتھ جواب دیں۔"],
+  "委婉提醒\"数据和实际进展有出入\"": ["ชี้อย่างสุภาพว่าตัวเลขบางส่วนไม่ตรงกับความคืบหน้าจริง","Signaler avec tact les écarts entre les chiffres présentés et la réalité.","Tunjukkan dengan lembut di mana angka-angka tersebut berbeda dari kemajuan yang sebenarnya.","ຊີ້ແຈງຢ່າງສຸພາບວ່າຕົວເລກບາງສ່ວນບໍ່ກົງກັບຄວາມຄືບໜ້າຕົວຈິງ.","ہلکے سے بتائیں کہ اعداد و شمار اصل پیشرفت سے کہاں مختلف ہیں۔"],
+  "阿米尔例会把六成进展讲出九成效果、会后主动要认可，你如何看待？（多选）": ["อาเมียร์ทำให้ความคืบหน้า 60% ดูเหมือน 90% และขอการยอมรับหลังการประชุม คุณตีความเหตุการณ์นี้อย่างไร (เลือกทุกข้อที่เหมาะสม)","Amir donne l’impression d’avoir atteint 90 % alors que l’avancement réel est de 60 %, puis il cherche à être reconnu après la réunion. Comment interpréter cette situation ? (Cochez toutes les réponses pertinentes.)","Amir membuat kemajuan 60% terdengar seperti 90%, lalu mencari pengakuan setelah rapat. Bagaimana Anda menafsirkan situasi ini? (Pilih semua jawaban yang sesuai.)","ອາມີນຳສະເໜີຄວາມຄືບໜ້າ 60% ໃຫ້ຟັງຄື 90% ແລະຂໍການຍອມຮັບຫຼັງການປະຊຸມ. ເຈົ້າເຂົ້າໃຈກໍລະນີນີ້ແນວໃດ? (ເລືອກທຸກຂໍ້ທີ່ເໝາະສົມ.)","امیر ۶۰ فیصد پیش رفت کو ۹۰ فیصد جیسا بنا کر پیش کرتے ہیں اور اجلاس کے بعد پذیرائی چاہتے ہیں۔ آپ اس صورتحال کو کیسے سمجھتے ہیں؟ (تمام مناسب جوابات منتخب کریں۔)"],
+  "这次汇报足以证明阿米尔不诚实": ["การนําเสนอมันพิสูจน์ว่า อามิรไม่ซื่อสัตย์","La présentation prouve que Amir est malhonnête.","Presentasi membuktikan Amir tidak jujur.","ການ ນໍາ ສະ ເຫນີ ສະແດງໃຫ້ເຫັນວ່າ ອາມີ ແມ່ນບໍ່ຊື່ສັດ.","پیشکش ثابت کرتی ہے کہ امیر بے ایمان ہے."],
+  "充分展示成果、主动寻求认可": ["อาเมียร์เน้นผลงานที่ทำได้และขอการยอมรับอย่างเปิดเผย","Amir met en avant ses résultats et cherche activement à les faire reconnaître.","Amir menonjolkan hasil kerjanya dan aktif mencari pengakuan.","ອາມີເນັ້ນຜົນສຳເລັດ ແລະຂໍການຍອມຮັບຢ່າງເປີດເຜີຍ.","امیر کامیابیوں کو نمایاں کرتے ہیں اور اپنے کام کی پذیرائی چاہتے ہیں۔"],
+  "汇报的本质是沟通成果，不是数据审计": ["การรายงานความคืบหน้ามุ่งสื่อสารผลและคุณค่าของงาน ไม่ได้จำกัดอยู่ที่การตรวจข้อมูลทีละรายการ","Un point d’avancement sert à communiquer les progrès et les résultats, au-delà d’une vérification ligne par ligne des données.","Laporan kemajuan menyampaikan perkembangan dan nilai pekerjaan, bukan sekadar audit data baris demi baris.","ການລາຍງານຄວາມຄືບໜ້າສື່ສານຜົນງານແລະຄຸນຄ່າ ບໍ່ໄດ້ຈຳກັດຢູ່ແຕ່ການກວດຂໍ້ມູນເທື່ອລະລາຍການ.","پیش رفت کی رپورٹ کا مقصد کام کی صورتِ حال اور قدر بتانا ہے، محض اعداد کا سطر بہ سطر آڈٹ کرنا نہیں۔"],
+  "阿米尔强调成果、淡化困难，希望自己的工作得到关注。单凭这种汇报方式，无法判断他有意欺骗。项目汇报除了核对数据，还要传达进展和价值，但用于决策的数据仍应准确。严经理可以先肯定他的表达，再建设性地核实实际进展。": ["อาเมียร์เน้นผลงานและพูดถึงอุปสรรคเพียงสั้น ๆ เพื่อให้คนเห็นคุณค่าของงาน วิธีรายงานนี้เพียงอย่างเดียวยังไม่บอกว่าเขาตั้งใจหลอกลวง การรายงานต้องสื่อสารความคืบหน้าและคุณค่าด้วย แต่ตัวเลขสำหรับใช้ตัดสินใจต้องถูกต้อง เหยียนสามารถชมการนำเสนอและชวนตรวจสอบความคืบหน้าจริงอย่างสร้างสรรค์","Amir souligne les réussites et minimise les difficultés pour rendre son travail visible. Cela ne suffit pas à établir une intention de tromper. Un point d’avancement présente les progrès et la valeur du travail, mais les chiffres servant aux décisions doivent rester exacts. Yan peut saluer la présentation et clarifier les données de manière constructive.","Amir menonjolkan hasil dan mengecilkan kendala agar kontribusinya terlihat. Cara itu saja belum membuktikan niat untuk menyesatkan. Laporan proyek menjelaskan perkembangan dan nilai kerja, tetapi angka yang dipakai untuk mengambil keputusan harus akurat. Yan dapat menghargai presentasi Amir sambil mengklarifikasi kemajuan yang sebenarnya secara konstruktif.","ອາມີເນັ້ນຜົນງານແລະເວົ້າເຖິງອຸປະສັກພຽງສັ້ນໆ ເພື່ອໃຫ້ເຫັນຄຸນຄ່າຂອງວຽກ. ວິທີລາຍງານນີ້ຢ່າງດຽວບໍ່ພໍຈະບອກວ່າລາວເຈດຕະນາຫຼອກລວງ. ການລາຍງານຄວນສື່ສານຄວາມຄືບໜ້າແລະຄຸນຄ່າ, ແຕ່ຕົວເລກທີ່ໃຊ້ຕັດສິນໃຈຕ້ອງຖືກຕ້ອງ. ຢຽນສາມາດຊື່ນຊົມການນຳສະເໜີ ແລະຮ່ວມກັນກວດສອບຄວາມຄືບໜ້າ.","امیر کامیابیوں کو نمایاں اور مشکلات کو کم بیان کرتے ہیں تاکہ ان کے کام کی قدر سامنے آئے۔ صرف اس انداز سے دھوکا دینے کی نیت ثابت نہیں ہوتی۔ رپورٹ میں پیش رفت اور کام کی قدر بھی بتائی جاتی ہے، مگر فیصلہ سازی کے لیے استعمال ہونے والے اعداد درست ہونے چاہییں۔ یان پیش کش کو سراہ کر حقیقی پیش رفت کی تعمیری انداز میں وضاحت کر سکتے ہیں۔"],
+  "大会·谁先开口": ["การ ประชุม · ใคร จะ พูด ก่อน?","Conférence · Qui parle en premier?","Konferensi · Siapa Yang Berbicara Pertama?","ກອງປະຊຸມ · ໃຜເວົ້າກ່ອນ?","کانفرنس · کون سب سے پہلے بولتا ہے؟"],
+  "场景五：大会 · 谁先开口": ["ฉากที่ 5: การ ประชุม · ใคร เป็น ผู้ พูด ก่อน?","Scène 5: Conférence · Qui parle en premier?","Adegan 5: Konferensi · Siapa yang Berbicara Pertama?","ສາກທີ 5: ກອງປະຊຸມ · ໃຜເວົ້າກ່ອນ?","منظر 5: کانفرنس · کون پہلے بولتا ہے؟"],
+  "美国人踊跃吐槽，亚洲人集体沉默。": ["เพื่อนร่วมสหรัฐ เปิดเผยความกังวล ขณะที่เพื่อนร่วมกลุ่มเอเชียยังเงียบ","Les collègues américains ont ouvertement exprimé leurs inquiétudes, tandis que les collègues du groupe asiatique restent silencieux.","Kollega AS secara terbuka menyuarakan kekhawatiran, sementara rekan-rekan dari kelompok Asia tetap diam.","ບັນດາເພື່ອນຮ່ວມງານ ສະຫະລັດ ໄດ້ກ່າວເຖິງຄວາມກັງວົນຢ່າງເປີດເຜີຍ ໃນຂະນະທີ່ ບັນດາເພື່ອນ ຮ່ວມງານຈາກກຸ່ມອາຊີ ຍັງງຽບງຽບ.","امریکی ساتھیوں نے کھل کر خدشات کا اظہار کیا ہے جبکہ ایشیا گروپ کے ساتھی خاموش ہیں۔"],
+  "像美国同事一样当场举手提问": ["ยกมือถามระหว่างประชุมเหมือนเพื่อนร่วมงานจากสหรัฐฯ","Lever la main et poser la question pendant la séance, comme les collègues américains.","Angkat tangan dan ajukan pertanyaan dalam sesi, seperti rekan dari AS.","ຍົກມືຖາມໃນການປະຊຸມ ເຊັ່ນດຽວກັບເພື່ອນຮ່ວມງານຈາກສະຫະລັດ.","امریکی ساتھیوں کی طرح اجلاس کے دوران ہاتھ اٹھا کر سوال پوچھیں۔"],
+  "保持沉默，会后私下请教": ["เก็บคำถามไว้ แล้วไปถามเป็นการส่วนตัวหลังประชุม","Garder sa question et la poser en privé après la séance.","Simpan pertanyaan dan tanyakan secara pribadi setelah sesi berakhir.","ເກັບຄຳຖາມໄວ້ ແລ້ວຖາມເປັນການສ່ວນຕົວຫຼັງການປະຊຸມ.","سوال محفوظ رکھیں اور اجلاس کے بعد الگ سے پوچھیں۔"],
+  "同一场会议，美国人踊跃吐槽、亚洲人集体缄默、王工请示后发言，三种表现的差异根源是什么？请和搭档讨论后记下你的立场。": ["ในการประชุมเดียวกัน เพื่อนร่วมงานจากสหรัฐฯ แสดงข้อกังวลอย่างเปิดเผย กลุ่มเอเชียเงียบ และวิศวกรหวังขออนุญาตก่อนพูด อะไรอธิบายพฤติกรรมทั้งสามแบบได้บ้าง อภิปรายกับคู่ของคุณแล้วจดจุดยืนของตนเอง","Dans cette réunion, les collègues américains soulèvent ouvertement des problèmes, le groupe Asie reste silencieux et l’ingénieur Wang demande la parole. Qu’est-ce qui peut expliquer ces trois réactions ? Discutez-en à deux et notez votre point de vue.","Dalam rapat yang sama, rekan dari AS menyampaikan masalah secara terbuka, kelompok Asia tetap diam, dan Insinyur Wang meminta izin sebelum berbicara. Apa yang mungkin menjelaskan ketiga respons itu? Diskusikan dengan pasangan Anda dan catat pendapat Anda.","ໃນການປະຊຸມດຽວກັນ, ເພື່ອນຮ່ວມງານຈາກສະຫະລັດຍົກບັນຫາຢ່າງເປີດເຜີຍ, ກຸ່ມອາຊີຢູ່ງຽບ ແລະວິສະວະກອນຫວັງຂໍອະນຸຍາດກ່ອນເວົ້າ. ອັນໃດອາດອະທິບາຍສາມປະຕິກິລິຍານີ້? ສົນທະນາກັບຄູ່ແລ້ວບັນທຶກຈຸດຢືນຂອງເຈົ້າ.","اسی اجلاس میں امریکی ساتھی کھل کر مسائل اٹھاتے ہیں، ایشیا کا گروپ خاموش رہتا ہے اور انجینئر وانگ بولنے سے پہلے اجازت مانگتے ہیں۔ ان تین رویوں کی کیا وجوہ ہو سکتی ہیں؟ ساتھی سے مشورہ کر کے اپنی رائے لکھیں۔"],
+  "💬 讨论模式：请和搭档讨论后记下你的立场，系统不强制作答。": ["💬 อภิปรายกับคู่ของคุณแล้วจดจุดยืนของตนเอง สามารถดำเนินการต่อได้โดยไม่ต้องส่งคำตอบ","💬 Discutez avec un partenaire et notez votre point de vue. Vous pouvez continuer sans envoyer de réponse.","💬 Diskusikan dengan pasangan Anda dan catat pendapat Anda. Anda dapat melanjutkan tanpa mengirim jawaban.","💬 ສົນທະນາກັບຄູ່ຂອງເຈົ້າແລ້ວບັນທຶກຈຸດຢືນ. ເຈົ້າສາມາດໄປຕໍ່ໂດຍບໍ່ຕ້ອງສົ່ງຄຳຕອບ.","💬 ساتھی سے گفتگو کریں اور اپنی رائے لکھیں۔ جواب جمع کیے بغیر بھی آگے جا سکتے ہیں۔"],
+  "查看参考解析": ["ดูคำอธิบายประกอบ","Afficher la piste d’analyse","Lihat Ulasan Pembahasan","ເບິ່ງແນວທາງວິເຄາະ","تجویز کردہ تجزیہ دیکھیں"],
+  "查看总体反思": ["ไปยังคำถามสะท้อนคิดท้ายกรณี","Passer à la réflexion finale","Lanjut ke Refleksi Akhir","ໄປຫາການໄຕ່ຕອງທ້າຍກໍລະນີ","آخری سوالاتِ غور و فکر پر جائیں"],
+  "正确答案是第1、2项。": ["คำตอบที่ถูกต้อง: ข้อ 1 และ 2","Bonnes réponses : 1 et 2.","Jawaban benar: pilihan 1 dan 2.","ຄຳຕອບທີ່ຖືກ: ຂໍ້ 1 ແລະ 2.","درست جوابات: اختیار ۱ اور ۲۔"],
+  "这场会议中，公开提问、保持沉默和先请示后发言，可能反映了不同的发言预期，也与会议主持方式、岗位资历和使用英语的信心有关。不能仅凭一个人的国籍推断其行为。主持人可以同时提供现场举手、聊天区留言和会后跟进三种渠道，让不同偏好的同事都能贡献意见。": ["การถามในที่ประชุม การนิ่งเงียบ และการขออนุญาตก่อนพูด อาจสะท้อนความคาดหวังที่ต่างกัน วิธีดำเนินการประชุม ระดับตำแหน่ง และความมั่นใจในการใช้ภาษาอังกฤษก็มีผล ไม่ควรสรุปพฤติกรรมจากสัญชาติเพียงอย่างเดียว ผู้ดำเนินการประชุมอาจเปิดให้ยกมือ เขียนในช่องแชต หรือส่งความเห็นหลังประชุม เพื่อให้ทุกคนมีส่วนร่วมได้","Prendre la parole directement, rester silencieux ou demander la parole peut traduire des attentes différentes. L’animation de la réunion, l’ancienneté et l’aisance en anglais peuvent aussi jouer. La nationalité seule ne permet pas de prédire un comportement individuel. La présidence peut proposer des questions en direct, des messages dans le chat et un suivi après la séance.","Berbicara langsung, tetap diam, dan meminta giliran bicara dapat mencerminkan harapan yang berbeda. Cara rapat dipandu, senioritas, dan kepercayaan diri menggunakan bahasa Inggris juga berpengaruh. Jangan menyimpulkan perilaku individu hanya dari kebangsaannya. Moderator dapat menerima pertanyaan langsung, pesan di kolom obrolan, dan masukan setelah rapat agar lebih banyak orang dapat berkontribusi.","ການຖາມໂດຍກົງ, ການຢູ່ງຽບ ແລະການຂໍສິດເວົ້າກ່ອນ ອາດສະທ້ອນຄວາມຄາດຫວັງທີ່ຕ່າງກັນ. ວິທີດຳເນີນການປະຊຸມ, ລະດັບອາວຸໂສ ແລະຄວາມໝັ້ນໃຈໃນການໃຊ້ພາສາອັງກິດກໍອາດມີຜົນ. ບໍ່ຄວນຕັດສິນພຶດຕິກຳຈາກສັນຊາດຢ່າງດຽວ. ຜູ້ດຳເນີນການປະຊຸມສາມາດໃຫ້ຖາມສົດ, ຂຽນໃນຊ່ອງສົນທະນາ ຫຼືໃຫ້ຄວາມເຫັນຫຼັງປະຊຸມ.","براہِ راست بولنا، خاموش رہنا اور پہلے اجازت مانگنا مختلف توقعات کی عکاسی کر سکتے ہیں۔ اجلاس چلانے کا طریقہ، عہدے کی سینیارٹی اور انگریزی بولنے کا اعتماد بھی اہم ہیں۔ صرف قومیت سے کسی فرد کے رویے کا اندازہ نہ لگائیں۔ منتظم براہِ راست سوال، تحریری چیٹ اور اجلاس کے بعد رائے دینے کے راستے مہیا کر سکتا ہے۔"],
+  "现在看看另一种做法会带来什么结果。": ["ลองดูว่าอีกวิธีหนึ่งจะให้ผลอย่างไร","Voyons maintenant le résultat de l’autre approche.","Sekarang lihat apa yang terjadi dengan pendekatan lain.","ຕອນນີ້ລອງເບິ່ງຜົນຂອງອີກວິທີໜຶ່ງ.","اب دیکھیں کہ دوسرے طریقے کا کیا نتیجہ نکلتا ہے۔"]
+});
+</script>
+<script>
+const english = {
+  "现在看看另一种做法会带来什么结果。": "Now see what happens with the other approach.",
+  "关闭": "Close / 关闭",
+  "场景进度": "Scene Progress",
+  "上一段": "Previous Segment",
+  "下一段": "Next Segment",
+  "点击下方\"开始案例\"，跟我一起去美国": "Click “Start the Case” to join me on the trip.",
+  "严经理接下来会选择哪种做法？": "What should Manager Yan do next?",
+  "这个做法带来了一些问题。我们再看看另一种做法会有什么结果。": "This approach caused some difficulties. See what happens with the other approach.",
+  "这个做法让事情更顺利了。让我们再看看另一种做法会怎样。": "This approach helped things go more smoothly. See what happens with the other approach.",
+  "两种做法都看完了，你怎么看？": "You have explored both approaches. What do you think?",
+  "场景反思": "Scene Reflection",
+  "提交答案": "Submit Answers",
+  "进入下一场景": "Continue to the Next Scene",
+  "查看总体反思": "Go to Final Reflection",
+  "💬 讨论模式：请和搭档讨论后记下你的立场，系统不强制作答。": "💬 Discuss with a partner and record your position. You can continue without submitting an answer.",
+  "✓ 理解正确": "✓ Correct",
+  "✗ 再想想": "✗ Take Another Look",
+  "📸 截图并下载学习记录": "📸 Download a Screenshot of Your Work",
+  "波士顿·接机之惑": "Boston · Airport Pickup",
+  "场景一：波士顿 · 接机之惑": "Scene 1: Boston · Airport Pickup",
+  "Daniel不接机，只叫了一辆Uber。": "Daniel arranges an Uber and does not meet Yan at the airport.",
+  "当晚约Daniel见面，把礼盒当面送出表接风之意": "Ask Daniel to meet that evening and give him the gift in person.",
+  "收起礼盒，发邮件致谢并确认次日工作安排": "Put the gift away, email Daniel to thank him, and confirm the next day’s schedule.",
+  "在美国商务接待中，Daniel不接机只叫Uber，最合适的理解是？（多选）": "In this US business setting, how should Yan interpret Daniel booking an Uber instead of picking him up? (Select all that apply.)",
+  "美方觉得合作不重要，随便应付": "Daniel is brushing them off because the US team thinks the partnership is unimportant.",
+  "高效务实是常态，接待从简不等于不重视": "A simple, practical welcome does not imply that the partnership matters less.",
+  "出差是自己的事，本来就不需要公司出面接待": "A personal pickup by the company is not necessarily expected on a business trip.",
+  "其他（在讨论中补充）": "Other (explain during discussion).",
+  "在这个案例中，Daniel把接待安排得简单务实，把时间留给双方要完成的工作，这也可以是表达尊重的方式。接风宴是严经理熟悉的做法，但他可以先了解当地期待，再判断是否适用。": "In this case, Daniel keeps the welcome simple and saves time for the work they are there to do. That can be a way of showing respect. A welcome dinner may be familiar to Yan, but he should check local expectations before assuming the same practice applies.",
+  "波士顿·办公室规则": "Boston · Office Norms",
+  "场景二：波士顿 · 办公室规则": "Scene 2: Boston · Office Norms",
+  "员工敢跟领导讨价还价，午休却不谈工作。": "Employees push back on a manager’s proposal, but colleagues avoid work talk over lunch.",
+  "找机会委婉提醒John\"员工这样挑战不妥\"": "Find a chance to gently tell John that the employees should not challenge him like that.",
+  "向当地同事请教理解，把疑问留到工作时间": "Ask local colleagues how they interpret it, and save the question for work hours.",
+  "美国员工向领导\"据理力争\"、John最终接受，以及午休不谈工作，反映的是？（多选）": "Employees make their case to John, he accepts their reasoning, and colleagues avoid work talk at lunch. What could this reflect? (Select all that apply.)",
+  "员工不服从管理，公司缺乏权威": "Employees refuse to follow management and the company lacks authority.",
+  "平等沟通，言之有理即被采纳": "Employees and managers can discuss disagreements as equals, and well-reasoned suggestions can be adopted.",
+  "公私分明，尊重个人时间": "People distinguish work from personal time and respect the lunch break.",
+  "John根据事实和理由调整了决定，这并不意味着他失去管理权威。他不愿在午休时谈工作，也反映了这个办公室对工作时间和个人时间的区分。": "John considers the evidence on its merits and changes his decision. That is different from losing authority. His reluctance to discuss work at lunch also suggests a boundary between work and personal time in this office.",
+  "阿米尔·开门见山": "Amir · Getting Straight to the Point",
+  "场景三：阿米尔 · 开门见山": "Scene 3: Amir · Getting Straight to the Point",
+  "一见面就问收入，帮忙后要求写夸张感谢信。": "Amir asks about Yan’s salary right away and later requests an effusive thank-you note for his help.",
+  "按阿米尔要求配合，把感谢信功劳写足": "Write the thank-you note as Amir requests and give him full credit.",
+  "委婉建议\"还是如实写比较好\"": "Gently suggest sticking to the facts in the note.",
+  "阿米尔一见面就问收入、帮忙后要求写夸张感谢信并抄送全组，在本案例中，可以怎样理解他的沟通方式？（多选）": "Amir asks about Yan’s salary when they meet. After helping Yan, he asks for a strongly worded thank-you note copied to the team. Which interpretations fit his communication in this case? (Select all that apply.)",
+  "说话直接，不绕弯子": "He speaks directly and gets to the point.",
+  "重视自我展示和获得认可": "He wants his contribution to be visible and recognized.",
+  "爱炫耀，不务实": "He is showing off and has little interest in getting things done.",
+  "阿米尔询问薪资，体现了他在这次交流中的直接。不同人对这类问题是否合适可能有不同看法。他要求写信，是希望自己的贡献得到认可。严经理可以肯定他的帮助，同时在必要时商量怎样如实表述。": "Amir’s salary question illustrates directness in this interaction, though people may differ on whether such a question is appropriate. His request for a note reflects a desire for recognition. Yan can acknowledge the contribution while discussing factual wording if needed.",
+  "阿米尔·例会表现": "Amir · Project Update",
+  "场景四：阿米尔 · 例会表现": "Scene 4: Amir · Project Update",
+  "六成进展讲出九成效果，会后主动要认可。": "Amir makes 60% progress sound like 90%, then asks Yan what he thought of the presentation.",
+  "回一个肯定的表情，认可他的表现": "Reply with a positive emoji to acknowledge the presentation.",
+  "委婉提醒\"数据和实际进展有出入\"": "Gently point out where the figures differ from actual progress.",
+  "阿米尔例会把六成进展讲出九成效果、会后主动要认可，你如何看待？（多选）": "Amir makes 60% progress sound like 90% and seeks recognition afterwards. How might you interpret this? (Select all that apply.)",
+  "这次汇报足以证明阿米尔不诚实": "The presentation proves Amir is dishonest.",
+  "充分展示成果、主动寻求认可": "Amir highlights achievements and actively seeks recognition.",
+  "汇报的本质是沟通成果，不是数据审计": "A project update communicates progress and value beyond a line-by-line data audit.",
+  "阿米尔强调成果、淡化困难，希望自己的工作得到关注。单凭这种汇报方式，无法判断他有意欺骗。项目汇报除了核对数据，还要传达进展和价值，但用于决策的数据仍应准确。严经理可以先肯定他的表达，再建设性地核实实际进展。": "Amir emphasizes achievements and downplays difficulties to make his work visible. That does not establish a dishonest motive. A project update is more than an audit, but any figure used for decisions should still be accurate. Yan can recognize Amir’s presentation and clarify progress constructively.",
+  "大会·谁先开口": "Conference · Who Speaks First?",
+  "场景五：大会 · 谁先开口": "Scene 5: Conference · Who Speaks First?",
+  "美国人踊跃吐槽，亚洲人集体沉默。": "US colleagues openly raise concerns, while colleagues from the Asia group remain silent.",
+  "像美国同事一样当场举手提问": "Raise a question during the session, as the US colleagues did.",
+  "保持沉默，会后私下请教": "Hold the question and ask privately after the session.",
+  "同一场会议，美国人踊跃吐槽、亚洲人集体缄默、王工请示后发言，三种表现的差异根源是什么？请和搭档讨论后记下你的立场。": "At the same meeting, US colleagues openly raised concerns, the Asia group stayed silent, and Engineer Wang asked permission before speaking. What might explain the three responses? Discuss with a partner and record your position.",
+  "从北京飞往波士顿的航班上，严经理望着窗外，心情激动。这是他入职T公司以来第一次海外出差，目的地是美国总部，要见的是项目经理Daniel——一个在电话和视频里合作了半年的老搭档。": "On the flight from Beijing to Boston, Yan looks out the window, excited. On his first overseas trip with T Company, he will visit US headquarters and meet Daniel, the project manager he has worked with remotely for six months.",
+  "飞机落地前，严经理让下属刘工把礼盒拿出来，准备一见面就送给Daniel。然而飞机刚落地，收到的却是Daniel的一条信息：严先生您好，已经为您叫了一辆Uber在机场出口等候，请您查收。": "Before landing, Yan asks Engineer Liu to take out the gift box for Daniel. After landing, he receives Daniel’s message: an Uber is waiting at the airport exit.",
+  "严经理愣住了。没有接机，没有接风宴，连人影都没见到。他只好让刘工把礼盒收起来，坐上Uber直奔酒店。望着窗外的波士顿街景，他忍不住在心里嘀咕：入乡随俗，看来要慢慢适应。": "Surprised that no one has come to greet them, Yan asks Liu to put away the gift. On the way to the hotel, he realizes adapting to local customs may take time.",
+  "到了酒店，严经理越想越觉得少了点什么。他拨通Daniel的电话，热情地说：晚上有空吗？我带了点家乡特产，想当面送给你。电话那头沉默了一下：今晚我有安排了，明天办公室见吧。": "At the hotel, Yan calls Daniel and offers to bring him a gift that evening. After a pause, Daniel says he already has plans and will see Yan at the office tomorrow.",
+  "第二天办公室见面，Daniel客气而疏远，寒暄两句就直奔工作。严经理把礼盒递过去，Daniel道了谢，随手放在桌上，没有再提起。": "Daniel is polite but distant the next day. After brief greetings, he turns to work, thanks Yan for the gift, and puts it on his desk without mentioning it again.",
+  "一周后，严经理发现那个礼盒还放在Daniel的办公桌角落，原封未动。他有些失落：这份心意，好像没送到点上。": "A week later, Yan sees the box still unopened on Daniel’s desk. He feels his gesture has missed the mark.",
+  "严经理把礼盒收进箱子，给Daniel回了一封邮件：感谢您安排的接机，我已顺利到达酒店，期待明天的见面。Daniel很快回复：欢迎！明天上午十点，会议室见。": "Yan puts the gift away and emails Daniel to thank him for the ride. Daniel welcomes him and confirms a 10 a.m. meeting.",
+  "第二天见面，Daniel主动迎上来握手：严，终于见面了！两人从项目聊到彼此，整整聊了一个下午。": "The next morning Daniel greets Yan warmly. They spend the afternoon discussing the project and getting to know each other.",
+  "离开时Daniel说：需要什么，随时找我。严经理忽然明白：简洁的接待不是冷淡，把时间留给真正的工作，就是这里表达尊重的方式。": "Daniel offers to help whenever needed. Yan sees that a simple welcome can be warm in its own way, leaving time for the work that brought them together.",
+  "到总部第三天，严经理还在熟悉环境，隔壁会议室里却传来一阵激烈的讨论。大客户突然催单，要求十二天内交货，比预期提前了五天。产线经理John提出让员工加班赶工，取消近两周的周末。": "On Yan’s third day, a major customer demands delivery in twelve days, five days early. Production manager John proposes overtime and canceling the next two weekends off.",
+  "产线员工们愁容满面，派了代表走进会议室。代表打开PPT，一条条列举无法按时完成的原因：根据职责规定，我们已经完成了该做的工作；赶工对产品、机器、人力，都不是最佳决定。": "The employees send a representative with slides explaining that they have done their assigned work and that rushing would put products, equipment, and staff under unnecessary strain.",
+  "严经理本以为员工会被驳回，结果出乎意料——John同意了员工的说法，不要求加班，改成增加生产线、提高效率。严经理不敢相信：在国内，几乎没有人敢和领导这样讨价还价。": "To Yan’s surprise, John accepts the employees’ argument. He adds production lines and improves efficiency instead of requiring overtime. Yan has rarely seen employees bargain with a manager like that at home.",
+  "同事告诉他：这里的领导很开明，觉得不妥可以直接沟通，言之有理就会被采纳。严经理决定找John聊聊，约在午休时间。John平淡地接受了，却一路只谈天气不谈工作，严经理吃了闭门羹。他后来才懂：非工作时间不谈工作，是这里心照不宣的规则。": "A colleague tells Yan that managers here are open to well-supported disagreement. Yan tries asking John over lunch, but John sticks to the weather. Yan later learns that lunch is treated as personal time.",
+  "严经理找了个机会，委婉地对John说：员工这样直接和领导争论，会不会影响管理权威？": "Yan asks John tactfully whether employees who argue directly with managers undermine their authority.",
+  "John有些意外：为什么会影响？他们说的是事实，我采纳的是合理的建议。严经理张了张嘴，发现自己把国内的管理逻辑带到了这里。": "John asks why they would. They stated the facts and made a reasonable suggestion. Yan realizes he has brought assumptions from home into a different workplace.",
+  "那天之后，John对严经理依然客气，却少了几分自然的亲近。严经理意识到：在这里，提醒别人维护权威，反而显得自己不懂规矩。": "John stays polite but seems less at ease. Yan realizes that telling him to defend his authority made Yan look unfamiliar with the local norms.",
+  "严经理没有急着发表看法。午休过后，他找了一位在当地工作多年的中国同事，问：员工这样和领导争，真的没问题吗？": "After lunch, Yan asks a Chinese colleague with years of local experience whether it really is acceptable for employees to challenge a manager.",
+  "同事笑了：这里讲究对事不对人。员工言之有理，领导就会采纳；领导也希望大家及时反馈问题，这不算冒犯。": "The colleague explains that people address the issue on its merits. Managers welcome sound arguments and want problems reported early. Raising a concern need not be offensive.",
+  "第二天下午，严经理约John在办公室正式请教上午的事，John详细解释了决策的考量。严经理发现：把问题留在工作时间，用对事不对人的方式沟通，反而聊得最透彻。": "Yan later meets John during working hours. John explains the reasoning in detail. Yan finds the discussion more productive when he respects work hours and focuses on the issue.",
+  "到总部一周后，印度同事阿米尔也来汇合。阿米尔是项目组的软件负责人，见面第一句话就让严经理措手不及：严，你年薪多少？": "One week into the visit, Amir, the project’s software lead from India, arrives. His first question catches Yan off guard: What is your annual salary?",
+  "严经理愣了几秒。才认识几分钟，就问收入？他含糊带过，心里直犯嘀咕：印度人交流，都这么直接吗？": "Yan is taken aback by a salary question only minutes after meeting. He gives a vague answer and wonders how to interpret Amir’s directness.",
+  "后来严经理的访问权限受限，找阿米尔帮忙。阿米尔爽快解决，还告诉他几个常用网站。严经理正要道谢，阿米尔却提了个请求：麻烦你把这件事写成一封感谢信，发给我老板，抄送全组同事。": "Amir restores Yan’s access and recommends useful websites. He then asks Yan to send a thank-you note to Amir’s boss and copy the entire team.",
+  "严经理虽然觉得匪夷所思，还是照做了。阿米尔又拿来修改，把措辞改得格外夸张：问题不解决将无法正常办公；这是非常复杂难办的问题；阿米尔花费巨大功夫，耐心手把手指导。": "Yan agrees, though he finds it strange. Amir revises the note to say the problem had stopped normal work, was very complex, and required considerable effort and patient coaching.",
+  "严经理看着满屏的溢美之词，硬着头皮发了出去。阿米尔非常高兴，拍着他的肩膀：严，你是个真诚的朋友！": "Yan sends the effusive note despite his reservations. Delighted, Amir pats him on the shoulder and calls him a sincere friend.",
+  "此后阿米尔在项目上格外主动，帮严经理解决了不少难题。严经理慢慢明白：在印度同事的文化里，充分表达感谢、大方展示自己的价值，不是吹嘘，而是正常而真诚的交流方式。": "Amir becomes more proactive and helps Yan solve several problems. Yan starts to understand how openly expressing appreciation and making contributions visible can support their relationship.",
+  "严经理委婉地说：阿米尔，感谢是真的，不过措辞是不是太夸张了？还是如实写比较好吧？": "Yan says the gratitude is sincere but asks whether the wording is too strong. Would it be better to stick to the facts?",
+  "阿米尔脸上的笑容淡了：严，我花了很多时间帮你，这份功劳应该被看到。他不再坚持，语气却明显冷淡了。": "Amir’s smile fades. He says he put a great deal of time into helping and wants that contribution to be seen. He drops the request, but his tone cools.",
+  "那之后，阿米尔对严经理依然客气，却少了最初的热情。严经理后来才懂：在印度同事的文化里，主动展示价值、争取认可，是工作能力的一部分。他那句\"低调\"的建议，反而让对方觉得不被尊重。": "Amir remains polite but less warm. Yan realizes that his call for restraint may have sounded to Amir like a refusal to recognize his work.",
+  "项目例会上，轮到阿米尔汇报。严经理暗暗替他捏了把汗——上会前两人刚为一个棘手的技术问题发愁，严经理担心他要挨批评。": "At the project meeting, Yan worries Amir will be criticized. The two had just been struggling with a difficult technical problem.",
+  "结果阿米尔一开口，全场就安静了。数十页PPT，大量的数据和图纸，他声情并茂像讲故事一样，把成果讲得清清楚楚，还提出了几个创新设想。至于那个棘手的问题，他只简单带过。": "Amir commands the room with dozens of slides, data, and drawings. He presents achievements vividly and suggests new ideas, mentioning the difficult issue only briefly.",
+  "严经理心里清楚：阿米尔负责的进展实际只做到六成，台上却讲出了九成。Daniel问他软件组的数据表格，他明明没听清，也先一口应下：有。会后悄悄发信息问严经理：刚刚问了什么表格？": "Yan knows the work is about 60% complete, though it sounds like 90%. Amir says he has the table Daniel requests without catching the details, then privately asks Yan which table it was.",
+  "会后，阿米尔发来一条信息：难题总算过去了，你看我发挥得是不是还不错？后面跟了一个得意的表情。严经理握着手机，一时不知怎么回复。": "Amir messages Yan, pleased that the difficult part is over, and asks how he did. Yan is unsure how to respond.",
+  "严经理想了想，回了一个肯定的表情。阿米尔秒回一连串笑脸，看得出是真的开心。": "Yan replies with a positive emoji. Amir immediately sends back smiling faces, clearly pleased.",
+  "第二天，阿米尔主动和严经理讨论起那个棘手问题，两人一起梳理出了新思路。他说：严，你懂我！": "The next day Amir brings up the technical problem. They work through it together and identify a fresh approach. Amir tells Yan that he feels understood.",
+  "严经理慢慢理解了：印度同事把自我展示和寻求认可当作正常表达，肯定对方的价值，就是最好的合作基础。": "Yan sees that Amir values making his work visible and being recognized. Acknowledging that contribution can help them work together.",
+  "严经理斟酌着回复：阿米尔，讲得确实精彩。不过有几处数据和实际进展，会不会有点出入？": "Yan compliments the presentation, then gently asks whether some figures differ from actual progress.",
+  "消息发出去，阿米尔很久没有回复。第二天见面，他依然笑着打招呼，那份热络却明显收了回去。": "Amir does not reply for a long time. He still smiles and says hello the next day, but he is noticeably less warm.",
+  "后来严经理听说，阿米尔在别的场合评价他：严是个好人，就是太较真。严经理苦笑：他不过是想得到一句认可，我却给了他一堂数据课。": "Yan later hears that Amir described him as a good person who takes things too literally. Yan realizes Amir wanted recognition, while he had turned it into a discussion about figures.",
+  "一个半月后，公司年度总结大会召开。严经理受邀参加诊断类业务专场，各国技术骨干齐聚一堂，还有同事通过线上方式同步参会。": "Six weeks later, at the annual company conference, Yan attends the diagnostics session with technical leads from around the world. Some colleagues join remotely.",
+  "问答环节，美国同事率先开火：前段时间设备底座零部件出现质量问题，安装环节也没注意，维修团队要一台一台检查，浪费了大量人力！另一位美国同事立刻附和：我们这边安装流程也有大问题！": "During Q&A, US colleagues speak up about faulty equipment base parts and installation problems. The maintenance team has had to inspect units one by one, costing substantial staff time.",
+  "严经理听得目瞪口呆：这样大胆的话，也能在大会上直接说？技术专家们却认真回应，一一给出建议。主持人转向亚洲区：亚洲市场这边，有什么需要说的吗？": "Yan is astonished by the public criticism. The experts take it seriously and offer suggestions. The moderator asks what colleagues working in Asian markets would like to raise.",
+  "会场瞬间安静。包括严经理在内，没有一位亚洲同事开口。片刻后，线上公屏出现一条留言：请问我可以进行分享吗？——是中国同事王工。一位美国同事用略带不耐烦的语气说：不用拘谨，请直接讲吧！": "The room goes quiet. No one in the Asia group speaks. Engineer Wang finally asks in the online chat if he may share. A US colleague, sounding impatient, tells him to go ahead.",
+  "严经理深吸一口气，举起了手。他用英语把自己的问题说清楚：S城维保的数字化转型，设备智能诊断的数据来源怎么设计？": "Yan raises his hand and asks in English how to design data sources for smart diagnostics as maintenance services in City S go digital.",
+  "专家认真听完，现场给出了思路，还夸他问题提得好。散会后，几位美国同事主动过来和他交换名片：你讲得很清楚！": "The expert offers an approach and compliments the question. After the session, US colleagues approach Yan to exchange cards and say he explained it clearly.",
+  "严经理感到一种从未有过的参与感。他的问题被专家当场解答，散会后还有两位美国同事主动过来交换名片。他意识到，在这个环境里，提问本身就是一种贡献——你不是在添麻烦，而是在推动对话。": "Yan feels included. The expert answered him on the spot, and two US colleagues exchanged cards with him. He realizes that asking questions can contribute to the discussion.",
+  "严经理没有开口。他把想问的问题记在笔记本上，会后找到技术专家，私下请教了维保数字化转型的细节。": "Yan keeps quiet and notes his question. After the meeting he privately asks the technical expert about the digital transformation of maintenance services.",
+  "专家很耐心：这个问题很有价值，刚才会上怎么不问？严经理笑了笑：我更习惯会后这样交流。": "The expert listens patiently and asks why Yan did not raise such a worthwhile question in the session. Yan says he is more comfortable talking afterwards.",
+  "回到酒店，严经理把专家的建议整理成笔记。私下交流确实从容，问题也聊得更透。但他也意识到，刚才在会上沉默的那几分钟，错过了让整个团队认识自己的机会。两种方式没有对错，只是他开始思考：下次，能不能既从容，又勇敢地举起手？": "At the hotel, Yan notes the advice. A private conversation let him go into more depth, but speaking in public could have introduced him to the whole team. Next time, could he do both?"
+};
+const sceneLanguage = document.getElementById('sceneLanguage');
+const coverTranslations = {
+  credits: [
+    ["กรณีศึกษาต้นฉบับ: จิง จู๋ชุ่ย, หวัง เหมา, กัว หงลี่ และไช่ มู่ (คณะเศรษฐศาสตร์และการจัดการ มหาวิทยาลัยเจียวทงปักกิ่ง)","ดัดแปลง: ต้วน อวี่เซวียน · มหาวิทยาลัยเทคโนโลยีและธุรกิจฉงชิ่ง","อาจารย์ที่ปรึกษา: เหยียน ชิงหัว · มหาวิทยาลัยเทคโนโลยีและธุรกิจฉงชิ่ง"],
+    ["Cas original : Jing Zhucui, Wang Mao, Guo Hongli et Cai Mu (École d’économie et de gestion, Université Jiaotong de Pékin)","Adaptation : Duan Yuxuan · Université de technologie et de commerce de Chongqing","Encadrement : Yan Qinghua · Université de technologie et de commerce de Chongqing"],
+    ["Kasus asli: Jing Zhucui, Wang Mao, Guo Hongli, dan Cai Mu (Sekolah Ekonomi dan Manajemen, Universitas Jiaotong Beijing)","Adaptasi: Duan Yuxuan · Universitas Teknologi dan Bisnis Chongqing","Pembimbing: Yan Qinghua · Universitas Teknologi dan Bisnis Chongqing"],
+    ["ກໍລະນີຕົ້ນສະບັບ: ຈິງ ຈູຊຸ່ຍ, ຫວັງ ເໝົາ, ກົວ ຫົງລີ້ ແລະ ໄຊ້ ມູ້ (ຄະນະເສດຖະສາດແລະການຄຸ້ມຄອງ, ມະຫາວິທະຍາໄລຈຽວທົງປັກກິ່ງ)","ດັດແປງ: ຕ້ວນ ອີ່ເສວຍ · ມະຫາວິທະຍາໄລເຕັກໂນໂລຊີແລະທຸລະກິດສົງຊິ່ງ","ອາຈານທີ່ປຶກສາ: ຢຽນ ຊິງຫົວ · ມະຫາວິທະຍາໄລເຕັກໂນໂລຊີແລະທຸລະກິດສົງຊິ່ງ"],
+    ["اصل کیس: جِنگ ژو سوئی، وانگ ماؤ، گو ہونگ لی اور تسائی مُو (اسکول آف اکنامکس اینڈ مینجمنٹ، بیجنگ جیاؤتونگ یونیورسٹی)","تطبیق: دوان یو شوان · چونگ چھنگ یونیورسٹی آف ٹیکنالوجی اینڈ بزنس","نگرانی: یان چھنگ ہوا · چونگ چھنگ یونیورسٹی آف ٹیکنالوجی اینڈ بزنس"]
+  ],
+  title: ["เข้าเมืองตาหลิ่ว ต้องหลิ่วตาตาม: พูดง่ายกว่าทำหรือไม่?","S’adapter aux usages du pays : plus facile à dire qu’à faire ?","Mengikuti Adat Setempat: Lebih Mudah Diucapkan daripada Dilakukan?","ປັບຕົວຕາມທຳນຽມທ້ອງຖິ່ນ: ເວົ້າງ່າຍກວ່າເຮັດບໍ?","مقامی رسم و رواج اپنانا: کہنا آسان، کرنا مشکل؟"],
+  subtitle: ["โจทย์การสื่อสารข้ามวัฒนธรรมของผู้จัดการเหยียนแห่งบริษัท T","Les dilemmes de communication interculturelle de M. Yan chez T Company","Dilema Komunikasi Lintas Budaya Manajer Yan di Perusahaan T","ບັນຫາການສື່ສານຂ້າມວັດທະນະທຳຂອງຜູ້ຈັດການຢຽນ ຢູ່ບໍລິສັດ T","کمپنی T میں منیجر یان کو درپیش بین الثقافتی ابلاغ کے مسائل"],
+  backgroundHeading: ["📖 ภูมิหลังของกรณีศึกษา","📖 Contexte du cas","📖 Latar Belakang Kasus","📖 ຄວາມເປັນມາຂອງກໍລະນີສຶກສາ","📖 کیس کا پس منظر"],
+  background: [
+    "บริษัท T ดำเนินธุรกิจด้านการแพทย์ มีสำนักงานใหญ่ที่บอสตันและดำเนินงานในกว่า 100 ประเทศ หลังเข้ารับตำแหน่งผู้จัดการฝ่ายวิจัยและพัฒนาที่ศูนย์ปักกิ่งได้หกเดือน เหยียนนำทีมไปสำนักงานใหญ่ในสหรัฐฯ เป็นครั้งแรกเป็นเวลาสามเดือน เพื่อติดตามโครงการข้ามชาติด้านการพัฒนาอุปกรณ์ตรวจวินิจฉัยภายนอกร่างกาย",
+    "T Company est un groupe du secteur médical dont le siège se trouve à Boston et qui exerce ses activités dans plus de 100 pays. Six mois après avoir pris la direction de la R&D du centre de Pékin, M. Yan conduit pour la première fois une équipe au siège américain. Il y passe trois mois à suivre un projet multinational de développement d’équipements de diagnostic in vitro.",
+    "Perusahaan T adalah perusahaan di bidang medis yang berkantor pusat di Boston dan beroperasi di lebih dari 100 negara. Enam bulan setelah menjabat sebagai manajer litbang di pusat Beijing, Yan untuk pertama kalinya memimpin tim ke kantor pusat di AS. Selama tiga bulan ia akan memantau proyek multinasional pengembangan peralatan diagnostik in vitro.",
+    "ບໍລິສັດ T ດຳເນີນທຸລະກິດດ້ານການແພດ, ມີສຳນັກງານໃຫຍ່ຢູ່ບອສຕັນ ແລະດຳເນີນງານໃນຫຼາຍກວ່າ 100 ປະເທດ. ຫຼັງຈາກເປັນຜູ້ຈັດການຝ່າຍຄົ້ນຄວ້າແລະພັດທະນາຢູ່ສູນປັກກິ່ງໄດ້ຫົກເດືອນ, ຢຽນນຳທີມໄປສຳນັກງານໃຫຍ່ໃນສະຫະລັດເປັນຄັ້ງທຳອິດ. ລາວໄປສາມເດືອນເພື່ອຕິດຕາມໂຄງການຮ່ວມຫຼາຍປະເທດໃນການພັດທະນາອຸປະກອນກວດວິນິດໄສນອກຮ່າງກາຍ.",
+    "کمپنی T طبی شعبے میں کام کرتی ہے۔ اس کا صدر دفتر بوسٹن میں ہے اور یہ ۱۰۰ سے زیادہ ممالک میں سرگرم ہے۔ بیجنگ کے تحقیقی و ترقیاتی مرکز میں منیجر مقرر ہونے کے چھ ماہ بعد، یان پہلی بار اپنی ٹیم کو امریکی صدر دفتر لے جاتے ہیں۔ تین ماہ کے اس دورے میں وہ جسم سے باہر نمونوں کی تشخیص کے آلات تیار کرنے کے ایک کثیر ملکی منصوبے کی پیش رفت دیکھیں گے۔"
+  ],
+  profileHeading: ["👤 รู้จักผู้จัดการเหยียน","👤 Présentation de M. Yan","👤 Mengenal Manajer Yan","👤 ຮູ້ຈັກຜູ້ຈັດການຢຽນ","👤 منیجر یان کا تعارف"],
+  profile: [
+    ["ผู้จัดการเหยียน · ผู้จัดการฝ่ายวิจัยและพัฒนา ศูนย์ปักกิ่ง","เขาเชี่ยวชาญการพัฒนาเครื่องมือวินิจฉัยทางการแพทย์และทำงานอย่างรอบคอบ ในการเดินทางไปสหรัฐฯ ครั้งแรก เขาพบสถานการณ์การสื่อสารที่แตกต่างกันห้ารูปแบบ"],
+    ["M. Yan · Responsable de la R&D au centre de Pékin","Spécialiste rigoureux des instruments de diagnostic médical, il découvre cinq situations de communication différentes lors de son premier séjour aux États-Unis."],
+    ["Manajer Yan · Manajer Litbang di Pusat Litbang Beijing","Ia ahli dalam pengembangan alat diagnostik medis dan bekerja dengan teliti. Dalam kunjungan pertamanya ke AS, ia menghadapi lima situasi komunikasi yang berbeda."],
+    ["ຜູ້ຈັດການຢຽນ · ຜູ້ຈັດການຝ່າຍຄົ້ນຄວ້າແລະພັດທະນາຂອງສູນປັກກິ່ງ","ລາວຊ່ຽວຊານດ້ານການພັດທະນາເຄື່ອງກວດວິນິດໄສທາງການແພດ ແລະເຮັດວຽກຢ່າງຮອບຄອບ. ໃນການເດີນທາງໄປສະຫະລັດຄັ້ງທຳອິດ, ລາວພົບກັບຫ້າສະຖານະການສື່ສານທີ່ແຕກຕ່າງກັນ."],
+    ["منیجر یان · بیجنگ کے تحقیقی و ترقیاتی مرکز میں تحقیق و ترقی کے منیجر","وہ طبی تشخیصی آلات کے ماہر ہیں اور کام میں باریک بین ہیں۔ امریکہ کے پہلے دورے میں انہیں ابلاغ کی پانچ مختلف صورتوں کا سامنا ہوتا ہے۔"]
+  ],
+  guide: ["🎮 วิธีใช้กรณีศึกษานี้","🎮 Mode d’emploi du cas","🎮 Cara Mempelajari Kasus Ini","🎮 ວິທີໃຊ້ກໍລະນີສຶກສານີ້","🎮 کیس استعمال کرنے کا طریقہ"],
+  intro: ["① ดูช่วงเกริ่นนำ","① Regarder l’introduction","① Tonton pengantar","① ເບິ່ງບົດນຳ","① تعارفی حصہ دیکھیں"],
+  choice: ["② เลือกวิธีให้เหยียน","② Choisir une stratégie pour Yan","② Pilih strategi untuk Yan","② ເລືອກວິທີໃຫ້ຢຽນ","② یان کے لیے حکمتِ عملی منتخب کریں"],
+  paths: ["③ ดูผลทั้งสองทางเลือก","③ Explorer les deux pistes","③ Jelajahi kedua pilihan","③ ເບິ່ງຜົນຂອງທັງສອງທາງເລືອກ","③ دونوں راستے دیکھیں"],
+  reflect: ["④ ตอบคำถามสะท้อนคิดและบันทึกภาพหน้าจอ","④ Réfléchir et enregistrer une capture d’écran","④ Lakukan refleksi dan simpan tangkapan layar","④ ໄຕ່ຕອງແລະບັນທຶກພາບໜ້າຈໍ","④ غور کریں اور اسکرین شاٹ محفوظ کریں"],
+  next: ["⑤ ไปฉากถัดไป","⑤ Passer à la scène suivante","⑤ Lanjut ke adegan berikutnya","⑤ ໄປສາກຖັດໄປ","⑤ اگلے منظر پر جائیں"],
+  diary: ["คลิกซองจดหมายเพื่ออ่านบันทึกการเดินทางของเหยียน (อังกฤษ–จีน)","Cliquez sur l’enveloppe pour lire le journal de voyage de M. Yan (anglais–chinois).","Klik amplop untuk membaca catatan perjalanan Yan (Inggris–Mandarin).","ກົດຊອງຈົດໝາຍເພື່ອອ່ານບັນທຶກການເດີນທາງຂອງຢຽນ (ອັງກິດ–ຈີນ).","یان کی سفری ڈائری پڑھنے کے لیے لفافے پر کلک کریں (انگریزی اور چینی)۔"],
+  read: ["อ่านภูมิหลังของกรณีศึกษา","Lire le contexte du cas","Baca latar belakang kasus","ອ່ານຄວາມເປັນມາຂອງກໍລະນີ","کیس کا پس منظر پڑھیں"],
+  seconds: ["วินาที","secondes","detik","ວິນາທີ","سیکنڈ"],
+  start: ["▶ เริ่มกรณีศึกษา","▶ Commencer le cas","▶ Mulai Kasus","▶ ເລີ່ມກໍລະນີສຶກສາ","▶ کیس شروع کریں"],
+  duration: ["ประมาณ 15 นาที · 5 สถานการณ์ข้ามวัฒนธรรม · เรียนตามจังหวะของตนเอง","Environ 15 min · 5 situations interculturelles · À votre rythme","Sekitar 15 menit · 5 situasi lintas budaya · Belajar mandiri","ປະມານ 15 ນາທີ · 5 ສະຖານະການຂ້າມວັດທະນະທຳ · ຮຽນຕາມຈັງຫວະຂອງຕົນເອງ","تقریباً ۱۵ منٹ · ۵ بین الثقافتی مناظر · اپنی رفتار سے"]
+};
+const caseLanguages = ['zh-CN', 'th', 'fr', 'id', 'lo', 'ur'];
+const coverLines = [...document.querySelectorAll('[data-cover-key]')]
+  .map(line => ({line, original: line.innerHTML}));
+function refreshCoverLanguage() {
+  const language = sceneLanguage.value;
+  const index = caseLanguages.indexOf(language) - 1;
+  for (const {line, original} of coverLines) {
+    const translated = coverTranslations[line.dataset.coverKey][index];
+    if (translated === undefined) {
+      line.innerHTML = original;
+      line.lang = 'zh-CN';
+      line.dir = 'ltr';
+    } else {
+      setTranslatedLine(line, Array.isArray(translated) ? translated.join('\n') : translated, language);
+    }
+  }
+}
+function escapeText(text) {
+  return String(text ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+}
+function bilingual(zh, en = english[zh], key = zh, prefix = '') {
+  return '<span class="bi-en" lang="en">'+escapeText(en)+'</span>'
+    +'<span class="bi-zh" lang="zh-CN" data-translation-key="'+escapeText(key)
+    +'" data-translation-prefix="'+escapeText(prefix)+'" data-original="'+escapeText(zh)+'">'
+    +escapeText(zh)+'</span>';
+}
+function setTranslatedLine(line, text, lang) {
+  line.textContent = text;
+  line.lang = lang;
+  line.dir = lang === 'ur' ? 'rtl' : 'ltr';
+}
+function refreshCaseTranslations(root) {
+  const language = sceneLanguage.value;
+  const index = caseLanguages.indexOf(language) - 1;
+  for (const line of root.querySelectorAll('[data-translation-key]')) {
+    const translation = caseTranslations[line.dataset.translationKey]?.[index];
+    setTranslatedLine(line, translation ? line.dataset.translationPrefix + translation : line.dataset.original,
+      translation ? language : 'zh-CN');
+  }
+}
+function reflectionNextLabel() {
+  return bilingual(currentScene === scenes.length - 1 ? '查看总体反思' : '进入下一场景');
+}
 const scenes = [
   { id:'s1', name:'波士顿·接机之惑', title:'场景一：波士顿 · 接机之惑', desc:'Daniel不接机，只叫了一辆Uber。',
     intro:[
@@ -393,7 +859,7 @@ const scenes = [
         {type:'imageaudio',image:'T-company/s1-boston/s1_scene3.jpg',audio:'T-company/s1-boston/s1b_3_voice.wav',motion:'zoom-out'}
       ]}
     ],
-    reflect:{type:'checkbox',question:'在美国商务接待中，Daniel不接机只叫Uber，最合适的理解是？（多选）',options:['美方觉得合作不重要，随便应付','高效务实是常态，接待从简不等于不重视','出差是自己的事，本来就不需要公司出面接待','其他（在讨论中补充）'],correct:[1,2],explanation:'美国商务文化讲究效率与公私分明，接待从简是常态，不代表不重视合作。把时间和精力留给真正的工作，恰恰是这里表达尊重的方式。期待"接风宴"式的热情接待，是中国式人情社会的习惯，不是放之四海皆准的规则。'}
+    reflect:{type:'checkbox',question:'在美国商务接待中，Daniel不接机只叫Uber，最合适的理解是？（多选）',options:['美方觉得合作不重要，随便应付','高效务实是常态，接待从简不等于不重视','出差是自己的事，本来就不需要公司出面接待','其他（在讨论中补充）'],correct:[1,2],explanation:'在这个案例中，Daniel把接待安排得简单务实，把时间留给双方要完成的工作，这也可以是表达尊重的方式。接风宴是严经理熟悉的做法，但他可以先了解当地期待，再判断是否适用。'}
   },
   { id:'s2', name:'波士顿·办公室规则', title:'场景二：波士顿 · 办公室规则', desc:'员工敢跟领导讨价还价，午休却不谈工作。',
     intro:[
@@ -414,7 +880,7 @@ const scenes = [
         {type:'imageaudio',image:'T-company/s2-office/s2_scene3.jpg',audio:'T-company/s2-office/s2b_3_voice.wav',motion:'zoom-out'}
       ]}
     ],
-    reflect:{type:'checkbox',question:'美国员工向领导"据理力争"、John最终接受，以及午休不谈工作，反映的是？（多选）',options:['员工不服从管理，公司缺乏权威','平等沟通，言之有理即被采纳','公私分明，尊重个人时间','其他（在讨论中补充）'],correct:[1,2],explanation:'美国职场文化强调对事不对人的平等沟通——员工可以有理有据地表达异议，领导采纳的是建议而不是"屈服"；同时公私分明，非工作时间不谈工作是心照不宣的规则。这两点合起来，才是"员工据理力争"和"午休拒绝谈工作"的完整逻辑。'}
+    reflect:{type:'checkbox',question:'美国员工向领导"据理力争"、John最终接受，以及午休不谈工作，反映的是？（多选）',options:['员工不服从管理，公司缺乏权威','平等沟通，言之有理即被采纳','公私分明，尊重个人时间','其他（在讨论中补充）'],correct:[1,2],explanation:'John根据事实和理由调整了决定，这并不意味着他失去管理权威。他不愿在午休时谈工作，也反映了这个办公室对工作时间和个人时间的区分。'}
   },
   { id:'s3', name:'阿米尔·开门见山', title:'场景三：阿米尔 · 开门见山', desc:'一见面就问收入，帮忙后要求写夸张感谢信。',
     intro:[
@@ -434,7 +900,7 @@ const scenes = [
         {type:'imageaudio',image:'T-company/s3-amir-direct/s3_scene3.jpg',audio:'T-company/s3-amir-direct/s3b_3_voice.wav',motion:'zoom-out'}
       ]}
     ],
-    reflect:{type:'checkbox',question:'阿米尔一见面就问收入、帮忙后要求写夸张感谢信并抄送全组，反映印度式沟通的特点是？（多选）',options:['说话直接，不绕弯子','重视自我展示和获得认可','爱炫耀，不务实','其他（在讨论中补充）'],correct:[0,1],explanation:'印度式沟通的两个显著特点：一是直接坦诚，问收入这类私人问题在印度同事看来并不冒犯；二是重视自我展示与获得认可，夸张感谢信不是吹牛，而是大方呈现自己价值、争取合理认可的表达方式。用"炫耀""不务实"去理解，恰恰是文化误读。'}
+    reflect:{type:'checkbox',question:'阿米尔一见面就问收入、帮忙后要求写夸张感谢信并抄送全组，在本案例中，可以怎样理解他的沟通方式？（多选）',options:['说话直接，不绕弯子','重视自我展示和获得认可','爱炫耀，不务实','其他（在讨论中补充）'],correct:[0,1],explanation:'阿米尔询问薪资，体现了他在这次交流中的直接。不同人对这类问题是否合适可能有不同看法。他要求写信，是希望自己的贡献得到认可。严经理可以肯定他的帮助，同时在必要时商量怎样如实表述。'}
   },
   { id:'s4', name:'阿米尔·例会表现', title:'场景四：阿米尔 · 例会表现', desc:'六成进展讲出九成效果，会后主动要认可。',
     intro:[
@@ -455,7 +921,7 @@ const scenes = [
         {type:'imageaudio',image:'T-company/s4-amir-direct/s4_scene3.jpg',audio:'T-company/s4-amir-direct/s4b_3_voice.wav',motion:'zoom-out'}
       ]}
     ],
-    reflect:{type:'checkbox',question:'阿米尔例会把六成进展讲出九成效果、会后主动要认可，你如何看待？（多选）',options:['夸大事实，不诚实','印度式表达习惯——充分展示成果、主动寻求认可','汇报的本质是沟通成果，不是数据审计','其他（在讨论中补充）'],correct:[1,2],explanation:'阿米尔的汇报风格是印度式沟通的延续：把成果讲足、把问题讲轻，是"展示价值、争取认可"的表达习惯；而汇报作为沟通行为，重点在于让团队看到进展与价值，而非逐项审计数据。用"不诚实"来定性，是从中国式低调严谨的视角出发的文化误读。'}
+    reflect:{type:'checkbox',question:'阿米尔例会把六成进展讲出九成效果、会后主动要认可，你如何看待？（多选）',options:['这次汇报足以证明阿米尔不诚实','充分展示成果、主动寻求认可','汇报的本质是沟通成果，不是数据审计','其他（在讨论中补充）'],correct:[1,2],explanation:'阿米尔强调成果、淡化困难，希望自己的工作得到关注。单凭这种汇报方式，无法判断他有意欺骗。项目汇报除了核对数据，还要传达进展和价值，但用于决策的数据仍应准确。严经理可以先肯定他的表达，再建设性地核实实际进展。'}
   },
   { id:'s5', name:'大会·谁先开口', title:'场景五：大会 · 谁先开口', desc:'美国人踊跃吐槽，亚洲人集体沉默。',
     intro:[
@@ -554,7 +1020,13 @@ const cdTimer = setInterval(() => {
   }
 }, 1000);
 
-function startGame(){document.getElementById('sceneBg').style.display='block';document.getElementById('startBg').style.display='none';{document.getElementById('startScreen').style.display='none';document.getElementById('mainLayout').style.display='grid';var allAudios=[];scenes.forEach(function(s){s.intro.forEach(function(seg){if(seg.audio)allAudios.push(seg.audio);});s.choices.forEach(function(c){c.path.forEach(function(seg){if(seg.audio)allAudios.push(seg.audio);});});});var unlocker=new Audio(allAudios[0]);unlocker.play().then(function(){unlocker.pause();unlocker.currentTime=0;});buildNav();loadScene(0);}}
+function startGame() {
+  document.getElementById('sceneBg').style.display = 'block';
+  document.getElementById('startBg').style.display = 'none';
+  document.getElementById('startScreen').style.display = 'none';
+  document.getElementById('mainLayout').style.display = 'grid';
+  loadScene(0);
+}
 function updateMarker(){
   const shelf = document.getElementById("markerShelf");
   const watermark = document.getElementById("markerWatermark");
@@ -573,12 +1045,15 @@ function updateMarker(){
     watermark.appendChild(clone);
   }
 }
-function buildNav(){const nav=document.getElementById('sceneNav');nav.innerHTML='';scenes.forEach((s,i)=>{const d=document.createElement('div');d.className='scene-nav-item'+(i===currentScene?' active':'');if(i<unlockedScenes){d.textContent=(i+1)+'. '+s.name;d.onclick=()=>loadScene(i);}else{d.textContent='🔒 '+(i+1)+'. '+s.name;d.style.opacity='0.4';d.style.cursor='not-allowed';}nav.appendChild(d);});updateMarker();}
-function loadScene(idx){if(currentAudioRef){try{currentAudioRef.pause();currentAudioRef=null;}catch(e){}}currentScene=idx;watchedPaths=[];buildNav();const s=scenes[idx];const bg=document.getElementById('sceneBg');if(idx<=1){bg.style.backgroundImage='url(T-company/素材/波士顿.jpg)';}else if(idx<=3){bg.style.backgroundImage='url(T-company/素材/印度.jpg)';}else{bg.style.backgroundImage='url(T-company/素材/会场.jpg)';}document.getElementById('sceneTitle').textContent=s.title;document.getElementById('sceneDesc').textContent=s.desc;overlay.classList.remove('show');overlay.innerHTML='';playSegments(s.intro,()=>{setTimeout(()=>showChoiceOverlay(null),500);},0,true);}
-function typewriter(el,text,speed,done){el.innerHTML='';let i=0;function tick(){if(i<text.length){el.innerHTML=text.substring(0,i+1)+'<span class="typewriter-cursor"></span>';i++;setTimeout(tick,speed);}else{el.innerHTML=text;if(done)done();}}tick();}
+function buildNav(){const nav=document.getElementById('sceneNav');nav.innerHTML='';scenes.forEach((s,i)=>{const d=document.createElement('div');d.className='scene-nav-item'+(i===currentScene?' active':'');if(i<unlockedScenes){d.innerHTML=bilingual((i+1)+'. '+s.name,(i+1)+'. '+english[s.name],s.name,(i+1)+'. ');d.onclick=()=>loadScene(i);}else{d.innerHTML=bilingual((i+1)+'. '+s.name,'🔒 '+(i+1)+'. '+english[s.name],s.name,(i+1)+'. ');d.style.opacity='0.4';d.style.cursor='not-allowed';}nav.appendChild(d);});updateMarker();}
+function loadScene(idx){
+  const picker = document.getElementById('languagePicker');
+  document.getElementById('sceneHeader').appendChild(picker);
+if(currentAudioRef){try{currentAudioRef.pause();currentAudioRef=null;}catch(e){}}currentScene=idx;watchedPaths=[];buildNav();const s=scenes[idx];const bg=document.getElementById('sceneBg');if(idx<=1){bg.style.backgroundImage='url(T-company/素材/波士顿.jpg)';}else if(idx<=3){bg.style.backgroundImage='url(T-company/素材/印度.jpg)';}else{bg.style.backgroundImage='url(T-company/素材/会场.jpg)';}document.getElementById('sceneTitle').innerHTML=bilingual(s.title);document.getElementById('sceneDesc').innerHTML=bilingual(s.desc);overlay.classList.remove('show');overlay.innerHTML='';refreshCaseTranslations(document.getElementById('mainLayout'));playSegments(s.intro,()=>{setTimeout(()=>showChoiceOverlay(null),500);},0);}
+function showPrompt(el, text) { el.innerHTML = bilingual(text); refreshCaseTranslations(el); }
 function showChoiceOverlay(chosenKey){const s=scenes[currentScene];overlay.innerHTML='';overlay.classList.add('show');const title=document.createElement('div');title.className='typewriter-text';overlay.appendChild(title);const btnWrap=document.createElement('div');btnWrap.style.cssText='display:flex;flex-direction:column;align-items:center;width:100%;';overlay.appendChild(btnWrap);
-if(chosenKey===null){typewriter(title,'严经理接下来会选择哪种做法？',60);s.choices.forEach((c,i)=>{setTimeout(()=>{const btn=document.createElement('button');btn.className='choice-3d choice-neutral';btn.textContent='做法'+(i+1)+'：'+c.label;btn.onclick=()=>choosePath(c.key);btnWrap.appendChild(btn);},1200+i*300);});}
-else{const chosen=s.choices.find(c=>c.key===chosenKey);const other=s.choices.find(c=>c.key!==chosenKey);let msg=chosen.outcome==='fail'?'这个做法带来了一些问题。我们再看看另一种做法会有什么结果。':'这个做法让事情更顺利了。让我们再看看另一种做法会怎样。';typewriter(title,msg,50,()=>{const btn=document.createElement('button');btn.className='choice-3d '+(other.outcome==='success'?'choice-success':(other.outcome==='neutral'?'choice-neutral':'choice-fail'));btn.textContent=other.label;btn.onclick=()=>choosePath(other.key);btnWrap.appendChild(btn);});}}
+if(chosenKey===null){showPrompt(title,'严经理接下来会选择哪种做法？');s.choices.forEach((c,i)=>{setTimeout(()=>{const btn=document.createElement('button');btn.className='choice-3d choice-neutral';btn.innerHTML=bilingual('做法'+(i+1)+'：'+c.label,'Option '+(i+1)+': '+english[c.label],c.label,(i+1)+'. ');btn.onclick=()=>choosePath(c.key);btnWrap.appendChild(btn);refreshCaseTranslations(btnWrap);},1200+i*300);});}
+else{const chosen=s.choices.find(c=>c.key===chosenKey);const other=s.choices.find(c=>c.key!==chosenKey);const msg=chosen.outcome==='neutral'?'现在看看另一种做法会带来什么结果。':chosen.outcome==='fail'?'这个做法带来了一些问题。我们再看看另一种做法会有什么结果。':'这个做法让事情更顺利了。让我们再看看另一种做法会怎样。';showPrompt(title,msg);const btn=document.createElement('button');btn.className='choice-3d '+(other.outcome==='success'?'choice-success':(other.outcome==='neutral'?'choice-neutral':'choice-fail'));btn.innerHTML=bilingual(other.label);btn.onclick=()=>choosePath(other.key);btnWrap.appendChild(btn);refreshCaseTranslations(btnWrap);}}
 function choosePath(key){overlay.classList.remove('show');overlay.innerHTML='';const s=scenes[currentScene];const c=s.choices.find(x=>x.key===key);playSegments(c.path,()=>{setTimeout(()=>{watchedPaths.push(key);if(watchedPaths.length<2){showChoiceOverlay(key);}else{showReflectOverlay();}},500);});}
 function showReflectOverlay(){
   const s=scenes[currentScene];
@@ -589,19 +1064,22 @@ function showReflectOverlay(){
   overlay.appendChild(title);
   const card=document.createElement('div');
   card.className='reflect-card';
-  let html='<h3>场景反思</h3><div class="reflect-q"><strong>'+s.reflect.question+'</strong><br><br>';
+  let html='<h3>'+bilingual('场景反思')+'</h3><div class="reflect-q"><strong>' +bilingual(s.reflect.question)+'</strong><br><br>';
   if(s.reflect.type==='checkbox'){
     s.reflect.options.forEach((opt,i)=>{
-      html+='<label><input type="checkbox" name="r'+i+'" value="'+i+'">'+opt+'</label>';
+      html+='<label><input type="checkbox" name="r'+i+'" value="'+i+'"><span>'+bilingual(opt)+'</span></label>';
     });
-    html+='</div><button class="choice-3d choice-neutral" style="margin-top:16px;" onclick="submitReflect(this)">提交答案</button>';
+    html+='</div><button class="choice-3d choice-neutral" style="margin-top:16px;" onclick="submitReflect(this)">'+bilingual('提交答案')+'</button>';
   }else{
-    html+='<label style="color:#b8763a;">💬 讨论模式：请和搭档讨论后记下你的立场，系统不强制作答。</label>';
-    html+='</div><button class="choice-3d choice-neutral" style="margin-top:16px;" onclick="nextScene()">'+(currentScene===scenes.length-1?'查看总体反思':'进入下一场景')+'</button>';
+    html+='<label style="color:#b8763a;">'+bilingual('💬 讨论模式：请和搭档讨论后记下你的立场，系统不强制作答。')+'</label>';
+    html+='<details class="discussion-notes"><summary>'+bilingual('查看参考解析','Show Suggested Interpretation')
+      +'</summary><div>'+bilingual("这场会议中，公开提问、保持沉默和先请示后发言，可能反映了不同的发言预期，也与会议主持方式、岗位资历和使用英语的信心有关。不能仅凭一个人的国籍推断其行为。主持人可以同时提供现场举手、聊天区留言和会后跟进三种渠道，让不同偏好的同事都能贡献意见。","Speaking up directly, staying silent, and asking for the floor first may reflect different expectations. Meeting facilitation, seniority, and confidence speaking English can also matter. Avoid inferring an individual’s behavior from nationality alone. The moderator can invite live questions, written chat comments, and follow-up after the session so that colleagues with different preferences can all contribute.")+'</div></details>';
+    html+='</div><button class="choice-3d choice-neutral" style="margin-top:16px;" onclick="nextScene()">'+reflectionNextLabel()+'</button>';
   }
   card.innerHTML=html;
   overlay.appendChild(card);
-  typewriter(title,'两种做法都看完了，你怎么看？',50);
+  refreshCaseTranslations(card);
+  showPrompt(title,'两种做法都看完了，你怎么看？');
 }
 function submitReflect(btn){
   const s=scenes[currentScene];
@@ -612,14 +1090,15 @@ function submitReflect(btn){
   const card=btn.parentElement;
   let feedback='';
   if(isRight){
-    feedback='<div style="margin-top:16px;padding:14px;background:rgba(212,160,74,0.15);border-radius:10px;border-left:4px solid #d4a04a;"><strong style="color:#b88030;">✓ 理解正确</strong><br><br><span style="font-size:14px;line-height:1.7;color:#c0a888;">'+s.reflect.explanation+'</span></div>';
+    feedback='<div style="margin-top:16px;padding:14px;background:rgba(212,160,74,0.15);border-radius:10px;border-left:4px solid #d4a04a;"><strong style="color:#b88030;">'+bilingual('✓ 理解正确')+'</strong><br><br><span style="font-size:14px;line-height:1.7;color:#c0a888;">'+bilingual(s.reflect.explanation)+'</span></div>';
   }else{
-    feedback='<div style="margin-top:16px;padding:14px;background:rgba(250,84,28,0.15);border-radius:10px;border-left:4px solid #fa541c;"><strong style="color:#fa541c;">✗ 再想想</strong><br><br><span style="font-size:14px;line-height:1.7;color:#c0a888;">正确答案是第'+(correct.map(i=>i+1).join('、'))+'项。'+s.reflect.explanation+'</span></div>';
+    feedback='<div style="margin-top:16px;padding:14px;background:rgba(250,84,28,0.15);border-radius:10px;border-left:4px solid #fa541c;"><strong style="color:#fa541c;">'+bilingual('✗ 再想想')+'</strong><br><br><span style="font-size:14px;line-height:1.7;color:#c0a888;">'+bilingual('正确答案是第'+correct.map(i=>i+1).join('、')+'项。','Correct options: '+correct.map(i=>i+1).join(', ')+'.')+bilingual(s.reflect.explanation)+'</span></div>';
   }
-  feedback+='<button class="choice-3d choice-neutral" style="margin-top:14px;" onclick="saveScreenshot()">📸 截图并下载学习记录</button>';
-  feedback+='<button class="choice-3d choice-success" style="margin-top:14px;" onclick="nextScene()">'+(currentScene===scenes.length-1?'查看总体反思':'进入下一场景')+'</button>';
+  feedback+='<button class="choice-3d choice-neutral" style="margin-top:14px;" onclick="saveScreenshot()">'+bilingual('📸 截图并下载学习记录')+'</button>';
+  feedback+='<button class="choice-3d choice-success" style="margin-top:14px;" onclick="nextScene()">'+reflectionNextLabel()+'</button>';
   btn.style.display='none';
   card.insertAdjacentHTML('beforeend',feedback);
+  refreshCaseTranslations(card);
 }
 function saveScreenshot(){
   const overlay=document.getElementById('overlay');
@@ -632,17 +1111,68 @@ function saveScreenshot(){
 }
 function nextScene(){overlay.classList.remove('show');overlay.innerHTML='';if(currentScene<scenes.length-1){unlockedScenes=Math.max(unlockedScenes,currentScene+2);loadScene(currentScene+1);}else{document.getElementById('mainLayout').style.display='none';document.getElementById('summaryScreen').style.display='block';}}
 let currentSegs=null,currentDone=null,currentAudioRef=null;
-function playSegments(segs,done,startIdx,requireClick){
+let refreshActiveSubtitle = null;
+sceneLanguage.addEventListener('change', () => {
+  refreshCoverLanguage();
+  refreshCaseTranslations(document.getElementById('mainLayout'));
+  refreshActiveSubtitle?.();
+});
+for (const [id, zh, en] of [['prevBtn','上一段','◀ Previous Segment'],['nextBtn','下一段','Next Segment ▶']]) {
+  document.getElementById(id).innerHTML = bilingual(zh,en);
+}
+const sceneProgress = document.getElementById('sceneNav').previousElementSibling;
+sceneProgress.innerHTML = bilingual('场景进度');
+function attachTimedSubtitles(audio, bar, cues, gen) {
+  const en = document.createElement('span');
+  en.className = 'bi-en';
+  en.lang = 'en';
+  const translation = document.createElement('span');
+  translation.className = 'bi-zh';
+  bar.append(en, translation);
+  let lastCue;
+  let lastLanguage;
+  let frame = 0;
+
+  function update() {
+    if (gen !== playGen || currentAudioRef !== audio) return;
+    const now = audio.currentTime;
+    const cue = cues.find(([start, end]) => start <= now && now < end);
+    const language = sceneLanguage.value;
+    if (cue === lastCue && language === lastLanguage) return;
+    lastCue = cue;
+    lastLanguage = language;
+    bar.hidden = !cue;
+    en.textContent = cue?.[2] ?? '';
+    setTranslatedLine(translation, cue?.[3 + caseLanguages.indexOf(language)] ?? '', language);
+  }
+  function tick() {
+    update();
+    if (gen === playGen && currentAudioRef === audio && !audio.paused && !audio.ended) {
+      frame = requestAnimationFrame(tick);
+    }
+  }
+  audio.addEventListener('play', () => {
+    cancelAnimationFrame(frame);
+    tick();
+  });
+  for (const event of ['timeupdate','seeked','ratechange','loadedmetadata','pause']) {
+    audio.addEventListener(event, update);
+  }
+  audio.addEventListener('ended', () => cancelAnimationFrame(frame));
+  refreshActiveSubtitle = update;
+  update();
+}
+function playSegments(segs,done,startIdx){
   const gen=++playGen;
   currentSegs=segs;
   currentDone=done;
   pathIdx=startIdx||0;
-  requireClick=requireClick||false;
   const pa=document.getElementById('playerArea');
   pa.querySelectorAll('img,.subtitle-bar,.player-progress,.play-pause-btn,.big-play-overlay').forEach(function(el){el.remove();});
   function next(){
     if(gen!==playGen)return;
     if(pathIdx>=segs.length){done();return;}
+    refreshActiveSubtitle = null;
     const seg=segs[pathIdx];
     vid.style.display='none';
     const oldImg=pa.querySelector('img');
@@ -680,32 +1210,35 @@ function playSegments(segs,done,startIdx,requireClick){
         var pct=(e.clientX-rect.left)/rect.width;
         if(a.duration)a.currentTime=pct*a.duration;
       });
-      const subText=subtitleMap[seg.audio]||'';
+      const clip = seg.audio.split('/').pop().replace('_voice.wav','');
+      const cues = caseCues[clip];
+      const subText = subtitleMap[seg.audio];
+      if (cues) attachTimedSubtitles(a, subBar, cues, gen);
+      else if (subText) subBar.innerHTML = bilingual(subText);
       a.addEventListener('timeupdate',function(){
         if(a.duration){
           var pct=a.currentTime/a.duration;
           progFill.style.width=(pct*100)+'%';
-          var len=Math.floor(pct*subText.length);
-          subBar.textContent=subText.substring(0,len);
         }
       });
       const ppBtn=document.createElement('button');
       ppBtn.className='play-pause-btn';
-      let started=false;
-      function startPlay(){
-        if(started)return;
-        started=true;
-        a.playbackRate=playbackRate;
-        a.play().catch(()=>{});
+      function updatePlayButton() {
+        ppBtn.textContent = a.paused ? '▶' : '⏸';
+        ppBtn.setAttribute('aria-label', a.paused ? 'Play narration' : 'Pause narration');
       }
-      ppBtn.textContent=(requireClick&&pathIdx===0)?'▶':'⏸';
-      if(!(requireClick&&pathIdx===0)){startPlay();}
-      ppBtn.onclick=()=>{
-        if(!started){startPlay();ppBtn.textContent='⏸';return;}
-        if(a.paused){a.play();ppBtn.textContent='⏸';}
-        else{a.pause();ppBtn.textContent='▶';}
+      function playNarration() {
+        a.play().catch(updatePlayButton);
+      }
+      a.addEventListener('playing', updatePlayButton);
+      a.addEventListener('pause', updatePlayButton);
+      ppBtn.onclick = () => {
+        if (a.paused) playNarration();
+        else a.pause();
       };
       pa.appendChild(ppBtn);
+      updatePlayButton();
+      playNarration();
       a.onended=()=>{
         subBar.style.opacity='0';
         setTimeout(function(){
@@ -729,7 +1262,7 @@ function seekSegment(delta){if(!currentSegs||!currentDone)return;if(currentAudio
 document.getElementById('speedBtn').onclick=function(){speedIdx=(speedIdx+1)%speeds.length;playbackRate=speeds[speedIdx];document.getElementById('speedBtn').textContent=playbackRate+'x';if(currentAudioRef)currentAudioRef.playbackRate=playbackRate;};
 document.getElementById('prevBtn').onclick=function(){seekSegment(-1);};
 document.getElementById('nextBtn').onclick=function(){seekSegment(1);};
-function toggleGuide(){const b=document.getElementById('guideBody');const a=document.getElementById('guideArrow');if(b.style.maxHeight&&b.style.maxHeight!=='0px'){b.style.maxHeight='0px';b.style.padding='0 18px';a.style.transform='rotate(0)';}else{b.style.maxHeight='200px';b.style.padding='12px 18px';a.style.transform='rotate(180deg)';}}
+function toggleGuide(){const b=document.getElementById('guideBody');const a=document.getElementById('guideArrow');if(b.style.maxHeight&&b.style.maxHeight!=='0px'){b.style.maxHeight='0px';b.style.padding='0 18px';a.style.transform='rotate(0)';}else{b.style.maxHeight='none';b.style.padding='12px 18px';a.style.transform='rotate(180deg)';}}
 function openLetter(){ document.getElementById('letterOverlay').classList.add('show'); document.body.style.overflow='hidden'; }
 function closeLetter(){ document.getElementById('letterOverlay').classList.remove('show'); document.body.style.overflow=''; }
 document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeLetter(); });

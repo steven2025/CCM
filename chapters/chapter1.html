@@ -685,7 +685,249 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
   .mosuo-video-zone::before{font-size:.6rem;top:10px}
 }
 </style><script src="../assets/observer-mode.js?v=20261016-3"></script>
-</head><body data-reader-version="1" data-chapter-id="chapter-1">
+<style>
+.culture-compare{margin-block:1.25rem}
+.culture-compare h3{margin:0 0 1rem;padding:.8rem 1rem;border-radius:12px;background:linear-gradient(120deg,#1d4ed8,#087a92);color:white;text-align:center;font-size:clamp(1.2rem,2.3vw,1.7rem)}
+.culture-compare-group+.culture-compare-group{margin-block-start:1.1rem}
+.culture-compare-group>h4{margin:0 0 .6rem;text-align:center;color:#34445c;font-size:1.08rem}
+.culture-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.culture-compare-card{min-width:0;padding:.9rem 1.1rem;border-radius:12px;border:1px solid #93c5fd;background:#eff6ff;color:#163a77}
+.culture-compare-card.natural{border-color:#86efac;background:#f0fdf4;color:#14532d}
+.culture-compare-card h4{margin:0 0 .65rem;font-size:1.15rem}
+.culture-compare-card ul{margin:0;padding-inline-start:1.15rem}
+.culture-compare-card li{margin-block:.5rem;font-size:1rem;line-height:1.5;overflow-wrap:anywhere}
+.culture-compare :is(h3,h4,li)>span{display:block}
+.culture-compare :is(h3,h4,li)>span.zh{margin-block-start:.2em;color:inherit}
+@media(max-width:620px){.culture-compare-grid{grid-template-columns:minmax(0,1fr);gap:.65rem}}
+</style><style>[data-reading-bilingual] .reading-en,[data-reading-bilingual] .reading-zh{display:block;line-height:1.55;overflow-wrap:anywhere} [data-reading-bilingual] .reading-zh{margin-block-start:.22em} #cultureReading .reading-body{font-size:1rem} #cultureReading li{margin-block:.55rem} #cultureReading .reading-summary p+p{margin-block-start:.85rem}</style><style id="chapter1-compact-layout">
+/* Keep long bilingual pages scrollable; fit common classroom layouts through spacing first. */
+.stage .slide{padding:clamp(12px,2.1dvh,22px) clamp(14px,2.5vw,32px)}
+.stage .slide-title{font-size:clamp(1.5rem,2.25vw,2.05rem)!important;line-height:1.19;margin-block-end:.32rem}
+.stage .slide-subtitle{font-size:clamp(1rem,1.5vw,1.15rem)!important;line-height:1.4;margin-block-end:.68rem}
+.stage :is(.card,.def-box){padding:.76rem .95rem}
+.stage :is(.card-grid,.book-list,.toc-wrap,.mosuo-layout){gap:clamp(.65rem,1.4vw,1.1rem)}
+.stage :is(.card li,.obj-list li,.toc-list li,.def-box,.data-table){font-size:clamp(1rem,1.35vw,1.09rem);line-height:1.5}
+.stage .data-table :is(th,td){padding:.5rem .7rem}
+.stage .svg-wrap{margin-block:.25rem}
+.stage .svg-wrap svg{max-height:clamp(280px,calc(100dvh - var(--reader-top) - 132px),575px)}
+.stage [data-slide="6"] .svg-wrap svg{max-width:840px}
+.stage [data-slide="12"] .culture-compare{margin-block:.7rem}
+.stage [data-slide="12"] .culture-compare h3{padding:.48rem .8rem;margin-block-end:.55rem}
+.stage [data-slide="12"] .culture-compare-group+.culture-compare-group{margin-block-start:.65rem}
+.stage [data-slide="12"] .culture-compare-grid{gap:.7rem}
+.stage [data-slide="12"] .culture-compare-card{padding:.56rem .8rem}
+.stage [data-slide="12"] .culture-compare-card h4{margin-block-end:.35rem}
+.stage [data-slide="12"] .culture-compare-card li{margin-block:.34rem}
+.stage [data-slide="16"] .onion-canvas{width:min(100%,clamp(250px,45dvh,390px))}
+@media(min-width:901px) {
+ .stage [data-slide="2"] .mosuo-layout{margin-top:.65rem!important}
+ .stage [data-slide="2"] .mosuo-video-zone{min-height:0!important}
+ .stage [data-slide="20"] .shock-video-grid{margin-top:.75rem!important;gap:1rem!important}
+ .stage [data-slide="20"] .shock-video-grid .mosuo-video-zone{min-height:0!important}
+ .stage [data-slide="20"] .shock-video-grid .mosuo-video-zone:first-child{width:clamp(160px,26dvh,265px)!important}
+ .stage [data-slide="20"] .shock-video-grid .mosuo-video-zone:last-child{width:min(470px,48vw)!important}
+}
+@media(max-width:700px) {
+ .stage .svg-wrap svg{max-height:none}
+ .stage .slide{padding-inline:12px}
+ .stage .slide-title{font-size:1.48rem!important}
+}
+</style>
+<style id="chapter1-classroom-layout">
+.chapter1-subnav{display:flex;flex-wrap:wrap;gap:.4rem;margin:.45rem 0 .55rem}
+.chapter1-subnav button{display:grid;gap:.1rem;min-width:0;padding:.32rem .72rem;text-align:left;border:1px solid #b9d0df;border-radius:9px;background:#f1f7fa;color:#254966;font-size:.88rem;line-height:1.22}
+.chapter1-subnav button[aria-pressed="true"]{color:white;background:#145d78;border-color:#145d78}
+.chapter1-subnav button:focus-visible{outline:2px solid #172554;outline-offset:2px}
+.chapter1-subnav button [lang="zh-CN"]{font-size:.82rem}
+.stage :is(.brag-watch,.brag-practice,.brag-table-pane,.culture-compare-group)[hidden]{display:none!important}
+.stage .brag-subnav-workshop{display:block}
+.stage .brag-subnav-workshop .brag-watch{max-width:min(100%,720px);margin:auto}
+.stage .brag-subnav-workshop .brag-watch video{display:block;width:100%;height:auto;max-height:clamp(180px,calc(100dvh - var(--reader-top) - 220px),440px);object-fit:contain}
+.stage .brag-table-pane .data-table{margin-block:.4rem}
+.stage .brag-subnav-workshop .brag-task{margin:.35rem 0;padding:.48rem .65rem}
+.stage .brag-subnav-workshop .brag-fields{gap:.35rem}
+.stage [data-slide="12"] .culture-compare h3{padding:.35rem .6rem;margin-block-end:.35rem}
+@media(min-width:1000px){
+ :root{--reader-top:48px}
+ .topbar,.topbar:hover{align-items:center;display:grid;grid-template-columns:minmax(104px,1fr) auto auto;gap:9px;padding:4px 10px}
+ .topbar-title,.topbar:hover .topbar-title{width:auto;max-width:100%;font-size:12px}
+ .topbar-nav{width:auto;gap:5px}
+ .topbar-nav .page-picker select{width:clamp(140px,18vw,225px)}
+ .topbar-nav .nav-btn{padding:.3rem .55rem}
+ .reader-actions{position:static;gap:5px;justify-self:end;flex-wrap:nowrap}
+ .reader-actions button{padding:5px 7px}
+ #stepStatus{display:none}
+ .stage .slide{padding-block:8px 12px}
+ .stage .slide-inner{margin-block:0 auto}
+ .stage .slide-inner.cover{margin-block:auto}
+ .stage .slide-title{margin-block-start:0}
+}
+</style>
+<style id="chapter1-card-density">
+/* Fit bilingual cards by reclaiming margins and padding before reducing type. */
+.stage .card-grid { align-items:start; }
+.stage .card :is(h3,h4) { line-height:1.28; margin-block-end:.4rem; }
+.stage .card li { padding-block:.38rem; }
+html:is([data-course-language=enZh],[data-course-language=enTh],[data-course-language=enFr],[data-course-language=enId]) .stage :is(.card,.course-obj) .zh { margin-block-start:.16em; line-height:1.42; }
+.stage [data-slide="5"] .interpreter-intro { margin-block-end:.65rem; gap:.45rem .8rem; }
+.stage [data-slide="5"] .interpreter-intro .slide-subtitle { margin:0; }
+.stage [data-slide="5"] .card ul { margin:0; }
+.stage [data-slide="5"] .card li { padding-block:.35rem; }
+.stage [data-slide="5"] .card li .zh { display:block; color:#475569; font-size:1rem; }
+.stage [data-slide="7"] .assessment-columns { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:clamp(.55rem,1.5vw,1.1rem); align-items:start; }
+.stage [data-slide="7"] .assessment-columns>div { border:1px solid #d5e1f0; border-radius:14px; background:#f8faff; padding:.65rem .85rem; min-width:0; }
+.stage [data-slide="7"] .assessment-columns h3 { margin:0 0 .45rem; color:var(--primary); font-size:1.1rem; line-height:1.3; }
+.stage [data-slide="7"] .course-obj li { margin:0 0 .3rem; padding:.38rem .5rem .38rem 2.25rem; font-size:1rem; line-height:1.36; }
+.stage [data-slide="7"] .course-obj li::before { left:.44rem; width:1.35rem; height:1.35rem; font-size:.73rem; }
+.stage [data-slide="7"] .course-obj li .zh { font-size:1rem; line-height:1.38; }
+.stage [data-slide="7"] .grade-total { font-size:1.2rem; line-height:1.35; margin-block-end:.4rem; }
+.stage [data-slide="7"] .grade-bars { gap:.48rem; margin-block-end:.55rem; }
+.stage [data-slide="7"] .grade-bar { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(64px,1fr); gap:.48rem; }
+.stage [data-slide="7"] .grade-bar .label { width:auto; text-align:left; font-size:1rem; line-height:1.3; }
+.stage [data-slide="7"] .grade-bar .label .zh { display:block; font-size:1rem; font-weight:400; }
+.stage [data-slide="7"] .grade-bar .track { height:22px; }
+.stage [data-slide="7"] .grade-detail { margin-block-start:.45rem; font-size:1rem; line-height:1.45; }
+@media(max-width:735px) {
+ .stage [data-slide="5"] .card-grid { grid-template-columns:minmax(0,1fr); }
+ .stage [data-slide="7"] .assessment-columns { grid-template-columns:minmax(0,1fr); }
+}
+</style>
+<style id="chapter1-case-density">
+/* Keep both case columns readable while removing vertical whitespace. */
+.stage [data-slide="2"] .mosuo-text .explore-box{padding:.52rem .68rem;line-height:1.4}
+.stage [data-slide="2"] .mosuo-text .explore-box p{margin:.25rem 0}
+.stage [data-slide="2"] .mosuo-text .explore-tabs{margin:.3rem 0;gap:.25rem}
+.stage [data-slide="2"] .mosuo-text .explore-tabs button{padding:.28rem .46rem}
+.stage [data-slide="2"] .mosuo-text .explore-choices{gap:.24rem!important;margin-block:.3rem}
+.stage [data-slide="2"] .mosuo-text .explore-choices label{padding:.29rem .46rem!important;line-height:1.36}
+.stage [data-slide="2"] .mosuo-text .explore-feedback{padding:.45rem .55rem;margin-top:.35rem}
+.stage [data-slide="2"] .mosuo-text .reading-open{padding:.38rem .65rem}
+.stage [data-slide="2"] .mosuo-text>div{margin-bottom:.3rem!important}
+.stage [data-slide="10"] .mosuo-text .def-box{padding:.55rem .72rem;font-size:1rem!important;line-height:1.45!important;margin-block:.38rem}
+.stage [data-slide="10"] .mosuo-text .def-box :is(p.en,p.zh){margin:0;font-size:1rem;line-height:1.42}
+.stage [data-slide="10"] .mosuo-text .def-box p+p{margin-block-start:.24rem}
+.stage [data-slide="10"] .mosuo-context{margin-top:.65rem}
+.stage [data-slide="10"] .mosuo-context h3{margin:0 0 .35rem;color:var(--primary);font-size:1.1rem;line-height:1.3}
+.stage [data-slide="10"] .mosuo-context p{margin:0;color:var(--text-dark);font-size:1rem;line-height:1.48}
+@media(min-width:901px){.stage [data-slide="2"] .mosuo-layout{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+</style>
+<style id="chapter1-assignment-layout">
+.stage [data-slide="11"] .assignment-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.18fr);gap:clamp(.6rem,1.5vw,1rem);align-items:stretch}
+.stage [data-slide="11"] .assignment-columns>:is(.card,.def-box){margin:0;padding:.65rem .8rem}
+.stage [data-slide="11"] .assignment-columns :is(p,li,.zh){font-size:1rem;line-height:1.42}
+.stage [data-slide="11"] .assignment-columns :is(p,ul){margin-block:0}
+.stage [data-slide="11"] .assignment-columns p+p{margin-top:.3rem}
+.stage [data-slide="11"] .assignment-columns li{padding-block:.28rem}
+.stage [data-slide="11"] .assignment-launch-row{text-align:center;margin-top:.75rem}
+.stage [data-slide="11"] #openAssignmentBtn{padding:.65rem 1.25rem}
+@media(max-width:730px){.stage [data-slide="11"] .assignment-columns{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style id="chapter1-culture-density">
+.stage [data-slide="12"] .slide-title{margin:0 0 .24rem;font-size:clamp(1.4rem,2vw,1.85rem)!important}
+.stage [data-slide="12"] .def-box{margin:.18rem 0 .42rem;padding:.34rem .68rem;font-size:.96rem;line-height:1.34}
+.stage [data-slide="12"] .def-box .zh{margin-block-start:.16rem;font-size:.94rem;line-height:1.34}
+.stage [data-slide="12"] .culture-compare{margin:.38rem 0 0}
+.stage [data-slide="12"] .culture-compare h3{display:grid;justify-items:center;gap:.04rem;margin:0 0 .26rem;padding:.22rem .6rem;font-size:1.02rem;line-height:1.13}
+.stage [data-slide="12"] .culture-compare h3>span.zh{margin:0;font-size:.92rem}
+.stage [data-slide="12"] .chapter1-subnav{margin:.22rem 0 .32rem;gap:.32rem}
+.stage [data-slide="12"] .chapter1-subnav button{padding:.23rem .55rem}
+.stage [data-slide="12"] .culture-compare-group>h4{margin:0 0 .32rem}
+</style>
+<style id="chapter1-culture-classification">
+.stage [data-slide="12"] .culture-classification{display:grid;gap:.32rem;margin:.22rem 0;padding:0;list-style:none;counter-reset:culture-statement}
+.stage [data-slide="12"] .culture-classification>li{counter-increment:culture-statement;display:grid;grid-template-columns:auto minmax(0,1fr) minmax(105px,9.4rem);gap:.12rem .55rem;align-items:center;padding:.36rem .55rem;background:#f7fbfe;border:1px solid #c6d9e9;border-radius:9px;line-height:1.35}
+.stage [data-slide="12"] .culture-classification>li::before{content:counter(culture-statement) ".";align-self:start;color:#275275;font-weight:700}
+.stage [data-slide="12"] .culture-statement>span{display:block}
+.stage [data-slide="12"] .culture-statement>.zh{margin-top:.1rem}
+.stage [data-slide="12"] .culture-classification select{width:100%;padding:.24rem .28rem;border:1px solid #8eafc9;border-radius:6px;background:white;color:#1d3851;font-size:.9rem!important}
+.stage [data-slide="12"] .culture-answer{grid-column:2/-1;margin:0;color:#145860;font-size:.92rem!important}
+.stage [data-slide="12"] .culture-classification-actions{display:flex;align-items:center;gap:.65rem;margin-top:.38rem}
+.stage [data-slide="12"] .culture-classification-actions button{padding:.32rem .8rem;border:1px solid #145d78;border-radius:8px;background:#145d78;color:white}
+.stage [data-slide="12"] .culture-classification-actions button:disabled{opacity:.55}
+@media(max-width:590px){.stage [data-slide="12"] .culture-classification>li{grid-template-columns:auto minmax(0,1fr)}.stage [data-slide="12"] .culture-classification select{grid-column:2;width:fit-content;max-width:100%}}
+</style>
+<style id="chapter1-onion-callouts">
+.stage [data-slide="16"] .onion-diagram{display:grid;grid-template-columns:minmax(0,1fr) minmax(108px,.57fr);align-items:center;gap:8px;max-width:540px;margin:0 auto .65rem}
+.stage [data-slide="16"] .onion-diagram .onion-canvas{width:100%;max-width:360px;margin:0;justify-self:end}
+.stage [data-slide="16"] .onion-leaders{position:absolute;inset:0;width:100%;height:100%;z-index:4;pointer-events:none;overflow:visible}
+.stage [data-slide="16"] .onion-leaders :is(path,circle){vector-effect:non-scaling-stroke}
+.stage [data-slide="16"] .onion-callouts{position:relative;min-width:0;display:grid;grid-template-rows:repeat(3,1fr);align-self:stretch;margin:0;padding:0;list-style:none}
+.stage [data-slide="16"] .onion-callouts li{align-self:center;min-width:0;padding:.28rem .42rem;border-left:3px solid var(--layer-color);border-radius:0 7px 7px 0;background:#f3f7fa;color:#172e4c;font-size:clamp(.74rem,1.03vw,.95rem);font-weight:680;line-height:1.22;overflow-wrap:anywhere}
+.stage [data-slide="16"] .onion-callouts span{display:block}
+.stage [data-slide="16"] .onion-callouts [lang="zh-CN"]{margin-top:.12rem}
+.stage [data-slide="16"] .onion-callouts .outer{--layer-color:#3b82f6}
+.stage [data-slide="16"] .onion-callouts .middle{--layer-color:#0d9488}
+.stage [data-slide="16"] .onion-callouts .core{--layer-color:#1e3a8a}
+</style>
+<style id="chapter1-onion-result-density">
+html body .stage [data-slide="16"] .onion-results .onion-chip{
+ width:100%;padding:.23rem .3rem;margin:.16rem 0;
+ font-size:.71rem;line-height:1.22;text-align:start;overflow-wrap:anywhere;
+}
+</style>
+<style id="chapter1-jane-exercise-layout">
+.stage [data-slide="21"] .brag-practice{padding:.62rem .75rem;min-width:0}
+.stage [data-slide="21"] .brag-practice .chapter1-subnav{margin:.34rem 0 .45rem;gap:.3rem}
+.stage [data-slide="21"] .brag-practice .chapter1-subnav button{padding:.24rem .44rem}
+.stage [data-slide="21"] .brag-practice .brag-task[hidden]{display:none!important}
+.stage [data-slide="21"] .brag-practice .brag-task{margin:.25rem 0;padding:.45rem .58rem;font-size:.95rem;line-height:1.35}
+.stage [data-slide="21"] .brag-practice .brag-task label{gap:.4rem!important;margin-top:.36rem!important;min-width:0;overflow-wrap:anywhere}
+.stage [data-slide="21"] .brag-practice .brag-task select{min-width:0;max-width:100%;padding:.25rem!important;font-size:.88rem}
+.stage [data-slide="21"] .brag-practice .brag-actions{margin-top:.45rem;gap:.35rem}
+.stage [data-slide="21"] .brag-practice .explore-feedback{max-height:12rem;overflow:auto;overscroll-behavior:contain}
+@media(max-width:800px){.stage [data-slide="21"] .brag-workshop{grid-template-columns:minmax(0,1fr)!important}}
+</style>
+<style id="chapter1-jane-case-density">
+.stage [data-slide="21"] .brag-watch{padding:.55rem .68rem;min-width:0}
+.stage [data-slide="21"] .brag-watch .def-box{margin:.32rem 0 0!important;padding:.48rem .6rem!important;font-size:.93rem!important;line-height:1.36!important}
+.stage [data-slide="21"] .brag-watch .def-box p{margin:.32rem 0!important;font-size:.93rem!important;line-height:1.36!important}
+.stage [data-slide="21"] .brag-watch .def-box p:first-child{margin-top:0!important}
+.stage [data-slide="21"] .brag-watch .def-box p:last-child{margin-bottom:0!important}
+.stage [data-slide="21"] .brag-watch .def-box>div{margin-block:.36rem!important}
+</style>
+<style id="chapter1-reading-thai">
+#cultureReading .reading-th{display:none;line-height:1.58;overflow-wrap:anywhere;margin-block-start:.22em}
+html[data-course-language=enTh] #cultureReading .reading-th{display:block}
+html[data-course-language=enTh] #cultureReading .reading-zh{display:none}
+</style>
+<style id="chapter1-yingsu-fullscreen-control">
+#yingsuVideoHead strong{min-width:0}
+html body #yingsuVideoFullscreen{
+ display:block;flex:0 0 auto;width:auto;min-width:30px;max-width:55%;
+ height:26px;padding:0 .42rem;font-size:.68rem!important;line-height:1.1;
+ white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis;
+}
+</style>
+<style id="chapter1-reading-french">
+#cultureReading .reading-fr{display:none;line-height:1.5;overflow-wrap:anywhere;margin-block-start:.22em}
+html[data-course-language=enFr] #cultureReading .reading-fr{display:block}
+html[data-course-language=enFr] #cultureReading .reading-zh{display:none}
+</style>
+<style id="chapter1-reading-indonesian">
+#cultureReading .reading-id{display:none;line-height:1.5;margin-block-start:.22em;overflow-wrap:anywhere}
+html[data-course-language=enId] #cultureReading .reading-id{display:block}
+html[data-course-language=enId] #cultureReading .reading-zh{display:none}
+</style>
+<style id="chapter1-reading-lao">
+#cultureReading .reading-lo{display:none;line-height:1.58;margin-block-start:.22em;overflow-wrap:anywhere}
+html[data-course-language=enLo] #cultureReading .reading-lo{display:block}
+html[data-course-language=enLo] #cultureReading .reading-zh{display:none}
+</style>
+<style id="chapter1-reading-urdu">
+#cultureReading .reading-ur{display:none;direction:rtl;text-align:right;unicode-bidi:isolate;line-height:1.65;overflow-wrap:anywhere;margin-block-start:.22em}
+html[data-course-language=enUr] #cultureReading .reading-ur{display:block}
+html[data-course-language=enUr] #cultureReading .reading-zh{display:none}
+</style>
+<style id="chapter1-topic-language-layout">
+[data-topic-localized] :is(.ass-english,.ass-secondary){display:block;line-height:1.38;overflow-wrap:anywhere}
+[data-topic-localized] .ass-secondary{margin-block-start:.12em}
+[data-topic-localized] .ass-secondary[dir=rtl]{text-align:right;unicode-bidi:isolate}
+[data-topic-localized] .ass-steps ol{margin:.35rem 0 0;padding-inline-start:1.25rem}
+[data-topic-localized] .ass-steps li{margin-block:.36rem}
+[data-topic-localized] .ass-page{white-space:nowrap}
+[data-topic-localized] :is(.ass-act button,.ass-nav button){min-width:0;white-space:normal}
+[data-topic-localized] .ass-head .ass-title{min-width:0}
+</style></head><body data-reader-version="1" data-chapter-id="chapter-1">
 <header class="topbar"><div class="topbar-title" id="topbarTitle">第一章 · Cross-cultural Management</div><div class="topbar-nav"><button class="nav-btn" id="prevBtn">← 上一页</button><label class="page-picker">页码 / Page <select id="pageSelect" aria-label="跳转页面"></select></label><button class="nav-btn primary" id="nextBtn">下一步 →</button><span id="stepStatus" role="status" aria-live="polite"></span></div><div class="reader-actions"><button id="picturesBtn">本页图片 <span id="pictureCount">0</span></button><button id="fullscreenBtn">全屏</button><button id="editBtn" aria-pressed="false">本机编辑</button><button id="exportBtn" hidden>导出含图片的 HTML</button></div></header>
 <main class="stage" id="stage">
 
@@ -736,7 +978,7 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
       </div>
       <div class="mosuo-text">
         <div class="anim visible" data-order="2" style="margin-bottom:1.1rem;text-align:left">
-          <button class="reading-open" id="openCultureReading" type="button">📖 延伸阅读 / Further Reading</button>
+          <button class="reading-open" id="openCultureReading" type="button">📖 Further Reading / 延伸阅读</button>
         </div>
         <div class="card anim visible" data-order="3">
           <h3><span class="num">Q</span>观后思考 · Think &amp; Discuss</h3>
@@ -855,7 +1097,7 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
 <section class="slide" data-slide="5" data-title="Cultural Interpreter">
   <div class="slide-inner">
     <h2 class="slide-title anim visible" data-order="0">Cultural Interpreter</h2>
-    <div class="anim visible" data-order="0" style="display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem">
+    <div class="anim visible interpreter-intro" data-order="0" style="display:flex;align-items:center;justify-content:center;flex-wrap:wrap">
       <p class="slide-subtitle" style="margin:0">文化翻译官 · 角色画像</p>
       <button class="brag-video-launch" id="openInterpreterVideo" type="button" style="width:auto;margin:0;padding:.5rem 1.1rem;font-size:.95rem">🎬 点击观看文化翻译官视频</button>
     </div>
@@ -863,31 +1105,31 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
       <div class="card anim" data-order="1">
         <h3><span class="num">1</span>Core Traits 特质</h3>
         <ul>
-          <li>Cultural Empathy <span class="en">共情力</span></li>
-          <li>Open-Mindedness <span class="en">开放心态</span></li>
-          <li>Neutrality <span class="en">中立</span></li>
-          <li>Patience <span class="en">耐心细致</span></li>
-          <li>Adaptability <span class="en">适应力</span></li>
+          <li>Cultural Empathy <span class="zh">共情力</span></li>
+          <li>Open-Mindedness <span class="zh">开放心态</span></li>
+          <li>Neutrality <span class="zh">中立</span></li>
+          <li>Patience <span class="zh">耐心细致</span></li>
+          <li>Adaptability <span class="zh">适应力</span></li>
         </ul>
       </div>
       <div class="card anim" data-order="2">
         <h3><span class="num">2</span>Key Abilities 核心能力</h3>
         <ul>
-          <li>Bilingual/Multilingual Proficiency <span class="en">双语/多语能力</span></li>
-          <li>Cross-Cultural Communication <span class="en">跨文化沟通</span></li>
-          <li>Semantic Accuracy <span class="en">语义精准转化力</span></li>
-          <li>Non-Verbal Cue Interpretation <span class="en">非语言信号解读</span></li>
-          <li>Conflict Mediation <span class="en">文化冲突调解</span></li>
+          <li>Bilingual/Multilingual Proficiency <span class="zh">双语/多语能力</span></li>
+          <li>Cross-Cultural Communication <span class="zh">跨文化沟通</span></li>
+          <li>Semantic Accuracy <span class="zh">语义精准转化力</span></li>
+          <li>Non-Verbal Cue Interpretation <span class="zh">非语言信号解读</span></li>
+          <li>Conflict Mediation <span class="zh">文化冲突调解</span></li>
         </ul>
       </div>
       <div class="card anim" data-order="3">
         <h3><span class="num">3</span>Experience 经验</h3>
         <ul>
-          <li>Cross-Cultural Living/Working <span class="en">跨文化生活/工作</span></li>
-          <li>Cultural Project Involvement <span class="en">文化项目参与</span></li>
-          <li>Translation/Interpretation Practice <span class="en">笔译/口译实践</span></li>
-          <li>Cultural Research Experience <span class="en">文化研究经验</span></li>
-          <li>Multinational Team Collaboration <span class="en">跨国团队协作</span></li>
+          <li>Cross-Cultural Living/Working <span class="zh">跨文化生活/工作</span></li>
+          <li>Cultural Project Involvement <span class="zh">文化项目参与</span></li>
+          <li>Translation/Interpretation Practice <span class="zh">笔译/口译实践</span></li>
+          <li>Cultural Research Experience <span class="zh">文化研究经验</span></li>
+          <li>Multinational Team Collaboration <span class="zh">跨国团队协作</span></li>
         </ul>
       </div>
     </div>
@@ -898,7 +1140,7 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
     <h2 class="slide-title anim visible" data-order="0">Framework of Cross-Cultural Management</h2>
     <p class="slide-subtitle anim visible" data-order="0">跨文化管理框架</p>
     <div class="svg-wrap anim" data-order="1">
-      <svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg">
+      <svg viewBox="0 0 800 538" xmlns="http://www.w3.org/2000/svg">
         <defs>
           <linearGradient id="fwTop" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stop-color="#2563eb"/><stop offset="100%" stop-color="#3b82f6"/>
@@ -916,12 +1158,10 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
         </defs>
 
         <!-- Top level: Global Management -->
-        <rect x="250" y="20" width="300" height="55" rx="12" fill="url(#fwTop)" filter="url(#fwShadow)"/>
-        <text x="400" y="45" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Global Management 全球管理</text>
-        <text x="400" y="63" text-anchor="middle" font-size="11" fill="#dbeafe">Cross-Cultural Management 跨文化管理</text>
-
-        <!-- Arrows down -->
-        <line x1="400" y1="75" x2="400" y2="100" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+        <rect x="250" y="6" width="300" height="80" rx="12" fill="url(#fwTop)" filter="url(#fwShadow)"/>
+        <text x="400" y="25" text-anchor="middle" font-size="15" font-weight="700" fill="#fff"><tspan x="400" lang="en">Global Management</tspan><tspan x="400" dy="17" lang="zh-CN">全球管理</tspan></text>
+        <text x="400" y="60" text-anchor="middle" font-size="12" font-weight="400" fill="#fff"><tspan x="400" lang="en">Cross-Cultural Management</tspan><tspan x="400" dy="17" lang="zh-CN">跨文化管理</tspan></text>
+        <line x1="400" y1="86" x2="400" y2="100" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
 
         <!-- Mid level: 3 pillars -->
         <rect x="60" y="105" width="200" height="70" rx="10" fill="url(#fwMid)" filter="url(#fwShadow)"/>
@@ -942,42 +1182,41 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
         <line x1="640" y1="175" x2="640" y2="205" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
 
         <!-- Bottom level: details -->
-        <rect x="30" y="210" width="260" height="90" rx="10" fill="#f0f6ff" stroke="#93b8e8" stroke-width="1.5"/>
-        <text x="160" y="235" text-anchor="middle" font-size="12" font-weight="600" fill="#1d4ed8">Values & Norms 价值观与规范</text>
-        <text x="160" y="255" text-anchor="middle" font-size="10" fill="#475569">Individualism / Collectivism</text>
-        <text x="160" y="272" text-anchor="middle" font-size="10" fill="#475569">Power Distance · Uncertainty Avoidance</text>
-        <text x="160" y="289" text-anchor="middle" font-size="10" fill="#475569">Communication Styles · Time Orientation</text>
+        <rect x="37" y="210" width="246" height="163" rx="10" fill="#f0f6ff" stroke="#93b8e8" stroke-width="1.5"/>
+        <text x="160" y="232" text-anchor="middle" font-size="14" font-weight="700" fill="#1d4ed8"><tspan x="160" lang="en">Values &amp; Norms</tspan><tspan x="160" dy="17" lang="zh-CN">价值观与规范</tspan></text>
+        <text x="160" y="269" text-anchor="middle" font-size="12" font-weight="400" fill="#334155"><tspan x="160" lang="en">Individualism / Collectivism</tspan><tspan x="160" dy="17" lang="zh-CN">个人主义／集体主义</tspan></text>
+        <text x="160" y="306" text-anchor="middle" font-size="12" font-weight="400" fill="#334155"><tspan x="160" lang="en">Power Distance · Uncertainty Avoidance</tspan><tspan x="160" dy="17" lang="zh-CN">权力距离 · 不确定性规避</tspan></text>
+        <text x="160" y="343" text-anchor="middle" font-size="12" font-weight="400" fill="#334155"><tspan x="160" lang="en">Communication Styles · Time Orientation</tspan><tspan x="160" dy="17" lang="zh-CN">沟通风格 · 时间取向</tspan></text>
 
-        <rect x="290" y="210" width="220" height="90" rx="10" fill="#ecfafc" stroke="#5fd0e0" stroke-width="1.5"/>
-        <text x="400" y="235" text-anchor="middle" font-size="12" font-weight="600" fill="#0e7490">Organizational Systems</text>
-        <text x="400" y="255" text-anchor="middle" font-size="10" fill="#475569">Corporate Culture 企业文化</text>
-        <text x="400" y="272" text-anchor="middle" font-size="10" fill="#475569">Leadership · Decision-Making</text>
-        <text x="400" y="289" text-anchor="middle" font-size="10" fill="#475569">HR Practices · Negotiation</text>
+        <rect x="291" y="210" width="218" height="163" rx="10" fill="#ecfafc" stroke="#5fd0e0" stroke-width="1.5"/>
+        <text x="400" y="232" text-anchor="middle" font-size="14" font-weight="700" fill="#0e7490"><tspan x="400" lang="en">Organizational Systems</tspan><tspan x="400" dy="17" lang="zh-CN">组织体系</tspan></text>
+        <text x="400" y="269" text-anchor="middle" font-size="12" font-weight="400" fill="#334155"><tspan x="400" lang="en">Corporate Culture</tspan><tspan x="400" dy="17" lang="zh-CN">企业文化</tspan></text>
+        <text x="400" y="306" text-anchor="middle" font-size="12" font-weight="400" fill="#334155"><tspan x="400" lang="en">Leadership · Decision-Making</tspan><tspan x="400" dy="17" lang="zh-CN">领导力 · 决策</tspan></text>
+        <text x="400" y="343" text-anchor="middle" font-size="12" font-weight="400" fill="#334155"><tspan x="400" lang="en">HR Practices · Negotiation</tspan><tspan x="400" dy="17" lang="zh-CN">人力资源管理实践 · 谈判</tspan></text>
 
-        <rect x="540" y="210" width="230" height="90" rx="10" fill="#f4f1fc" stroke="#b6a6e8" stroke-width="1.5"/>
-        <text x="655" y="235" text-anchor="middle" font-size="12" font-weight="600" fill="#7c3aed">Context & Strategy</text>
-        <text x="655" y="255" text-anchor="middle" font-size="10" fill="#475569">Industry · Market Structure</text>
-        <text x="655" y="272" text-anchor="middle" font-size="10" fill="#475569">Technology · Resources</text>
-        <text x="655" y="289" text-anchor="middle" font-size="10" fill="#475569">Legal · Political Environment</text>
+        <rect x="531" y="210" width="218" height="163" rx="10" fill="#f4f1fc" stroke="#b6a6e8" stroke-width="1.5"/>
+        <text x="640" y="232" text-anchor="middle" font-size="14" font-weight="700" fill="#6d28d9"><tspan x="640" lang="en">Context &amp; Strategy</tspan><tspan x="640" dy="17" lang="zh-CN">经营情境与战略</tspan></text>
+        <text x="640" y="269" text-anchor="middle" font-size="12" font-weight="400" fill="#334155"><tspan x="640" lang="en">Industry · Market Structure</tspan><tspan x="640" dy="17" lang="zh-CN">行业 · 市场结构</tspan></text>
+        <text x="640" y="306" text-anchor="middle" font-size="12" font-weight="400" fill="#334155"><tspan x="640" lang="en">Technology · Resources</tspan><tspan x="640" dy="17" lang="zh-CN">技术 · 资源</tspan></text>
+        <text x="640" y="343" text-anchor="middle" font-size="12" font-weight="400" fill="#334155"><tspan x="640" lang="en">Legal · Political Environment</tspan><tspan x="640" dy="17" lang="zh-CN">法律与政治环境</tspan></text>
 
         <!-- Outcome -->
-        <line x1="400" y1="300" x2="400" y2="330" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
-        <rect x="200" y="335" width="400" height="55" rx="12" fill="url(#fwBot)" filter="url(#fwShadow)"/>
-        <text x="400" y="360" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Cross-Cultural Competence 跨文化能力</text>
-        <text x="400" y="380" text-anchor="middle" font-size="11" fill="#ede9fe">Effective Global Business · 有效的全球业务</text>
-
-        <text x="400" y="415" text-anchor="middle" font-size="10" fill="#94a3b8" font-style="italic">Framework adapted from Browaeys & Price (2015)</text>
+        <line x1="400" y1="373" x2="400" y2="400" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+        <rect x="200" y="405" width="400" height="83" rx="12" fill="url(#fwBot)" filter="url(#fwShadow)"/>
+        <text x="400" y="426" text-anchor="middle" font-size="15" font-weight="700" fill="#24124a"><tspan x="400" lang="en">Cross-Cultural Competence</tspan><tspan x="400" dy="17" lang="zh-CN">跨文化能力</tspan></text>
+        <text x="400" y="462" text-anchor="middle" font-size="12" font-weight="400" fill="#24124a"><tspan x="400" lang="en">Effective Global Business</tspan><tspan x="400" dy="17" lang="zh-CN">有效的全球业务</tspan></text>
+        <text x="400" y="511" text-anchor="middle" font-size="11" font-weight="400" fill="#475569"><tspan x="400" lang="en">Framework adapted from Browaeys &amp; Price (2015)</tspan><tspan x="400" dy="17" lang="zh-CN">框架改编自 Browaeys 与 Price（2015）</tspan></text>
       </svg>
     </div>
   </div>
 </section>
 <section class="slide" data-slide="7" data-title="Course Introduction & Assessment">
-  <div class="slide-inner" style="max-width:1000px">
+  <div class="slide-inner" style="max-width:1150px">
     <h2 class="slide-title anim visible" data-order="0">Course Introduction &amp; Assessment</h2>
     <p class="slide-subtitle anim visible" data-order="0">课程介绍与考核规则</p>
-    <div style="display:flex;gap:1rem;flex-wrap:wrap;align-items:flex-start">
-      <div style="flex:1 1 360px;min-width:0;box-sizing:border-box">
-        <h3 style="color:var(--primary);font-size:1.1rem;margin:.2rem 0 .6rem">Course Objectives 课程目标</h3>
+    <div class="assessment-columns">
+      <div>
+        <h3>Course Objectives 课程目标</h3>
         <ol class="obj-list course-obj">
           <li class="anim visible" data-order="1">Appreciate the importance and scope of cross-cultural management<span class="zh">认识跨文化管理概念的重要性及其范围</span></li>
           <li class="anim visible" data-order="2">Elaborate different theories and approaches of cross-cultural management<span class="zh">阐述跨文化管理的不同理论与方法</span></li>
@@ -986,24 +1225,24 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
           <li class="anim visible" data-order="5">Develop global managers for organizations<span class="zh">为组织培养全球管理者</span></li>
         </ol>
       </div>
-      <div style="flex:1 1 360px;min-width:0;box-sizing:border-box">
-        <h3 style="color:var(--primary);font-size:1.1rem;margin:.2rem 0 .6rem">Grading 评分标准</h3>
-        <div class="grade-total anim visible" data-order="6" style="margin-bottom:.6rem">Total Score = <span style="font-size:1.4rem">100</span></div>
+      <div>
+        <h3>Grading 评分标准</h3>
+        <div class="grade-total anim visible" data-order="6">Total Score = <span style="font-size:1.4rem">100</span></div>
         <div class="grade-bars anim visible" data-order="7">
           <div class="grade-bar">
-            <span class="label">Attendance + Q&amp;A<br><span style="font-weight:400;font-size:.75rem;color:var(--text-light)">考勤 + 课堂问答</span></span>
+            <span class="label">Attendance + Q&amp;A<span class="zh">考勤 + 课堂问答</span></span>
             <div class="track"><div class="fill" style="width:20%">20%</div></div>
           </div>
           <div class="grade-bar">
-            <span class="label">Coursework + Assignment + Quiz<br><span style="font-weight:400;font-size:.75rem;color:var(--text-light)">作业 + 小测验</span></span>
+            <span class="label">Coursework + Assignment + Quiz<span class="zh">作业 + 小测验</span></span>
             <div class="track"><div class="fill" style="width:40%">40%</div></div>
           </div>
           <div class="grade-bar">
-            <span class="label">Final Assignment<br><span style="font-weight:400;font-size:.75rem;color:var(--text-light)">期末大作业</span></span>
+            <span class="label">Final Assignment<span class="zh">期末大作业</span></span>
             <div class="track"><div class="fill" style="width:40%">40%</div></div>
           </div>
         </div>
-        <div class="grade-detail anim visible" data-order="8" style="margin-top:.6rem">
+        <div class="grade-detail anim visible" data-order="8">
           <strong>Attendance 考勤：</strong>
           Late/Early leave <strong style="color:var(--danger)">-2</strong>/time ·
           Absence <strong style="color:var(--danger)">-5</strong>/time ·
@@ -1089,9 +1328,9 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
           <p class="en"><strong>Question:</strong> In your view, what is a family?</p>
           <p class="zh"><strong>思考问题：</strong>在你看来，什么是家庭？</p>
         </div>
-        <div class="anim" data-order="2" style="margin-top:1.5rem">
-          <h3 style="color:var(--primary);font-size:1.2rem;margin-bottom:.8rem">Mosuo's Matrilineal Family 摩梭母系家庭</h3>
-          <p style="color:var(--text-dark);line-height:1.9;font-size:1rem">摩梭人是中国现存唯一的母系氏族社会，实行"走婚"制度——男女不结婚，男方夜间到女方家走访，白天回到自己母亲家。子女由女方家庭抚养，世系按母系计算。</p>
+        <div class="anim mosuo-context" data-order="2">
+          <h3>Mosuo's Matrilineal Family 摩梭母系家庭</h3>
+          <p>摩梭人是中国现存唯一的母系氏族社会，实行"走婚"制度——男女不结婚，男方夜间到女方家走访，白天回到自己母亲家。子女由女方家庭抚养，世系按母系计算。</p>
         </div>
       </div>
       <div class="mosuo-video-zone anim" data-order="3" aria-label="摩梭文化视频区">
@@ -1113,25 +1352,27 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
   </div>
 </section>
 <section class="slide" data-slide="11" data-title="Assignment 1 · Topic Video">
-  <div class="slide-inner" style="max-width:960px">
+  <div class="slide-inner" style="max-width:1160px">
     <h2 class="slide-title anim visible" data-order="0">Assignment 1 · 第一次作业</h2>
     <p class="slide-subtitle anim visible" data-order="0">文化主题口播视频 · Culture-themed Commentary Video</p>
-    <div class="def-box anim visible" data-order="1" style="font-size:1rem;line-height:1.9">
+    <div class="assignment-columns">
+    <div class="def-box anim visible" data-order="1">
       <p class="en"><strong>Task:</strong> Select ONE topic, research with Doubao and other tools, write a commentary script, clone your own voice, and produce a 4–5 minute spoken video.</p>
       <p class="zh"><strong>任务：</strong>从下方 5 个选题中任选一个，用豆包等工具搜集资料制作口播稿，协助完成你自己的声纹克隆，再生成 4–5 分钟口播视频。</p>
     </div>
     <div class="card anim visible" data-order="2">
       <h3><span class="num">①</span>选题规则 Rules</h3>
       <ul>
-        <li>全班共享 5 个选题，每人限选一题，同一题不超过 4 人（按班级统计）<span class="zh">One topic per student · max 4 per topic (per class)</span></li>
-        <li>选题后如需改选：在目标题仍有名额的前提下可改选<span class="zh">Re-select allowed while seats remain</span></li>
-        <li>口播稿须注明资料出处（自媒体 / 新闻 / 博文 / 研究文献）<span class="zh">Cite your sources in the script</span></li>
+        <li>The class shares five topics. Choose one; each topic has a limit of four students per class.<span class="zh">全班共享 5 个选题，每人限选一题，同一题不超过 4 人（按班级统计）</span></li>
+        <li>You may switch topics if the new topic still has space.<span class="zh">选题后如需改选：在目标题仍有名额的前提下可改选</span></li>
+        <li>Cite sources in the script, such as independent media, news, blogs, or research publications.<span class="zh">口播稿须注明资料出处（自媒体 / 新闻 / 博文 / 研究文献）</span></li>
       </ul>
     </div>
-    <div class="anim visible" data-order="3" style="text-align:center;margin-top:1.2rem">
-      <button id="openAssignmentBtn" type="button" style="background:linear-gradient(135deg,#2563eb,#06b6d4);color:#fff;border:none;border-radius:14px;padding:.9rem 1.6rem;font-size:1.05rem;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(37,99,235,.3)">📋 查看 5 个选题并登记 / View Topics &amp; Register</button>
     </div>
-    <div class="anim visible" data-order="4" id="assignmentAuthStatus" style="margin-top:.8rem;text-align:center;font-size:.95rem;color:var(--text-light)"></div>
+    <div class="anim visible assignment-launch-row" data-order="3">
+      <button id="openAssignmentBtn" type="button" style="background:linear-gradient(135deg,#2563eb,#06b6d4);color:#fff;border:none;border-radius:14px;font-size:1.02rem;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(37,99,235,.3)">📋 查看 5 个选题并登记 / View Topics &amp; Register</button>
+    </div>
+    <div class="anim visible" data-order="4" id="assignmentAuthStatus" data-topic-localized style="margin-top:.8rem;text-align:center;font-size:.95rem;color:var(--text-light)"></div>
   </div>
 </section>
 
@@ -1164,6 +1405,7 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
   .ass-win .ass-msg.err{background:#fee2e2;color:#7f1d1d}
 </style>
 
+<script src="../assets/chapter1-topic-language.js?v=20261210"></script>
 <script>
 /* ============================================================
  * 作业 1 · 选题登记弹窗
@@ -1200,19 +1442,10 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
       INVITE_KEY: 'ccm_invite_code'
     };
 
-    /* ---- 5 个选题（摩梭文化主题 · 题目已发布） ---- */
-    var TOPICS = [
-      { id: 1, title: 'Topic 1 · 摩梭与汉族社会的性别与家庭角色对比（Gender and Family Roles in Mosuo vs Han Chinese Society）', hint: '' },
-      { id: 2, title: 'Topic 2 · 摩梭大家庭结构及走婚习俗的形成与影响因素（Determinants of Mosuo Culture Formation）', hint: '' },
-      { id: 3, title: 'Topic 3 · 外部世界对摩梭文化的刻板印象（External Perceptions and Stereotypes of Mosuo Culture）', hint: '' },
-      { id: 4, title: "Topic 4 · 旅游业对摩梭文化的影响（Tourism's Impact on Mosuo Culture）", hint: '' },
-      { id: 5, title: 'Topic 5 · 泸沽湖旅游的核心吸引力是什么？当这种核心吸引力消失了，泸沽湖旅游的可持续性还存在吗？（What Constitutes the Core Attraction of Lugu Lake Tourism? And If This Core Attraction Disappears, Can Lugu Lake Tourism Survive Sustainably?）', hint: '' }
-    ];
-    var STEP_LABELS = [
-      '口播稿：用豆包等搜索相关自媒体、新闻、博文、研究文献，制作口播稿（注明资料出处）',
-      '声纹克隆：协助完成你自己的声纹克隆',
-      '视频生成：生成 4–5 分钟口播视频'
-    ];
+    const TOPICS = [1, 2, 3, 4, 5].map(id => ({ id }));
+    const STEP_LABELS = ['script', 'voice', 'video'];
+    const localize = (key, values) => window.CCMChapter1Topics.render(key, values);
+    let lastMessage = null;
 
     var state = { auth: null, authResolved: false, current: 0, myTopic: null, counts: {}, mode: 'browse' };
     var win = null;
@@ -1225,9 +1458,9 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
 
     function renderAuthStatus() {
       if (!statusEl) return;
-      var a = state.auth;
-      if (a && a.id) { statusEl.textContent = '当前身份：' + (a.name || a.id) + '（' + (a.role === 'teacher' ? '教师' : '学生') + '）· 已登录主程序'; statusEl.style.color = '#16a34a'; }
-      else { statusEl.textContent = '⚠ 未检测到登录信息：请先登录主程序再进入课程，登录后选题登记可用。'; statusEl.style.color = '#b45309'; }
+      const account = state.auth;
+      statusEl.innerHTML = account?.id ? localize('signed', { name:account.name || account.id }) : localize('login');
+      statusEl.style.color = account?.id ? '#16a34a' : '#b45309';
     }
 
     /* ---- 身份桥：postMessage 与父页面通信 ---- */
@@ -1268,7 +1501,7 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
         callCloud(CFG.MINE).then(function (r) { if (r) state.myTopic = r.topicId != null ? r.topicId : null; })
       ]).catch(function () {
         state.mode = 'browse';
-        if (win) showMsg('选题登记接口尚未连接（等待 CODEX 联调），当前为浏览模式。', 'err');
+        if (win) showMsg('unavailable', 'err');
       }).then(function () { if (win) renderTopic(); });
     }
 
@@ -1276,22 +1509,24 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
     function buildWin() {
       win = document.createElement('div');
       win.className = 'ass-win';
+      win.setAttribute('data-topic-localized','');
       win.innerHTML =
-        '<div class="ass-head"><span class="ass-title">📋 作业1 · 选题登记</span>' +
-        '<button type="button" id="assMini" title="最小化">–</button>' +
-        '<button type="button" id="assClose" title="关闭">×</button></div>' +
+        '<div class="ass-head"><span class="ass-title">' + localize('title') + '</span>' +
+        '<button type="button" id="assMini">–</button>' +
+        '<button type="button" id="assClose">×</button></div>' +
         '<div class="ass-body">' +
         '  <div class="ass-auth" id="assAuthLine">…</div>' +
         '  <div class="ass-nav">' +
-        '    <button type="button" id="assPrev">◀ 上一题</button>' +
+        '    <button type="button" id="assPrev"></button>' +
         '    <div class="ass-page" id="assPage">1 / 5</div>' +
-        '    <button type="button" id="assNext">下一题 ▶</button>' +
+        '    <button type="button" id="assNext"></button>' +
         '  </div>' +
         '  <div id="assTopic"></div>' +
         '  <div class="ass-msg" id="assMsg" style="display:none"></div>' +
         '</div>' +
-        '<div class="ass-foot">选题以班级为单位统计 · 每题最多 ' + CFG.MAX_PER_TOPIC + ' 人 · 刷新后以云端为准</div>';
+        '<div class="ass-foot"></div>';
       document.body.appendChild(win);
+      renderTopicChrome();
       win.addEventListener('mousedown', startDrag);
       $id('assClose').addEventListener('click', closeWin);
       $id('assMini').addEventListener('click', function () { win.classList.toggle('mini'); });
@@ -1301,11 +1536,32 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
       renderTopic();
       refreshData();
     }
-    function closeWin() { if (win) { win.remove(); win = null; } }
+    function renderTopicChrome() {
+      win.querySelector('.ass-title').innerHTML = localize('title');
+      win.querySelector('.ass-foot').innerHTML = localize('rules', {max:CFG.MAX_PER_TOPIC});
+      $id('assPrev').innerHTML = localize('previous');
+      $id('assNext').innerHTML = localize('next');
+      for (const [id, key] of [['assMini','minimize'],['assClose','close']]) {
+        const label = document.createElement('div');
+        label.innerHTML = localize(key);
+        const text = [...label.children].map(child => child.textContent).join(' / ');
+        $id(id).title = text;
+        $id(id).setAttribute('aria-label',text);
+      }
+    }
+    function closeWin() { if (win) { win.remove(); win = null; lastMessage = null; } }
+    window.addEventListener('ccm-language-change', () => {
+      renderAuthStatus();
+      if (!win) return;
+      renderTopicChrome();
+      renderAuthLine();
+      renderTopic();
+      if (lastMessage) showMsg(lastMessage.key, lastMessage.kind, lastMessage.values);
+    });
     function renderAuthLine() {
       var el = $id('assAuthLine'); if (!el) return;
       var a = state.auth;
-      el.textContent = a && a.id ? '👤 ' + (a.name || a.id) + ' · ' + (a.role === 'teacher' ? '教师' : '学生') + '（已登录主程序）' : '⚠ 未检测到登录信息，选题登记不可用，请先登录主程序';
+      el.innerHTML = a?.id ? localize('signed', {name:a.name || a.id}) : localize('login');
       el.style.color = a && a.id ? '#1e3a8a' : '#b45309';
     }
     function renderTopic() {
@@ -1314,16 +1570,15 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
       var c = state.counts[t.id] || 0;
       var isFull = c >= CFG.MAX_PER_TOPIC;
       var isMine = state.myTopic === t.id;
-      var countHtml = isFull ? '<span class="full">' + c + ' / ' + CFG.MAX_PER_TOPIC + ' 人（已满）</span>'
-        : '<span class="filled">' + c + ' / ' + CFG.MAX_PER_TOPIC + ' 人已选</span>';
-      var steps = STEP_LABELS.map(function (s, i) { return '<b>' + ['①', '②', '③'][i] + '</b> ' + esc(s); }).join('<br>');
+      const countHtml = localize('count', { count:c, max:CFG.MAX_PER_TOPIC });
+      const steps = STEP_LABELS.map(key => '<li>' + localize(key) + '</li>').join('');
       $id('assTopic').innerHTML =
-        '<div class="ass-topic"><h4>' + esc(t.title) + '</h4>' +
-        '<div class="ass-steps">口播视频要求：<br>' + steps + '</div>' +
-        '<div class="ass-count">已选人数：' + countHtml + (isMine ? ' · <b style="color:#1d4ed8">✓ 这是你的选题</b>' : '') + '</div>' +
+        '<div class="ass-topic"><h4>' + localize('topic' + t.id) + '</h4>' +
+        '<div class="ass-steps">' + localize('requirements') + '<ol>' + steps + '</ol></div>' +
+        '<div class="ass-count ' + (isFull ? 'full' : 'filled') + '">' + countHtml + (isFull ? localize('full') : '') + '</div>' +
         '<div class="ass-act">' +
-        '<button type="button" class="do" id="assChoose" ' + ((!state.auth || !state.auth.id || isFull) ? 'disabled' : '') + '>' + (isMine ? '✓ 已选择此题' : (isFull ? '已满，不可选' : '选择此题')) + '</button>' +
-        '<button type="button" class="mine" id="assMy" ' + ((!state.auth || !state.auth.id) ? 'disabled' : '') + '>我的选题</button>' +
+        '<button type="button" class="do" id="assChoose" ' + ((!state.auth || !state.auth.id || isFull) ? 'disabled' : '') + '>' + localize(isMine ? 'own' : isFull ? 'full' : 'choose') + '</button>' +
+        '<button type="button" class="mine" id="assMy" ' + ((!state.auth || !state.auth.id) ? 'disabled' : '') + '>' + localize('mine') + '</button>' +
         '</div></div>';
       var cho = $id('assChoose');
       if (cho) cho.addEventListener('click', function () { chooseTopic(t.id); });
@@ -1332,26 +1587,27 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
         if (state.myTopic != null) {
           var idx = TOPICS.findIndex(function (x) { return x.id === state.myTopic; });
           if (idx >= 0) { state.current = idx; renderTopic(); }
-        } else { showMsg('你还没有选题。', 'err'); }
+        } else { showMsg('none', 'err'); }
       });
     }
     function chooseTopic(topicId) {
-      if (!state.auth || !state.auth.id) { showMsg('请先登录主程序再登记选题。', 'err'); return; }
+      if (!state.auth || !state.auth.id) { showMsg('login', 'err'); return; }
       var btn = $id('assChoose'); if (btn) btn.disabled = true;
       callCloud(CFG.SET, { topicId: topicId }).then(function (r) {
         if (r && r.ok) {
           state.myTopic = r.topicId != null ? r.topicId : topicId;
           if (r.topics) r.topics.forEach(function (t) { state.counts[t.topicId] = t.count; });
-          showMsg('✓ 登记成功：已选择 ' + TOPICS[state.current].title, 'ok');
+          showMsg('success', 'ok', {topic:state.myTopic});
           renderTopic();
-        } else { showMsg('登记失败：' + ((r && r.error) || '平台接口尚未就绪（等待 CODEX 联调）'), 'err'); if (btn) btn.disabled = false; }
+        } else { showMsg('failed', 'err'); if (btn) btn.disabled = false; }
       }).catch(function () {
-        showMsg('登记接口尚未连接（等待 CODEX 联调）。', 'err'); if (btn) btn.disabled = false;
+        showMsg('unavailable', 'err'); if (btn) btn.disabled = false;
       });
     }
-    function showMsg(text, kind) {
+    function showMsg(key, kind, values) {
+      lastMessage = { key, kind, values };
       var el = $id('assMsg'); if (!el) return;
-      el.style.display = 'block'; el.textContent = text;
+      el.style.display = 'block'; el.innerHTML = localize(key, values);
       el.className = 'ass-msg ' + (kind === 'ok' ? 'ok' : 'err');
     }
     function updateActionUI() { if (win) renderTopic(); }
@@ -1387,67 +1643,10 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
       "Culture" derives from the Latin word <em>"Cultura"</em>, meaning "Cultivation" and "Tillage" — implying that just like land in need of tillage, human culture needs cultivating.
       <span class="zh">"文化"一词源于拉丁语"Cultura"，意为"培育"与"耕作"——暗示正如土地需要耕耘，人类文化亦需要精心培育。</span>
     </div>
-    <div class="svg-wrap anim" data-order="2">
-      <svg viewBox="0 0 880 340" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="culGrad" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#dbeafe"/><stop offset="100%" stop-color="#93c5fd"/>
-          </linearGradient>
-          <linearGradient id="natGrad" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#dcfce7"/><stop offset="100%" stop-color="#86efac"/>
-          </linearGradient>
-          <linearGradient id="vsBadge" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#2563eb"/><stop offset="100%" stop-color="#06b6d4"/>
-          </linearGradient>
-          <filter id="s10shadow"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2563eb" flood-opacity=".12"/></filter>
-        </defs>
-
-        <!-- Title -->
-                <rect x="210" y="6" width="460" height="34" rx="12" fill="url(#vsBadge)"/>
-        <text x="440" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Culture vs. Nature · 文化与自然相对立</text>
-
-        <!-- Row 1: Human-made vs Innate -->
-        <text x="440" y="52" text-anchor="middle" font-size="11" fill="#475569" font-weight="600">Dimension 1 · "Human-made" vs. "Innate"</text>
-
-        <rect x="60" y="62" width="330" height="115" rx="12" fill="url(#culGrad)" filter="url(#s10shadow)"/>
-        <text x="225" y="88" text-anchor="middle" font-size="15" font-weight="700" fill="#1e40af">"Human-made" 人造</text>
-        <line x1="100" y1="96" x2="350" y2="96" stroke="#1e40af" stroke-opacity=".2" stroke-width="1"/>
-        <text x="225" y="116" text-anchor="middle" font-size="11" fill="#1e3a8a">▸ Hands & body to interact with environment</text>
-        <text x="225" y="133" text-anchor="middle" font-size="10" fill="#3b82f6">运用双手和身体与环境互动</text>
-        <text x="225" y="155" text-anchor="middle" font-size="11" fill="#1e3a8a">▸ Invention of tools (smartphone, hammer, car)</text>
-        <text x="225" y="172" text-anchor="middle" font-size="10" fill="#3b82f6">发明特定工具（智能手机、锤子、汽车）</text>
-
-        <circle cx="440" cy="120" r="18" fill="url(#vsBadge)"/>
-        <text x="440" y="126" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">VS</text>
-
-        <rect x="490" y="62" width="330" height="115" rx="12" fill="url(#natGrad)" filter="url(#s10shadow)"/>
-        <text x="655" y="88" text-anchor="middle" font-size="15" font-weight="700" fill="#166534">"Innate" 天生</text>
-        <line x1="530" y1="96" x2="780" y2="96" stroke="#166534" stroke-opacity=".2" stroke-width="1"/>
-        <text x="655" y="116" text-anchor="middle" font-size="11" fill="#14532d">▸ Biological drive to form groups for survival</text>
-        <text x="655" y="133" text-anchor="middle" font-size="10" fill="#22c55e">为生存组成群体、建立联结的生物驱动</text>
-        <text x="655" y="155" text-anchor="middle" font-size="11" fill="#14532d">▸ Creation of nations, corporations, legal systems</text>
-        <text x="655" y="172" text-anchor="middle" font-size="10" fill="#22c55e">创建国家、公司和法律制度</text>
-
-        <!-- Row 2: Learned vs Instinctive -->
-        <text x="440" y="205" text-anchor="middle" font-size="11" fill="#475569" font-weight="600">Dimension 2 · "Learned" vs. "Instinctive"</text>
-
-        <rect x="60" y="215" width="330" height="105" rx="12" fill="url(#culGrad)" filter="url(#s10shadow)"/>
-        <text x="225" y="241" text-anchor="middle" font-size="15" font-weight="700" fill="#1e40af">"Learned" 习得</text>
-        <line x1="100" y1="249" x2="350" y2="249" stroke="#1e40af" stroke-opacity=".2" stroke-width="1"/>
-        <text x="225" y="270" text-anchor="middle" font-size="11" fill="#1e3a8a">▸ Emotion/desire are natural; how we love/marry is cultural</text>
-        <text x="225" y="287" text-anchor="middle" font-size="10" fill="#3b82f6">情感欲望是天生的；如何相爱结婚是文化约定的</text>
-        <text x="225" y="308" text-anchor="middle" font-size="11" fill="#1e3a8a">▸ Hunger is natural; how we eat is cultural</text>
-
-        <circle cx="440" cy="268" r="18" fill="url(#vsBadge)"/>
-        <text x="440" y="274" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">VS</text>
-
-        <rect x="490" y="215" width="330" height="105" rx="12" fill="url(#natGrad)" filter="url(#s10shadow)"/>
-        <text x="655" y="241" text-anchor="middle" font-size="15" font-weight="700" fill="#166534">"Instinctive" 本能</text>
-        <line x1="530" y1="249" x2="780" y2="249" stroke="#166534" stroke-opacity=".2" stroke-width="1"/>
-        <text x="655" y="270" text-anchor="middle" font-size="11" fill="#14532d">▸ Natural emotions and desires</text>
-        <text x="655" y="287" text-anchor="middle" font-size="10" fill="#22c55e">天生的情感与欲望</text>
-        <text x="655" y="308" text-anchor="middle" font-size="11" fill="#14532d">▸ Biological hunger and survival instincts</text>
-      </svg>
+    <div class="culture-compare anim" data-order="2">
+      <h3><span lang="en">Culture vs. Nature</span><span class="zh" lang="zh-CN">文化与自然的对照</span></h3>
+      <div class="culture-compare-group"><h4><span lang="en">Dimension 1: Human-made vs. Innate</span><span class="zh" lang="zh-CN">维度一：人造与天生</span></h4><div class="culture-compare-grid"><article class="culture-compare-card cultural"><h4><span lang="en">Human-made</span><span class="zh" lang="zh-CN">人造</span></h4><ul><li><span lang="en">Use our hands and bodies to interact with the environment.</span><span class="zh" lang="zh-CN">运用双手和身体与环境互动</span></li><li><span lang="en">Invent tools such as smartphones, hammers, and cars.</span><span class="zh" lang="zh-CN">发明特定工具（智能手机、锤子、汽车）</span></li></ul></article><article class="culture-compare-card natural"><h4><span lang="en">Innate</span><span class="zh" lang="zh-CN">天生</span></h4><ul><li><span lang="en">A biological drive to form groups and bonds for survival.</span><span class="zh" lang="zh-CN">为生存组成群体、建立联结的生物驱动</span></li><li><span lang="en">Basic needs for food, rest, and safety.</span><span class="zh" lang="zh-CN">对食物、休息与安全的基本需求</span></li></ul></article></div></div>
+      <div class="culture-compare-group"><h4><span lang="en">Dimension 2: Learned vs. Instinctive</span><span class="zh" lang="zh-CN">维度二：习得与本能</span></h4><div class="culture-compare-grid"><article class="culture-compare-card cultural"><h4><span lang="en">Learned</span><span class="zh" lang="zh-CN">习得</span></h4><ul><li><span lang="en">Cultures shape how people express love and form marriages.</span><span class="zh" lang="zh-CN">如何表达爱意与建立婚姻关系受到文化影响</span></li><li><span lang="en">Cultures shape what and how people eat.</span><span class="zh" lang="zh-CN">吃什么以及怎么吃受到文化影响</span></li></ul></article><article class="culture-compare-card natural"><h4><span lang="en">Instinctive</span><span class="zh" lang="zh-CN">本能</span></h4><ul><li><span lang="en">Innate emotions and desires.</span><span class="zh" lang="zh-CN">天生的情感与欲望</span></li><li><span lang="en">Biological hunger and survival instincts.</span><span class="zh" lang="zh-CN">生理饥饿感与生存本能</span></li></ul></article></div></div>
     </div>
   </div>
 </section>
@@ -1513,11 +1712,24 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
     <p class="slide-subtitle anim" data-order="0" style="margin-bottom:.8rem">用文化洋葱模型解构摩梭大家庭与走婚</p>
     <div class="onion-practice anim" data-order="1" id="mosuoOnionPractice">
       <div class="onion-left">
+        <div class="onion-diagram">
         <div class="onion-canvas" id="onionCanvas" aria-label="文化洋葱模型分类区">
-          <div class="onion-ring onion-outer" data-layer="outer" aria-label="表层 Observable practices"><div class="onion-label">表层<small>OBSERVABLE PRACTICES</small></div></div>
-          <div class="onion-ring onion-middle" data-layer="middle" aria-label="中层 Norms and values"><div class="onion-label">中层<small>NORMS &amp; VALUES</small></div></div>
-          <div class="onion-ring onion-core" data-layer="core" aria-label="核心层 Basic assumptions"><div class="onion-label">核心<small>BASIC ASSUMPTIONS</small></div></div>
+          <div class="onion-ring onion-outer" data-layer="outer" aria-label="表层 Observable practices"></div>
+          <div class="onion-ring onion-middle" data-layer="middle" aria-label="中层 Norms and values"></div>
+          <div class="onion-ring onion-core" data-layer="core" aria-label="核心层 Basic assumptions"></div>
+          <svg class="onion-leaders" viewBox="0 0 100 100" aria-hidden="true">
+            <g fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M79 18 L85 16.7 H102" stroke="#3b82f6"/><path d="M77 44 L85 50 H102" stroke="#0d9488"/><path d="M60 61 L76 83.3 H102" stroke="#1e3a8a"/>
+            </g>
+            <circle cx="79" cy="18" r="1.5" fill="#3b82f6" stroke="white"/><circle cx="77" cy="44" r="1.5" fill="#0d9488" stroke="white"/><circle cx="60" cy="61" r="1.5" fill="#1e3a8a" stroke="white"/>
+          </svg>
           <div class="onion-markers" id="onionMarkers" aria-hidden="true"></div>
+        </div>
+        <ul class="onion-callouts">
+          <li class="outer"><span lang="en">Outer layer · Observable practices</span><span lang="zh-CN">表层 · 可观察的做法</span></li>
+          <li class="middle"><span lang="en">Middle layer · Norms and values</span><span lang="zh-CN">中层 · 规范与价值观</span></li>
+          <li class="core"><span lang="en">Core · Basic assumptions</span><span lang="zh-CN">核心 · 基本假设</span></li>
+        </ul>
         </div>
         <p class="onion-help">在每条文化线索右侧<b>选择层级</b>；可以随时改选，或退回“未选择”。圆圈中的编号同步显示你的判断。</p>
         <div class="onion-results" id="onionResults"></div>
@@ -1586,7 +1798,7 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
   <div class="slide-inner" style="max-width:1100px;text-align:center">
     <h2 class="slide-title anim" data-order="0" style="font-size:2.2rem">2. Culture Shock</h2>
     <p class="slide-subtitle anim" data-order="0" style="font-size:1.3rem">文化休克（文化休克）</p>
-    <div style="margin-top:2rem;display:flex;gap:2rem;justify-content:center;align-items:flex-start;flex-wrap:wrap">
+    <div class="shock-video-grid" style="margin-top:2rem;display:flex;gap:2rem;justify-content:center;align-items:flex-start;flex-wrap:wrap">
       <div class="mosuo-video-zone anim" data-order="1" style="width:min(300px,42vw);min-height:600px" aria-label="American in Korea 视频区">
         <div class="mosuo-video-box" id="koreaVideoBox">
           <div class="mosuo-video-head" id="koreaVideoHead"><strong>American in Korea</strong><button id="koreaVideoFullscreen" type="button" aria-pressed="false" title="全屏 / Fullscreen" aria-label="全屏播放">全屏</button></div>
@@ -1609,10 +1821,10 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
     <h2 class="slide-title anim" data-order="0">Case: American Teacher and Her Japanese Students</h2>
     <p class="slide-subtitle anim" data-order="0">案例：美国教师与她的日本学生</p>
     <div class="def-box anim" data-order="1" style="font-size:.92rem;line-height:1.82;max-height:58vh;overflow-y:auto;padding-right:1.15rem">
-      <p class="zh"><strong>中文：</strong>简是一位在美国任教的美国教师，她刚开始给一群日本学生教授英语。她希望以较正式的方式进一步了解这些学生，于是邀请他们到自己家中参加聚会。学生们在晚上8点整一起到达。他们似乎很享受这场聚会：大家跳舞、唱歌，并吃掉了大部分食物。大约晚上10点，一名学生对老师说：“我想我该离开了。非常感谢您举办这次聚会。”随后，其他学生也都站起身准备离开，最后所有人同时离开了。简感到很受伤。</p>
-      <div style="height:1px;background:#cbd5e1;margin:1rem 0"></div>
-      <p class="en"><strong>English:</strong> Jane, an American teacher in the US, had just started teaching English to a group of Japanese students. She wanted to get to know the students more formally, so she invited them to her house for a party. The students all arrived together at exactly 8:00 p.m. They seemed to enjoy the party: they danced, sang, and ate most of the food. At about 10:00 p.m., one of the students said to the teacher, “I think it’s time for me to leave. Thank you very much for the party.” Then all the other students got up to go, and all left at the same time. Jane felt hurt.</p>
-      <p style="margin-top:1rem;color:var(--primary);font-weight:650">💡 思考 / Think: Why did the students leave together, and why did Jane feel hurt? 学生为什么一起离开？简为什么感到受伤？</p>
+      <p class="en" lang="en"><strong>English:</strong> Jane, an American teacher in the US, had just started teaching English to a group of Japanese students. She wanted to get to know the students more formally, so she invited them to her house for a party. The students all arrived together at exactly 8:00 p.m. They seemed to enjoy the party: they danced, sang, and ate most of the food. At about 10:00 p.m., one of the students said to the teacher, “I think it’s time for me to leave. Thank you very much for the party.” Then all the other students got up to go, and all left at the same time. Jane felt hurt.</p>
+      <div style="height:1px;background:#cbd5e1;margin:.55rem 0"></div>
+      <p class="zh" lang="zh-CN"><strong>中文 · </strong>简是一位在美国任教的美国教师，她刚开始给一群日本学生教授英语。她希望以较正式的方式进一步了解这些学生，于是邀请他们到自己家中参加聚会。学生们在晚上8点整一起到达。他们似乎很享受这场聚会：大家跳舞、唱歌，并吃掉了大部分食物。大约晚上10点，一名学生对老师说：“我想我该离开了。非常感谢您举办这次聚会。”随后，其他学生也都站起身准备离开，最后所有人同时离开了。简感到很受伤。</p>
+      <p style="margin-top:1rem;color:var(--primary);font-weight:650"><span lang="en">💡 Think: Why did the students leave together, and why did Jane feel hurt?</span><span class="zh" lang="zh-CN">学生为什么一起离开？简为什么感到受伤？</span></p>
     </div>
   </div>
 </section>
@@ -2007,40 +2219,39 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
   <div class="reading-head" id="interpreterVideoHead"><strong id="interpreterVideoTitle">🎬 文化翻译官</strong><div class="brag-video-head-actions"><button id="interpreterVideoFullscreen" type="button" aria-pressed="false">全屏</button><button class="reading-close" id="closeInterpreterVideo" type="button" aria-label="关闭">×</button></div></div>
   <div class="brag-video-body"><div class="brag-video-frame"><video id="interpreterVideo" controls playsinline preload="metadata" aria-label="文化翻译官视频案例"><source src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter1/1.2%20culture%20interpretor.mp4" type="video/mp4">您的浏览器不支持视频播放。</video></div></div>
 </aside>
-<aside class="reading-win" id="cultureReading" role="dialog" aria-modal="true" aria-labelledby="cultureReadingTitle" aria-hidden="true">
-  <div class="reading-head" id="cultureReadingHead"><strong id="cultureReadingTitle">📖 延伸阅读 / Further Reading</strong><button class="reading-close" id="closeCultureReading" type="button" aria-label="关闭">×</button></div>
+<aside class="reading-win" id="cultureReading" data-reading-bilingual role="dialog" aria-modal="true" aria-labelledby="cultureReadingTitle" aria-hidden="true">
+  <div class="reading-head" id="cultureReadingHead"><strong id="cultureReadingTitle"><span class="reading-en" lang="en">📖 Further Reading</span><span class="reading-zh" lang="zh-CN">延伸阅读</span><span class="reading-th" lang="th">อ่านเพิ่มเติม</span><span class="reading-fr" lang="fr">📖 Pour aller plus loin</span><span class="reading-id" lang="id">📖 Bacaan Lanjutan</span><span class="reading-lo" lang="lo">📖 ອ່ານເພີ່ມເຕີມ</span><span class="reading-ur" lang="ur" dir="rtl">📖 مزید مطالعہ</span></strong><button class="reading-close" id="closeCultureReading" type="button" aria-label="Close / 关闭">×</button></div>
   <div class="reading-body">
-    <h3>The Culture Compass: Using Early Insights to Guide Integration Planning</h3>
-    <p class="reading-meta">Jocelyn Chao, Rebecca Kaetzler, Kameron Kordestani &amp; Emily O’Loughlin · McKinsey &amp; Company · 29 February 2024</p>
+    <h3><span class="reading-en" lang="en">The Culture Compass: Using Early Insights to Guide Integration Planning</span><span class="reading-zh" lang="zh-CN">文化指南针：利用早期洞察指导整合规划</span><span class="reading-th" lang="th">เข็มทิศวัฒนธรรม: ใช้ข้อมูลเชิงลึกตั้งแต่ต้นเพื่อวางแผนการบูรณาการ</span><span class="reading-fr" lang="fr">La boussole culturelle : éclairer la planification de l’intégration dès les premières étapes</span><span class="reading-id" lang="id">Kompas Budaya: Memanfaatkan Temuan Awal untuk Merencanakan Integrasi</span><span class="reading-lo" lang="lo">ເຂັມທິດວັດທະນະທຳ: ໃຊ້ຂໍ້ຄົ້ນພົບແຕ່ຕົ້ນເພື່ອວາງແຜນລວມກິດຈະການ</span><span class="reading-ur" lang="ur" dir="rtl">ثقافتی قطب نما: انضمام کی منصوبہ بندی میں ابتدائی معلومات کا استعمال</span></h3>
     <div class="reading-summary">
-      <p><strong>参考文献：</strong>Jocelyn Chao、Rebecca Kaetzler、Kameron Kordestani 等：《文化指南针：利用早期洞察指导整合规划》[R]，麦肯锡咨询公司，2024-02-29。</p>
-      <p style="margin-top:.65rem"><strong>调研依据：</strong>麦肯锡于2023年1月调研近1,100位全球并购负责人，其中<strong>44%</strong>的受访者将“文化不匹配”以及“收购方与目标企业之间的组织摩擦”列为整合失败的首要原因。</p>
+      <p><span class="reading-en" lang="en"><strong>Source.</strong> Jocelyn Chao, Rebecca Kaetzler, Kameron Kordestani and Emily O’Loughlin, McKinsey &amp; Company, 29 February 2024.</span><span class="reading-zh" lang="zh-CN"><strong>参考文献。</strong>Jocelyn Chao、Rebecca Kaetzler、Kameron Kordestani 和 Emily O’Loughlin，麦肯锡咨询公司，2024年2月29日。</span><span class="reading-th" lang="th"><strong>แหล่งอ้างอิง</strong>Jocelyn Chao, Rebecca Kaetzler, Kameron Kordestani และ Emily O’Loughlin, McKinsey &amp; Company, 29 กุมภาพันธ์ 2024</span><span class="reading-fr" lang="fr"><strong>Source.</strong> Jocelyn Chao, Rebecca Kaetzler, Kameron Kordestani et Emily O’Loughlin, McKinsey &amp; Company, 29 février 2024.</span><span class="reading-id" lang="id"><strong>Sumber.</strong> Jocelyn Chao, Rebecca Kaetzler, Kameron Kordestani, dan Emily O’Loughlin, McKinsey &amp; Company, 29 Februari 2024.</span><span class="reading-lo" lang="lo"><strong>ແຫຼ່ງຂໍ້ມູນ.</strong> Jocelyn Chao, Rebecca Kaetzler, Kameron Kordestani ແລະ Emily O’Loughlin, McKinsey &amp; Company, 29 ກຸມພາ 2024.</span><span class="reading-ur" lang="ur" dir="rtl"><strong>ماخذ۔</strong> Jocelyn Chao، Rebecca Kaetzler، Kameron Kordestani اور Emily O’Loughlin، <bdi dir="ltr">McKinsey &amp; Company</bdi>، <bdi dir="ltr">29</bdi> فروری <bdi dir="ltr">2024</bdi>۔</span></p>
+      <p><span class="reading-en" lang="en"><strong>Survey evidence.</strong> In McKinsey’s January 2023 survey of nearly 1,100 M&amp;A leaders, 44% named poor cultural fit and friction between the acquirer and the target among the leading reasons integrations fail.</span><span class="reading-zh" lang="zh-CN"><strong>调研依据。</strong>麦肯锡于2023年1月调研了近1,100位并购负责人。其中44%的受访者把文化不匹配以及收购方与目标企业之间的摩擦列为整合失败的主要原因。</span><span class="reading-th" lang="th"><strong>ข้อมูลจากการสำรวจ</strong>ในเดือนมกราคม 2023 McKinsey สำรวจผู้รับผิดชอบด้านการควบรวมและซื้อกิจการเกือบ 1,100 คน โดย 44% ระบุว่าความไม่สอดคล้องทางวัฒนธรรมและความขัดแย้งระหว่างผู้ซื้อกับบริษัทเป้าหมายเป็นหนึ่งในสาเหตุสำคัญที่ทำให้การบูรณาการล้มเหลว</span><span class="reading-fr" lang="fr"><strong>Données de l’enquête.</strong> En janvier 2023, McKinsey a interrogé près de 1 100 responsables de fusions-acquisitions. Parmi eux, 44 % ont cité l’incompatibilité culturelle et les frictions entre l’acquéreur et l’entreprise cible parmi les principales causes d’échec de l’intégration.</span><span class="reading-id" lang="id"><strong>Temuan survei.</strong> Pada Januari 2023, McKinsey mensurvei hampir 1.100 pemimpin yang menangani merger dan akuisisi. Sebanyak 44% menyebut ketidakcocokan budaya dan gesekan antara pihak pengakuisisi dan perusahaan target sebagai penyebab utama kegagalan integrasi.</span><span class="reading-lo" lang="lo"><strong>ຜົນການສຳຫຼວດ.</strong> ໃນເດືອນມັງກອນ 2023, McKinsey ສຳຫຼວດຜູ້ນຳດ້ານການຄວບລວມແລະຊື້ກິດຈະການເກືອບ 1,100 ຄົນ. 44% ລະບຸວ່າ ຄວາມບໍ່ເຂົ້າກັນທາງວັດທະນະທຳ ແລະ ຄວາມຂັດແຍ່ງລະຫວ່າງຜູ້ຊື້ກັບບໍລິສັດເປົ້າໝາຍ ເປັນສາເຫດສຳຄັນທີ່ເຮັດໃຫ້ການລວມກິດຈະການລົ້ມເຫຼວ.</span><span class="reading-ur" lang="ur" dir="rtl"><strong>سروے کے نتائج۔</strong> جنوری <bdi dir="ltr">2023</bdi> میں McKinsey نے انضمام اور خریداری کے تقریباً <bdi dir="ltr">1,100</bdi> ذمہ داران سے سروے کیا۔ <bdi dir="ltr">44%</bdi> نے ثقافتی عدم مطابقت اور خریدار و ہدف کمپنی کے درمیان رگڑ کو انضمام کی ناکامی کی اہم وجوہ میں شمار کیا۔</span></p>
     </div>
-    <h4>五大文化指南针属性 · Five Culture-Compass Attributes</h4>
+    <h4><span class="reading-en" lang="en">Five Dimensions of the Culture Compass</span><span class="reading-zh" lang="zh-CN">文化指南针的五个维度</span><span class="reading-th" lang="th">เข็มทิศวัฒนธรรมห้ามิติ</span><span class="reading-fr" lang="fr">Les cinq dimensions de la boussole culturelle</span><span class="reading-id" lang="id">Lima Dimensi Kompas Budaya</span><span class="reading-lo" lang="lo">ຫ້າມິຕິຂອງເຂັມທິດວັດທະນະທຳ</span><span class="reading-ur" lang="ur" dir="rtl">ثقافتی قطب نما کے پانچ پہلو</span></h4>
     <ul>
-      <li><strong>Talent · 人才</strong></li>
-      <li><strong>Role clarity · 角色清晰</strong></li>
-      <li><strong>Performance management · 绩效管理</strong></li>
-      <li><strong>Customer focus · 客户焦点</strong></li>
-      <li><strong>Decision-making · 决策</strong></li>
+      <li><span class="reading-en" lang="en">Talent</span><span class="reading-zh" lang="zh-CN">人才</span><span class="reading-th" lang="th">บุคลากร</span><span class="reading-fr" lang="fr">Gestion des talents</span><span class="reading-id" lang="id">Talenta</span><span class="reading-lo" lang="lo">ບຸກຄະລາກອນ</span><span class="reading-ur" lang="ur" dir="rtl">اہم صلاحیتوں اور افراد کا انتظام</span></li>
+      <li><span class="reading-en" lang="en">Role clarity</span><span class="reading-zh" lang="zh-CN">角色与职责清晰</span><span class="reading-th" lang="th">ความชัดเจนของบทบาทและหน้าที่</span><span class="reading-fr" lang="fr">Clarté des rôles et des responsabilités</span><span class="reading-id" lang="id">Kejelasan peran dan tanggung jawab</span><span class="reading-lo" lang="lo">ຄວາມຊັດເຈນຂອງບົດບາດແລະໜ້າທີ່</span><span class="reading-ur" lang="ur" dir="rtl">کرداروں اور ذمہ داریوں کی وضاحت</span></li>
+      <li><span class="reading-en" lang="en">Performance management</span><span class="reading-zh" lang="zh-CN">绩效管理</span><span class="reading-th" lang="th">การบริหารผลการปฏิบัติงาน</span><span class="reading-fr" lang="fr">Gestion de la performance</span><span class="reading-id" lang="id">Manajemen kinerja</span><span class="reading-lo" lang="lo">ການບໍລິຫານຜົນການເຮັດວຽກ</span><span class="reading-ur" lang="ur" dir="rtl">کارکردگی کا انتظام</span></li>
+      <li><span class="reading-en" lang="en">Customer focus</span><span class="reading-zh" lang="zh-CN">以客户为中心</span><span class="reading-th" lang="th">การให้ความสำคัญกับลูกค้า</span><span class="reading-fr" lang="fr">Orientation client</span><span class="reading-id" lang="id">Fokus pada pelanggan</span><span class="reading-lo" lang="lo">ການໃຫ້ລູກຄ້າເປັນສູນກາງ</span><span class="reading-ur" lang="ur" dir="rtl">صارف پر توجہ</span></li>
+      <li><span class="reading-en" lang="en">Decision-making</span><span class="reading-zh" lang="zh-CN">决策</span><span class="reading-th" lang="th">การตัดสินใจ</span><span class="reading-fr" lang="fr">Prise de décision</span><span class="reading-id" lang="id">Pengambilan keputusan</span><span class="reading-lo" lang="lo">ການຕັດສິນໃຈ</span><span class="reading-ur" lang="ur" dir="rtl">فیصلہ سازی</span></li>
     </ul>
-    <p style="margin-top:.55rem">这些指标来源于麦肯锡组织健康指数（Organizational Health Index，OHI），并与企业股东总回报（Total Shareholder Return，TSR）呈正相关。</p>
-    <h4>核心启示 · Key Takeaways</h4>
+    <p><span class="reading-en" lang="en">McKinsey’s Organizational Health Index (OHI) research links these dimensions to stronger total shareholder returns (TSR).</span><span class="reading-zh" lang="zh-CN">麦肯锡的组织健康指数（OHI）研究发现，这些维度与较好的股东总回报（TSR）相关。</span><span class="reading-th" lang="th">งานวิจัยดัชนีสุขภาวะองค์การ (OHI) ของ McKinsey พบว่ามิติเหล่านี้สัมพันธ์กับผลตอบแทนรวมของผู้ถือหุ้น (TSR) ที่ดีกว่า</span><span class="reading-fr" lang="fr">Les recherches de McKinsey sur l’indice de santé organisationnelle (OHI) associent ces dimensions à un meilleur rendement total pour les actionnaires (TSR).</span><span class="reading-id" lang="id">Penelitian McKinsey tentang Indeks Kesehatan Organisasi (OHI) menemukan bahwa dimensi-dimensi ini berkaitan dengan imbal hasil total pemegang saham (TSR) yang lebih baik.</span><span class="reading-lo" lang="lo">ການສຶກສາດັດຊະນີສຸຂະພາບອົງການ (OHI) ຂອງ McKinsey ພົບວ່າມິຕິເຫຼົ່ານີ້ສຳພັນກັບຜົນຕອບແທນລວມຂອງຜູ້ຖືຮຸ້ນ (TSR) ທີ່ດີຂຶ້ນ.</span><span class="reading-ur" lang="ur" dir="rtl">McKinsey کی تنظیمی صحت کے اشاریے <bdi dir="ltr">(OHI)</bdi> سے متعلق تحقیق میں ان پہلوؤں کا تعلق حصص داروں کی بہتر مجموعی واپسی <bdi dir="ltr">(TSR)</bdi> سے پایا گیا۔</span></p>
+    <h4><span class="reading-en" lang="en">Key Takeaways</span><span class="reading-zh" lang="zh-CN">核心启示</span><span class="reading-th" lang="th">ข้อคิดสำคัญ</span><span class="reading-fr" lang="fr">Points clés</span><span class="reading-id" lang="id">Pokok Pembelajaran</span><span class="reading-lo" lang="lo">ຂໍ້ຄິດສຳຄັນ</span><span class="reading-ur" lang="ur" dir="rtl">اہم نکات</span></h4>
     <ol>
-      <li><strong>文化评估不要等到交易官宣之后：</strong>尽调阶段即可启动文化风险研判，并让早期洞察进入整合规划。</li>
-      <li><strong>区分两类差异：</strong>既要考虑国家文化差异，也要分析企业内部管理实践和工作方式的差异。</li>
-      <li><strong>不以文化完全同化为目标：</strong>重点是识别可能妨碍价值实现或人才保留的摩擦风险，同时保留双方文化优势。</li>
-      <li><strong>把诊断转化为行动：</strong>围绕人才、角色、绩效、客户和决策形成明确的领导责任、沟通机制与实施方案。</li>
-      <li><strong>从实践中理解框架：</strong>原文结合3个真实并购整合案例，展示文化洞察如何改变具体的整合决策。</li>
+      <li><span class="reading-en" lang="en"><strong>Assess culture early.</strong> Begin during due diligence and use the findings to shape integration plans before the deal is announced.</span><span class="reading-zh" lang="zh-CN"><strong>及早评估文化。</strong>在尽职调查阶段启动评估，将早期发现纳入交易公告前的整合规划。</span><span class="reading-th" lang="th"><strong>ประเมินวัฒนธรรมตั้งแต่เนิ่น ๆ</strong>เริ่มประเมินในขั้นตรวจสอบกิจการ และนำข้อค้นพบเบื้องต้นไปใช้วางแผนบูรณาการก่อนประกาศข้อตกลง</span><span class="reading-fr" lang="fr"><strong>Évaluer la culture dès le départ.</strong> Commencez au stade de la vérification préalable et utilisez les premiers constats pour préparer l’intégration avant l’annonce de l’opération.</span><span class="reading-id" lang="id"><strong>Nilai budaya sejak awal.</strong> Mulailah pada tahap uji tuntas dan gunakan temuan awal untuk merencanakan integrasi sebelum transaksi diumumkan.</span><span class="reading-lo" lang="lo"><strong>ປະເມີນວັດທະນະທຳແຕ່ຕົ້ນ.</strong> ເລີ່ມໃນຂັ້ນກວດສອບກິດຈະການ ແລະ ໃຊ້ຂໍ້ຄົ້ນພົບເພື່ອວາງແຜນການລວມກ່ອນປະກາດຂໍ້ຕົກລົງ.</span><span class="reading-ur" lang="ur" dir="rtl"><strong>ابتدا ہی میں ثقافت کا جائزہ لیں۔</strong> سودے کی پیشگی جانچ کے مرحلے سے آغاز کریں اور اعلان سے پہلے انضمام کی منصوبہ بندی میں ابتدائی نتائج استعمال کریں۔</span></li>
+      <li><span class="reading-en" lang="en"><strong>Distinguish national and organizational differences.</strong> Examine both national context and how each company manages and organizes its work.</span><span class="reading-zh" lang="zh-CN"><strong>区分国家文化和组织差异。</strong>既考虑国家文化背景，也比较两家企业的管理实践和工作方式。</span><span class="reading-th" lang="th"><strong>แยกความแตกต่างด้านวัฒนธรรมระดับชาติออกจากความแตกต่างระดับองค์การ</strong>พิจารณาบริบทวัฒนธรรมของแต่ละประเทศ พร้อมทั้งเปรียบเทียบแนวทางบริหารและวิธีทำงานของทั้งสองบริษัท</span><span class="reading-fr" lang="fr"><strong>Distinguer les différences nationales et organisationnelles.</strong> Examinez le contexte culturel de chaque pays ainsi que les pratiques de gestion et les méthodes de travail des deux entreprises.</span><span class="reading-id" lang="id"><strong>Bedakan perbedaan budaya nasional dan organisasi.</strong> Pertimbangkan konteks budaya negara serta praktik manajemen dan cara kerja kedua perusahaan.</span><span class="reading-lo" lang="lo"><strong>ແຍກຄວາມແຕກຕ່າງລະດັບຊາດແລະອົງການ.</strong> ພິຈາລະນາທັງບໍລິບົດຂອງປະເທດ ແລະ ປຽບທຽບການບໍລິຫານກັບວິທີເຮັດວຽກຂອງສອງບໍລິສັດ.</span><span class="reading-ur" lang="ur" dir="rtl"><strong>قومی اور تنظیمی فرق الگ کریں۔</strong> قومی ثقافتی پس منظر کے ساتھ دونوں کمپنیوں کے انتظامی طریقوں اور کام کرنے کے انداز کا بھی جائزہ لیں۔</span></li>
+      <li><span class="reading-en" lang="en"><strong>Preserve strengths on both sides.</strong> Focus on friction that could delay value creation or cause key people to leave.</span><span class="reading-zh" lang="zh-CN"><strong>保留双方的文化优势。</strong>重点识别可能延缓价值实现或导致关键人才流失的摩擦。</span><span class="reading-th" lang="th"><strong>รักษาจุดแข็งทางวัฒนธรรมของทั้งสองฝ่าย</strong>ระบุความขัดแย้งที่อาจทำให้การสร้างมูลค่าล่าช้าหรือทำให้สูญเสียบุคลากรสำคัญ</span><span class="reading-fr" lang="fr"><strong>Préserver les points forts des deux parties.</strong> Repérez les frictions qui pourraient retarder la création de valeur ou provoquer le départ de collaborateurs clés.</span><span class="reading-id" lang="id"><strong>Pertahankan kekuatan kedua pihak.</strong> Perhatikan gesekan yang dapat menunda penciptaan nilai atau membuat karyawan kunci mengundurkan diri.</span><span class="reading-lo" lang="lo"><strong>ຮັກສາຈຸດແຂງຂອງສອງຝ່າຍ.</strong> ຊອກຫາຄວາມຂັດແຍ່ງທີ່ອາດຊະລໍການສ້າງມູນຄ່າ ຫຼື ເຮັດໃຫ້ບຸກຄະລາກອນສຳຄັນລາອອກ.</span><span class="reading-ur" lang="ur" dir="rtl"><strong>دونوں طرف کی خوبیوں کو برقرار رکھیں۔</strong> ایسی رگڑ تلاش کریں جو متوقع فائدے میں تاخیر یا کلیدی افراد کے ادارہ چھوڑنے کا سبب بن سکتی ہے۔</span></li>
+      <li><span class="reading-en" lang="en"><strong>Turn findings into action.</strong> Use the five dimensions to assign responsibilities, plan communication and decide how to carry out the integration.</span><span class="reading-zh" lang="zh-CN"><strong>把诊断转化为行动。</strong>围绕五个维度明确负责人、沟通安排和实施方案。</span><span class="reading-th" lang="th"><strong>นำผลการประเมินไปสู่การปฏิบัติ</strong>ใช้ทั้งห้ามิติเพื่อกำหนดผู้รับผิดชอบ วางแผนการสื่อสาร และระบุแนวทางดำเนินงาน</span><span class="reading-fr" lang="fr"><strong>Passer du diagnostic à l’action.</strong> Appuyez-vous sur les cinq dimensions pour attribuer les responsabilités, organiser la communication et planifier la mise en œuvre.</span><span class="reading-id" lang="id"><strong>Tindak lanjuti temuan.</strong> Gunakan kelima dimensi untuk menetapkan tanggung jawab, merencanakan komunikasi, dan menentukan cara melaksanakan integrasi.</span><span class="reading-lo" lang="lo"><strong>ນຳຂໍ້ຄົ້ນພົບໄປປະຕິບັດ.</strong> ໃຊ້ຫ້າມິຕິເພື່ອລະບຸຜູ້ຮັບຜິດຊອບ, ວາງແຜນການສື່ສານ ແລະ ກຳນົດວິທີດຳເນີນການ.</span><span class="reading-ur" lang="ur" dir="rtl"><strong>نتائج کو عمل میں لائیں۔</strong> ان پانچ پہلوؤں کی مدد سے ذمہ داریاں تفویض کریں، رابطے کی منصوبہ بندی کریں اور انضمام کے عملی اقدامات طے کریں۔</span></li>
+      <li><span class="reading-en" lang="en"><strong>Learn from actual deals.</strong> The article shows how cultural findings influenced decisions in several real integrations.</span><span class="reading-zh" lang="zh-CN"><strong>结合真实案例理解框架。</strong>原文用多个实际案例说明文化洞察如何改变整合决策。</span><span class="reading-th" lang="th"><strong>เรียนรู้กรอบแนวคิดจากกรณีจริง</strong>บทความยกหลายกรณีจริงเพื่อแสดงว่าความเข้าใจด้านวัฒนธรรมส่งผลต่อการตัดสินใจเรื่องการบูรณาการอย่างไร</span><span class="reading-fr" lang="fr"><strong>Tirer des enseignements de cas réels.</strong> L’article montre comment la compréhension des différences culturelles a orienté les décisions dans plusieurs opérations d’intégration.</span><span class="reading-id" lang="id"><strong>Pelajari transaksi nyata.</strong> Artikel ini menunjukkan bagaimana temuan tentang budaya memengaruhi keputusan dalam beberapa proses integrasi.</span><span class="reading-lo" lang="lo"><strong>ຮຽນຈາກກໍລະນີຈິງ.</strong> ບົດຄວາມຊີ້ໃຫ້ເຫັນວ່າ ການເຂົ້າໃຈວັດທະນະທຳມີຜົນຕໍ່ການຕັດສິນໃຈໃນຫຼາຍກໍລະນີລວມກິດຈະການ.</span><span class="reading-ur" lang="ur" dir="rtl"><strong>حقیقی سودوں سے سیکھیں۔</strong> مضمون میں کئی مثالیں ہیں جن میں ثقافتی معلومات نے انضمام کے فیصلوں پر اثر ڈالا۔</span></li>
     </ol>
-    <h4>联系盈塑案例思考 · Apply to the Yingsu Case</h4>
+    <h4><span class="reading-en" lang="en">Apply the Framework to the Yingsu Case</span><span class="reading-zh" lang="zh-CN">联系盈塑案例思考</span><span class="reading-th" lang="th">ประยุกต์กรอบแนวคิดกับกรณี Yingsu</span><span class="reading-fr" lang="fr">Appliquer le cadre au cas Yingsu</span><span class="reading-id" lang="id">Menerapkan Kerangka pada Kasus Yingsu</span><span class="reading-lo" lang="lo">ນຳກອບແນວຄິດໄປໃຊ້ກັບກໍລະນີ Yingsu</span><span class="reading-ur" lang="ur" dir="rtl">Yingsu کے کیس پر اس طریقے کا اطلاق</span></h4>
     <ul>
-      <li>中国总部与马来西亚工厂可能在哪些管理习惯上产生差异？</li>
-      <li>这些差异会怎样影响沟通、授权、员工关系与生产协作？</li>
-      <li>如果你是项目负责人，会在工厂建设和运营的哪个阶段开始文化诊断？</li>
+      <li><span class="reading-en" lang="en">Which management practices might differ between the Chinese headquarters and the Malaysian plant?</span><span class="reading-zh" lang="zh-CN">中国总部与马来西亚工厂可能在哪些管理实践上存在差异？</span><span class="reading-th" lang="th">สำนักงานใหญ่ในจีนกับโรงงานในมาเลเซียอาจมีแนวปฏิบัติด้านการบริหารต่างกันในเรื่องใดบ้าง</span><span class="reading-fr" lang="fr">Quelles pratiques de gestion pourraient différer entre le siège chinois et l’usine malaisienne ?</span><span class="reading-id" lang="id">Apa saja praktik manajemen yang mungkin berbeda antara kantor pusat di Tiongkok dan pabrik di Malaysia?</span><span class="reading-lo" lang="lo">ວິທີບໍລິຫານໃດອາດແຕກຕ່າງກັນລະຫວ່າງສຳນັກງານໃຫຍ່ໃນຈີນກັບໂຮງງານໃນມາເລເຊຍ?</span><span class="reading-ur" lang="ur" dir="rtl">چین کے صدر دفتر اور ملائیشیا کے کارخانے میں انتظام کے کون سے طریقے مختلف ہو سکتے ہیں؟</span></li>
+      <li><span class="reading-en" lang="en">How might these differences affect communication, delegation, employee relations and coordination on the production floor?</span><span class="reading-zh" lang="zh-CN">这些差异会怎样影响沟通、授权、员工关系与生产协作？</span><span class="reading-th" lang="th">ความแตกต่างเหล่านี้อาจส่งผลอย่างไรต่อการสื่อสาร การมอบอำนาจ ความสัมพันธ์กับพนักงาน และการประสานงานฝ่ายผลิต</span><span class="reading-fr" lang="fr">Comment ces différences pourraient-elles influer sur la communication, la délégation, les relations avec le personnel et la coordination de la production ?</span><span class="reading-id" lang="id">Bagaimana perbedaan itu dapat memengaruhi komunikasi, pendelegasian, hubungan dengan karyawan, dan koordinasi di bagian produksi?</span><span class="reading-lo" lang="lo">ຄວາມແຕກຕ່າງນັ້ນອາດສົ່ງຜົນແນວໃດຕໍ່ການສື່ສານ, ການມອບອຳນາດ, ການພົວພັນກັບພະນັກງານ ແລະ ການປະສານງານການຜະລິດ?</span><span class="reading-ur" lang="ur" dir="rtl">یہ فرق رابطے، اختیارات کی تفویض، ملازمین سے تعلقات اور پیداوار میں باہمی تعاون کو کیسے متاثر کر سکتے ہیں؟</span></li>
+      <li><span class="reading-en" lang="en">If you led the project, when would you start assessing cultural differences during plant construction or operations?</span><span class="reading-zh" lang="zh-CN">如果你是项目负责人，会在工厂建设或运营的哪个阶段启动文化评估？</span><span class="reading-th" lang="th">หากคุณรับผิดชอบโครงการ คุณจะเริ่มประเมินวัฒนธรรมในช่วงใดของการก่อสร้างหรือการดำเนินงานของโรงงาน</span><span class="reading-fr" lang="fr">Si vous pilotiez le projet, à quel moment de la construction ou de l’exploitation de l’usine commenceriez-vous l’évaluation culturelle ?</span><span class="reading-id" lang="id">Jika Anda memimpin proyek ini, kapan Anda akan mulai menilai budaya: pada tahap pembangunan pabrik atau ketika pabrik mulai beroperasi?</span><span class="reading-lo" lang="lo">ຖ້າທ່ານນຳໂຄງການ ທ່ານຈະເລີ່ມປະເມີນວັດທະນະທຳໃນໄລຍະໃດຂອງການສ້າງ ຫຼື ດຳເນີນງານໂຮງງານ?</span><span class="reading-ur" lang="ur" dir="rtl">اگر آپ منصوبے کے ذمہ دار ہوں تو کارخانے کی تعمیر یا کام کے کس مرحلے میں ثقافت کا جائزہ شروع کریں گے؟</span></li>
     </ul>
-    <a class="reading-link" href="https://www.mckinsey.com/capabilities/m-and-a/our-insights/the-culture-compass-using-early-insights-to-guide-integration-planning" target="_blank" rel="noopener noreferrer">阅读麦肯锡英文原文 ↗</a>
-    <p class="reading-source">本文仅提供教学摘要；英文原文版权归 McKinsey &amp; Company 所有。</p>
+    <a class="reading-link" href="https://www.mckinsey.com/capabilities/m-and-a/our-insights/the-culture-compass-using-early-insights-to-guide-integration-planning" target="_blank" rel="noopener noreferrer"><span class="reading-en" lang="en">Read the Original Article on McKinsey’s Website ↗</span><span class="reading-zh" lang="zh-CN">阅读麦肯锡英文原文 ↗</span><span class="reading-th" lang="th">อ่านบทความต้นฉบับภาษาอังกฤษบนเว็บไซต์ McKinsey ↗</span><span class="reading-fr" lang="fr">Lire l’article original en anglais sur le site de McKinsey ↗</span><span class="reading-id" lang="id">Baca Artikel Asli Berbahasa Inggris di Situs McKinsey ↗</span><span class="reading-lo" lang="lo">ອ່ານບົດຄວາມພາສາອັງກິດຕົ້ນສະບັບຢູ່ເວັບໄຊ McKinsey ↗</span><span class="reading-ur" lang="ur" dir="rtl">McKinsey کی ویب سائٹ پر اصل انگریزی مضمون پڑھیں ↗</span></a>
+    <p class="reading-source"><span class="reading-en" lang="en">This teaching summary is based on an article copyrighted by McKinsey &amp; Company.</span><span class="reading-zh" lang="zh-CN">本页为教学摘要，英文原文版权归麦肯锡咨询公司所有。</span><span class="reading-th" lang="th">หน้านี้เป็นบทสรุปเพื่อการเรียนการสอน ลิขสิทธิ์บทความต้นฉบับเป็นของ McKinsey &amp; Company</span><span class="reading-fr" lang="fr">Ce résumé pédagogique s’appuie sur un article dont les droits appartiennent à McKinsey &amp; Company.</span><span class="reading-id" lang="id">Ringkasan pembelajaran ini disusun berdasarkan artikel yang hak ciptanya dimiliki oleh McKinsey &amp; Company.</span><span class="reading-lo" lang="lo">ບົດສະຫຼຸບນີ້ໃຊ້ເພື່ອການຮຽນການສອນ. ລິຂະສິດບົດຄວາມຕົ້ນສະບັບເປັນຂອງ McKinsey &amp; Company.</span><span class="reading-ur" lang="ur" dir="rtl">یہ تدریسی خلاصہ ایک ایسے مضمون پر مبنی ہے جس کے حقوق <bdi dir="ltr">McKinsey &amp; Company</bdi> کے پاس ہیں۔</span></p>
   </div>
 </aside>
 <aside class="reading-win onion-feedback" id="onionFeedback" role="dialog" aria-modal="true" aria-labelledby="onionFeedbackTitle" aria-hidden="true">
@@ -2206,7 +2417,7 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
     onionBank.replaceChildren(); onionMarkers.replaceChildren(); onionResults.replaceChildren();
     onionOrder.map(id => onionTerms.find(t => t.id === id)).forEach(t => {
       const card = document.createElement('div'); card.className = 'onion-term';
-      const copy = document.createElement('div'); copy.className = 'onion-term-copy'; copy.innerHTML = `<b>${onionLabel(t.id)}</b>${t.zh}<span class="term-en">${t.en}</span>`; card.append(copy);
+      const copy = document.createElement('div'); copy.className = 'onion-term-copy'; copy.innerHTML = `<b>${onionLabel(t.id)}</b><span class="term-en">${t.en}</span><span class="zh">${t.zh}</span>`; card.append(copy);
       const select = document.createElement('select'); select.className = 'onion-select'; select.dataset.layer = onionPlaced[t.id] || ''; select.setAttribute('aria-label', `${t.zh}的文化层级`);
       [['','— 未选择 —'],['outer','表层 · Practices'],['middle','中层 · Norms'],['core','核心 · Assumptions']].forEach(([value,label]) => { const option = document.createElement('option'); option.value = value; option.textContent = label; select.append(option); });
       select.value = onionPlaced[t.id] || ''; select.onchange = () => onionAssign(t.id, select.value); card.append(select);
@@ -2218,7 +2429,7 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
       terms.forEach((t,index) => {
         const chip = document.createElement('button'); chip.type = 'button'; chip.className = 'onion-chip';
         if (onionChecked) chip.classList.add(t.layer === layer ? 'correct' : 'wrong');
-        chip.textContent = `${onionLabel(t.id)}. ${t.zh} / ${t.en}`; chip.title = '点击撤回'; chip.onclick = () => { delete onionPlaced[t.id]; onionChecked = false; renderOnion(); }; box.append(chip);
+        chip.textContent = `${onionLabel(t.id)}. ${t.en} / ${t.zh}`; chip.title = '点击撤回'; chip.onclick = () => { delete onionPlaced[t.id]; onionChecked = false; renderOnion(); }; box.append(chip);
         const pos = onionPositions[layer][index] || [45 + index * 7,45];
         const marker = document.createElement('button'); marker.type = 'button'; marker.className = 'onion-marker'; marker.dataset.layer = layer; marker.textContent = t.id; marker.title = `${t.zh} / ${t.en}（点击撤回）`;
         marker.textContent = onionLabel(t.id); marker.style.left = pos[0] + '%'; marker.style.top = pos[1] + '%'; marker.onclick = e => { e.stopPropagation(); delete onionPlaced[t.id]; onionChecked = false; renderOnion(); }; onionMarkers.append(marker);
@@ -2399,7 +2610,7 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
   window.dispatchEvent(new CustomEvent('ccm-reader-images-ready'));
   status(''); drawer(false); render();
 })();
-</script><script src="../assets/chapter1-language-data.js?v=3"></script><script src="../assets/chapter1-i18n.js?v=20261110-2"></script><script src="../assets/chapter-cloud-images.js?v=32"></script><link rel="stylesheet" href="../assets/chapter-notes.css?v=5"><script src="../assets/chapter-notes.js?v=7"></script><script>
+</script><script src="../assets/chapter1-language-data.js?v=3"></script><script src="../assets/chapter1-i18n.js?v=20261210-topic-locales"></script><script src="../assets/chapter-cloud-images.js?v=32"></script><link rel="stylesheet" href="../assets/chapter-notes.css?v=5"><script src="../assets/chapter-notes.js?v=7"></script><script>
 /* ===== 课件视频框（多实例）：可拖动移动 / 右下角缩放（保持16:9）/ 全屏 ===== */
 (function () {
   'use strict';
@@ -2593,4 +2804,44 @@ button,select,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.
   initDialog('workVideoWindow', 'openWorkVideo');
   initDialog('interpreterVideoWindow', 'openInterpreterVideo');
 })();
-</script><script src="../assets/chapter1-exploration-language.js?v=20261110-1"></script><script src="../assets/chapter1-exploration.js?v=20261110-2"></script><script src="../assets/course-reference-link.js?v=1"></script></body></html>
+</script><script src="../assets/chapter1-exploration-language.js?v=20261110-1"></script><script src="../assets/chapter1-exploration.js?v=20261210-onion"></script><script src="../assets/course-reference-link.js?v=1"></script><script src="../assets/chapter1-subnavigation.js?v=20261210-case-tabs"></script><style id="chapter1-header-fit">
+.topbar .topbar-nav .page-picker{flex:0 1 225px;min-width:0}
+.topbar .topbar-nav .page-picker select{width:100%;min-width:0}
+.topbar .reader-actions{min-width:0}
+@media(min-width:1281px){
+  .topbar,.topbar:hover{grid-template-columns:minmax(0,1fr) auto auto;height:auto;min-height:48px}
+}
+@media(max-width:1280px){
+  .topbar,.topbar:hover{
+    display:grid;grid-template-columns:minmax(0,1fr) auto;
+    height:auto;padding:6px 10px;gap:6px 10px;align-items:center;
+  }
+  .topbar .topbar-title{grid-area:1/1;width:auto;max-width:100%}
+  .topbar .reader-actions{
+    grid-area:1/2;position:static;flex-wrap:wrap;justify-content:flex-end;
+    justify-self:stretch;max-width:100%;gap:4px
+  }
+  .topbar .topbar-nav{grid-area:2/1/3/-1;justify-content:center;gap:5px}
+  .topbar #stepStatus{display:none}
+  #ccmNotesLauncher{top:calc(var(--reader-top) + 6px)!important}
+}
+@media(max-width:640px){
+  .topbar,.topbar:hover{grid-template-columns:minmax(0,1fr);gap:5px;padding:5px 8px}
+  .topbar .reader-actions{grid-area:3/1;justify-content:flex-start}
+  .topbar .topbar-nav{grid-area:2/1;display:grid;grid-template-columns:minmax(0,1fr) minmax(48px,1fr) minmax(0,1fr)}
+  .topbar .topbar-nav .nav-btn{min-width:0;white-space:normal;overflow-wrap:anywhere;padding:5px;font-size:12px}
+  .topbar .topbar-nav .page-picker{font-size:0;gap:0}
+  .topbar .topbar-nav .page-picker select{padding:5px 3px;font-size:12px}
+  .topbar .reader-actions button{white-space:normal;overflow-wrap:anywhere;padding:4px 6px;font-size:11px}
+  .topbar .ccm-language-switcher{min-width:0;max-width:100%}
+}
+</style>
+<script>
+(() => {
+  const header = document.querySelector('.topbar');
+  const fit = () => document.documentElement.style.setProperty('--reader-top', Math.ceil(header.getBoundingClientRect().height) + 'px');
+  new ResizeObserver(fit).observe(header);
+  fit();
+})();
+</script>
+</body></html>

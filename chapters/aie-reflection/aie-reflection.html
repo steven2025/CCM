@@ -491,7 +491,7 @@ textarea:focus,input[type="text"]:focus{outline:3px solid rgba(199,139,69,.4);bo
 <script src="../../assets/chapter3-aie-judgments.js?v=20261024-11"></script>
 <style>.card-action-tip{background:#ffe3a1;color:#442b0c;border-left:4px solid #c78b45;border-radius:8px;padding:10px 12px;margin:8px 0 12px;font-size:14px;line-height:1.6}.card-action-tip strong{font-weight:800}</style>
 </head>
-<body data-chapter-return="../chapter3.html">
+<body data-chapter-return="../chapter3.html" data-c3-aie>
 
 <!-- ===== 视图：首页 ===== -->
 <div class="view" id="view-home">
@@ -500,8 +500,8 @@ textarea:focus,input[type="text"]:focus{outline:3px solid rgba(199,139,69,.4);bo
   </div>
   <div class="home-layout">
     <div class="home-left">
-      <h1 class="home-title">我们之间到底发生了什么？</h1>
-      <div class="home-title-en">What Happened Between Us?</div>
+      <h1 class="home-title" lang="zh-CN">我们之间到底发生了什么？</h1>
+      <div class="home-title-en" lang="en">What Happened Between Us?</div>
     </div>
     <div class="home-right">
       <p class="home-sub">留学生约会、关系定义与跨文化偏见互动反思<br>
@@ -556,8 +556,8 @@ textarea:focus,input[type="text"]:focus{outline:3px solid rgba(199,139,69,.4);bo
       </div>
       <div class="subtitle" id="subtitle" hidden>
         <span class="sub-speaker" id="sub-speaker"></span>
-        <div class="sub-zh" id="sub-zh"></div>
-        <div class="sub-en" id="sub-en"></div>
+        <div class="sub-zh" lang="zh-CN" id="sub-zh"></div>
+        <div class="sub-en" lang="en" id="sub-en"></div>
       </div>
       <div class="overlay" id="overlay" hidden></div>
     </div>
@@ -1207,8 +1207,8 @@ function renderStage(n){
 
 function stageShell(st, zh, en, desc){
   return `<div class="stage-kicker">${st}</div>
-    <h2 class="stage-title">${zh}</h2>
-    <div class="stage-title-en">${en}</div>
+    <h2 class="stage-title" lang="zh-CN">${zh}</h2>
+    <div class="stage-title-en" lang="en">${en}</div>
     <p class="stage-desc">${desc}</p>`;
 }
 
@@ -1342,8 +1342,8 @@ function stagePerspective(route, A){
         </div>
         <div class="perspective-box" id="pv-box" ${A.perspectiveHeard?'':'hidden'}>
           <div class="pv-speaker">${esc(pv.speaker)} — INNER VOICE</div>
-          <div class="pv-zh">${esc(pv.zh)}</div>
-          <div class="pv-en">${esc(pv.en)}</div>
+          <div class="pv-zh" lang="zh-CN">${esc(pv.zh)}</div>
+          <div class="pv-en" lang="en">${esc(pv.en)}</div>
         </div>
         <div class="hint" id="pv-note" ${A.perspectiveHeard?'':'hidden'}>${esc(pv.note)}</div>
       </div>
@@ -1776,7 +1776,7 @@ function buildReport(){
   const blk = (t, en, body) => `<div class="report-block"><h5>${t}<span style="margin-left:auto;font-size:12px;color:rgba(18,59,70,.45)">${en}</span></h5><div class="rb-body">${body||'（未填写 / Not filled）'}</div></div>`;
   const list = arr => arr.length ? arr.map(x=>'• '+esc(x)).join('\n') : '（无 / None）';
   const parts = [];
-  parts.push(`<h2 class="stage-title">我的跨文化相遇反思图</h2><div class="stage-title-en">My Intercultural Encounter Reflection Map</div>
+  parts.push(`<h2 class="stage-title" lang="zh-CN">我的跨文化相遇反思图</h2><div class="stage-title-en" lang="en">My Intercultural Encounter Reflection Map</div>
     <p class="stage-desc">路线：${esc(route.title)}</p>`);
   parts.push(`<div class="report-grid">`);
   parts.push(blk('1. 经历标题','Encounter title', esc(mineTitle())));
@@ -1796,7 +1796,7 @@ function buildReport(){
   parts.push(`</div>`);
   // Byram
   parts.push(`<h3 style="color:var(--cream);margin:26px 0 12px">Byram 五项能力 · 描述性反馈</h3>
-    <div class="stage-title-en">Byram's Five Competences — Descriptive Feedback (No Score)</div>
+    <div class="stage-title-en" lang="en">Byram's Five Competences — Descriptive Feedback (No Score)</div>
     <div class="byram-grid">`);
   byramCards(A).forEach(c=>{
     parts.push(`<div class="byram-card"><h5>${c.t} <span style="color:rgba(18,59,70,.45);font-weight:400;font-size:12px">${c.en}</span></h5>
@@ -2036,5 +2036,12 @@ document.addEventListener('DOMContentLoaded', init);
   <button class="btn btn-primary btn-sm" id="btn-stage-next">下一步 / Next →</button>
 </div>
 
+<link rel="stylesheet" href="../../assets/chapter3-bilingual.css?v=6">
+<script src="../../assets/chapter3-thai-data.js?v=1"></script>
+<script src="../../assets/chapter3-french-data.js?v=1"></script>
+<script src="../../assets/chapter3-indonesian-data.js?v=1"></script>
+<script src="../../assets/chapter3-lao-data.js?v=1"></script>
+<script src="../../assets/chapter3-urdu-data.js?v=1"></script>
+<script src="../../assets/chapter3-thai.js?v=5"></script>
 </body>
 </html>

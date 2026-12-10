@@ -1,10 +1,10 @@
 ﻿<!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <base href="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter3/pingfanglunyi/">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>平方轮椅出海记 · 跨文化沟通互动案例</title>
+<title>Pingfang Wheelchair Goes Global | 平方轮椅出海记 · 跨文化沟通互动案例</title>
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
   body { font-family:'PingFang SC','Microsoft YaHei',sans-serif; background:#1a1a2e; color:#eee; min-height:100vh; }
@@ -51,80 +51,451 @@
   .subtitle-bar { position:absolute; bottom:24px; left:50%; transform:translateX(-50%); max-width:80%; padding:10px 20px; background:rgba(0,0,0,0.7); border-radius:8px; color:#fff; font-size:16px; line-height:1.6; text-align:center; z-index:4; pointer-events:none; }
   .play-pause-btn { position:absolute; bottom:20px; right:20px; width:56px; height:56px; border-radius:50%; background:rgba(74,108,247,0.9); border:none; color:#fff; font-size:22px; cursor:pointer; z-index:5; box-shadow:0 4px 16px rgba(0,0,0,0.3); transition:all .2s; }
   .play-pause-btn:hover { background:#4a6cf7; transform:scale(1.08); }
+
+  .bi-en,.bi-zh { display:block; min-width:0; overflow-wrap:anywhere; }
+  .bi-zh { margin-top:.18em; font-size:.92em; }
+  .reflect-q label:has(input) { display:flex; align-items:flex-start; gap:8px; }
+  .reflect-q input { flex:none; margin-top:.35em; }
+  .reflect-card { min-height:0; width:min(100%,640px); }
+  .overlay:has(.reflect-card) { padding:12px; }
+  .overlay:has(.reflect-card) .typewriter-text { min-height:0; margin-bottom:8px; }
+  .discussion-notes { background:rgba(255,255,255,.09); padding:10px; border-radius:8px; margin-top:12px; }
+  .discussion-notes summary { cursor:pointer; color:#c4d0ff; margin-bottom:6px; }
+  .discussion-notes summary .bi-en { display:inline; }
+  .subtitle-bar { width:min(90%,850px); max-width:90%; max-height:45%; overflow:auto; pointer-events:auto; font-size:clamp(11px,1.6vw,16px); line-height:1.35; }
+  .subtitle-bar:empty { display:none; }
+  @media (max-width:700px) {
+    .container { padding:10px; }
+    .main-layout { grid-template-columns:minmax(0,1fr); gap:10px; }
+    .nav-panel,.player-panel { min-width:0; padding:12px; }
+    #sceneNav { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px; }
+    .scene-nav-item { margin-bottom:0; padding:6px 8px; }
+    .choice-3d { padding:8px 12px; font-size:clamp(12px,2.8vw,16px); }
+    .typewriter-text { font-size:clamp(14px,3.5vw,19px); }
+    .reflect-card { padding:12px; }
+  }
+
+  .cover-layout { display:grid; grid-template-columns:minmax(215px,.78fr) minmax(0,2fr); grid-template-areas:"actions reading"; gap:14px; align-items:start; text-align:left; max-width:1100px; margin:0 auto 0 0; }
+  .cover-reading { grid-area:reading; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+  .cover-actions { grid-area:actions; display:grid; gap:10px; min-width:0; }
+  .cover-info-card,.cover-guide { min-width:0; padding:14px; border-radius:10px; background:#16213e; }
+  .cover-layout h3 { margin:0 0 7px; color:#a8bcff; font-size:17px; line-height:1.3; }
+  .cover-layout p { margin:0; color:#e1e7f8; font-size:15px; line-height:1.55; }
+  .cover-countdown { color:#c0cee9; font-size:14px; line-height:1.4; text-align:center; }
+  .cover-actions #startBtn { width:100%; padding:11px 16px; font-size:17px; }
+  @media (max-width:900px) {
+    .cover-reading { grid-template-columns:minmax(0,1fr); }
+  }
+  @media (max-width:650px) {
+    .cover-layout { grid-template-columns:minmax(0,1fr); grid-template-areas:"reading" "actions"; }
+  }
+  .cover-toolbar { display:flex; justify-content:flex-end; max-width:900px; margin:0 auto 8px; }
+  .scene-heading { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:9px; align-items:start; }
+  .language-picker { display:grid; min-width:0; gap:4px; text-align:right; color:#c7d5ff; font:600 12px system-ui,sans-serif; }
+  .language-picker select,.player-controls button { width:100%; min-width:0; padding:7px 9px; border:1px solid #7088da; border-radius:8px; color:#f4f7ff; background:#293867; font:inherit; }
+  .player-controls { display:flex; justify-content:center; gap:8px; padding-top:8px; color:#f4f7ff; }
+  .player-controls button { width:auto; min-width:48px; cursor:pointer; font-size:13px; line-height:1.2; }
+  .player-controls button:disabled { opacity:.45; cursor:default; }
+  .segment-button { flex:0 1 160px; min-width:0; }
+  .subtitle-bar[hidden] { display:none; }
+  .subtitle-bar { width:min(calc(100% - 112px),800px); max-height:50%; padding:7px 10px; }
+  .bi-zh[lang="lo"],.bi-zh[lang="th"],.bi-zh[lang="ur"] { line-height:1.5; }
+  .reflect-q label[style] { color:#c4d0ff!important; }
+  @media(max-width:700px) {
+    .scene-heading { grid-template-columns:minmax(0,1fr) minmax(0,43%); }
+    .language-picker select { min-height:35px; }
+    .subtitle-bar { left:8px; transform:none; width:calc(100% - 66px); max-width:none; font-size:12px; }
+    .player-area { min-height:400px; }
+    .play-pause-btn { right:8px; }
+  }
 </style>
 </head>
 <body>
 <div class="container">
-  <div class="start-screen" id="startScreen" style="padding:24px 20px;">
+  <div class="start-screen" id="startScreen" style="padding:14px 12px;">
+    <div class="cover-toolbar"><label class="language-picker" id="languagePicker">
+          <span>Language / 语言</span>
+          <select id="sceneLanguage" aria-label="Case language">
+            <option value="zh-CN">English / 中文</option>
+            <option value="th" lang="th">English / ไทย</option>
+            <option value="fr" lang="fr">English / Français</option>
+            <option value="id" lang="id">English / Bahasa Indonesia</option>
+            <option value="lo" lang="lo">English / ລາວ</option>
+            <option value="ur" lang="ur">English / اردو</option>
+          </select>
+        </label></div>
     <div style="background:linear-gradient(90deg,rgba(74,108,247,0.15),rgba(74,108,247,0.05));border-left:3px solid #4a6cf7;padding:10px 16px;max-width:900px;margin:0 auto 16px;text-align:left;border-radius:0 8px 8px 0;">
-      <div style="font-size:12px;line-height:1.6;color:#8fb0ff;">案例原文：王颖晖、石玥莹、廖茂君（西北工业大学管理学院）、朱剑（常熟市平方轮椅有限公司）<br>互动案例改编：鄢清华 · 重庆工商大学</div>
+      <div style="font-size:12px;line-height:1.6;color:#8fb0ff;"><span class="bi-en" lang="en">Original case: Wang Yinghui, Shi Yueying and Liao Maojun (School of Management, Northwestern Polytechnical University), and Zhu Jian (Changshu Pingfang Wheelchair Co., Ltd.)<br>Interactive adaptation: Yan Qinghua · Chongqing Technology and Business University</span><span class="bi-zh" lang="zh-CN" data-static-key="案例原文：王颖晖、石玥莹、廖茂君（西北工业大学管理学院）、朱剑（常熟市平方轮椅有限公司） 互动案例改编：鄢清华 · 重庆工商大学">案例原文：王颖晖、石玥莹、廖茂君（西北工业大学管理学院）、朱剑（常熟市平方轮椅有限公司）<br>互动案例改编：鄢清华 · 重庆工商大学</span></div>
     </div>
-    <h1 style="font-size:24px;margin-bottom:4px;">平方轮椅出海记</h1>
-    <p style="font-size:13px;color:#888;margin-bottom:14px;">跨文化沟通互动教学案例</p>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:900px;margin:0 auto 12px;text-align:left;">
-      <div style="background:#16213e;padding:14px;border-radius:10px;">
-        <h3 style="font-size:13px;color:#4a6cf7;margin-bottom:6px;">📖 案例背景</h3>
-        <p style="font-size:12px;line-height:1.6;color:#ccc;">常熟市平方轮椅有限公司，2010年成立，全链条轮椅制造，年产3.6万辆，通过CE/FDA认证。朱剑带领公司从长三角走向世界，在莫斯科、法国、欧洲定价、东京、新加坡五个市场，遭遇五种完全不同的"做生意的方式"。</p>
+    <h1 style="font-size:24px;margin-bottom:4px;"><span class="bi-en" lang="en">Pingfang Wheelchair Goes Global</span><span class="bi-zh" lang="zh-CN" data-static-key="平方轮椅出海记">平方轮椅出海记</span></h1>
+    <p style="font-size:13px;color:#888;margin-bottom:14px;"><span class="bi-en" lang="en">An Interactive Case in Cross-Cultural Communication</span><span class="bi-zh" lang="zh-CN" data-static-key="跨文化沟通互动教学案例">跨文化沟通互动教学案例</span></p>
+    <div class="cover-layout">
+      <div class="cover-reading">
+        <div class="cover-info-card">
+          <h3><span class="bi-en" lang="en">📖 Case Background</span><span class="bi-zh" lang="zh-CN" data-static-key="📖 案例背景">📖 案例背景</span></h3>
+          <p><span class="bi-en" lang="en">Founded in 2010, Changshu Pingfang Wheelchair Co., Ltd. handles wheelchair manufacturing across the production chain and makes 36,000 wheelchairs a year. The case reports that its products meet CE and FDA-related requirements. As Zhu Jian expands overseas from the Yangtze River Delta, he encounters different ways of doing business in five scenarios involving Moscow, a French trader in Suzhou, pricing in Europe, Tokyo, and Singapore.</span><span class="bi-zh" lang="zh-CN" data-static-key="常熟市平方轮椅有限公司，2010年成立，全链条轮椅制造，年产3.6万辆，通过CE/FDA认证。朱剑带领公司从长三角走向世界，在莫斯科、法国、欧洲定价、东京、新加坡五个市场，遭遇五种完全不同的&quot;做生意的方式&quot;。">常熟市平方轮椅有限公司，2010年成立，全链条轮椅制造，年产3.6万辆，通过CE/FDA认证。朱剑带领公司从长三角走向世界，在莫斯科、法国、欧洲定价、东京、新加坡五个市场，遭遇五种完全不同的"做生意的方式"。</span></p>
+        </div>
+        <div class="cover-info-card">
+          <h3><span class="bi-en" lang="en">👤 Meet Zhu Jian</span><span class="bi-zh" lang="zh-CN" data-static-key="👤 主人公">👤 主人公</span></h3>
+          <p><span class="bi-en" lang="en"><strong>Zhu Jian</strong> · Chair and CEO of Pingfang Wheelchair<br>With a science and engineering background, Zhu spends much of his time on the factory floor. When Paris was awarded the 2024 Paralympic Games in 2017, he saw new opportunities in Europe’s market for accessible products.</span><span class="bi-zh" lang="zh-CN" data-static-key="朱剑  · 平方轮椅董事长/CEO 理工科出身，常驻车间。2017年巴黎获2024残奥会主办权，他看到了欧洲无障碍市场的蓝海。"><strong style="color:#fff;">朱剑</strong> · 平方轮椅董事长/CEO<br>理工科出身，常驻车间。2017年巴黎获2024残奥会主办权，他看到了欧洲无障碍市场的蓝海。</span></p>
+        </div>
       </div>
-      <div style="background:#16213e;padding:14px;border-radius:10px;">
-        <h3 style="font-size:13px;color:#4a6cf7;margin-bottom:6px;">👤 主人公</h3>
-        <p style="font-size:12px;line-height:1.6;color:#ccc;"><strong style="color:#fff;">朱剑</strong> · 平方轮椅董事长/CEO<br>理工科出身，常驻车间。2017年巴黎获2024残奥会主办权，他看到了欧洲无障碍市场的蓝海。</p>
+      <div class="cover-actions">
+        <div class="cover-guide">
+            <h3><span class="bi-en" lang="en">🎮 How to Use This Case</span><span class="bi-zh" lang="zh-CN" data-static-key="🎮 操作指引">🎮 操作指引</span></h3>
+            <p><span class="bi-en" lang="en">1. Watch the introduction → 2. Choose a strategy for Zhu → 3. Explore both paths → 4. Reflect and save a screenshot where available → 5. Unlock the next scene.</span><span class="bi-zh" lang="zh-CN" data-static-key="1. 观看引入段 → 2. 替朱剑选策略 → 3. 两条路径都看完 → 4. 完成反思题并截图保存 → 5. 解锁下一场景">1. 观看引入段 → 2. 替朱剑选策略 → 3. 两条路径都看完 → 4. 完成反思题并截图保存 → 5. 解锁下一场景</span></p>
+        </div>
+        <div class="cover-countdown"><span class="bi-en" lang="en">⏱ Read the case background</span><span class="bi-zh" lang="zh-CN" data-static-key="了解案例背景">了解案例背景</span> <span id="countdown" style="color:#4a6cf7;font-weight:600;">0:10</span></div>
+        <button class="btn" id="startBtn" onclick="startGame()" disabled style="opacity:0.4;cursor:not-allowed;"><span class="bi-en" lang="en">Start the Case</span><span class="bi-zh" lang="zh-CN" data-static-key="开始案例">开始案例</span></button>
       </div>
     </div>
-    <div style="max-width:900px;margin:0 auto 14px;text-align:left;">
-      <div style="background:#16213e;padding:12px 14px;border-radius:10px;">
-        <h3 style="font-size:13px;color:#4a6cf7;margin-bottom:4px;">🎮 操作指引</h3>
-        <p style="font-size:12px;line-height:1.7;color:#ccc;">1. 观看引入段 → 2. 替朱剑选策略 → 3. 两条路径都看完 → 4. 完成反思题并截图保存 → 5. 解锁下一场景</p>
-      </div>
-    </div>
-    <div style="font-size:13px;color:#888;margin-bottom:10px;">⏱ 了解案例背景 <span id="countdown" style="color:#4a6cf7;font-weight:600;">0:10</span></div>
-    <button class="btn" id="startBtn" onclick="startGame()" disabled style="opacity:0.4;cursor:not-allowed;padding:12px 36px;">开始案例</button>
   </div>
   <div class="main-layout" id="mainLayout">
     <div class="nav-panel">
-      <div style="font-size:12px;color:#666;margin-bottom:12px;">场景进度</div>
+      <div style="font-size:12px;color:#666;margin-bottom:12px;"><span class="bi-en" lang="en">Scene Progress</span><span class="bi-zh" lang="zh-CN" data-static-key="场景进度">场景进度</span></div>
       <div id="sceneNav"></div>
     </div>
     <div class="player-panel">
-      <div class="scene-title" id="sceneTitle"></div>
-      <div class="scene-desc" id="sceneDesc"></div>
+      <div class="scene-heading" id="sceneHeader">
+        <div>
+          <div class="scene-title" id="sceneTitle"></div>
+          <div class="scene-desc" id="sceneDesc"></div>
+        </div>
+      </div>
       <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
       <div class="player-area" id="playerArea">
-        <video id="videoPlayer" style="display:none;" controls playsinline></video>
         <div class="overlay" id="overlay"></div>
+      </div>
+      <div class="player-controls">
+        <button type="button" class="segment-button" id="prevBtn" disabled></button>
+        <button type="button" id="speedBtn" aria-label="Playback speed">1×</button>
+        <button type="button" class="segment-button" id="nextBtn" disabled></button>
       </div>
     </div>
   </div>
   <div class="summary-screen" id="summaryScreen">
-    <h2>案例完成</h2>
-    <p style="color:#aaa;line-height:1.8;max-width:600px;margin:0 auto 32px;">五个国家的故事讲完了。跨文化沟通没有标准答案，但每一次选择背后，都是对另一种文化的理解与尊重。</p>
-    <div style="max-width:600px;margin:0 auto;text-align:left;">
-      <div style="background:#1e2a4a;padding:24px;border-radius:12px;">
-        <h3 style="margin-bottom:16px;">总体反思</h3>
-        <div style="margin-bottom:12px;font-size:14px;">1. 五个场景中，哪个国家的做法最出乎你的意料？</div>
-        <textarea style="width:100%;height:80px;background:#0f0f23;color:#eee;border:1px solid #333;border-radius:6px;padding:10px;font-size:13px;" placeholder="写下你的想法..."></textarea>
-        <div style="margin:16px 0 12px;font-size:14px;">2. 如果重来一次，你会在哪个场景做出不同的选择？</div>
-        <textarea style="width:100%;height:80px;background:#0f0f23;color:#eee;border:1px solid #333;border-radius:6px;padding:10px;font-size:13px;" placeholder="写下你的想法..."></textarea>
-        <div style="margin:16px 0 12px;font-size:14px;">3. 用一句话<h2 style="font-size:22px;margin-bottom:16px;">总体反思</h2>
-    <p style="font-size:14px;color:#888;margin-bottom:20px;">以下问题供你思考，可简要写下想法，也可留空——课堂上老师会组织分享讨论。</p>
+    <div class="cover-toolbar" id="summaryLanguage"></div>
+    <h2><span class="bi-en" lang="en">Case Complete</span><span class="bi-zh" lang="zh-CN" data-static-key="案例完成">案例完成</span></h2>
+    <p style="color:#aaa;line-height:1.8;max-width:600px;margin:0 auto 32px;"><span class="bi-en" lang="en">You have explored five scenarios. Cross-cultural communication rarely has one universal answer. Reflect on how each decision shows an understanding of the other party’s expectations.</span><span class="bi-zh" lang="zh-CN" data-static-key="五个场景已经看完。跨文化沟通很少有放之四海皆准的答案，请回顾每个决定如何回应对方的期待。">五个场景已经看完。跨文化沟通很少有放之四海皆准的答案，请回顾每个决定如何回应对方的期待。</span></p>
+    <h2 style="font-size:22px;margin-bottom:16px;"><span class="bi-en" lang="en">Final Reflection</span><span class="bi-zh" lang="zh-CN" data-static-key="总体反思">总体反思</span></h2>
+    <p style="font-size:14px;color:#888;margin-bottom:20px;"><span class="bi-en" lang="en">Write a few notes if you wish. You can also leave these fields blank and bring your ideas to the class discussion.</span><span class="bi-zh" lang="zh-CN" data-static-key="以下问题供你思考，可简要写下想法，也可留空——课堂上老师会组织分享讨论。">以下问题供你思考，可简要写下想法，也可留空——课堂上老师会组织分享讨论。</span></p>
     <div style="text-align:left;max-width:600px;margin:0 auto;display:flex;flex-direction:column;gap:18px;">
       <div>
-        <div style="font-size:14px;color:#ccc;margin-bottom:6px;">1. 五个场景中，哪个决策最出乎你意料？为什么？</div>
-        <textarea style="width:100%;height:50px;background:#0f0f23;color:#eee;border:1px solid #333;border-radius:6px;padding:8px;font-size:13px;box-sizing:border-box;" placeholder="（选填）"></textarea>
+        <div style="font-size:14px;color:#ccc;margin-bottom:6px;"><span class="bi-en" lang="en">1. Which decision across the five scenes surprised you most, and why?</span><span class="bi-zh" lang="zh-CN" data-static-key="1. 五个场景中，哪个决策最出乎你意料？为什么？">1. 五个场景中，哪个决策最出乎你意料？为什么？</span></div>
+        <textarea style="width:100%;height:50px;background:#0f0f23;color:#eee;border:1px solid #333;border-radius:6px;padding:8px;font-size:13px;box-sizing:border-box;" placeholder="Optional / 选填"></textarea>
       </div>
       <div>
-        <div style="font-size:14px;color:#ccc;margin-bottom:6px;">2. 如果你是朱剑，重来一次，哪个国家的策略你会调整？怎么调？</div>
-        <textarea style="width:100%;height:50px;background:#0f0f23;color:#eee;border:1px solid #333;border-radius:6px;padding:8px;font-size:13px;box-sizing:border-box;" placeholder="（选填）"></textarea>
+        <div style="font-size:14px;color:#ccc;margin-bottom:6px;"><span class="bi-en" lang="en">2. If you were Zhu Jian and could try again, which strategy would you change, and how?</span><span class="bi-zh" lang="zh-CN" data-static-key="2. 如果你是朱剑，重来一次，哪个场景的策略你会调整？怎么调？">2. 如果你是朱剑，重来一次，哪个场景的策略你会调整？怎么调？</span></div>
+        <textarea style="width:100%;height:50px;background:#0f0f23;color:#eee;border:1px solid #333;border-radius:6px;padding:8px;font-size:13px;box-sizing:border-box;" placeholder="Optional / 选填"></textarea>
       </div>
       <div>
-        <div style="font-size:14px;color:#ccc;margin-bottom:6px;">3. 跨文化沟通中，"入乡随俗"和"坚持自己的方式"，边界在哪？</div>
-        <textarea style="width:100%;height:50px;background:#0f0f23;color:#eee;border:1px solid #333;border-radius:6px;padding:8px;font-size:13px;box-sizing:border-box;" placeholder="（选填）"></textarea>
+        <div style="font-size:14px;color:#ccc;margin-bottom:6px;"><span class="bi-en" lang="en">3. In cross-cultural communication, where would you draw the line between adapting to local customs and retaining your own approach?</span><span class="bi-zh" lang="zh-CN" data-static-key="3. 跨文化沟通中，&quot;入乡随俗&quot;和&quot;坚持自己的方式&quot;，边界在哪？">3. 跨文化沟通中，"入乡随俗"和"坚持自己的方式"，边界在哪？</span></div>
+        <textarea style="width:100%;height:50px;background:#0f0f23;color:#eee;border:1px solid #333;border-radius:6px;padding:8px;font-size:13px;box-sizing:border-box;" placeholder="Optional / 选填"></textarea>
       </div>
     </div>
-    <button class="btn" style="margin-top:24px;" onclick="alert('感谢完成！你的思考已记录，课堂上老师会组织分享讨论。')">完成案例</button>
+    <button class="btn" style="margin-top:24px;" onclick="alert('Thank you for completing the case. Bring your reflections to class.\n感谢完成案例！请带着你的思考参与课堂讨论。')"><span class="bi-en" lang="en">Finish the Case</span><span class="bi-zh" lang="zh-CN" data-static-key="完成案例">完成案例</span></button>
   </div>
 </div>
 <script>
+// Subtitle timings are local to each WAV. Translation columns use the same order as the language selector.
+const caseCues = {
+  "s1_shot1": [[0.269,6.053,"On a winter night in Moscow, Zhu Jian enters an old restaurant. Andrei, his Russian agent, is waiting.","莫斯科，冬夜。朱剑走进一家老牌餐厅，俄罗斯代理商安德烈已经在等他了。","ในคืนฤดูหนาวในมอสโก จูจีแอน เข้าร้านอาหารเก่า อันเดรีย์ เจ้าหน้าที่รัสเซียของเขากําลังรอ","Une nuit d'hiver à Moscou, Zhu Jian entre dans un vieux restaurant.","Suatu malam musim dingin di Moskow, Zhu Jian memasuki sebuah restoran tua.","ໃນຕອນແລງຂອງລະດູຫນາວໃນມົສກູ, ຈູຈ້ຽນ ເຂົ້າໄປໃນຮ້ານອາຫານເກົ່າ. ອັນເດຣ, ຕົວແທນລັດເຊຍຂອງລາວ, ລໍຖ້າ.","ماسکو میں ایک موسم سرما کی رات میں ، ژو جیان ایک پرانے ریستوراں میں داخل ہوتا ہے۔ ان کے روسی ایجنٹ اینڈری انتظار کر رہے ہیں۔"],[6.151,8.18,"Snow falls outside, and a fire burns brightly in the fireplace.","窗外飘着雪，壁炉烧得正旺。","น้ําหิมะตกข้างนอก และไฟเผาไหม้อย่างสดใสในเตียงเผา","La neige tombe dehors, et un feu brûle fort dans la cheminée.","Salju jatuh di luar, dan api terbakar terang-terangan di perapian.","ຫິມະຕົກຢູ່ພາຍນອກ ແລະ ໄຟໄຫມ້ຢ່າງແສງສະຫວ່າງໃນຫີນ.","باہر برف پڑتی ہے اور آگ آگ چمکتی ہے"]],
+  "s1_shot2": [[0.515,4.15,"Big and broad-shouldered, Andrei grows talkative after a glass of vodka.","安德烈高大魁梧，一杯伏特加下去，话匣子就开了。","แอนเดรีย์ใหญ่และมีกระไหล่กว้าง อานเดรียีพูดคุยมากหลังจากดื่มวอดก้า","Grand et épais, Andrei est devenu bavard après avoir bu un verre de vodka.","Besar dan berbunyi lebar, Andrei menjadi pembicara setelah minum gelas vodka.","ອັນເດຣ ຂະຫນາດໃຫຍ່ ແລະ ມີກະຕ່າກວ້າງ, ຫຼັງຈາກຈອກໂວດກາ, ລາວກາຍເປັນຄົນເວົ້າຫຼາຍ.","ایک گلاس وڈکا پینے کے بعد آندرے بڑا اور وسیع کندھے والا ہو جاتا ہے۔"],[4.431,9.5,"They talk about Moscow winters, his grandson’s ballet lessons, the Great Patriotic War, and Zhu’s hometown.","从莫斯科的冬天聊到他孙子的芭蕾课，从卫国战争聊到朱剑的老家。","พวกเขาคุยกันตั้งแต่ฤดูหนาวในมอสโกและชั้นเรียนบัลเลต์ของหลานชาย ไปจนถึงมหาสงครามแห่งความรักชาติและบ้านเกิดของจูเจี้ยน","Ils parlent des hivers moscovites, des cours de ballet du petit-fils d’Andrei, de la Grande Guerre patriotique et de la région natale de Zhu.","Mereka berbicara tentang musim dingin Moskow, kelas balet cucu Andrei, Perang Patriotik Raya, dan kampung halaman Zhu.","ພວກເຂົາລົມກັນເລື່ອງລະດູໜາວໃນມົສກູ, ການຮຽນເຕັ້ນບາເລຂອງຫຼານຊາຍອັນເດຣ, ສົງຄາມຮັກຊາດຄັ້ງໃຫຍ່ ແລະບ້ານເກີດຂອງຈູຈ້ຽນ.","وہ ماسکو کی سردی، آندرے کے پوتے کی بیلے کی کلاسوں، عظیم محبِ وطن جنگ اور ژو کے آبائی علاقے کے بارے میں بات کرتے ہیں۔"]],
+  "s1_shot3": [[0.255,3.023,"After several rounds, they are talking like brothers.","酒过三巡，两个人已经称兄道弟。","หลังจากยิงหลายครั้ง พวกเขากําลังพูดเหมือนพี่น้องกัน","Après plusieurs coups, ils parlent comme des frères.","Setelah beberapa putaran, mereka berbicara seperti saudara.","ຫລັງຈາກໄດ້ຍິງກັນຫຼາຍຄັ້ງ, ພວກເຂົາກໍາລັງເວົ້າຄືກັບອ້າຍນ້ອງ.","کئی گولوں کے بعد، وہ بھائیوں کی طرح بات کر رہے ہیں."],[3.494,6.5,"Zhu thinks, “What a warm welcome. This deal is as good as done.”","朱剑心想：俄罗斯人真热情，这事儿成了。","จูคิดว่า \"ต้อนรับอย่างต้อนรับมากเลยค่ะ ข้อตกลงนี้ก็เกือบเสร็จแล้ว\"","Zhu se dit: \"C'est un accueil chaleureux.","Zhu berpikir, \"Sangat hangat, kesepakatan ini sudah selesai\".","ຈູ ຄິດ ວ່າ \"ມັນ ເປັນ ການ ຕ້ອນຮັບ ອັນ ຍິ່ງ ໃຫຍ່ ອັນ ໃດ. ຂໍ້ ຕົກລົງ ນີ້ ເກືອບ ວ່າ ສໍາ ເລັດ ແລ້ວ\".","ژو سوچتا ہے، \"یہ کتنا گرمجوشی سے استقبال ہے، یہ معاہدہ تقریباً مکمل ہو چکا ہے۔\""]],
+  "s1a_1": [[0.137,7.0,"Zhu pulls out his proposal and takes Andrei through exclusive distribution, annual framework pricing, and after-sales terms.","朱剑趁着酒兴，从包里拿出合作方案：独家代理、年度框架价、售后条款，一条一条摆到安德烈面前。","ชูถอนข้อเสนอของเขา และเอา อันเดรีย์ไปผ่านการจําหน่ายเฉพาะตัว ราคาประจําปี และเงื่อนไขหลังการขาย","Zhu retire sa proposition et prend Andrei à travers la distribution exclusive, le prix annuel et les conditions après-vente.","Zhu menarik usulan dan mengambil Andrei melalui distribusi eksklusif, harga kerangka tahunan, dan persyaratan purna jual.","ຈູ ຖອນຂໍ້ສະເຫນີຂອງທ່ານແລະເອົາ ອັນເດຣ ໂດຍຜ່ານການຈໍາຫນ່າຍສະເພາະ, ລາຄາແຜນການປະຈໍາປີ, ແລະເງື່ອນໄຂຫລັງການຂາຍ.","ژو نے اپنی تجویز واپس لے لی اور آندرے کو خصوصی تقسیم، سالانہ فریم ورک کی قیمتوں کا تعین، اور فروخت کے بعد کے شرائط کے ذریعے لے لیا۔"]],
+  "s1a_2": [[0.492,2.953,"Andrei reads the proposal and stops smiling.","安德烈看完方案，脸上的笑收了。","อันเดรย์อ่านข้อเสนอ และหยุดยิ้ม","Andrei lit la proposition et arrête de sourire.","Andrei membaca proposal dan berhenti tersenyum.","ອັນເດຣ ອ່ານຄໍາສະເຫນີແລະຢຸດສົມ.","آندرے نے اس تجویز کو پڑھا اور مسکراہٹ بند کر دی۔"],[3.313,7.68,"He gently pushes it back and raises his glass. “Zhu, tonight we drink. No business.”","他把方案轻轻推回来，端起酒杯：朱，今天喝酒，不谈工作。","\"จู คืนนี้เราดื่ม ไม่มีธุรกิจ\"","Il le repousse doucement et lève son verre. \"Zhu, ce soir, on boit.","Dia perlahan mendorongnya kembali dan mengangkat gelasnya. \"Zhu, malam ini kita minum. Tidak ada urusan\".","\"ຈູ, ມື້ນີ້ພວກເຮົາຈະດື່ມ. ບໍ່ມີທຸລະກິດ\".","وہ آہستہ آہستہ اسے پیچھے دھکیلتا ہے اور اپنا گلاس اٹھاتا ہے. \"جو، آج رات ہم پیتے ہیں. کوئی کاروبار نہیں\"."]],
+  "s1a_3": [[0.31,5.185,"The next day, Andrei’s secretary calls. “Mr. Zhu, we need more time to consider the partnership.”","第二天，安德烈的秘书打来电话：朱先生，合作的事我们再研究研究。","ในวันถัดไป เลขาธิการของแอนเดรีย์โทรมา \"นายชู เราต้องการเวลาเพิ่ม เพื่อพิจารณาความร่วมมือ\"","Le lendemain, la secrétaire d'Andrei appelle. \"M. Zhu, nous avons besoin de plus de temps pour envisager le partenariat\".","Keesokan harinya, sekretaris Andrey menelepon. \"Tuan Zhu, kita perlu lebih banyak waktu untuk mempertimbangkan kemitraan\".","ມື້ ຕໍ່ ໄປ, ເລຂາທິການ ອັນເດຣ ໂທ. \"ທ່ານ ຈູ, ພວກເຮົາຕ້ອງການເວລາເພີ່ມເຕີມເພື່ອພິຈາລະນາການຮ່ວມມື\".","اگلے دن، آندرے کے سیکرٹری نے فون کیا. \"مسٹر ژو، ہمیں شراکت داری پر غور کرنے کے لئے مزید وقت کی ضرورت ہے\"."],[5.304,7.0,"Zhu never hears back.","这一研究，就没了下文。","จูไม่เคยได้ยินเสียงตอบกลับ","Zhu ne répond jamais.","Zhu tidak pernah mendengar kembali.","ຈູ ບໍ່ເຄີຍຍິນກັບຄືນມາ.","ژو کبھی واپس نہیں سنتا."]],
+  "s1b_1": [[1.09,8.18,"Zhu puts the proposal away. Pleased, Andrei orders more vodka. “Another glass, Zhu!”","朱剑把方案收回包里。安德烈很高兴，又叫了一轮伏特加：朱，再来一杯！","จูเอาข้อเสนอไปทิ้งแล้ว ออนเดรีย์ก็ขอไว๊ดค้าอีก","Zhu met la proposition à l'écart.","Zhu meninggalkan proposalnya. senang, Andrei memesan lebih banyak vodka. \"Cangkir lagi, Zhu!\"","ຈູ ເອົາຂໍ້ສະເຫນີໄປ. ດີໃຈ, ອັນເດຣ ສັ່ງໃຫ້ vodka ເພີ່ມ. \"ອີກແກ້ວ, ຈູ!\"","ژو نے اس کی تجویز کو چھوڑ دیا۔ خوشی سے آندرے نے مزید وڈکا آرڈر کیا۔ \"ایک اور گلاس، ژو!\""]],
+  "s1b_2": [[1.655,6.8,"They talk about the war and ballet lessons late into the night and come to feel like old friends.","两人从卫国战争聊到孙子的芭蕾课，喝到后半夜，拍着肩膀称兄道弟。","พวกเขาพูดเรื่องสงครามและบทบาทบัลเล็ตจนถึงตอนกลางคืน และรู้สึกเหมือนเพื่อนเก่า","Ils parlent de la guerre et des cours de ballet tard dans la nuit et se sentent comme de vieux amis.","Mereka berbicara tentang perang dan pelajaran balet sampai malam dan merasa seperti teman lama.","ພວກເຂົາເວົ້າກ່ຽວກັບສົງຄາມແລະບົດຮຽນບາເລດຈົນເຖິງຕອນກາງຄືນ ແລະຮູ້ສຶກວ່າເປັນເພື່ອນເກົ່າ.","وہ رات کے دیر تک جنگ اور بیلے کے سبق کے بارے میں بات کرتے ہیں اور اپنے آپ کو پرانے دوستوں کی طرح محسوس کرتے ہیں."]],
+  "s1b_3": [[0.826,6.005,"On the third morning Andrei calls. “Zhu, I enjoyed our conversation yesterday. Let’s talk about working together.”","第三天早上，安德烈主动打电话：朱，昨天聊得好。我们谈谈合作吧。","เช้าวันที่สาม แอนเดรีย์โทรมา \"ชู ฉันสนุกกับการคุยกันเมื่อวาน มาคุยกันเรื่องการทํางานร่วมกัน\"","Le troisième matin, Andrei appelle. \"Zhu, j'ai apprécié notre conversation hier.","Pada pagi ketiga Andrei menelepon. \"Zhu, aku menikmati percakapan kami kemarin. Mari bicara tentang bekerja sama\".","ໃນຕອນເຊົ້າທີສາມ ອັນເດຣ ໂທ. \"ຈູ, ຂ້າພະເຈົ້າໄດ້ເພີດເພີນກັບການສົນທະນາຂອງພວກເຮົາໃນມື້ວານນີ້. ໃຫ້ເວົ້າກ່ຽວກັບການເຮັດວຽກຮ່ວມກັນ\".","تیسری صبح اینڈری کال کرتا ہے۔ \"زھو، مجھے ہماری کل کی بات اچھی لگی۔ آئیے مل کر کام کرنے کے بارے میں بات کریں۔\""],[6.861,9.0,"They agree on every term that morning.","那天上午，所有条款全部敲定。","พวกเขาเห็นด้วยในทุกภาคในตอนเช้านั้น","Ils sont d'accord sur tous les mandats ce matin-là.","Mereka setuju pada setiap semester pagi itu.","ພວກ ເຂົາ ເຈົ້າ ຕົກລົງ ກັນ ກ່ຽວ ກັບ ທຸກໆ ສານ ໃນ ຕອນ ເຊົ້າ ມື້ ນັ້ນ.","وہ اس صبح ہر مدت پر اتفاق کرتے ہیں."]],
+  "s2_shot1": [[0,3.753,"In 2019, at a teahouse in Tongli, a historic town in Suzhou.","2019年，苏州同里古镇的一家茶馆。","ในปี 2019 ณ บ้านชาในเมืองทองลี ซึ่งเป็นเมืองที่มีประวัติศาสตร์ในเมืองซูซู","En 2019, dans une maison de thé à Tongli, une ville historique de Suzhou.","Pada tahun 2019, di sebuah tehhouse di Tongli, sebuah kota bersejarah di Suzhou.","ໃນປີ 2019, ຢູ່ເຮືອນຊາໃນ Tongli, ເມືອງທີ່ມີປະຫວັດສາດໃນ Suzhou.","2019 میں، سوزہو کے ایک تاریخی شہر ٹونگلی میں ایک چائے خانے میں۔"],[4.156,12.0,"Jack, a French trader, sits opposite Zhu Jian. They are already on their third round of tea.","法国贸易商杰克坐在朱剑对面，茶已经换了三道。","แจ๊ก นักค้าฝรั่งเศสนั่งตรงข้าม จูจีน พวกเขากําลังดื่มชาครั้งที่สามแล้ว","Jack, un commerçant français, est assis en face de Zhu Jian.","Jack, seorang pedagang Prancis, duduk di seberang Zhu Jian.","ແຈັກ, ຜູ້ຄ້າຂາຍຝຣັ່ງ, ນັ່ງຢູ່ຕໍ່ຫນ້າ ຈູຈ້ຽນ. ພວກເຂົາກໍາລັງກິນຊາທີສາມແລ້ວ.","جیک، ایک فرانسیسی تاجر، ژو جیان کے سامنے بیٹھا ہے. وہ پہلے ہی ان کے تیسرے دور چائے پر ہیں."]],
+  "s2_shot2": [[0,7.413,"About sixty, with neatly combed white hair, Jack has traded with China since the 1990s.","杰克六十岁上下，白发梳得一丝不苟，是那种九十年代就开始往中国跑的老牌贸易商。","ประมาณหกสิบคน มีผมขาวขัดขัดดี แจ็คค้ากับจีน ตั้งแต่ปี 1990","Environ soixante, avec les cheveux blancs peints, Jack négocie avec la Chine depuis les années 1990.","Sekitar enam puluh, dengan rambut putih yang disikat rapi, Jack telah berdagang dengan China sejak tahun 1990-an.","ປະມານ 60 ຄົນ, ມີຜົມສີຂາວທີ່ຖືກຜົມຜົມ, ແຈັກ ໄດ້ຊື້ຂາຍກັບຈີນຕັ້ງແຕ່ຊຸມປີ 1990.","تقریباً ساٹھ، صاف سفید بالوں والی، جیک 1990 کی دہائی سے چین کے ساتھ تجارت کر رہا ہے۔"],[7.89,11.0,"He slowly turns his teacup and leaves Zhu’s product catalogue untouched.","桌上，杰克慢悠悠地转着茶杯，半天没碰朱剑递过去的样品图册。","แจ็กค่อย ๆ หมุนถ้วยชา โดยยังไม่แตะแค็ตตาล็อกสินค้าที่จูเจี้ยนยื่นให้","Jack tourne lentement sa tasse de thé sans même toucher au catalogue que Zhu lui a tendu.","Jack perlahan memutar cangkirnya dan sama sekali belum menyentuh katalog yang disodorkan Zhu.","ແຈັກຄ່ອຍໆໝູນຈອກຊາ ໂດຍບໍ່ແຕະປຶ້ມລາຍການສິນຄ້າທີ່ຈູຈ້ຽນຍື່ນໃຫ້.","جیک آہستہ آہستہ چائے کی پیالی گھماتے ہیں اور ژو کے دیے ہوئے مصنوعات کے کیٹلاگ کو ہاتھ نہیں لگاتے۔"]],
+  "s2_shot3": [[0.962,7.976,"Jack finally speaks, as casually as if discussing the weather. “Mr. Zhu, I trust the quality of your wheelchairs.”","朱先生，他终于开口，语气像在谈天气，你们的轮椅，质量我信。","แจ๊คพูดอย่างง่ายดายเหมือนจะคุยเรื่องอากาศ \"นายชู ฉันเชื่อคุณภาพรถเข็นของคุณ\"","Jack s'exprime enfin, comme s'il discutait du temps. \"M. Zhu, j'ai confiance en la qualité de vos fauteuils roulants\".","\"Tuan Zhu, saya percaya kualitas kursi roda Anda\".","ແຈັກ ໃນທີ່ສຸດເວົ້າ, ເປັນ casually ຄືກັນວ່າການປຶກສາຫາລືກ່ຽວກັບດິນຟ້າອາກາດ. \"ທ່ານ ຈູ, ຂ້າພະເຈົ້າເຊື່ອຫມັ້ນຄຸນນະພາບຂອງ wheelchair ຂອງທ່ານ\".","جیک آخر میں بولتا ہے، جیسے موسم پر بات کر رہا ہو۔ \"مسٹر ژو، میں آپ کی وہیل چیئرز کے معیار پر اعتماد کرتا ہوں۔\""],[8.299,11.5,"“But that is not how you price them for Europe.”","不过，在欧洲，价格不是这么个卖法。","\"แต่นั่นไม่ใช่ราคาที่คุณจะจ่ายให้กับยุโรป\"","\"Mais ce n'est pas comme ça que vous les prenez pour l'Europe\".","\"Tapi itu bukan harga mereka untuk Eropa\".","\"ແຕ່ມັນບໍ່ແມ່ນວິທີທີ່ທ່ານລາຄາມັນ ສໍາ ລັບເອີຣົບ\".","\"لیکن یورپ کے لیے آپ ان کی قیمتوں کا تعین اس طرح نہیں کرتے۔\""]],
+  "s2a_1": [[0.821,6.542,"Zhu hears the comment on pricing and immediately assumes Jack thinks the chairs are too expensive.","朱剑一听价格不这么个卖法，立刻反应过来：杰克是嫌贵。","จูได้ยินคําพูดเกี่ยวกับราคา และทันทีคิดว่าแจ็คคิดว่าเก้าอี้แพงเกินไป","Zhu entend le commentaire sur les prix et suppose immédiatement que Jack pense que les chaises sont trop chères.","Zhu mendengar komentar tentang harga dan segera menganggap Jack berpikir kursi terlalu mahal.","ຈູ ໄດ້ຍິນ ຄໍາ ເຫັນກ່ຽວກັບລາຄາແລະທັນທີຄາດວ່າ ແຈັກ ຄິດວ່າບ່ອນນັ່ງແມ່ນແພງເກີນໄປ.","ژو نے قیمتوں کے بارے میں تبصرہ سنا اور فوراً یہ فرض کیا کہ جیک سوچتا ہے کہ کرسیاں بہت مہنگی ہیں۔"],[7.09,12.8,"He quotes an ex-factory price 30% above the domestic price, then knocks off five percentage points.","他心算了一下，报了个比国内高百分之三十的出厂价，又让了五个点。","เขานําราคาจากโรงงาน 30% ขึ้นไปกว่าราคาในประเทศ","Il cite un prix d'ex-usine 30% au-dessus du prix national, puis coupe cinq points de pourcentage.","Dia mengutip harga eks pabrik 30% di atas harga domestik, lalu menembak 5 poin persentase.","ລາວໄດ້ກ່າວເຖິງລາຄາຈາກໂຮງງານ 30% ສູງກວ່າລາຄາພາຍໃນປະເທດ, ຫຼັງຈາກນັ້ນໄດ້ຫຼຸດລົງ 5 ເປີເຊັນ.","وہ فیکٹری سے باہر کی قیمت کا حوالہ دیتا ہے جو گھریلو قیمت سے 30 فیصد زیادہ ہے، پھر پانچ فیصد پوائنٹس کا نشانہ بناتا ہے۔"]],
+  "s2a_2": [[0,4.123,"Jack smiles and lifts his cup. “Mr. Zhu, you’re a shrewd businessman.”","杰克听完，笑了笑，端起茶杯：朱先生，你很精明。","แจ๊คยิ้มและยกถ้วยของเขา \"นายชู คุณเป็นนักธุรกิจฉลาด\"","Jack sourit et lève sa tasse. \"M. Zhu, vous êtes un homme d'affaires astucieux\".","Jack tersenyum dan mengangkat cangkirnya. \"Tuan Zhu, Anda seorang pengusaha yang cerdas\".","ແຈັກ ລົມມ່ວນແລະຍົກຈອກ. \"ທ່ານ ຈູ, ທ່ານເປັນນັກທຸລະກິດທີ່ສະຫຼາດ\".","جیک مسکراتا ہے اور اپنا کپ اٹھاتا ہے۔ \"مسٹر ژو، آپ ایک ذہین کاروباری شخص ہیں۔\""],[4.385,9.849,"“At that price, I’d still have unsold stock in my Lyon warehouse after three years.”","但这个数字，我在里昂仓库里压了三年都没卖完。","\"ในราคานั้น ฉันยังคงมีสินค้าที่ไม่ได้ขายไว้ในโกดังของลียอนของฉัน หลังจากสามปี\"","\"A ce prix, j'aurais encore des stocks non vendus dans mon entrepôt de Lyon après trois ans\".","\"Untuk harga itu, aku masih memiliki saham yang belum terjual di gudang Lyonku setelah tiga tahun\".","\"ໃນລາຄານັ້ນ, ຂ້ອຍຍັງມີຮຸ້ນທີ່ບໍ່ໄດ້ຂາຍຢູ່ໃນຮ້ານເກັບສິນຄ້າຂອງຂ້ອຍໃນ Lyon ຫຼັງຈາກສາມປີ\".","\"اس قیمت پر، میں تین سال بعد بھی میرے لیون گودام میں فروخت نہیں کیا اسٹاک ہے. \""],[9.964,12.5,"Alarmed, Zhu offers another three percentage points off.","朱剑心里一紧，又让了三个点。","โชว์เสนอราคาเพิ่มอีก 3 แต้มร้อยละ","Alarmé, Zhu offre trois points de réduction supplémentaires.","Alarm, Zhu menawarkan tiga poin persentase lagi.","ໂຈກຕື່ນເຕັ້ນ, ຈູ ສະ ເຫນີ ອີກສາມຈຸດສ່ວນເຊິ່ງ.","چونک کر، ژو نے مزید تین فیصد پوائنٹس کی رعایت پیش کی۔"]],
+  "s2a_3": [[0,4.282,"Jack sets down his cup and rises politely. “I enjoyed our conversation.”","杰克放下茶杯，礼貌地起身：今天聊得很愉快。","แจ๊ก ลงถ้วย แล้ว เติม ขึ้น ด้วย ความ เศร้า ใจ","Jack pose sa tasse et se lève avec politesse. \" J'ai apprécié notre conversation. \"","Jack meletakkan cangkirnya dan bangkit dengan sopan. \"Saya menikmati percakapan kami\".","ທ່ານ ແຈັກ ໄດ້ ລົງ ຈອກ ຂອງ ທ່ານ ແລະ ໄດ້ ຍົກ ຂຶ້ນ ຢ່າງ ສະນັບ ບຸນ. \"ຂ້ອຍ ມ່ວນ ຊື່ນ ກັບ ການ ສົນທະນາ ຂອງ ພວກ ເຮົາ\".","جیک اپنے کپ کو نیچے رکھ کر آداب سے اٹھتا ہے۔ \"مجھے ہماری بات سے لطف اندوز ہوا۔\""],[4.285,6.417,"“Let us discuss it internally.”","这样，我们内部讨论一下。","\"ขอคุยกันภายใน\"","\"Discutons-le en intérieur\".","\"Mari kita bahasnya secara internal\".","\"ຂໍໃຫ້ພວກເຮົາປຶກສາຫາລືກັນພາຍໃນ\".","\"چلو ہم اس پر اندرونی طور پر بات کریں\"."],[6.417,9.38,"For six months, Jack’s team is still “discussing it.”","之后半年，杰克那边一直是讨论中。","เป็นเวลา 6 เดือนแล้ว ทีมของแจ็คยังคง \"คุยเรื่องนี้\"","Pendant six mois, l'équipe de Jack est toujours en train de \"en discuter\".","Selama enam bulan, tim Jack masih \"membahasnya\".","ເປັນເວລາ 6 ເດືອນ, ທີມງານຂອງ ແຈັກ ຍັງ \"ປຶກສາຫາລື\" ກ່ຽວກັບມັນ.","چھ ماہ تک، جیک کی ٹیم اب بھی \"اس پر بحث کر رہا ہے\"."]],
+  "s2a_4": [[0.869,6.735,"At the next year’s Canton Fair, Zhu sees Jack’s son Martin at a booth.","直到第二年广交会，朱剑在展位上看见杰克的儿子马丁，","ในงานคันตันเฟียร์ปีหน้า จูเห็นลูกชายของแจ็ค มาร์ติน","À la foire de Canton de l'année suivante, Zhu voit le fils de Jack, Martin, dans une cabine.","Pada tahun berikutnya Canton Fair, Zhu melihat anak Jack Martin di sebuah stand.","ໃນງານວາງສະແດງ Canton ປີຕໍ່ໄປ, ຈູ ໄດ້ເຫັນລູກຊາຍຂອງ ແຈັກ Martin ຢູ່ທີ່ຕູ້.","اگلے سال کینٹن میلے میں ، ژو جیک کے بیٹے مارٹن کو ایک بوتھ میں دیکھتا ہے۔"],[7.069,13.88,"Martin is photographing a sample from another Chinese wheelchair manufacturer. Both father and son are smiling.","正拿着另一家中国轮椅厂的样品拍照，父子俩笑得很开心。","มาร์ติน กําลังถ่ายภาพตัวอย่างจากผู้ผลิตรถเข็นชาวจีนอีกคน พ่อและลูกชายทั้งคู่กําลังยิ้ม","Martin photographie un échantillon d'un autre fabricant chinois de fauteuils roulants.","Martin sedang memotret sampel dari pabrikan kursi roda Cina lainnya. Baik ayah dan anak tersenyum.","ທ່ານ Martin ກໍາລັງຖ່າຍຮູບຕົວຢ່າງຈາກຜູ້ຜະລິດລົດຖີບຄົນຈີນອີກຄົນ. ທັງພໍ່ ແລະລູກຊາຍທັງສອງກໍາລັງມ່ວນຊື່ນ.","مارتن ایک اور چینی پہیے کی کرسی بنانے والے کے نمونے کی تصویر کھینچ رہا ہے۔ باپ اور بیٹا دونوں مسکرا رہے ہیں۔"]],
+  "s2b_1": [[0.68,9.256,"Zhu holds off on quoting. “In Europe, how many hands does a wheelchair pass through before it reaches the patient?”","朱剑没有急着报价。他问杰克：在欧洲，一台轮椅从出厂到患者手里，要经过几手？","\"ในยุโรป รถล้อล้อผ่านมือกี่คน ก่อนที่มันจะถึงคนไข้?\"","\"En Europe, combien de mains passe- t- on dans un fauteuil roulant avant qu'il n'atteigne le patient?\"","Zhu melanjutkan dengan mengutip, \"Di Eropa, berapa banyak tangan kursi roda melewati sebelum sampai ke pasien?\"","ທ່ານ ຈູ ໄດ້ ກ່າວ ຕື່ມ ວ່າ: \"ໃນ ຢູ ໂຣບ, ລົດ ຂັບ ລົດ ທີ່ ໃຊ້ ຂັບ ລົດ ຂີ່ ຈະ ຜ່ານ ຫລາຍ ມື ກ່ອນ ທີ່ ຈະ ໄປ ເຖິງ ຄົນ ເຈັບ?\"","زو نے ایک حوالہ دیتے ہوئے کہا: \"یورپ میں وہیل چیئر مریض تک پہنچنے سے پہلے کتنے ہاتھوں سے گزرتا ہے؟\""],[9.651,16.6,"Jack brightens. “Importers, wholesalers, rehab centers, doctors who prescribe them, and two logistics companies.”","杰克眼睛亮了一下：进口商、批发商、康复中心、医生处方，再加两个物流商。","แจ๊ค แบลไตน์ส์ \"ผู้ นําเข้า, ผู้ ขายส่งมวล, ศูนย์ปลดผิว, หมอที่จดหมายพวกเขา, และสองบริษัทจัดสรรสินค้า\"","Jack Brightens. \" Des importateurs, des grossistes, des centres de réadaptation, des médecins qui les prescrivent et deux entreprises logistiques. \"","Jack Brightens. \"Impor, grosir, pusat rehabilitasi, dokter yang meresepkan mereka, dan dua perusahaan logistik\".","ທ່ານ ແຈັກ Brightens. \"ຜູ້ ນໍາ ເຂົ້າ, ຜູ້ຂາຍຍ່ອຍ, ສູນປິ່ນປົວພະຍາດ, ແພດຫມໍທີ່ສັ່ງແພດ ແລະ ບໍລິສັດ ໂລຢສຕິກສອງບໍລິສັດ\".","جیک بریٹنس۔ \" درآمد کنندگان، تھوک فروش، بحالی مراکز، ڈاکٹروں جو ان کا نسخہ لکھتے ہیں، اور دو لاجسٹک کمپنیاں۔\""]],
+  "s2b_2": [[0,4.666,"Zhu nods. “Who in that chain is under the most strain?”","朱剑点点头：那您觉得，谁在这个链条里最不开心？","จูหมอนว่า \"ใครในโซ่นั้น รู้สึกเครียดมากที่สุด?\"","Zhu a asphyxié. \" Qui dans cette chaîne est le plus stressé ? \"","Zhu mengangguk. \"Siapa di dalam rantai itu yang paling tertekan?\"","ຈູ ນັ່ງ. \"ຜູ້ໃດໃນຕ່ອງໂສ້ນັ້ນແມ່ນພາຍໃຕ້ຄວາມເຄັ່ງຕຶງຫຼາຍທີ່ສຸດ?\"","ژو نے سر ہلا کر کہا، \"اس سلسلہ میں کون سب سے زیادہ پریشان ہے؟\""],[4.676,11.0,"Jack pauses, then smiles. “The rehab centers. They push hardest for lower prices but have to handle after-sales support.”","杰克沉默了一会儿，笑了：康复中心，他们压价最狠，却要负责售后。","แจ็ค หยุด แล้ว ยิ้ม \"ศูนย์พักผ่อน พวกเขาพยายามมากที่สุดเพื่อราคาถูก แต่ต้องจัดการกับการสนับสนุนหลังการขาย\"","Jack s'arrête, puis sourit. \"Les centres de réadaptation, ils font le plus d'efforts pour obtenir des prix plus bas, mais ils doivent s'occuper du soutien après-vente. \"","Jack berhenti, kemudian tersenyum. \"Rumah rehabilitasi. Mereka berusaha keras untuk harga lebih rendah tapi harus menangani dukungan purna jual\".","ແຈັກ ຢຸດລົງ, ແລ້ວຕື່ນຕາຕື່ນ. \"ສູນສະກັດກັ້ນ. ເຂົາເຈົ້າກົດດັນທີ່ສຸດເພື່ອລາຄາຕໍ່າກວ່າແຕ່ຕ້ອງຮັບມືກັບການສະຫນັບສະຫນູນຫຼັງຈາກຂາຍ\".","جیک رک جاتا ہے، پھر مسکراتا ہے۔ \"رہیابی مراکز۔ وہ کم قیمتوں کے لیے سب سے زیادہ دباؤ ڈالتے ہیں۔ لیکن انہیں فروخت کے بعد کی مدد سنبھالنی پڑتی ہے۔\""]],
+  "s2b_3": [[0.416,3.827,"Zhu smiles. “You won’t have to pay up front for my wheelchairs.”","朱剑笑了：我的轮椅，不要您垫资。","จู ยิ้ม \"คุณจะไม่ต้องจ่ายเงินก่อนสําหรับรถเข็นของฉัน\"","Zhu sourit. \" Vous n'aurez pas à payer à l'avance pour mes fauteuils roulants. \"","Zhu tersenyum. \"Anda tidak perlu membayar terlebih dahulu untuk kursi roda saya\".","ຈູ ສົມ. \"ເຈົ້າບໍ່ ຈໍາ ເປັນຕ້ອງຈ່າຍເງິນລ່ວງ ຫນ້າ ສໍາ ລັບບ່ອນນັ່ງຄົນຂັບຂີ່ຂອງຂ້ອຍ\".","ژو مسکراتا ہے۔ \"آپ کو میری وہیل چیئرز کے لیے پیشگی ادائیگی کرنے کی ضرورت نہیں ہوگی۔\""],[4.199,9.403,"“Take samples to three rehab centers. Order only if patients try them and want to buy.”","您拿样品去三家康复中心，患者试了愿意买，您再下单。","\"เอาตัวอย่างไปที่ศูนย์การซ่อมแซม 3 แห่ง สั่งได้แค่ถ้าผู้ป่วยลองและต้องการซื้อ\"","\"Prenez des échantillons dans trois centres de réadaptation, et commandez seulement si les patients les essaient et veulent les acheter\".","\"Bawa sampel ke tiga pusat rehabilitasi. Memesan hanya jika pasien mencobanya dan ingin membeli\".","\"ເອົາຕົວຢ່າງໄປທີ່ສູນການປິ່ນປົວສາມສູນ. ສັ່ງພຽງແຕ່ຖ້າຄົນເຈັບພະຍາຍາມມັນແລະຕ້ອງການຊື້\".","\"نشانے تین بحالی مراکز میں لے جائیں۔ صرف اس صورت میں آرڈر کریں جب مریض ان کو آزمائیں اور خریدنا چاہیں۔\""],[9.601,12.5,"Jack sits up. “Do you know what that means?”","杰克坐直了：你知道这意味着什么？","แจ็คนั่งขึ้น \"รู้ไหมว่านั่นหมายความว่าไง\"","Jack s'assoit. \"Sais-tu ce que cela signifie?\"","Jack duduk. \"Kau tahu apa artinya itu?\"","ແຈັກ ນັ່ງຂຶ້ນ. \"ເຈົ້າຮູ້ວ່າມັນຫມາຍຄວາມວ່າແນວໃດ?\"","جیک بیٹھ گیا. \"کیا آپ جانتے ہیں کہ اس کا کیا مطلب ہے؟\""]],
+  "s2b_4": [[0.28,3.238,"“It means you don’t have to carry inventory or tie up cash,” says Zhu.","朱剑说：意味着您不压货，不压资金。","\"มันหมายความว่าคุณไม่จําเป็นต้องนําสินค้าหรือมัดเงินสด\" จู บอก","\"Cela signifie que vous n'avez pas à transporter d'inventaire ni à lier de l'argent\", dit Zhu.","\"Itu berarti Anda tidak perlu membawa persediaan atau mengikat uang tunai\", kata Zhu.","ທ່ານ ຈູ ເວົ້າວ່າ \"ມັນຫມາຍຄວາມວ່າ ທ່ານບໍ່ຈໍາເປັນຕ້ອງມີສິນຄ້າ ຫຼື ຈັບເງິນສົດ\".","\"اس کا مطلب یہ ہے کہ آپ کو انوینٹری لے جانے یا نقد رقم باندھنے کی ضرورت نہیں ہے،\" ژو کہتے ہیں."],[3.707,9.013,"“I’ll leave you half the margin on the ex-factory price, but I’m not asking for exclusivity.”","我把出厂价让给您一半的利润空间，但我不要独家。","\"ผมจะปล่อยให้คุณมีส่วนหนึ่งของราคาจากโรงงาน แต่ผมไม่ได้ขอพิเศษ\"","\"Je vous laisse la moitié de la marge sur le prix ex-usine, mais je ne demande pas d'exclusivité\".","\"Saya akan meninggalkan Anda setengah margin pada harga ex-factory, tapi saya tidak meminta eksklusifitas\".","\"ຂ້ອຍຈະປ່ອຍໃຫ້ເຈົ້າໄດ້ເຄິ່ງຫນຶ່ງຂອງ margin ໃນລາຄາ ex-ໂຮງງານ, ແຕ່ຂ້ອຍບໍ່ໄດ້ຮ້ອງຂໍໃຫ້ເປັນພິເສດ\".","\"میں آپ کو فیکٹری سے باہر کی قیمت پر نصف مارجن چھوڑ دوں گا، لیکن میں خصوصی طور پر درخواست نہیں کر رہا ہوں\"."],[9.217,15.036,"Three months later, Jack calls from Lyon. “Zhu, all three rehab centers kept your wheelchairs.”","三个月后，杰克从里昂打来电话：朱，你的轮椅在三家康复中心都留下了。","3 เดือนต่อมา แจ็คโทรจากลียง \"ชู รถล้อของคุณยังอยู่ทุกๆศูนย์พักผ่อน\"","Trois mois plus tard, Jack appelle de Lyon. \"Zhu, les trois centres de réadaptation ont gardé tes fauteuils roulants\".","Tiga bulan kemudian, Jack menelepon dari Lyon. \"Zhu, ketiga pusat rehabilitasi menyimpan kursi roda Anda\".","ສາມເດືອນຕໍ່ມາ, ແຈັກ ໂທຈາກ Lyon. \"ຈູ, ທັງສາມສູນສະກັດກັ້ນຮັກສາ wheelchairs ຂອງທ່ານ\".","تین مہینے بعد، جیک لیون سے فون کرتا ہے. \"جو، تینوں ریحابی مراکز نے آپ کی وہیل چیئر رکھی ہے\"."],[15.557,16.88,"“Let’s do the deal.”","这个生意，我们做。","\"มาทําข้อตกลงกันเถอะ\"","\"Faisons l'affaire\".","\"Mari kita lakukan kesepakatan\".","\"ມາເຮັດຂໍ້ຕົກລົງກັນ\".","\"آئیے ہم معاہدہ کریں۔\""]],
+  "s3_shot1": [[0,12.0,"Zhu arrives in Europe with samples, expecting his price advantage to make the sale.","朱剑带着样品到欧洲，以为价格优势是杀手锏。","จูเดินทางมายุโรปพร้อมตัวอย่าง โดยคาดหวังว่าราคาดีของเขาจะทําให้ขายได้","Zhu arrive en Europe avec des échantillons, s'attendant à ce que son avantage de prix fasse la vente.","Zhu tiba di Eropa dengan sampel, berharap keuntungan harga untuk melakukan penjualan.","ຈູ ມາຮອດເອີຣົບດ້ວຍຕົວຢ່າງ, ຄາດວ່າຜົນປະໂຫຍດໃນລາຄາຂອງລາວຈະເຮັດໃຫ້ການຂາຍ.","جو نمونے لے کر یورپ پہنچتا ہے، اس کی توقع ہے کہ اس کی قیمت کا فائدہ فروخت کرے گا."]],
+  "s3_shot2": [[0,12.0,"A customer looks at the price list, frowns, and shakes their head.","客户拿着价格单，皱着眉摇头。","ลูกค้าดูรายการราคาแล้วหันหน้า และกระกระกระกระหนือหัว","Un client regarde la liste des prix, se frôle et secoue la tête.","Seorang pelanggan melihat daftar harga, mengangguk, dan menggelengkan kepala.","ລູກຄ້າເບິ່ງລາຍຊື່ລາຄາ, ຫນ້າ ກາກ, ແລະລັ່ນຫົວ.","ایک گاہک قیمتوں کی فہرست کو دیکھتا ہے، اس کی آنکھوں کو جھنجھوڑتا ہے، اور اس کا سر ہلا دیتا ہے."]],
+  "s3_intro_new": [[0.964,9.946,"Zhu has done his homework. He believes his chairs match German brands in quality and cost half as much.","朱剑到欧洲前，做足了功课：他的轮椅质量对标德国品牌，但价格只有一半。","ชูได้ทําหน้าที่บ้านแล้ว เขาเชื่อว่าเก้าอี้ของเขามีคุณภาพเท่าของแบรนด์เยอรมัน และราคาครึ่งเท่านี้","Zhu a fait ses devoirs, il croit que ses chaises correspondent à la qualité des marques allemandes et coûtent la moitié.","Zhu telah menyelesaikan tugasnya. Dia percaya kursi-kursinya cocok dengan merek Jerman dalam kualitas dan biaya setengah lebih.","ຈູ ໄດ້ເຮັດບົດຮຽນບ້ານແລ້ວ ລາວເຊື່ອວ່າບ່ອນນັ່ງຂອງເພິ່ນ ແມ່ນມີຄຸນນະພາບເທົ່າກັບເຄື່ອງຫມາຍການຄ້າເຢຍລະມັນ ແລະ ລາຄາໄດ້ເຄິ່ງນຶ່ງເທົ່າກັບນັ້ນ.","ژو نے اپنا ہوم ورک کر لیا ہے۔ اس کا خیال ہے کہ اس کی کرسیاں جرمنی کے برانڈز کے معیار سے ملتی جلتی ہیں اور اس کی قیمت آدھی ہے۔"],[10.358,11.864,"He thinks that will give him a decisive advantage.","他以为这是杀手锏。","เขาคิดว่านั่นจะทําให้เขามีข้อดีที่สําคัญ","Il pense que cela lui donnera un avantage décisif.","Dia pikir itu akan memberinya keuntungan yang menentukan.","ລາວຄິດວ່າ ມັນຈະເຮັດໃຫ້ລາວມີຂໍ້ດີທີ່ຕັດສິນໃຈ.","وہ سوچتا ہے کہ اس سے اسے فیصلہ کن فائدہ ملے گا۔"],[12.87,19.978,"At the first trade show, buyers ask how long a chair at that price will last.","结果第一场展会，他报完价，客户的第一反应不是太便宜了买它，而是这么便宜，能用多久？","ในงานแสดงสินค้าครั้งแรก ผู้ซื้อถามว่าเก้าอี้ในราคานั้นจะใช้เวลาเท่าไหร่","Lors du premier salon, les acheteurs demandent combien de temps une chaise à ce prix durera.","Pada pameran perdagangan pertama, pembeli bertanya berapa lama kursi dengan harga itu akan bertahan.","ໃນງານວາງສະແດງການຄ້າຄັ້ງ ທໍາ ອິດ, ຜູ້ຊື້ຖາມວ່າບ່ອນນັ່ງທີ່ມີລາຄາດັ່ງກ່າວຈະໃຊ້ໄດ້ດົນປານໃດ.","پہلی تجارتی میلے میں خریدار پوچھتے ہیں کہ اس قیمت پر ایک کرسی کتنی دیر تک برقرار رہے گی۔"],[20.469,26.7,"At home, a low price was an advantage. Why does it make these European customers suspicious?","他开始困惑：在中国，价格低是优势；在欧洲，怎么反而成了嫌疑？","ในประเทศราคาถูกเป็นข้อดี ทําไมลูกค้ายุโรปเหล่านี้จึงสงสัย","Dans le pays, un prix bas était un avantage, pourquoi ces clients européens sont-ils méfiants ?","Di dalam negeri, harga rendah adalah keuntungan. Mengapa membuat pelanggan Eropa ini curiga?","ໃນປະເທດ, ລາຄາຕໍ່າແມ່ນຂໍ້ດີ. ເປັນຫຍັງມັນເຮັດໃຫ້ລູກຄ້າເອີຣົບເຫຼົ່ານີ້ສົງໄສ?","گھر میں کم قیمت ایک فائدہ تھا. یہ ان یورپی صارفین کو کیوں مشکوک بنا دیتا ہے؟"]],
+  "s3_shot3": [[0,12.0,"Zhu sits in a café, puzzled by the response.","朱剑在咖啡馆里困惑。","ชูนั่งอยู่ในกาแฟ และรู้สึกประหลาดใจกับคําตอบ","Zhu est assis dans un café, perplexe par la réponse.","Zhu duduk di kafe, bingung dengan tanggapan.","ຈູ ນັ່ງຢູ່ໃນຮ້ານກາເຟ, ຫ່ວງໃຈໂດຍການຕອບສະ ຫນອງ.","ژو ایک کیفے میں بیٹھا ہے، جواب سے الجھا ہوا ہے."]],
+  "s3a_1": [[0,12.0,"Zhu decides to raise prices to match established German manufacturers.","朱剑决定涨价，对标德国品牌。","จูตัดสินใจเพิ่มราคาให้เข้ากับผู้ผลิตในเยอรมัน","Zhu décide d'augmenter les prix pour correspondre aux fabricants allemands établis.","Zhu memutuskan untuk menaikkan harga untuk mencocokkan produsen Jerman yang mapan.","ຈູ ຕັດສິນໃຈເພີ່ມລາຄາໃຫ້ເຫມາະສົມກັບຜູ້ຜະລິດເຢຍລະມັນທີ່ມີຊື່ສຽງ.","ژو نے قائم جرمن مینوفیکچررز سے ملنے کے لئے قیمتوں میں اضافہ کرنے کا فیصلہ کیا۔"]],
+  "s3a_2": [[0,12.0,"The higher quote makes the customer even more doubtful.","客户收到高价单，更怀疑了。","การอ้างอิงที่สูงขึ้น ทําให้ลูกค้าสงสัยมากขึ้น","Le devis plus élevé rend le client encore plus douteux.","Kutipan yang lebih tinggi membuat pelanggan lebih meragukan.","ຂໍ້ມູນທີ່ສູງຂຶ້ນເຮັດໃຫ້ລູກຄ້າມີຄວາມສົງໄສຫຼາຍຂຶ້ນ.","اعلی قیمت کا حوالہ گاہک کو اور بھی زیادہ شکوک و شبہات کا باعث بنتا ہے۔"]],
+  "s3a_3": [[0,12.0,"The customer walks over to a competitor’s booth.","客户走向竞品展位。","ลูกค้าเดินไปยังตู้ของคู่แข่ง","Le client se dirige vers le stand d'un concurrent.","Pelanggan berjalan ke kantor pesaing.","ລູກຄ້າຍ່າງໄປຫາຕູ້ຂອງຄູ່ແຂ່ງ.","گاہک کسی حریف کی بوتھ کے پاس چلتا ہے۔"]],
+  "s3b_1": [[0,12.0,"Zhu invites the customer to tour the factory.","朱剑邀请客户参观工厂。","จูเชิญลูกค้าไปท่องโรงงาน","Zhu invite le client à visiter l'usine.","Zhu mengundang pelanggan untuk mengunjungi pabrik.","ຈູ ເຊີນລູກຄ້າໄປເບິ່ງໂຮງງານ.","ژو نے گاہک کو فیکٹری کا دورہ کرنے کی دعوت دی۔"]],
+  "s3b_2": [[0,12.0,"The customer is impressed by the production line.","客户参观生产线，印象深刻。","ลูกค้าประทับใจกับสายการผลิต","Le client est impressionné par la ligne de production.","Pelanggan terkesan dengan lini produksi.","ລູກຄ້າໄດ້ຮັບຄວາມປະທັບໃຈຈາກສາຍການຜະລິດ.","گاہک پیداوار لائن سے متاثر ہے."]],
+  "s3b_3": [[0,12.0,"Zhu introduces the customer to people who use his wheelchairs.","带客户见真实用户。","จูแนะนําลูกค้าให้รู้จักกับคนที่ใช้รถเข็นของเขา","Zhu présente le client aux personnes qui utilisent son fauteuil roulant.","Zhu memperkenalkan pelanggan kepada orang-orang yang menggunakan kursi roda.","ທ່ານ ຈູ ໄດ້ ນໍາ ສະ ເຫນີ ລູກ ຄ້າ ກັບ ຜູ້ ທີ່ ໃຊ້ ຂາ ລໍ້ ຂອງ ທ່ານ.","ژو گاہک کو ان لوگوں سے متعارف کراتا ہے جو اس کی وہیل چیئر کا استعمال کرتے ہیں۔"]],
+  "s3b_4": [[0,12.0,"They shake hands and close the deal.","握手成交。","พวกเขาจับมือกันและปิดข้อตกลง","Ils se serrent la main et arrêtent l'accord.","Mereka berjabat tangan dan menutup kesepakatan.","ເຂົາເຈົ້າຈັບມືກັນ ແລະປິດຂໍ້ຕົກລົງ.","وہ ہاتھ ملاتے ہیں اور معاہدہ بند کرتے ہیں."]],
+  "s4_shot1": [[0.729,5.547,"Tokyo, in March. Zhu meets the Japanese distributor Mr. Uejima.","东京，三月。朱剑见到了日本代理商上岛先生。","โตเกียว ในเดือนมกราคม จูพบกับผู้จําหน่ายญี่ปุ่น นายอีจิมะ","Zhu rencontre le distributeur japonais, M. Uejima.","Tokyo, Maret. Zhu bertemu dengan distributor Jepang Mr. Uejima.","ໂຕກຽວ, ໃນເດືອນມີນາ. ຈູ ພົບກັບຜູ້ຈໍາຫນ່າຍຍີ່ປຸ່ນ Mr. ອຸເອຈິມະ.","ٹوکیو، مارچ میں۔ ژو جاپانی ڈسٹریبیوٹر مسٹر یوجیما سے ملاقات کرتا ہے۔"],[5.863,13.18,"Uejima is in his early sixties, with graying hair and a ready smile. After three rounds of tea, he has said nothing about working together.","上岛六十出头，头发花白，说话永远带三分笑，茶换了三轮，合作的事一个字没提。","อุยจิมะอายุไม่เกินหกสิบปี มีผมเทา และมีรอยยิ้มพร้อม หลังจากดื่มชาสามรอบ เขาไม่ได้พูดอะไรเกี่ยวกับการทํางานร่วมกัน","Uejima est âgé de plus de soixante ans, ses cheveux sont gris et son sourire est prêt.","Uejima berusia sekitar enam puluh tahun, rambutnya berwarna abu-abu dan senyumnya siap. Setelah tiga putaran teh, dia tidak mengatakan apa-apa tentang bekerja sama.","ທ່ານ ອຸເອຈິມະ ມີອາຍຸໄວ 60 ປີ, ມີຜົມສີຂີ້ເຖົ່າ ແລະ ມີໃບຕື່ນຕາຕື່ນຕາ ຕື່ນຕາຕັນ. ຫຼັງຈາກ 3 ຮອບຂອງຊາ, ທ່ານບໍ່ໄດ້ເວົ້າຫຍັງກ່ຽວກັບການເຮັດວຽກຮ່ວມກັນ.","اویجیما کی عمر ساٹھ کی دہائی کے اوائل میں ہے، اس کے بال گرے ہوئے ہیں اور اس کی مسکراہٹ تیار ہے۔ چائے کے تین دوروں کے بعد، اس نے ایک ساتھ کام کرنے کے بارے میں کچھ نہیں کہا ہے۔"]],
+  "s4_shot2": [[0.408,3.155,"Zhu cannot wait any longer and offers the product catalogue.","朱剑忍不住了，把产品图册往前一递。","จูไม่สามารถรอได้อีกต่อไป และนําเสนอรายการสินค้า","Zhu ne peut plus attendre et offre le catalogue des produits.","Zhu tidak bisa menunggu lagi dan menawarkan katalog produk.","ຈູ ບໍ່ສາມາດລໍຖ້າອີກຕໍ່ໄປແລະສະ ເຫນີ ລາຍການຜະລິດຕະພັນ.","جو مزید انتظار نہیں کر سکتا اور مصنوعات کی فہرست پیش کرتا ہے."],[3.607,9.1,"Uejima glances at it and gently pushes it back. “Mr. Zhu, that is not how we do business here.”","上岛看了一眼，把图册轻轻推回来，笑着说：朱先生，我们这里，不这样做生意。","ยูจิมา มองมัน และผลักมันกลับด้วยความสงบ \"นายชู เราทําธุรกิจแบบนี้ที่นี่ไม่ได้\"","\"Monsieur Zhu, ce n'est pas comme ça que nous faisons des affaires ici\".","Uejima menatapnya dan dengan lembut mendorongnya kembali. \"Tuan Zhu, itu bukan cara kami melakukan bisnis di sini\".","ທ່ານ ອຸເອຈິມະ ໄດ້ ເບິ່ງ ມັນ ແລະ ໄດ້ ຊຸກຍູ້ ມັນ ຄືນ ມາ ຢ່າງ ອ່ອນໆ. \"ທ່ານ ຈູ, ນັ້ນ ບໍ່ ແມ່ນ ວິ ທີ ການ ທີ່ ພວກ ເຮົາ ເຮັດ ທຸລະກິດ ຢູ່ ທີ່ ນີ້\".","اویجیما اس پر نظر ڈالتا ہے اور آہستہ آہستہ اسے پیچھے دھکیلتا ہے۔ \"مسٹر ژو، ہم یہاں کاروبار نہیں کرتے۔\""]],
+  "s4_shot3": [[0.461,7.5,"Zhu is taken aback. In China, he might have signed by the third round of tea. Here he has barely offered his catalogue.","朱剑愣了。在中国，茶喝三轮合同都签了，在东京，茶喝三轮图册还没递出去。","จูตกใจในประเทศจีน เขาอาจจะได้ลงนามด้วยรอบชาที่สาม แต่ที่นี่เขาแทบจะไม่ได้เสนอประวัติของเขา","Zhu est surpris, en Chine, il a peut-être signé le troisième tour de thé.","Zhu terkejut, di China, dia mungkin telah menandatangani dengan putaran teh ketiga.","ທ່ານ ຈູ ໄດ້ ຕົກ ໃຈ. ໃນ ຈີນ, ທ່ານ ອາດ ໄດ້ ລົງ ນາມ ໂດຍ ຮອບ ທີ ສາມ ຂອງ ຊາ. ໃນ ທີ່ ນີ້ ທ່ານ ພຽງ ແຕ່ ໄດ້ ສະ ເຫນີ ບັນ ຊີ ລາຍ ການ ຂອງ ທ່ານ.","ژو حیرت زدہ ہے. چین میں، وہ چائے کے تیسرے راؤنڈ سے دستخط کر سکتے ہیں. یہاں وہ شاید ہی اس کی فہرست پیش کی ہے."]],
+  "s4a_1": [[0.465,9.639,"Zhu puts the contract away. Next morning Uejima calls. “Mr. Zhu, it’s a lovely day. Let me show you around.”","朱剑把合同收进包里。第二天早上，上岛来电话，说：朱先生，今天天气好，我带你去逛逛。","จูวางสัญญาไว้ แล้ววันถัดไป เช้าอูจิมาโทรหา \"นายจู วันนี้สวยมาก ขอผมแสดงให้ดู\"","Le lendemain matin, Uejima appelle et dit: \"M. Zhu, c'est une belle journée, laissez-moi vous montrer\".","Zhu meninggalkan kontraknya, pagi berikutnya Uejima menelepon, \"Tuan Zhu, hari ini indah.","ຈູ ເອົາ ສັນຍາ ໄປ ແລ້ວ ຕອນ ເຊົ້າ ມື້ ອື່ນ ອຸເອຈິມະ ໂທ \"ທ່ານ ຈູ, ມື້ ນີ້ ເປັນ ມື້ ທີ່ ດີ ເລີດ. ຂໍ ໃຫ້ ເຮົາ ສະ ແດງ ໃຫ້ ທ່ານ ເບິ່ງ\".","ژو نے معاہدہ چھوڑ دیا۔ اگلے دن صبح یوجیما نے فون کیا، \"مسٹر ژو، یہ ایک خوبصورت دن ہے۔ مجھے آپ کو دکھانے دو۔\""],[10.203,13.416,"They visit Sensō-ji and walk near the Imperial Palace.","两人去了浅草寺，又去了皇居周边散步。","พวกเขาไปเยี่ยมเซนโซจี และเดินไปใกล้ราชวัง","Ils visitent Sensō-ji et marchent près du palais impérial.","Mereka mengunjungi Sensō-ji dan berjalan di dekat Istana Kekaisaran.","ພວກ ເຂົາ ເຈົ້າ ໄປ ຢ້ຽມ ຢາມ Sensō-ji ແລະ ຍ່າງ ຢູ່ ໃກ້ ກັບ ອານາຈັກ.","وہ سنسو جی کا دورہ کرتے ہیں اور شہنشاہ محل کے قریب چلتے ہیں۔"],[13.839,17.38,"Neither brings up business all day.","一整天，上岛一句生意没提，朱剑也一句没问。","ไม่ค่อยมีธุรกิจทั้งวัน","Aucun n'a fait parler de affaires toute la journée.","Tak ada yang membuat bisnis sepanjang hari.","ທັງສອງກໍບໍ່ເຮັດໃຫ້ມີທຸລະກິດຕະຫຼອດມື້.","اور نہ ہی سارا دن کاروبار کے بارے میں بات کرتا ہے."]],
+  "s4a_2": [[1.072,5.588,"On the third morning, Uejima knocks on Zhu’s door. “I enjoyed yesterday. Let’s discuss working together.”","第三天早上，上岛主动敲开朱剑的房门：朱先生，昨天聊得好。我们谈合作吧。","เช้าวันที่สาม อูเอจิมะมาเคาะประตูห้องจูเจี้ยน «คุณจู เมื่อวานคุยกันดีมาก มาคุยเรื่องความร่วมมือกันเถอะครับ»","Le troisième matin, Uejima frappe à la porte de Zhu. « Monsieur Zhu, j’ai apprécié notre conversation d’hier. Parlons de notre collaboration. »","Pada pagi ketiga, Uejima mengetuk pintu kamar Zhu. “Pak Zhu, obrolan kemarin menyenangkan. Mari kita bicarakan kerja sama.”","ເຊົ້າມື້ທີສາມ ອຸເອຈິມະມາເຄາະປະຕູຫ້ອງຈູຈ້ຽນ: “ທ່ານຈູ, ມື້ວານລົມກັນດີຫຼາຍ. ມາຄຸຍເລື່ອງຮ່ວມມືກັນເຖາະ.”","تیسرے دن صبح اوئیجیما ژو کے کمرے کا دروازہ کھٹکھٹاتے ہیں: جناب ژو، کل آپ سے اچھی گفتگو ہوئی۔ آئیے تعاون پر بات کریں۔"],[6.961,13.154,"They settle every term that morning, including price, exclusivity, and after-sales service.","那天上午，价格、独家、售后，所有条款一个上午全部敲定。","พวกเขาชําระเงินทุกวันในตอนเช้านั้น รวมทั้งราคา ราคาพิเศษ และบริการหลังการขาย","Ils réglent tous les délais ce matin-là, y compris le prix, l'exclusivité et le service après-vente.","Mereka menyelesaikan setiap istilah pagi itu, termasuk harga, eksklusif, dan layanan purna jual.","ພວກ ເຂົາ ເຈົ້າ ໄດ້ ບັນລຸ ຂໍ້ ຕົກລົງ ທຸກ ຄັ້ງ ໃນ ຕອນ ເຊົ້າ ມື້ ນັ້ນ ລວມທັງ ລາຄາ, ຂໍ້ ຈໍາ ກັດ ແລະ ການ ບໍລິການ ຫຼັງ ຂາຍ.","وہ اس صبح ہر مدت کا معاہدہ کرتے ہیں، بشمول قیمت، خصوصی اور فروخت کے بعد سروس۔"],[13.832,18.0,"“The first two days helped me decide whether I could work with you,” says Uejima.","上岛说：前两天不是浪费时间，是确认你这个人值不值得合作。","\"สอง วัน ที่ แรก ช่วย ให้ ผม ตัดสินใจ ว่า ผม จะ ทํา งาน กับ คุณ หรือ ไม่\"","\"Les deux premiers jours m'ont aidé à décider si je pouvais travailler avec toi\", dit Uejima.","\"Dua hari pertama membantu saya memutuskan apakah saya bisa bekerja dengan Anda\", kata Uejima.","ທ່ານ ອຸເອຈິມະ ກ່າວ ວ່າ: \"ສອງ ມື້ ທໍາ ອິດ ໄດ້ ຊ່ວຍ ໃຫ້ ຂ້ອຍ ຕັດ ສິນ ໃຈ ວ່າ ຂ້ອຍ ຈະ ເຮັດ ວຽກ ກັບ ທ່ານ ຫຼື ບໍ່\".","\"پہلے دو دن نے مجھے فیصلہ کرنے میں مدد کی کہ کیا میں آپ کے ساتھ کام کر سکتا ہوں،\" یوجیما کہتے ہیں۔"]],
+  "s4b_1": [[0.197,2.121,"Zhu dismisses Uejima’s comment.","朱剑没把上岛的话当回事。","จูเจี้ยนไม่ได้ใส่ใจคำพูดของอูเอจิมะ","Zhu ne prend pas la remarque d’Uejima au sérieux.","Zhu tidak menanggapi ucapan Uejima dengan serius.","ຈູຈ້ຽນບໍ່ໄດ້ໃສ່ໃຈຄຳເວົ້າຂອງອຸເອຈິມະ.","ژو اوئیجیما کی بات کو سنجیدگی سے نہیں لیتے۔"],[2.377,8.181,"Before tea is over, he lays out the contract. “Mr. Uejima, let’s settle three issues and sign.”","茶还没喝完，他直接把合同摊在桌上：上岛先生，我们就三个关键问题，确认了就签。","ก่อนที่ชาจะจบ เขาเขียนสัญญา \"นายอีจิมะ มาแก้ไข 3 ข้อ แล้วลงนาม\"","\"M. Uejima, réglons trois problèmes et signons\".","\"Tuan Uejima, mari kita selesaikan tiga masalah dan menandatangani\".","ກ່ອນທີ່ຊາຈະ ຫມົດ, ລາວໄດ້ວາງສັນຍາ. \"ທ່ານ ອຸເອຈິມະ, ໃຫ້ settle ສາມບັນຫາແລະລົງນາມ\".","چائے ختم ہونے سے پہلے، وہ معاہدہ طے کرتا ہے۔ \"مسٹر اوئیجیما، چلو تین معاملات کو حل کرتے ہیں اور دستخط کرتے ہیں۔\""],[8.4,11.5,"Uejima stops smiling. He lifts his cup and falls silent.","上岛脸上的笑收了，端起茶杯，半天没说话。","อูจิมาหยุดยิ้ม เขายกถ้วยของเขาและเงียบ","Uejima s'arrête de sourire, il lève sa tasse et se tait.","Uejima berhenti tersenyum, mengangkat cangkirnya dan diam.","ອຸເອຈິມະ ຢຸດເຊົາສົມ, ລາວຍົກຖ້ວຍຂອງລາວແລະງຽບ.","اویجیما مسکراہٹ بند کر دیتا ہے۔ وہ اپنا کپ اٹھاتا ہے اور خاموش ہو جاتا ہے۔"]],
+  "s4b_2": [[0.426,2.961,"That afternoon, Uejima politely ends the meeting.","那天下午，上岛客气地结束了会面。","ในตอนบ่ายนั้น ยูจิม่าก็ปิดการประชุมด้วยความสุจริต","Cet après-midi, Uejima conclut politement la réunion.","Pada sore itu, Uejima dengan sopan mengakhiri pertemuan.","ໃນຕອນບ່າຍນັ້ນ, ທ່ານ ອຸເອຈິມະ ໄດ້ປິດກອງປະຊຸມດ້ວຍການເປັນກຽດ.","اُسی دوپہر، اویجیما نے ملاقات کا آداب سے خاتمہ کیا۔"],[3.14,8.089,"Three months later, Zhu hears through industry contacts that Uejima chose a different Chinese supplier.","三个月后，朱剑从行业消息听说：上岛最终选了另一家中国供应商，","สามเดือนต่อมา ชูได้ยินผ่านการติดต่อของอุตสาหกรรมว่า อูเอจิมะ เลือกผู้จําหน่ายจากจีนที่แตกต่างกัน","Trois mois plus tard, Zhu apprend par les contacts de l'industrie que Uejima a choisi un fournisseur chinois différent.","Tiga bulan kemudian, Zhu mendengar melalui kontak industri bahwa Uejima memilih pemasok Cina yang berbeda.","ສາມເດືອນຕໍ່ມາ, ຈູ ໄດ້ຍິນຜ່ານການຕິດຕໍ່ຂອງອຸດສາຫະກໍາວ່າ ອຸເອຈິມະ ໄດ້ເລືອກເອົາຜູ້ສະ ຫນອງ ຈີນທີ່ແຕກຕ່າງກັນ.","تین ماہ بعد، ژو نے صنعت کے رابطوں کے ذریعے سنا ہے کہ یوجیما نے ایک مختلف چینی سپلائر کا انتخاب کیا."],[8.209,10.5,"Its representatives spent an entire week with Uejima in Tokyo.","那家的人在东京陪他逛了整整一周。","ตัวแทนของมันใช้เวลาทั้งสัปดาห์กับ อูเอจิมะ ในโตเกียว","Ses représentants ont passé une semaine entière avec Uejima à Tokyo.","Perwakilannya menghabiskan satu minggu penuh dengan Uejima di Tokyo.","ບັນດາຜູ້ຕາງຫນ້າຂອງມັນໄດ້ໃຊ້ເວລາເປັນອາທິດເຕັມກັບ ອຸເອຈິມະ ໃນໂຕກຽວ.","اس کے نمائندوں نے یوجیما کے ساتھ ٹوکیو میں ایک پورا ہفتہ گزارا۔"]],
+  "s5_shot1": [[0.21,3.186,"At Marina Bay in Singapore, Zhu meets the distributor Mr. Lin.","新加坡，滨海湾。朱剑见到了代理商林先生。","ที่มาร์ิน่าเบย์ในสิงคโปร์ จูพบกับผู้จําหน่าย คุณลิน","À Marina Bay à Singapour, Zhu rencontre le distributeur M. Lin.","Di Marina Bay di Singapura, Zhu bertemu dengan distributor Mr. Lin.","ໃນ Marina Bay ໃນສິງກະໂປ, ຈູ ພົບກັບຜູ້ຈໍາຫນ່າຍ Mr. ຫຼິນ.","سنگاپور کے مارینا بے میں ، ژو نے ڈسٹریبیوٹر مسٹر لن سے ملاقات کی۔"],[3.221,8.0,"Lin is a third-generation Chinese Singaporean whose Mandarin has a Hokkien accent. “Mr. Zhu, this deal won’t work at that price.”","林先生是第三代华裔，普通话带点闽南口音，开门见山：朱总，你这个价，做不下去。","ลิน เป็นคนซิงโปร์จีนรุ่นที่สาม ซึ่งภาษาแมนดารินมีอัคซานฮ็อกกี้น \"นายชู, ข้อตกลงนี้จะไม่ทํางานในราคานั้น\"","Lin est une troisième génération de Singapour chinois dont le Mandarin a un accent Hokkien. \"M. Zhu, cet accord ne fonctionnera pas à ce prix\".","Lin adalah generasi ketiga orang Tionghoa Singapura yang bahasa Mandarinnya memiliki aksen Hokkien. \"Tuan Zhu, kesepakatan ini tidak akan berhasil dengan harga itu\".","ຫຼິນ ແມ່ນຄົນຈີນຄົນຊິງກະໂປລຸ້ນທີສາມເຊິ່ງພາສາ Mandarin ມີສຽງໂຫວດ Hokkien. \"ທ່ານ ຈູ, ຂໍ້ຕົກລົງນີ້ຈະບໍ່ເຮັດວຽກໃນລາຄານັ້ນ\".","لین تیسری نسل کا چینی سنگاپورین ہے جس کی مینڈارن میں ہوکین لہجہ ہے۔ \"مسٹر ژو ، یہ سودا اس قیمت پر کام نہیں کرے گا۔\""]],
+  "s5_shot2": [[0.231,3.592,"Zhu is surprised. His quote is already 15% below the price in Europe.","朱剑愣了：他报的价已经比欧洲低了百分之十五。","หนูแปลกใจนะคะ อัตราการอ้างอิงของเขาลดลงกว่า 15% ของราคาในยุโรปแล้ว","Zhu est surpris, son devis est déjà 15% inférieur au prix en Europe.","Zhu terkejut, penawarannya sudah 15% di bawah harga di Eropa.","ຈູ ແມ່ນແປກໃຈ. ລາຄາຂອງລາວແມ່ນ 15% ຕໍ່າກວ່າລາຄາໃນເອີຣົບແລ້ວ.","جو حیران ہے، اس کا اقتباس یورپ میں قیمت سے پہلے ہی 15 فیصد کم ہے۔"],[3.659,7.0,"Lin smiles. “It isn’t too expensive, Mr. Zhu. Your proposal is too small.”","林先生笑了：朱总，我不是嫌你贵，我是嫌你小。","ลินยิ้ม \"มันไม่แพงเกินไป คุณชู ข้อเสนอของคุณเล็กเกินไป\"","Lin sourit. \"Ce n'est pas trop cher, M. Zhu. Votre proposition est trop petite\".","Lin tersenyum. \"Tidak terlalu mahal, Tuan Zhu. Permintaan Anda terlalu kecil\".","ລິນມ່ວນ. \"ມັນບໍ່ແພງເກີນໄປ, ທ້າວ ຈູ. ຄໍາສະເຫນີຂອງທ່ານແມ່ນນ້ອຍເກີນໄປ\".","لن مسکراتا ہے۔ \"یہ بہت مہنگا نہیں ہے، مسٹر ژو۔ آپ کی تجویز بہت چھوٹی ہے۔\""]],
+  "s5_shot3": [[0.472,5.4,"Zhu is baffled. How much bigger could they think in a market as small as Singapore?","朱剑没听懂。新加坡这么小的市场，做大做小有什么区别？","จูไม่เข้าใจเลยว่า พวกเขาคิดจะใหญ่แค่ไหน ในตลาดขนาดเล็กอย่างสิงคโปร์","Zhu est perplexe, combien de plus ils pourraient penser dans un marché aussi petit que Singapour ?","Zhu bingung, seberapa besar mereka bisa berpikir di pasar kecil seperti Singapura?","ຈູ ແມ່ນຂັງວົນ. ເຂົາເຈົ້າຄິດວ່າໃຫຍ່ກວ່າຫຍັງໃນຕະຫຼາດນ້ອຍໆຄືກັບສິງກະໂປ?","جو حیران ہے، سنگاپور کی طرح ایک چھوٹی سی مارکیٹ میں وہ کتنا بڑا سوچ سکتے ہیں؟"]],
+  "s5a_1": [[0.226,1.651,"Zhu holds off on lowering the price.","朱剑没有急着让价。","จูไม่ยอมลดราคา","Zhu ne veut pas baisser le prix.","Zhu menahan diri untuk menurunkan harga.","ຈູ ຢຸດລົງລາຄາ.","ژو قیمت کو کم کرنے سے روکتا ہے."],[2.094,7.451,"He asks Lin, “How many markets could you cover if we set up our Southeast Asian headquarters in Singapore?”","他问林先生：如果我把新加坡作为东南亚总部，你能覆盖多少个国家？","เขาถามลินว่า \"ถ้าเราตั้งสํานักงานใหญ่ของเอเชียตะวันออกเฉียงใต้ในสิงคโปร์ คุณสามารถปิดตลาดกี่ตลาดได้?\"","Il demande à Lin: \" Combien de marchés pourriez- vous couvrir si nous étions à Singapour, dans le sud-est asiatique ? \"","Dia bertanya kepada Lin, \"Berapa banyak pasar yang bisa kamu sampaikan jika kami mendirikan kantor pusat Asia Tenggara di Singapura?\"","ລາວຖາມ ຫຼິນ ວ່າ \"ເຈົ້າສາມາດກວມເອົາຕະຫຼາດຫຼາຍປານໃດໄດ້ ຖ້າພວກເຮົາສ້າງຕັ້ງສໍານັກງານໃຫຍ່ຂອງເອເຊຍຕາເວັນອອກສ່ຽງໃຕ້ໃນສິງກະໂປ?\"","وہ لن سے پوچھتا ہے، \"اگر ہم سنگاپور میں اپنے جنوب مشرقی ایشیائی ہیڈکوارٹر قائم کریں تو آپ کتنے بازاروں کو ڈھونڈ سکتے ہیں؟\""],[7.884,13.68,"Lin’s eyes light up. “I have distribution channels in Malaysia, Thailand, Indonesia, and the Philippines.”","林先生眼睛亮了：我可以帮你覆盖马来西亚、泰国、印尼、菲律宾，四个国家的渠道。","\"ผม มี ช่อง ทาง แจก ขาย ใน มาเลเซีย, ไทย, อินโดนีเซีย, และ ฟิลิปปินส์\"","Les yeux de Lin se sont éclairés. \" J'ai des chaînes de distribution en Malaisie, en Thaïlande, en Indonésie et aux Philippines. \"","\"Saya memiliki saluran distribusi di Malaysia, Thailand, Indonesia, dan Filipina\".","\"ຂ້ອຍມີສາຍແຈກຢາຍໃນປະເທດມາເລເຊຍ, ໄທ, ອິນໂດເນເຊຍ ແລະ ຟີລິບປິນ\".","لن کی آنکھیں روشن ہو جاتی ہیں۔ \"میرے پاس ملائیشیا، تھائی لینڈ، انڈونیشیا اور فلپائن میں تقسیم کے چینلز ہیں۔\""]],
+  "s5a_2": [[0.22,6.059,"Zhu holds the price but offers exclusivity in five Southeast Asian countries and shares half the margin.","朱剑拍了板：价格我不让，但我给你东南亚五国的独家，利润空间我让出来一半。","จูถือราคา แต่เสนอสิทธิพิเศษใน 5 ประเทศในเอเชียตะวันออกเฉียงใต้ และแบ่งครึ่งส่วนของราคา","Zhu détient le prix mais offre l'exclusivité dans cinq pays d'Asie du Sud-Est et partage la moitié de la marge.","Zhu memegang harga tetapi menawarkan eksklusivitas di lima negara Asia Tenggara dan berbagi setengah margin.","ຈູ ຖືລາຄາແຕ່ສະ ເຫນີ ອະທິປະໄຕໃນປະເທດອາຊີຕາເວັນອອກສ່ຽງໃຕ້ຫ້າປະເທດແລະແບ່ງປັນເຄິ່ງ ຫນຶ່ງ ຂອງຂອບເຂດ.","زو اس کی قیمت پر قبضہ کرتا ہے لیکن پانچ جنوب مشرقی ایشیائی ممالک میں خصوصی خدمات فراہم کرتا ہے اور نصف مارجن بانٹتا ہے۔"],[6.159,10.021,"Lin stands and holds out his hand. “Mr. Zhu, that’s thinking on the right scale.”","林先生站起来，伸出手：朱总，这才是做生意的格局。","ลินยืนยันและยื่นมือ \"นายชู คุณคิดในระดับที่ถูกต้อง\"","Lin se lève et tend la main. \"M. Zhu, c'est la bonne échelle de pensée\".","Lin berdiri dan membentangkan tangannya. \"Tuan Zhu, itu berpikir dalam skala yang tepat\".","ຫຼິນ ຢືນແລະຍືດມື. \"ທ່ານ ຈູ, ນັ້ນແມ່ນການຄິດໃນລະດັບທີ່ຖືກຕ້ອງ\".","لین کھڑا ہے اور اپنا ہاتھ بڑھاتا ہے۔ \"مسٹر ژو، آپ صحیح پیمانے پر سوچ رہے ہیں۔\""]],
+  "s5b_1": [[0.489,2.183,"Zhu assumes Lin is bargaining.","朱剑以为林先生在砍价。","ชูคิดว่า ลินกําลังเจรจา","Zhu suppose que Lin négocie.","Zhu menganggap Lin sedang bernegosiasi.","ຈູ ຄິດວ່າ ຫຼິນ ແມ່ນການເຈລະຈາ.","ژو فرض کرتا ہے کہ لین مذاکرات کر رہا ہے."],[2.813,6.065,"“I can take another five yuan off each wheelchair.”","他当场表态：一台轮椅，我再让五块钱。","\"ฉันสามารถเอาอีก 5 ยูแวนจากเก้าอี้ล้อ\"","\"Je peux retirer cinq yuans de chaque fauteuil roulant\".","\"Saya bisa mengambil lima yuan lagi dari setiap kursi roda\".","\"ຂ້ອຍສາມາດເອົາອີກ 5 ຢວນຈາກບ່ອນຂັບຂີ່ແຕ່ລະຄົນ\".","\"میں ہر وہیل چیئر سے مزید پانچ یوآن نکال سکتا ہوں\""],[6.303,12.317,"Lin stops smiling. “I’m talking about the economics of an entire market, Mr. Zhu, not just one wheelchair.”","林先生脸上的笑淡了：朱总，我不是在跟你算一台轮椅的账，我是在跟你算一个市场的账。","ลินหยุดยิ้ม \"ผมกําลังพูดถึงเศรษฐกิจของตลาดทั้งสิ้น คุณจู ไม่ใช่แค่รถเข็นเดียว\"","Lin arrête de sourire. \" Je parle de l'économie d'un marché entier, M. Zhu, pas d'un seul fauteuil roulant. \"","Lin berhenti tersenyum. \"Saya berbicara tentang ekonomi seluruh pasar, Tn Zhu, bukan hanya sebuah kursi roda\".","ຫຼິນ ຢຸດສົມ. \"ຂ້ອຍເວົ້າກ່ຽວກັບເສດຖະກິດຂອງຕະຫຼາດທັງ ຫມົດ, ທ່ານ ຈູ, ບໍ່ແມ່ນພຽງແຕ່ບ່ອນນັ່ງຄົນຂັບເຄື່ອນດຽວ\".","لن مسکراہٹ بند کر دیتا ہے۔ \"میں ایک پوری مارکیٹ کی معیشت کے بارے میں بات کر رہا ہوں، مسٹر ژو، صرف ایک پہیے کی کرسی کے بارے میں نہیں۔\""]],
+  "s5b_2": [[0.515,2.128,"The meeting ends badly.","那次会面不欢而散。","การประชุมจบไม่ดี","La réunion se termine mal.","Pertemuan berakhir buruk.","ກອງປະຊຸມໄດ້ສິ້ນສຸດລົງຢ່າງບໍ່ດີ.","میٹنگ بری طرح ختم ہو گئی۔"],[2.882,10.0,"Lin says, “If you treat Singapore as a small standalone market, I can only see you as a small supplier.”","林先生最后说了一句：朱总，你把新加坡当一个小市场在做，我只能把你当一个小供应商来看。","ลินบอกว่า \"ถ้าคุณมองสิงคโปร์ว่าเป็นตลาดเล็กๆ ที่เป็นอิสระ ฉันมองคุณว่าเป็นผู้จัดส่งเล็กๆเท่านั้น\"","Lin dit: \" Si vous traitez Singapour comme un petit marché autonome, je ne peux que vous voir comme un petit fournisseur. \"","Lin berkata, \"Jika Anda memperlakukan Singapura sebagai pasar kecil yang berdiri sendiri, saya hanya bisa melihat Anda sebagai pemasok kecil\".","ທ່ານ ຫຼິນ ກ່າວ ວ່າ \"ຖ້າ ທ່ານ ຖື ສິງກະໂປ ເປັນ ຕະຫລາດ ທີ່ ບໍ່ ມີ ການ ຄຸ້ມ ຄອງ ຕົນ ເອງ ນ້ອຍໆ, ຂ້າພະເຈົ້າ ຈະ ເຫັນ ທ່ານ ພຽງ ແຕ່ ເປັນ ຜູ້ ສະຫນອງ ທີ່ ບໍ່ ມີ ຄວາມ ຄຸ້ມ ຄຸມ\".","لن کہتے ہیں، \"اگر آپ سنگاپور کو ایک چھوٹی سی آزاد مارکیٹ کے طور پر دیکھتے ہیں، تو میں آپ کو صرف ایک چھوٹا سا سپلائر کے طور پر دیکھ سکتا ہوں\"."]]
+};
+const caseTranslations = {
+  "场景进度": ["ภาพยนตร์","Les progrès de la scène","Perkembangan Tampilan","ຄວາມ ກ້າວ ຫນ້າ ໃນ ຫນ້າ ທີ່","منظر کی پیش رفت"],
+  "可以开始了": ["พร้อมที่จะเริ่ม","Prêt à commencer.","Siap untuk memulai","ພ້ອມທີ່ຈະເລີ່ມຕົ້ນ","شروع کرنے کے لئے تیار"],
+  "朱剑接下来会选择哪种策略？": ["จูจีนควรเลือกแนวทางไหนต่อไป?","Quelle stratégie devrait choisir Zhu Jian ensuite ?","Strategi apa yang harus Zhu Jian pilih selanjutnya?","ຈູ ຈຽນ ຄວນເລືອກຍຸດທະສາດໃດຕໍ່ໄປ?","جو جیان کو اگلی حکمت عملی کا انتخاب کرنا چاہئے؟"],
+  "你的这个策略导致了不良后果。我们再看看另一种策略会有什么结果。": ["แนวทางนี้ไม่ได้ผลในกรณีนี้ ค้นหาสิ่งที่เกิดขึ้นกับกลยุทธ์ที่สอง","Cette stratégie n'a pas fonctionné dans ce cas. Découvrez ce qui se passe avec l'autre stratégie.","Strategi ini tidak berhasil dalam kasus ini. Menjelajahi apa yang terjadi dengan strategi lain.","ຍຸດທະສາດນີ້ບໍ່ໄດ້ຜົນໃນກໍລະນີນີ້. ຄົ້ນຄວ້າວ່າ ຈະເກີດຫຍັງຂຶ້ນກັບຍຸດທະສາດອື່ນ.","اس معاملے میں اس حکمت عملی نے کام نہیں کیا۔ دوسری حکمت عملی کے ساتھ کیا ہوتا ہے دریافت کریں."],
+  "感谢你为朱剑选择了这个策略，促成了合作。让我们再看看另一种策略会导致什么后果。": ["กลยุทธ์นี้ช่วยชูให้ความร่วมมือไปข้างหน้า ค้นหาสิ่งที่เกิดขึ้นกับกลยุทธ์ที่สอง","Cette stratégie a aidé Zhu à faire avancer le partenariat. Découvrez ce qui se passe avec l'autre stratégie.","Strategi ini membantu Zhu memajukan kemitraan. Menjelajahi apa yang terjadi dengan strategi lain.","ຍຸດທະສາດນີ້ຊ່ວຍໃຫ້ ຈູ ນໍາພາການຮ່ວມມືໄປຂ້າງ ຫນ້າ. ຄົ້ນຄວ້າວ່າ ຈະເກີດຫຍັງຂຶ້ນກັບຍຸດທະສາດອື່ນ.","اس حکمت عملی نے زو کو شراکت داری کو آگے بڑھانے میں مدد کی۔ دوسری حکمت عملی کے ساتھ کیا ہوتا ہے دریافت کریں."],
+  "两种路径都看完了，你怎么看？": ["คุณได้ค้นพบทั้งสองเส้นทาง คุณคิดยังไง?","Vous avez exploré les deux chemins. - Vous en pensez quoi ?","Kau telah menjelajahi kedua jalur. Apa yang kau pikirkan?","ທ່ານໄດ້ຄົ້ນພົບທັງສອງເສັ້ນທາງ. ເຈົ້າຄິດແນວໃດ?","آپ نے دونوں راستے دریافت کر لیے ہیں۔ آپ کیا سوچتے ہیں؟"],
+  "场景反思": ["การ พิจารณาภาพ","Réflexion sur la scène","Pemandangan Reflection","ພາບຖ່າຍຮູບ","منظر کی عکاسی"],
+  "提交答案": ["ส่ง คําตอบ","Envoyez des réponses","Kirim Jawaban","ສົ່ງ ຄໍາ ຕອບ","جوابات پیش کریں"],
+  "进入下一场景": ["ต่อไปสู่ฉากต่อไป","Continuez à la scène suivante","Lanjutkan ke Adegan berikutnya","ສືບ ຕໍ່ ໄປ ເຖິງ ຫນ້າ ທີ່ ຕໍ່ ໄປ","اگلے منظر تک آگے بڑھیں"],
+  "查看总体反思": ["ไปพิจารณา อย่าง สุดท้าย","Retournez à la réflexion finale","Pertimbangkan Akhir","ໄປ ຫາ ການ ພິຈາລະນາ ທີ່ ສຸດ","آخری غور کرنے کے لیے آگے بڑھیں"],
+  "💬 讨论模式：请和搭档讨论后记下你的立场，系统不强制作答。": ["พิจารณากับเพื่อนร่วมงาน และบันทึกตําแหน่งของคุณ ไม่จําเป็นต้องยื่นข้อความ","Discutez avec un partenaire et enregistrez votre position. Aucune soumission n'est requise.","Bicaralah dengan pasangan dan catat posisi Anda. Tidak perlu mengajukan pertanyaan.","ປຶກສາຫາລືກັບຄູ່ຮ່ວມງານ ແລະບັນທຶກສະຖານະການຂອງທ່ານ. ບໍ່ ຈໍາ ເປັນ ຕ້ອງ ສະ ເຫນີ.","اپنے ساتھی سے بات کریں اور اپنی پوزیشن ریکارڈ کریں۔ کوئی پیشکش کی ضرورت نہیں ہے."],
+  "✓ 理解正确": ["✓ ถูกต้อง","✓ Correcte","✓ Tepat","✓ ຖືກຕ້ອງ","✓ درست"],
+  "✗ 再想想": ["ดู อีก ครั้ง","Regardons de nouveau","Perhatikan Lagi","ເບິ່ງ ອີກ ເທື່ອ ຫນຶ່ງ","ایک اور نظر ڈالیں"],
+  "📸 截图并下载学习记录": ["ดาวน์โหลด รูปสกรีน ของ งาน ของ คุณ","Téléchargez une capture d'écran de votre travail","Unduh gambar gambar karya Anda","ດາວໂຫລດພາບຫນ້າຈໍຂອງຜົນງານຂອງທ່ານ","اپنے کام کا ایک اسکرین شاٹ ڈاؤن لوڈ کریں"],
+  "查看参考解析": ["ดูคำอธิบายประกอบ","Afficher la piste d’analyse","Lihat Ulasan Pembahasan","ເບິ່ງແນວທາງວິເຄາະ","تجویز کردہ تشریح دیکھیں"],
+  "莫斯科 · 酒桌信任": ["มอสโก · การ สร้าง ความ เชื่อมั่น ผ่าน อาหารค่ํา","Moscou · Construire la confiance au cours du dîner","Moskow · Membangun Kepercayaan atas Makan Malam","ມົສກູ · ສ້າງ ຄວາມ ເຊື່ອ ຫມັ້ນ ໃນ ການ ອາຫານ ຄ່ໍາ","ماسکو · ڈنر پر اعتماد پیدا کرنا"],
+  "场景一：莫斯科 · 酒桌信任": ["ฉากที่ 1: มอสโก · การสร้างความเชื่อมั่น","Scène 1: Moscou · Créer la confiance au cours du dîner","Adegan 1: Moskow · Membangun Kepercayaan atas Makan Malam","ພາບທີ 1: ມົສກູ · ສ້າງຄວາມໄວ້ເນື້ອເຊື່ອໃຈ","منظر نمبر 1: ماسکو · ڈنر پر اعتماد پیدا کرنا"],
+  "朱剑初到莫斯科，与安德烈在冬夜餐厅碰面。": ["จูจิอันเพิ่งมาถึงมอสโก และพบกับ อันเดรีย์ในร้านอาหารในคืนฤดูหนาว","Zhu Jian vient d'arriver à Moscou et rencontre Andrei dans un restaurant une nuit d'hiver.","Zhu Jian baru saja tiba di Moskow dan bertemu Andrei di sebuah restoran pada malam musim dingin.","ຈູຈ້ຽນ ຫາກໍ່ມາຮອດມົສກູແລະພົບກັບ ອັນເດຣ ໃນຮ້ານອາຫານໃນຕອນແລງຂອງລະດູຫນາວ.","ژو جیان ماسکو پہنچ گیا ہے اور ایک موسم سرما کی رات میں ایک ریستوراں میں آندرے سے ملتا ہے."],
+  "趁热打铁，借酒意把合作框架拿出来谈": ["ใช้บรรยากาศที่อบอุ่น เพื่อนํามาเสนอกรอบการร่วมมือที่เสนอ","Utilisez l'atmosphère chaleureuse pour mettre en évidence le cadre de coopération proposé.","Gunakan suasana hangat untuk membuat kerangka kerja yang diusulkan.","ໃຊ້ບັນຍາກາດທີ່ອົບອຸ່ນເພື່ອ ນໍາ ສະ ເຫນີ ກອບການຮ່ວມມືທີ່ຖືກສະເຫນີ.","تجویز کردہ تعاون کے فریم ورک کو اجاگر کرنے کے لئے گرم ماحول کا استعمال کریں۔"],
+  "先不谈生意，继续喝酒聊天，等安德烈主动开口": ["พูดต่อไป และรอให้ อันเดรีย์มาพูดเรื่องธุรกิจ","Continuez à parler et attendez Andrei pour faire des affaires.","Terus bicara dan tunggu Andrei untuk membawa bisnis.","ສືບຕໍ່ເວົ້າແລະລໍຖ້າວ່າ ອັນເດຣ ຈະ ນໍາ ເອົາທຸລະກິດມາ.","بات کرتے رہیں اور آندرے کے کاروبار کے بارے میں بات کرنے کا انتظار کریں."],
+  "结合安德烈的反应，这次商务宴请中哪些做法更合适？（多选）": ["วิธีการไหนเหมาะกับงานเลี้ยงนี้ ถ้าเอาคําแนะนําของแอนเดรีย์มาดู (เลือกทุกข้อที่เหมาะสม)","Quelles approches conviennent à ce dîner d'affaires, vu les indices d'Andrei ? (Cochez toutes les réponses pertinentes.)","Pendekatan mana yang cocok untuk makan malam bisnis ini, mengingat petunjuk Andrei? (Pilih semua jawaban yang sesuai.)","ວິທີການໃດທີ່ ເຫມາະ ສົມກັບອາຫານຄ່ໍາທຸລະກິດນີ້, ໂດຍໃຫ້ ຄໍາ ແນະ ນໍາ ຂອງ ອັນເດຣ? (ເລືອກທຸກຂໍ້ທີ່ເໝາະສົມ.)","اینڈری کے اشارے کو دیکھتے ہوئے، کون سے نقطہ نظر اس کاروباری رات کے کھانے کے مطابق ہیں؟ (تمام مناسب جوابات منتخب کریں۔)"],
+  "喝酒只是社交，商务一律要回办公室谈": ["เครื่องดื่มนั้นเป็นของสังคมอย่างบริสุทธิ์ ดังนั้นธุรกิจต้องรอจนกว่าพวกเขาจะกลับมาในสํานักงาน","Les boissons sont purement sociales, donc les affaires doivent attendre qu'elles soient de retour dans un bureau.","Minuman murni sosial, jadi bisnis harus menunggu sampai mereka kembali ke kantor.","ເຄື່ອງດື່ມແມ່ນບໍລິສຸດທາງສັງຄົມ, ສະນັ້ນທຸລະກິດຕ້ອງລໍຖ້າຈົນກວ່າພວກເຂົາຈະກັບຄືນໄປຫ້ອງການ.","مشروبات خالصتاً معاشرتی ہیں، لہذا کاروبار کو انتظار کرنا ہوگا جب تک وہ دفتر میں واپس نہ آجائیں۔"],
+  "如果主人表示暂时不谈工作，先把这次晚餐用来建立关系": ["มุ่งมั่นในการสร้างความสัมพันธ์ระหว่างอาหารค่ํา ถ้าผู้ให้เชิญบอกเขาว่า เขาไม่อยากคุยเรื่องธุรกิจ","Concentrez- vous sur la construction de la relation au dîner si l'hôte vous indique qu'il préfère ne pas discuter d'affaires.","Berfokuslah pada membangun hubungan saat makan malam jika tuan rumah memberi isyarat bahwa ia lebih suka tidak membicarakan bisnis.","ການ ເຈລະຈາ ທີ່ ຈະ ເຮັດ ໃຫ້ ທ່ານ ມີ ຄວາມ ສໍາພັນ ດີ ຂຶ້ນ ໃນ ເວລາ ກິນ ອາຫານ ຖ້າ ເຈົ້າພາບ ບອກ ວ່າ ທ່ານ ຈະ ບໍ່ ສົນທະນາ ເລື່ອງ ການ ຄ້າ","اگر میزبان یہ اشارہ دے کہ وہ کاروبار کے بارے میں بات نہیں کرنا چاہتا ہے تو رات کے کھانے کے دوران تعلقات کی تعمیر پر توجہ دیں۔"],
+  "其他（在讨论中补充）": ["อื่นๆ (อธิบายระหว่างการหารือ)","Autres (expliquer au cours de la discussion).","Lain (jelaskan selama diskusi).","ອື່ນໆ (ອະທິບາຍໃນລະຫວ່າງການສົນທະນາ).","دیگر (بحث کے دوران وضاحت کریں)"],
+  "当双方建立了足够信任且主人也愿意谈时，可以提出合作": ["พัฒนาความร่วมมือ เมื่อมีความไว้วางใจพอ และผู้ให้เช่าแสดงให้เห็นว่าเขาเปิดใจ","Encouragez-vous à coopérer quand la confiance est suffisante et que l'hôte montre qu'il est ouvert à la confiance.","Memulai kerjasama ketika ada cukup kepercayaan dan tuan rumah menunjukkan bahwa ia terbuka untuk itu.","ໃຫ້ມີການຮ່ວມມືເມື່ອມີຄວາມໄວ້ເນື້ອເຊື່ອໃຈພຽງພໍ ແລະຜູ້ເປັນເຈົ້າພາບສະແດງໃຫ້ເຫັນວ່າລາວເປີດໃຫ້ມັນ.","جب کافی اعتماد ہو اور میزبان ظاہر کرے کہ وہ اس کے لئے کھلا ہے تو تعاون کو فروغ دیں۔"],
+  "安德烈明确表示这顿饭不谈工作，朱剑应尊重这一信号。随后，安德烈自己提出谈合作。在其他场合，如果双方准备好了，朱剑也可以主动提起。判断的依据是对方的意愿，饮酒并非建立信任的条件。": ["อันเดรย์บอกชัดเจนว่าไม่คุยงานในมื้ออาหารนี้ จูเจี้ยนควรเคารพสัญญาณนั้น ต่อมาอันเดรย์เป็นฝ่ายชวนคุยเรื่องความร่วมมือเอง ในสถานการณ์อื่น จูเจี้ยนอาจเป็นฝ่ายเปิดประเด็นเมื่อทั้งคู่พร้อม สิ่งสำคัญคือความพร้อมของอีกฝ่าย การดื่มไม่ใช่เงื่อนไขของความไว้วางใจ","Andrei demande explicitement de ne pas parler affaires pendant ce dîner. Zhu devrait respecter ce signal. Andrei aborde lui-même le partenariat plus tard. Dans un autre contexte, Zhu peut ouvrir la discussion lorsque les deux parties sont prêtes. Il faut tenir compte des signaux de l’autre personne. L’alcool n’est pas une condition de la confiance.","Andrei menyatakan bahwa makan malam ini bukan waktu membahas bisnis. Zhu perlu menghormati isyarat itu. Belakangan Andrei sendiri memulai pembicaraan kerja sama. Dalam situasi lain, Zhu dapat mengangkat topik ketika kedua pihak siap. Pertimbangkan kesiapan pihak lain. Minum alkohol bukan syarat untuk membangun kepercayaan.","ອັນເດຣບອກຊັດວ່າຄ່ຳນີ້ບໍ່ຄຸຍເລື່ອງວຽກ. ຈູຈ້ຽນຄວນເຄົາລົບສັນຍານນັ້ນ. ຕໍ່ມາອັນເດຣເປັນຜູ້ເລີ່ມຄຸຍເລື່ອງຮ່ວມມືເອງ. ໃນສະຖານະການອື່ນ ຈູຈ້ຽນອາດເປີດປະເດັນເມື່ອສອງຝ່າຍພ້ອມ. ສິ່ງສຳຄັນແມ່ນສັງເກດຄວາມພ້ອມຂອງອີກຝ່າຍ. ການດື່ມເຫຼົ້າບໍ່ແມ່ນເງື່ອນໄຂຂອງຄວາມໄວ້ວາງໃຈ.","آندرے واضح کرتے ہیں کہ اس دعوت میں کاروبار پر بات نہیں ہوگی۔ ژو کو اس اشارے کا احترام کرنا چاہیے۔ بعد میں آندرے خود تعاون کی بات شروع کرتے ہیں۔ کسی اور موقع پر دونوں تیار ہوں تو ژو موضوع چھیڑ سکتے ہیں۔ اصل بات دوسرے فریق کی آمادگی کو سمجھنا ہے۔ شراب نوشی اعتماد کی شرط نہیں ہے۔"],
+  "苏州 · 茶馆报价": ["ซูซึ่ · ราคาเหนือชา","Suzhou · Prix par rapport au thé","Suzhou · Harga atas teh","Suzhou · ລາຄາຫຼາຍກວ່າຊາ","سوزہو · چائے پر قیمتیں"],
+  "场景二：苏州 · 茶馆报价": ["ฉากที่ 2: ซูซึ่ · ราคาเหนือชา","Scène 2: Suzhou · Prix sur le thé","Adegan 2: Suzhou · Harga atas Teh","ພາບທີ 2: Suzhou · ລາຄາກວ່າຊາ","منظر دو: سوزہو · چائے کی قیمتوں میں اضافہ"],
+  "法国老牌贸易商杰克对轮椅价格提出质疑。": ["แจ๊ก ผู้ค้า ฝรั่งเศส ที่ มี ประสบการณ์ ถาม ว่า ราคา ของ เก้าอี้ ขยับ ล้อ เป็น อะไร","Jack, un marchand français expérimenté, se demande comment on paie le prix du fauteuil roulant.","Jack, seorang pedagang Prancis yang berpengalaman, mempertanyakan harga kursi roda.","ທ່ານ ແຈັກ, ຜູ້ ຄ້າ ຝຣັ່ງ ທີ່ ມີ ປະສົບ ການ, ໄດ້ ຖາມ ວ່າ ຄ່າ ຂັບ ຂີ່ ຂີ່ ລົດ ທີ່ ມີ ລໍາ ໂພງ ມີ ຄ່າ ໃດ.","جیک، ایک تجربہ کار فرانسیسی تاجر، سوال کرتا ہے کہ وہیل چیئر کی قیمت کیسے ہے."],
+  "判断杰克嫌贵，直接报个高价再让几个点": ["สมมุติว่าแจ็คคิดว่ามันแพงเกินไป บอกราคาสูง แล้วเสนอส่วนลด","Supposons que Jack pense que c'est trop cher, citer un prix élevé, puis offrir une réduction.","Misalkan Jack berpikir itu terlalu mahal, mengutip harga tinggi, lalu menawarkan diskon.","ສົມມຸດວ່າ ແຈັກ ຄິດວ່າມັນແພງເກີນໄປ, ອ້າງລາຄາສູງ, ແລ້ວສະເຫນີສ່ວນຫຼຸດ.","فرض کریں جیک لگتا ہے کہ یہ بہت مہنگا ہے، ایک اعلی قیمت کا حوالہ دیتے ہیں، پھر ایک رعایت پیش کرتے ہیں."],
+  "不急着报价，先问清楚欧洲市场的分销链条": ["หยุดอ้างอิงและถามว่า การจําหน่ายรถเข็นทํางานอย่างไรในยุโรป","Arrêtez de citer et demandez comment fonctionne la distribution des fauteuils roulants en Europe.","Berhenti mengutip dan bertanya bagaimana distribusi kursi roda bekerja di Eropa.","ຢຸດຕິການກ່າວ ຄໍາ ເວົ້າແລະຖາມວ່າການຈັດແຈກຢາງລົດຖີບເຮັດວຽກແນວໃດໃນເອີຣົບ.","حوالہ دیتے ہوئے رکیں اور پوچھیں کہ یورپ میں وہیل چیئر کی تقسیم کیسے کام کرتی ہے۔"],
+  "两种报价策略，哪一种更能回应本案例中杰克的顾虑？请和搭档讨论各方承担的风险，并记下你的立场。": ["วิธีการกําหนดราคาใดที่ตอบโจทย์ปัญหาของแจ็คในกรณีนี้ได้ดีกว่านี้ พิจารณาความเสี่ยงของแต่ละฝ่าย และบันทึกตําแหน่งของคุณ","Quelle approche de tarification répond mieux aux préoccupations de Jack dans ce cas? Discutez de ce que chaque partie risque et enregistrez votre position.","Pendekatan harga mana yang lebih baik mengatasi kekhawatiran Jack dalam kasus ini? Berbicaralah tentang risiko masing-masing pihak dan catat posisi Anda.","ວິທີການຈັດລາຄາໃດທີ່ຕອບສະ ຫນອງ ຄວາມເປັນຫ່ວງຂອງ ແຈັກ ໃນກໍລະນີນີ້ໄດ້ດີກວ່າ? ປຶກສາຫາລືກ່ຽວກັບຄວາມສ່ຽງຂອງແຕ່ລະຝ່າຍ ແລະບັນທຶກສະຖານະການຂອງທ່ານ.","اس معاملے میں جیک کے خدشات کو کس قیمت بندی کے نقطہ نظر سے بہتر طور پر حل کیا جاتا ہے؟ اس بات پر تبادلہ خیال کریں کہ ہر پارٹی کو کیا خطرہ ہے اور اپنی پوزیشن ریکارڈ کریں۔"],
+  "欧洲 · 价格之惑": ["ยุโรป · เมื่อ ราคา ต่ํา ส่ง ความสงสัย","L'Europe · Quand un prix bas soulève des doutes","Eropa · Ketika Harga Murah Menimbulkan Ketidakpastian","ຢູ ໂຣບ · ເວລາ ລາຄາ ຕ່ໍາ ເຮັດ ໃຫ້ ມີ ຄວາມ ສົງ ໄສ","یورپ · جب کم قیمت سے شک پیدا ہوتا ہے"],
+  "场景三：欧洲 · 价格之惑": ["ฉากที่ 3: ยุโรป · เมื่อราคาต่ํา ส่ง ความสงสัย","Scène 3: L'Europe · Quand un prix bas soulève des doutes","Adegan 3: Eropa · Ketika Harga Murah Menimbulkan Ketidakpastian","ສະຖານະການທີ 3: ເອີຣົບ · ເວລາລາຄາຕໍ່າເຮັດໃຫ້ສົງໄສ","منظر نمبر 3: یورپ · جب کم قیمت سے شک پیدا ہوتا ہے"],
+  "朱剑原以为低价是优势，却发现他遇到的欧洲客户对低价心存疑虑。": ["ชูคาดหวังว่าราคาต่ําจะเป็นข้อดี แต่ลูกค้าที่เขาพบสงสัยว่ามันสัญลักษณ์อะไร","Zhu s'attend à ce qu'un prix bas soit un avantage, mais les clients qu'il rencontre se demandent ce que cela signifie.","Zhu mengharapkan harga rendah menjadi keuntungan, tapi pelanggan yang dia temui mempertanyakan apa yang ditandai.","ທ່ານ ຈູ ຄາດ ວ່າ ລາຄາ ຕ່ໍາ ຈະ ເປັນ ຜົນ ປະ ໂຫຍດ ແຕ່ ບັນດາ ລູກ ຄ້າ ທີ່ ທ່ານ ພົບ ປະ ກັນ ໄດ້ສົງ ໄສ ວ່າ ມັນ ຫມາຍ ເຖິງ ຫຍັງ.","جو توقع کرتا ہے کہ ایک کم قیمت ایک فائدہ ہو گا، لیکن وہ گاہکوں سے ملتا ہے سوال کیا یہ سگنل ہے."],
+  "涨价配质保，对标德国老牌厂家": ["เพิ่มราคา แจ้งการรับประกัน และเปรียบเทียบกับผู้ผลิตในเยอรมัน","Augmenter le prix, offrir une garantie et comparer les fabricants allemands établis.","Meningkatkan harga, menawarkan jaminan, dan benchmark terhadap produsen Jerman yang mapan.","ເພີ່ມລາຄາ, ໃຫ້ການຮັບປະກັນ, ແລະປຽບທຽບກັບຜູ້ຜະລິດເຢຍລະມັນທີ່ມີຊື່ສຽງ.","قیمتوں میں اضافہ کریں، گارنٹی پیش کریں، اور قائم جرمن مینوفیکچررز کے مقابلے میں ریفرنس کریں."],
+  "不报价，先请客户看工厂、见用户、试样机": ["หยุดพูด เชิญลูกค้าไปดูโรงงาน พบผู้ใช้ และลองตัวอย่าง","Arrête de citer. Invitez les clients à visiter l'usine, à rencontrer les utilisateurs et à tester un échantillon.","Berhenti mengutip. Mengundang pelanggan untuk mengunjungi pabrik, bertemu pengguna, dan mencoba sampel.","ຢຸດລົງການກ່າວ ຄໍາ ເວົ້າ. ຂໍເຊີນລູກຄ້າໄປເບິ່ງໂຮງງານ, ພົບກັບຜູ້ໃຊ້, ແລະທົດລອງຕົວຢ່າງ.","اقتباسات کو روکنے. گاہکوں کو فیکٹری دیکھنے، صارفین سے ملنے اور نمونے کی کوشش کرنے کی دعوت دیں۔"],
+  "在本案例中，为什么过低的价格可能使客户失去信任？（多选）": ["ทําไมราคาต่ํามาก จะทําให้ลูกค้าไม่ไว้วางใจในกรณีนี้ (เลือกทุกข้อที่เหมาะสม)","Pourquoi un prix très bas pourrait-il saper la confiance des clients dans ce cas? (Cochez toutes les réponses pertinentes.)","Mengapa harga yang sangat rendah dapat merusak kepercayaan pelanggan dalam kasus ini? (Pilih semua jawaban yang sesuai.)","ເປັນຫຍັງລາຄາຕໍ່າຫຼາຍຈຶ່ງເຮັດໃຫ້ລູກຄ້າບໍ່ໄວ້ໃຈໃນກໍລະນີນີ້? (ເລືອກທຸກຂໍ້ທີ່ເໝາະສົມ.)","اس معاملے میں بہت کم قیمت کسٹمرز کے درمیان اعتماد کو کیوں کمزور کر سکتی ہے؟ (تمام مناسب جوابات منتخب کریں۔)"],
+  "欧洲消费者只买贵的，便宜没好货": ["ผู้บริโภคยุโรปซื้อสินค้าที่แพงเท่านั้น เพราะสินค้าราคาถูกนั้นมีคุณภาพต่ําเสมอ","Les consommateurs européens n'achètent que des produits coûteux parce que les produits bon marché sont toujours de mauvaise qualité.","Konsumen Eropa hanya membeli produk mahal karena produk murah selalu berkualitas buruk.","ຜູ້ບໍລິໂພກເອີຣົບພຽງແຕ່ຊື້ຜະລິດຕະພັນທີ່ມີລາຄາແພງເທົ່ານັ້ນ ເພາະວ່າຜະລິດຕະພັນທີ່ມີລາຄາຖືກແມ່ນມີຄຸນນະພາບທີ່ບໍ່ດີຢູ່ສະ ເຫມີ.","یورپی صارفین صرف مہنگی مصنوعات خریدتے ہیں کیونکہ سستی مصنوعات ہمیشہ ناقص معیار کی ہوتی ہیں۔"],
+  "异常低价可能让客户质疑品牌可信度或售后保障": ["ราคาต่ําไม่ปกติ อาจทําให้ผู้ซื้อสงสัยความน่าเชื่อถือของแบรนด์หรือการสนับสนุนหลังการขาย","Un prix inhabituellement bas peut amener les acheteurs à remettre en question la crédibilité de la marque ou le soutien après-vente.","Harga yang sangat rendah dapat menyebabkan pembeli mempertanyakan kredibilitas merek atau dukungan purna jual.","ລາຄາຕ່ ໍາ ທີ່ບໍ່ປົກກະຕິອາດຈະເຮັດໃຫ້ຜູ້ຊື້ສົງໄສຄວາມ ຫນ້າ ເຊື່ອຖືຂອງຍີ່ຫໍ້ຫຼືການສະ ຫນັບ ສະ ຫນູນ ຫຼັງຈາກຂາຍ.","غیر معمولی طور پر کم قیمت خریداروں کو برانڈ کی ساکھ یا فروخت کے بعد کی حمایت پر سوال کرنے کا سبب بن سکتی ہے۔"],
+  "欧洲市场有成熟的价格锚点，偏离太多会引起怀疑": ["ราคาที่ต่ํากว่าปัจจุบันของตลาดที่คุ้นเคย อาจทําให้เกิดความสงสัย","Un prix bien inférieur aux indices de référence du marché familiers peut susciter des doutes.","Harga jauh di bawah benchmark pasar yang biasa dapat menimbulkan keraguan.","ລາຄາທີ່ຕ່ໍາກວ່າປຽບທຽບຂອງຕະຫຼາດທີ່ຮູ້ຈັກສາມາດເຮັດໃຫ້ມີຄວາມສົງໄສ.","مارکیٹ کے معروف معیار سے بہت نیچے کی قیمت شک پیدا کر سکتی ہے۔"],
+  "价格远低于熟悉的市场参照，可能引发对耐用性或售后服务的疑虑。单纯提价也无法回答这些问题。现场参观、用户交流和样机试用，可以帮助客户直接了解产品及其服务。": ["ราคาที่ต่ำกว่าเกณฑ์อ้างอิงของตลาดมากอาจทำให้ลูกค้าสงสัยเรื่องความทนทานหรือบริการหลังการขาย การขึ้นราคาอย่างเดียวตอบไม่ได้ การเยี่ยมโรงงาน พูดคุยกับผู้ใช้ และทดลองรถเข็นตัวอย่างช่วยให้ลูกค้าประเมินผลิตภัณฑ์และบริการได้โดยตรง","Un prix très inférieur aux repères habituels du marché peut susciter des doutes sur la durabilité ou le service après-vente. Une hausse de prix ne suffit pas à les lever. La visite de l’usine, les échanges avec des utilisateurs et l’essai d’un modèle permettent d’évaluer directement le produit et l’accompagnement.","Harga yang jauh di bawah acuan pasar dapat menimbulkan keraguan tentang daya tahan atau layanan purnajual. Kenaikan harga saja tidak menjawabnya. Kunjungan pabrik, percakapan dengan pengguna, dan uji coba kursi roda membantu pelanggan menilai produk dan layanannya secara langsung.","ລາຄາທີ່ຕ່ຳກວ່າລະດັບອ້າງອີງຕະຫຼາດຫຼາຍອາດເຮັດໃຫ້ສົງໄສເລື່ອງຄວາມທົນທານ ຫຼືການບໍລິການຫຼັງການຂາຍ. ການຂຶ້ນລາຄາຢ່າງດຽວຕອບຄຳຖາມນີ້ບໍ່ໄດ້. ການເບິ່ງໂຮງງານ, ຄຸຍກັບຜູ້ໃຊ້ ແລະທົດລອງລົດເຂັນຕົວຢ່າງ ຊ່ວຍໃຫ້ລູກຄ້າປະເມີນສິນຄ້າແລະບໍລິການໄດ້ໂດຍກົງ.","مارکیٹ کی مانوس قیمتوں سے بہت کم نرخ پائیداری یا فروخت کے بعد خدمت پر شک پیدا کر سکتے ہیں۔ صرف قیمت بڑھانے سے یہ خدشات دور نہیں ہوتے۔ کارخانہ دیکھنے، صارفین سے بات کرنے اور نمونہ آزمانے سے خریدار مصنوعات اور خدمت کو براہِ راست پرکھ سکتے ہیں۔"],
+  "东京 · 关系入场券": ["โตเกียว · สร้างความสัมพันธ์ทางธุรกิจ","Tokyo · Construire des relations commerciales","Tokyo · Membangun Hubungan Bisnis","ໂຕກຽວ · ສ້າງສາຍພົວພັນທາງທຸລະກິດ","ٹوکیو · کاروباری تعلقات قائم کرنا"],
+  "场景四：东京 · 关系入场券": ["ฉากที่ 4: โตเกียว · การสร้างความสัมพันธ์ทางธุรกิจ","Scène 4: Tokyo · Construire une relation commerciale","Adegan 4: Tokyo · Membangun Hubungan Bisnis","ພາບທີ 4: ໂຕກຽວ · ສ້າງສາຍພົວພັນທາງທຸລະກິດ","منظر 4: ٹوکیو · کاروباری تعلقات کی تعمیر"],
+  "日本代理商上岛先生说：\"我们这里，不这样做生意。\"": ["เจ้าหน้าที่ญี่ปุ่น คุณ ยูจิม่าบอกว่า \"นี่ไม่ใช่วิธีการที่เราทําธุรกิจที่นี่\"","L'agent japonais, M. Uejima dit: \"Ce n'est pas comme ça que nous faisons des affaires ici\".","Agen Jepang, Mr. Uejima, mengatakan, \"Itu bukan cara kami melakukan bisnis di sini\".","ຕົວແທນຍີ່ປຸ່ນ, Mr. ທ່ານ ອຸເອຈິມະ ເວົ້າວ່າ \"ນີ້ບໍ່ແມ່ນວິທີທີ່ພວກເຮົາເຮັດທຸລະກິດຢູ່\".","جاپانی ایجنٹ، مسٹر اویجیما، کہتے ہیں، \"یہاں کاروبار کرنے کا طریقہ نہیں ہے\"."],
+  "配合上岛的节奏，先逛两天再谈生意": ["ตามแนวทางของ อูเอจิมะ และใช้เวลาด้วยกันในโตเกียว ก่อนที่จะคุยเรื่องธุรกิจ","Suivez l'exemple d'Uejima et passez du temps ensemble à Tokyo avant de discuter des affaires.","Ikuti petunjuk Uejima dan menghabiskan waktu bersama di Tokyo sebelum membahas bisnis.","ປະຕິບັດຕາມຄໍາແນະນໍາຂອງ ອຸເອຈິມະ ແລະໃຊ້ເວລາຮ່ວມກັນໃນໂຕກຽວ ກ່ອນທີ່ຈະປຶກສາຫາລືກ່ຽວກັບທຸລະກິດ.","اویجیما کی مثال پر عمل کریں اور کاروبار پر تبادلہ خیال کرنے سے پہلے ٹوکیو میں ایک ساتھ وقت گزاریں۔"],
+  "直接在桌上摆合同，问三个关键问题就签": ["ลงสัญญาไว้บนโต๊ะและขอให้ลงนามทันทีที่สามจุดสําคัญถูกแก้ไข","Mettez le contrat sur la table et demandez de le signer dès que trois points clés seront réglés.","Tuliskan kontrak di atas meja dan mintalah untuk ditandatangani segera setelah tiga poin utama diselesaikan.","ເອົາສັນຍາລົງເທິງຕາຕະລາງແລະຂໍໃຫ້ລົງນາມໃນທັນທີທີ່ສາມຈຸດ ສໍາ ຄັນໄດ້ຕົກລົງກັນ.","معاہدے کو میز پر رکھ کر تین اہم نکات پر طے ہونے کے فوراً بعد دستخط کرنے کی درخواست کریں۔"],
+  "在朱剑和上岛的会面中，你如何理解谈生意前花时间相互了解？（多选）": ["ในการพบกับยูจีม่าของชู เขาควรเข้าใจเวลาที่ใช้ในการรู้จักกันก่อนที่จะคุยเรื่องธุรกิจอย่างไร (เลือกทุกข้อที่เหมาะสม)","Lors de la rencontre de Zhu avec Uejima, comment devrait-il comprendre le temps passé à se connaître avant de discuter d'affaires? (Cochez toutes les réponses pertinentes.)","Dalam pertemuan Zhu dengan Uejima, bagaimana dia harus memahami waktu yang dihabiskan untuk mengenal satu sama lain sebelum membahas bisnis? (Pilih semua jawaban yang sesuai.)","ໃນ ການ ພົບ ປະ ຂອງ ຈູ ກັບ ອຸເອຈິມະ, ລາວ ຄວນ ຈະ ເຂົ້າ ໃຈ ແນວ ໃດ ວ່າ ເວລາ ທີ່ ໃຊ້ ມາ ຮູ້ ຈັກ ກັນ ກ່ອນ ທີ່ ຈະ ປຶກສາ ຫາລື ກ່ຽວ ກັບ ທຸລະ ກິດ? (ເລືອກທຸກຂໍ້ທີ່ເໝາະສົມ.)","زُو نے یوجیما سے ملاقات میں، کاروبار پر بات کرنے سے پہلے ایک دوسرے کو جاننے میں گزارے گئے وقت کو کس طرح سمجھنا چاہئے؟ (تمام مناسب جوابات منتخب کریں۔)"],
+  "效率太低，但这是日本的规矩，任何情况下都必须遵守": ["มันไม่ประสิทธิภาพ แต่มันเป็นกฎในญี่ปุ่น และต้องปฏิบัติตามเสมอ","Il est inefficace, mais c'est une règle au Japon et doit toujours être suivie.","Ini tidak efisien, tapi itu adalah aturan di Jepang dan harus selalu diikuti.","ມັນບໍ່ມີປະສິດທິພາບ, ແຕ່ມັນເປັນກົດລະບຽບໃນຍີ່ປຸ່ນ ແລະຕ້ອງປະຕິບັດຢູ່ສະ ເຫມີ.","یہ غیر موثر ہے، لیکن یہ جاپان میں ایک اصول ہے اور اسے ہمیشہ پیروی کی جانی چاہئے."],
+  "建立关系是评估合作的一部分": ["การสร้างความสัมพันธ์สามารถเป็นส่วนหนึ่งของการประเมินความร่วมมือทางธุรกิจ","La construction d'une relation peut faire partie de l'évaluation d'un partenariat commercial.","Membangun hubungan dapat menjadi bagian dari evaluasi kemitraan bisnis.","ການສ້າງຄວາມ ສໍາ ພັນສາມາດເປັນສ່ວນ ຫນຶ່ງ ໃນການປະເມີນຄວາມຮ່ວມມືດ້ານທຸລະກິດ.","کاروباری شراکت داری کا جائزہ لینے میں تعلقات کی تعمیر کا حصہ ہوسکتا ہے۔"],
+  "节奏取决于合作承诺和风险，长期合作可能需要更多时间": ["ความเร็วที่เหมาะสมขึ้นอยู่กับความมุ่งมั่นและความเสี่ยงที่เกี่ยวข้อง การร่วมมือระยะยาวอาจต้องใช้เวลามากกว่า","Le bon rythme dépend de l'engagement et du risque. Un partenariat à long terme peut prendre plus de temps.","Kecepatan yang tepat tergantung pada komitmen dan risiko yang terlibat. Kemitraan jangka panjang mungkin membutuhkan waktu lebih lama.","ຄວາມໄວທີ່ ເຫມາະ ສົມແມ່ນຂື້ນກັບຄວາມມຸ້ງ ຫມັ້ນ ແລະຄວາມສ່ຽງທີ່ກ່ຽວຂ້ອງ. ການຮ່ວມມືໄລຍະຍາວອາດຈະໃຊ້ເວລາຫຼາຍຂຶ້ນ.","صحیح رفتار پر انحصار اس کی ذمہ داری اور خطرہ پر ہوتا ہے۔ طویل مدتی شراکت داری میں زیادہ وقت لگ سکتا ہے۔"],
+  "上岛借相处的机会判断能否与朱剑长期合作。相互了解后，他主动提出谈合作。适当的节奏取决于合作对象和承诺程度，清晰的合同仍然重要。": ["อูเอจิมะใช้เวลาที่ได้อยู่ด้วยกันประเมินว่าจะร่วมงานกับจูเจี้ยนระยะยาวได้หรือไม่ เมื่อรู้จักกันมากขึ้น เขาเป็นฝ่ายชวนคุยเรื่องข้อตกลง จังหวะที่เหมาะขึ้นอยู่กับคู่ค้าและระดับของข้อผูกพัน สัญญาที่ชัดเจนยังคงสำคัญ","Uejima profite du temps passé ensemble pour voir s’il peut travailler avec Zhu sur la durée. Une fois qu’ils se connaissent mieux, il aborde lui-même l’accord. Le bon rythme dépend du partenaire et de l’engagement envisagé. Un contrat clair reste important.","Uejima memakai waktu bersama untuk menilai apakah ia dapat bekerja sama dengan Zhu dalam jangka panjang. Setelah mereka saling mengenal, Uejima sendiri membahas kesepakatan. Tempo yang tepat bergantung pada mitra dan besarnya komitmen. Kontrak yang jelas tetap penting.","ອຸເອຈິມະໃຊ້ເວລາຢູ່ນຳກັນເພື່ອປະເມີນວ່າຈະຮ່ວມມືກັບຈູຈ້ຽນໄລຍະຍາວໄດ້ບໍ່. ເມື່ອຮູ້ຈັກກັນດີຂຶ້ນ ລາວກໍເປັນຜູ້ເລີ່ມຄຸຍເລື່ອງຂໍ້ຕົກລົງ. ຈັງຫວະທີ່ເໝາະສົມຂຶ້ນກັບຄູ່ຮ່ວມມືແລະລະດັບຂໍ້ຜູກພັນ. ສັນຍາທີ່ຊັດເຈນຍັງສຳຄັນ.","اوئیجیما ساتھ وقت گزار کر دیکھتے ہیں کہ آیا وہ ژو کے ساتھ طویل مدت تک کام کر سکتے ہیں۔ ایک دوسرے کو جان لینے کے بعد وہ خود معاہدے کی بات شروع کرتے ہیں۔ مناسب رفتار شراکت دار اور ذمہ داری کی سطح پر منحصر ہے۔ واضح معاہدہ اب بھی اہم ہے۔"],
+  "新加坡 · 格局博弈": ["สิงคโปร์ · กลยุทธ์ภูมิภาค","Singapour · Une stratégie régionale","Singapura · Strategi Daerah","ສິງກະໂປ · ຍຸດທະສາດພາກພື້ນ","سنگاپور · ایک علاقائی حکمت عملی"],
+  "场景五：新加坡 · 格局博弈": ["ฉากที่ 5: สิงคโปร์ · กลยุทธ์ภูมิภาค","Scène 5: Singapour · Une stratégie régionale","Adegan 5: Singapura · Strategi Daerah","ສະຖານະການທີ 5: ສິງກະໂປ · ຍຸດທະສາດພາກພື້ນ","منظر 5: سنگاپور · ایک علاقائی حکمت عملی"],
+  "林先生说：\"你这个价，做不下去。\"——但他不是在砍价。": ["คุณ. ลินบอกว่า \"ข้อตกลงนี้จะไม่ใช้ได้ในราคานั้น\" แต่ความกังวลของเขามากกว่าราคาหน่วย","Je vous en prie. Lin dit: \"Cette affaire ne fonctionnera pas à ce prix\", mais sa préoccupation dépasse le prix unitaire.","Tn. Lin berkata, \"Perdagangan ini tidak akan berhasil dengan harga itu\", tapi kekhawatirannya melampaui harga satuan.","ທ່ານ. ທ່ານ ຫຼິນ ກ່າວ ວ່າ \"ຂໍ້ ຕົກລົງ ນີ້ ຈະ ບໍ່ ໄດ້ ຜົນ ສໍາ ເລັດ ໃນ ລາຄາ ດັ່ງກ່າວ\" ແຕ່ ຄວາມ ເປັນ ຫ່ວງ ຂອງ ທ່ານ ຍິ່ງ ໄປ ກວ່າ ລາຄາ ຫົວ ຫນ່ວຍ.","مسٹر لین کہتے ہیں، \"یہ سودا اس قیمت پر کام نہیں کرے گا،\" لیکن اس کی تشویش یونٹ کی قیمت سے کہیں زیادہ ہے."],
+  "把新加坡作为东南亚总部，和林先生谈大格局": ["แนะนําสิงคโปร์ให้เป็นสํานักงานใหญ่ของเอเชียตะวันออกเฉียงใต้ และหารือโอกาสในภูมิภาคกับลิน","Proposez à Singapour le siège social de l'Asie du Sud-Est et discutez de l'opportunité régionale avec Lin.","Mengusulkan Singapura sebagai kantor pusat Asia Tenggara dan membahas kesempatan regional dengan Lin.","ສະ ເຫນີ ສິງກະໂປ ເປັນສໍານັກງານໃຫຍ່ຂອງອາຊີຕາເວັນອອກສ່ຽງໃຕ້ ແລະປຶກສາຫາລືກ່ຽວກັບໂອກາດໃນພາກພື້ນກັບ ຫຼິນ.","سنگاپور کو جنوب مشرقی ایشیا کا ہیڈکوارٹر بنانے کی تجویز پیش کریں اور لین کے ساتھ علاقائی موقع پر تبادلہ خیال کریں۔"],
+  "以为先让一步才能表示诚意，于是降低单价": ["สมมติว่ามีการคาดหวังการอนุญาตครั้งแรก และลดราคาเป็นการแสดงความเห็นชอบ","Supposons qu'une première concession soit attendue et que le prix soit réduit en signe de bonne volonté.","Anggap konsesi awal diharapkan dan menurunkan harga sebagai tanda niat baik.","ສົມມຸດວ່າຈະຄາດວ່າຈະມີການປະດັບປະລິມານເບື້ອງຕົ້ນ ແລະຫຼຸດລາຄາເປັນການສະແດງຄວາມເຫັນດີ.","فرض کریں کہ ابتدائی رعایت کی توقع کی جاتی ہے اور قیمت میں کمی اچھی مرضی کے اشارے کے طور پر."],
+  "林先生所说的“格局”具体指什么？请和搭档讨论，并把他的顾虑与其他四个场景的问题作比较。": ["คุณจิ๋วทําอะไร ลินหมายถึงการคิดในระดับภูมิภาค? เปรียบเทียบความกังวลของเขากับปัญหาในสภาพการณ์อีก 4 เรื่อง แล้วหารือกับคู่รัก","Qu'est-ce que M. Vous voulez dire par \"penser à l'échelle régionale\"? Comparez ses préoccupations avec celles des quatre autres scénarios, puis discutez- en avec votre conjoint.","Apa yang dilakukan Mr. Lin berarti dengan berpikir pada skala regional? Bandingkan kekhawatirannya dengan masalah dalam empat skenario lainnya, lalu bahaslah dengan pasangan.","ທ່ານ ຈັນທະບູລີ ເຮັດຫຍັງ? ຫຼິນ ຫມາຍ ຄວາມວ່າໂດຍການຄິດໃນລະດັບພາກພື້ນ? ປຽບທຽບຄວາມກັງວົນຂອງລາວກັບບັນຫານີ້ໃນສີ່ສະພາບການອື່ນໆ, ຫຼັງຈາກນັ້ນປຶກສາຫາລືກັບຄູ່ຮ່ວມງານ.","مسٹر کیا کرتا ہے کیا آپ کا مطلب ہے کہ علاقائی پیمانے پر سوچنا؟ اُس کی تشویش کا موازنہ اُن چار دیگر صورت حالوں سے کریں، پھر اُس کے ساتھ اُس پر بات کریں۔"],
+  "在本案例中，先了解分销链条更能回应杰克的顾虑。康复中心面临压价压力，还要承担售后。先试用样品可以验证患者需求，降低杰克的库存和资金压力，单纯让价解决不了这些问题。": ["การทำความเข้าใจช่องทางจัดจำหน่ายตอบโจทย์แจ็กได้ตรงกว่า ศูนย์ฟื้นฟูต้องรับแรงกดดันด้านราคาและรับผิดชอบบริการหลังการขาย การให้ทดลองตัวอย่างช่วยวัดความต้องการของผู้ป่วยและลดความเสี่ยงด้านสต็อกและเงินทุนของแจ็ก การลดราคาอย่างเดียวไม่แก้ปัญหาเหล่านี้","Comprendre la chaîne de distribution répond plus directement aux préoccupations de Jack. Les centres de réadaptation subissent une pression sur les prix et assurent le service après-vente. Des essais avec des modèles permettent de vérifier la demande des patients et réduisent les risques de stock et de trésorerie de Jack. Une remise seule ne règle pas ces problèmes.","Memahami rantai distribusi lebih langsung menjawab kekhawatiran Jack. Pusat rehabilitasi menghadapi tekanan harga dan tetap menanggung layanan purnajual. Uji coba sampel menguji permintaan pasien dan mengurangi risiko persediaan serta arus kas Jack. Diskon saja tidak menyelesaikan masalah itu.","ການເຂົ້າໃຈຕ່ອງໂສ້ຈັດຈຳໜ່າຍຕອບຂໍ້ກັງວົນຂອງແຈັກໄດ້ກົງກວ່າ. ສູນຟື້ນຟູຕ້ອງຮັບແຮງກົດດັນເລື່ອງລາຄາແລະຮັບຜິດຊອບການບໍລິການຫຼັງການຂາຍ. ການໃຫ້ທົດລອງຕົວຢ່າງຊ່ວຍກວດສອບຄວາມຕ້ອງການຂອງຄົນເຈັບ ແລະຫຼຸດຄວາມສ່ຽງດ້ານສາງສິນຄ້າແລະເງິນທຶນຂອງແຈັກ. ການຫຼຸດລາຄາຢ່າງດຽວແກ້ບັນຫານີ້ບໍ່ໄດ້.","تقسیم کے سلسلے کو سمجھنے سے جیک کے خدشات کا براہِ راست جواب ملتا ہے۔ بحالی مراکز پر قیمت کم رکھنے کا دباؤ ہے اور انہیں فروخت کے بعد خدمت بھی دینی ہے۔ نمونے آزمانے سے مریضوں کی طلب جانچی جا سکتی ہے اور جیک کے ذخیرے اور نقدی کا خطرہ کم ہوتا ہے۔ صرف رعایت سے یہ مسائل حل نہیں ہوتے۔"],
+  "林先生关心的是，建立区域分销网络是否值得投入。每台少五元只改变单件利润，而以新加坡为枢纽拓展周边市场，会改变合作规模、成本和潜在收益。可以把这一顾虑与其他场景中的关系建立、分销风险和客户信任做比较。": ["หลินประเมินว่าการสร้างเครือข่ายจัดจำหน่ายระดับภูมิภาคคุ้มค่าหรือไม่ ส่วนลดห้าหยวนเปลี่ยนกำไรต่อคันเท่านั้น แต่การใช้สิงคโปร์เป็นศูนย์กลางเชื่อมตลาดใกล้เคียงจะเปลี่ยนขนาด ต้นทุน และผลตอบแทนของความร่วมมือ ลองเปรียบเทียบกับการสร้างความสัมพันธ์ ความเสี่ยงด้านการจัดจำหน่าย และความมั่นใจของผู้ซื้อในฉากอื่น","Lin cherche à savoir si un réseau régional de distribution mérite l’investissement. Une remise de cinq yuans change la marge par fauteuil. Faire de Singapour une base pour les marchés voisins change l’échelle, les coûts et les retombées possibles du partenariat. Comparez cette préoccupation aux relations, au risque de distribution et à la confiance des acheteurs dans les autres scènes.","Lin menilai apakah membangun jaringan distribusi regional layak. Potongan lima yuan hanya mengubah margin per kursi roda. Menjadikan Singapura sebagai pusat untuk pasar sekitar mengubah skala, biaya, dan potensi hasil kemitraan. Bandingkan pertimbangan ini dengan hubungan bisnis, risiko distribusi, dan kepercayaan pembeli dalam adegan lain.","ຫຼິນກຳລັງປະເມີນວ່າການສ້າງເຄືອຂ່າຍຈັດຈຳໜ່າຍໃນພາກພື້ນຄຸ້ມຄ່າບໍ່. ການຫຼຸດຫ້າຢວນປ່ຽນພຽງກຳໄລຕໍ່ລົດເຂັນໜຶ່ງຄັນ. ການໃຊ້ສິງກະໂປເປັນສູນກາງເຂົ້າສູ່ຕະຫຼາດໃກ້ຄຽງຈະປ່ຽນຂະໜາດ, ຕົ້ນທຶນ ແລະຜົນຕອບແທນຂອງການຮ່ວມມື. ລອງປຽບທຽບກັບສາຍພົວພັນ, ຄວາມສ່ຽງການຈັດຈຳໜ່າຍ ແລະຄວາມໄວ້ໃຈຂອງຜູ້ຊື້ໃນສາກອື່ນ.","لِن یہ جانچ رہے ہیں کہ علاقائی تقسیمی نیٹ ورک پر سرمایہ لگانا فائدہ مند ہوگا یا نہیں۔ پانچ یوان کی رعایت صرف فی وہیل چیئر منافع بدلتی ہے۔ سنگاپور کو آس پاس کی منڈیوں کا مرکز بنانے سے شراکت کا پیمانہ، لاگت اور ممکنہ منافع بدلتا ہے۔ اس کا موازنہ دوسرے مناظر میں تعلقات، تقسیم کے خطرے اور خریدار کے اعتماد سے کریں۔"],
+  "正确答案是第2、4项。": ["คำตอบที่ถูกต้อง: ข้อ 2 และ 4","Bonnes réponses : 2 et 4.","Jawaban benar: pilihan 2 dan 4.","ຄຳຕອບທີ່ຖືກ: ຂໍ້ 2 ແລະ 4.","درست جوابات: اختیار ۲ اور ۴۔"],
+  "正确答案是第2、3项。": ["คำตอบที่ถูกต้อง: ข้อ 2 และ 3","Bonnes réponses : 2 et 3.","Jawaban benar: pilihan 2 dan 3.","ຄຳຕອບທີ່ຖືກ: ຂໍ້ 2 ແລະ 3.","درست جوابات: اختیار ۲ اور ۳۔"],
+  "选填": ["เป็นทางเลือก","Facultatif","Opsional","ທາງເລືອກ","اختیاری"],
+  "案例原文：王颖晖、石玥莹、廖茂君（西北工业大学管理学院）、朱剑（常熟市平方轮椅有限公司） 互动案例改编：鄢清华 · 重庆工商大学": ["เคสเดิม: วัง ยิงฮูย, ชิ ยูยิง และ ลิโอ มาอจุน (โรงเรียนบริหารศาสตร์ มหาวิทยาลัยพอลิเทคโนโลยีตะวันตกเฉียงเหนือ) และ จูจิอัน (Changshu Pingfang รถล้อ Co., Ltd.) การปรับตัวอัตโนมัติอัตโนมัติ: ยาน ชิงฮัว · โรงเรียนเทคโนโลยีและธุรกิจเชียงกิง","Cas d'origine: Wang Yinghui, Shi Yueying et Liao Maojun (École de gestion de l'Université polytechnique du Nord-Ouest) et Zhu Jian (Changshu Pingfang Wheelchair Co., Ltd.) adaptation interactive: Yan Qinghua · Chongqing University of Technology and Business","Kasus asli: Wang Yinghui, Shi Yueying dan Liao Maojun (Sekolah Manajemen, Universitas Politeknik Barat Laut), dan Zhu Jian (Changshu Pingfang Wheelchair Co., Ltd.) Adaptasi interaktif: Yan Qinghua · Chongqing Technology and Business University","ກໍລະນີຕົ້ນສະບັບ: Wang Yinghui, Shi Yueying ແລະ Liao Maojun (School of Management, Northwestern Polytechnical University), ແລະ ຈູຈ້ຽນ (Changshu Pingfang Wheelchair Co., Ltd.) ການປັບຕົວແບບໂຕ້ຕອບ: Yan Qinghua · Chongqing Technology and Business University","اصل کیس: وانگ ینگ ہوئی ، شی یوئینگ اور لیو ماؤجن (اسکول آف مینجمنٹ ، نارتھ ویسٹرن پولی ٹیکنیکل یونیورسٹی) ، اور ژو جیان (چانگشو پنگفنگ وہیل چیئر کمپنی ، لمیٹڈ) انٹرایکٹو موافقت: یان چنگہوا · چانگچنگ ٹیکنالوجی اور بزنس یونیورسٹی"],
+  "平方轮椅出海记": ["รถเข็นปิงฟางสู่ตลาดโลก","Pingfang Wheelchair à la conquête des marchés internationaux","Pingfang Wheelchair Memasuki Pasar Global","ລົດເຂັນປິງຟາງສູ່ຕະຫຼາດໂລກ","پنگ فانگ وہیل چیئر کی عالمی منڈی تک رسائی"],
+  "跨文化沟通互动教学案例": ["การ สื่อสารระหว่างวัฒนธรรม","Un cas interactif dans la communication interculturelle","Kasus Interaktif dalam Komunikasi Antarbudaya","ກໍລະນີປະສານງານໃນການສື່ສານລະຫວ່າງວັດທະນະທໍາ","ثقافتوں کے مابین مواصلات میں ایک انٹرایکٹو کیس"],
+  "📖 案例背景": ["หลังคดี","L'arrière-plan du cas","Latar belakang kasus","ຂໍ້ມູນໃນກໍລະນີ","مقدمہ کا پس منظر"],
+  "常熟市平方轮椅有限公司，2010年成立，全链条轮椅制造，年产3.6万辆，通过CE/FDA认证。朱剑带领公司从长三角走向世界，在莫斯科、法国、欧洲定价、东京、新加坡五个市场，遭遇五种完全不同的\"做生意的方式\"。": ["บริษัท Changshu Pingfang Wheelchair ก่อตั้งในปี 2010 ผลิตรถเข็นครบกระบวนการ ปีละ 36,000 คัน ตามกรณีศึกษา ผลิตภัณฑ์เป็นไปตามข้อกำหนดที่เกี่ยวข้องกับ CE และ FDA เมื่อจูเจี้ยนพาบริษัทจากเขตสามเหลี่ยมปากแม่น้ำแยงซีสู่ตลาดโลก เขาพบวิธีทำธุรกิจที่แตกต่างกันในห้าสถานการณ์ ได้แก่ มอสโก นักค้าชาวฝรั่งเศสที่ซูโจว การตั้งราคาในยุโรป โตเกียว และสิงคโปร์","Fondée en 2010, Changshu Pingfang Wheelchair fabrique 36 000 fauteuils roulants par an et maîtrise toute la chaîne de production. Selon le cas, ses produits satisfont aux exigences applicables liées au marquage CE et à la FDA. En développant l’activité à l’international depuis le delta du Yangtsé, Zhu Jian rencontre cinq façons de négocier, à Moscou, avec un négociant français à Suzhou, autour des prix en Europe, à Tokyo et à Singapour.","Didirikan pada 2010, Changshu Pingfang Wheelchair menangani seluruh proses produksi dan membuat 36.000 kursi roda per tahun. Menurut studi kasus, produknya memenuhi persyaratan terkait CE dan FDA. Saat Zhu Jian membawa perusahaan dari Delta Sungai Yangtze ke pasar global, ia menghadapi cara berbisnis yang berbeda dalam lima situasi: Moskow, negosiasi dengan pedagang Prancis di Suzhou, penetapan harga di Eropa, Tokyo, dan Singapura.","ບໍລິສັດ Changshu Pingfang Wheelchair ກໍ່ຕັ້ງໃນປີ 2010, ຄອບຄຸມທຸກຂັ້ນຕອນການຜະລິດ ແລະຜະລິດລົດເຂັນ 36,000 ຄັນຕໍ່ປີ. ຕາມກໍລະນີສຶກສາ, ສິນຄ້າສອດຄ່ອງກັບຂໍ້ກຳນົດທີ່ພົວພັນກັບ CE ແລະ FDA. ເມື່ອຈູຈ້ຽນພາບໍລິສັດຈາກເຂດປາກແມ່ນ້ຳແຢງຊີສູ່ຕະຫຼາດໂລກ, ລາວພົບວິທີເຮັດທຸລະກິດຕ່າງກັນໃນຫ້າສາກ: ມົສກູ, ຜູ້ຄ້າຊາວຝຣັ່ງທີ່ຊູໂຈວ, ການຕັ້ງລາຄາໃນເອີຣົບ, ໂຕກຽວ ແລະສິງກະໂປ.","چانگ شو پنگ فانگ وہیل چیئر کمپنی ۲۰۱۰ میں قائم ہوئی۔ یہ تیاری کے تمام مراحل خود سنبھالتی ہے اور سالانہ ۳۶ ہزار وہیل چیئر بناتی ہے۔ کیس کے مطابق مصنوعات متعلقہ CE اور FDA تقاضے پوری کرتی ہیں۔ ژو جیان کمپنی کو دریائے یانگ سی کے ڈیلٹا سے عالمی منڈی میں لے جاتے ہیں اور پانچ مناظر میں کاروبار کے مختلف طریقوں سے روبرو ہوتے ہیں: ماسکو، سوژو میں فرانسیسی تاجر، یورپ میں قیمت، ٹوکیو اور سنگاپور۔"],
+  "👤 主人公": ["พบจูจีน","Rencontrer Zhu Jian","Temui Zhu Jian","ພົບກັບ ຈູຈ້ຽນ","ژو جیان سے ملیں"],
+  "朱剑  · 平方轮椅董事长/CEO 理工科出身，常驻车间。2017年巴黎获2024残奥会主办权，他看到了欧洲无障碍市场的蓝海。": ["จูเจี้ยน · ประธานและซีอีโอของ Pingfang Wheelchair เขามีพื้นฐานด้านวิทยาศาสตร์และวิศวกรรมและทำงานใกล้ชิดกับฝ่ายผลิต เมื่อปารีสได้รับเลือกให้จัดพาราลิมปิกปี 2024 ในปี 2017 เขาเห็นโอกาสในตลาดยุโรปสำหรับผลิตภัณฑ์ที่ช่วยให้ผู้พิการเข้าถึงบริการได้สะดวกขึ้น","Zhu Jian · Président-directeur général de Pingfang Wheelchair. De formation scientifique et technique, il passe beaucoup de temps dans l’atelier. Quand Paris obtient en 2017 l’organisation des Jeux paralympiques de 2024, il entrevoit de nouvelles possibilités sur le marché européen de l’accessibilité.","Zhu Jian · Ketua dan CEO Pingfang Wheelchair. Ia berlatar sains dan teknik serta sering bekerja langsung di lantai produksi. Ketika Paris terpilih pada 2017 menjadi tuan rumah Paralimpiade 2024, ia melihat peluang di pasar aksesibilitas Eropa.","ຈູຈ້ຽນ · ປະທານແລະຫົວໜ້າບໍລິຫານຂອງ Pingfang Wheelchair. ລາວມີພື້ນຖານດ້ານວິທະຍາສາດແລະວິສະວະກຳ ແລະຢູ່ໂຮງງານເປັນປະຈຳ. ເມື່ອປາຣີໄດ້ສິດຈັດພາຣາລິມປິກ 2024 ໃນປີ 2017, ລາວເຫັນໂອກາດໃນຕະຫຼາດເອີຣົບສຳລັບຜະລິດຕະພັນຊ່ວຍການເຂົ້າເຖິງ.","ژو جیان · پنگ فانگ وہیل چیئر کے چیئرمین اور چیف ایگزیکٹو۔ سائنس اور انجینئرنگ کے پس منظر کے ساتھ وہ کارخانے میں کافی وقت گزارتے ہیں۔ ۲۰۱۷ میں جب پیرس کو ۲۰۲۴ کے پیرالمپکس کی میزبانی ملی، تو انہیں یورپ میں رسائی آسان بنانے والی مصنوعات کی منڈی میں موقع نظر آیا۔"],
+  "🎮 操作指引": ["วิธี ใช้ รายการ นี้","Comment utiliser cet article","Cara Menggunakan Kasus Ini","ວິທີ ນໍາ ໃຊ້ ກໍລະນີ ນີ້","اس معاملے کا استعمال کیسے کریں"],
+  "1. 观看引入段 → 2. 替朱剑选策略 → 3. 两条路径都看完 → 4. 完成反思题并截图保存 → 5. 解锁下一场景": ["1. ดูการแนะนํา → 2. เลือกกลยุทธ์สําหรับ จู → 3. ค้นหาเส้นทางทั้ง 2 → 4. แสดงและบันทึกภาพจอเมื่อมี → 5. เปิดฉากถัดไป","1° Le taux de chômage Voir l'introduction → 2. Choisissez une stratégie pour Zhu → 3. Explorez les deux chemins → 4. Réfléchissez et sauvegardez une capture d'écran si elle est disponible → 5. Débloquez la scène suivante.","1. Lihat pengantar → 2. Pilih strategi untuk Zhu → 3. Menjelajahi kedua jalur → 4. Refleksikan dan simpan gambar layar jika tersedia → 5. Buka adegan berikutnya.","1. ເບິ່ງ ຄໍາ ແນະ ນໍາ → 2. ເລືອກຍຸດທະສາດ ສໍາ ລັບ ຈູ → 3. ຄົ້ນຫາທັງສອງເສັ້ນທາງ → 4. ສະທ້ອນແລະບັນທຶກການຖ່າຍຮູບ ຫນ້າ ຈໍຖ້າມີ → 5. ເປີດຮູບພາບຕໍ່ໄປ.","1۔ تعارف → 2 ملاحظہ کریں۔ ژو → 3 کے لئے ایک حکمت عملی منتخب کریں. دونوں راستوں کو تلاش کریں → 4. اگر دستیاب ہو تو اسکرین شاٹ کو ریفلیکس کریں اور محفوظ کریں → 5. اگلے منظر کو کھولیں."],
+  "了解案例背景": ["อ่านสถานการณ์คดี","Lire les antécédents de l'affaire","Baca latar belakang kasus","ອ່ານພື້ນຖານຄະດີ","کیس کے پس منظر کو پڑھیں"],
+  "开始案例": ["เริ่มคดี","Commencez l'affaire","Memulai Kasus","ເລີ່ມຕົ້ນຄະດີ","مقدمہ شروع کریں"],
+  "案例完成": ["กรณีครบ","L'affaire complète","Kasus Lengkap","ກໍລະນີຄົບຖ້ວນ","کیس مکمل"],
+  "五个场景已经看完。跨文化沟通很少有放之四海皆准的答案，请回顾每个决定如何回应对方的期待。": ["คุณได้วิจัยถึง 5 ภาพยนตร์ การสื่อสารระหว่างวัฒนธรรม ค่อนข้างไม่มีคําตอบทั่วไป พิจารณา ว่า การตัดสินใจ แต่ละครั้ง แสดง ว่า คุณ เข้าใจ ความคาดหวัง ของ คน อื่น","Vous avez exploré cinq scénarios. La communication interculturelle a rarement une réponse universelle. Réfléchissez à la façon dont chaque décision montre que vous comprenez les attentes de l'autre partie.","Anda telah mengeksplorasi lima skenario. Komunikasi lintas budaya jarang memiliki satu jawaban universal. Pikirkan bagaimana setiap keputusan menunjukkan pemahaman tentang harapan pihak lain.","ທ່ານໄດ້ຄົ້ນຄວ້າສະຖານະການຫ້າຢ່າງ. ການສື່ສານລະຫວ່າງວັດທະນະທໍາ ບໍ່ມັກມີ ຄໍາ ຕອບທົ່ວໄປ. ພິຈາລະນາ ເບິ່ງ ວ່າ ການ ຕັດສິນ ໃຈ ແຕ່ລະ ຄັ້ງ ສະ ແດງ ໃຫ້ ເຫັນ ວ່າ ທ່ານ ເຂົ້າ ໃຈ ຄວາມ ຄາດ ຫວັງ ຂອງ ຝ່າຍ ອື່ນ.","آپ نے پانچ منظرنامے دریافت کیے ہیں۔ ثقافتوں کے مابین مواصلات میں کم ہی ایک عالمگیر جواب ہوتا ہے۔ اِس پر غور کریں کہ ہر فیصلہ کس طرح دوسرے شخص کی توقعات کو سمجھتا ہے۔"],
+  "总体反思": ["การ พิจารณา สุดท้าย","Une réflexion finale","Pendapat Terakhir","ການ ພິຈາລະນາ ສຸດ ທ້າຍ","آخری غور"],
+  "以下问题供你思考，可简要写下想法，也可留空——课堂上老师会组织分享讨论。": ["เขียนข้อความหน่อยถ้าคุณต้องการ คุณยังสามารถปล่อยสนามเหล่านี้ให้ว่าง และนําความคิดของคุณไปสู่การหารือในชั้นเรียน","Écrivez quelques notes si vous le souhaitez. Vous pouvez également laisser ces champs vides et apporter vos idées à la discussion en classe.","Tuliskan beberapa catatan jika Anda mau. Anda juga dapat meninggalkan bidang-bidang ini kosong dan membawa ide-ide Anda ke diskusi kelas.","ຂຽນຂໍ້ຄວາມບາງຢ່າງຖ້າທ່ານຕ້ອງການ. ທ່ານຍັງສາມາດປະໄວ້ທີ່ຂາວແລະ ນໍາ ເອົາແນວຄວາມຄິດຂອງທ່ານໄປຫາການສົນທະນາໃນຫ້ອງຮຽນ.","اگر آپ چاہیں تو کچھ نوٹ لکھیں۔ آپ ان شعبوں کو خالی چھوڑ سکتے ہیں اور اپنے خیالات کو کلاس میں بحث میں شامل کر سکتے ہیں۔"],
+  "1. 五个场景中，哪个决策最出乎你意料？为什么？": ["1. การ ตัดสินใจ ใน ภาพยนตร์ 5 เรื่อง ที่ ทํา ให้ คุณ ประทับใจ มาก ที่สุด และ เหตุ ใด?","1° Le taux de chômage Quelle décision sur les cinq scènes vous a le plus surpris, et pourquoi?","1. Keputusan mana di lima adegan yang paling mengejutkanmu, dan mengapa?","1. ການ ຕັດສິນ ໃຈ ໃດ ໃນ ທັງ 5 ເລື່ອງ ໄດ້ ແປກ ໃຈ ທ່ານ ຫຼາຍ ທີ່ ສຸດ ແລະ ເປັນຫຍັງ?","1۔ پانچ مناظر میں کون سا فیصلہ آپ کو سب سے زیادہ حیران کرتا ہے، اور کیوں؟"],
+  "2. 如果你是朱剑，重来一次，哪个场景的策略你会调整？怎么调？": ["2. ถ้าคุณเป็นโจจิอัน และสามารถลองอีกครั้ง คุณจะเปลี่ยนกลยุทธ์ไหน และอย่างไร?","2°. Si vous étiez Zhu Jian et pouviez essayer à nouveau, quelle stratégie changerais-vous, et comment?","2. Jika Anda adalah Zhu Jian dan bisa mencoba lagi, strategi apa yang akan Anda ubah, dan bagaimana?","2. ຖ້າທ່ານເປັນ ຈູຈ້ຽນ ແລະສາມາດພະຍາຍາມອີກຄັ້ງ, ທ່ານຈະປ່ຽນຍຸດທະສາດໃດ, ແລະແນວໃດ?","2۔ اگر آپ جو جیان کی جگہ ہوتے اور دوبارہ کوشش کر سکتے تو آپ کون سی حکمت عملی بدلیں گے اور کیسے؟"],
+  "3. 跨文化沟通中，\"入乡随俗\"和\"坚持自己的方式\"，边界在哪？": ["3. ในการสื่อสารระหว่างวัฒนธรรม คุณจะวาดเส้นตรงระหว่างการปรับตัวกับธรรมชาติของท้องถิ่นและการรักษาวิธีการของคุณเองอย่างไร","3. Le dépôt Dans le domaine de la communication interculturelle, où traceriez-vous la frontière entre l'adaptation aux coutumes locales et le maintien de votre propre approche?","3. Dalam komunikasi lintas budaya, di mana Anda akan menggambar garis antara beradaptasi dengan kebiasaan lokal dan mempertahankan pendekatan Anda sendiri?","3. ໃນການສື່ສານລະຫວ່າງວັດທະນະທໍາ, ທ່ານຈະແຕ້ມຂອບເຂດລະຫວ່າງການປັບຕົວກັບພຶດຕິ ກໍາ ທ້ອງຖິ່ນແລະຮັກສາວິທີການຂອງທ່ານເອງແນວໃດ?","3۔ ثقافتوں کے مابین مواصلات میں، آپ مقامی رسم و رواج کو اپنانے اور اپنے نقطہ نظر کو برقرار رکھنے کے درمیان کس حد کو کھینچیں گے؟"],
+  "完成案例": ["จบคดี","Finissez l'affaire","Menamatkan Kasus","ສິ້ນສຸດການດໍາເນີນຄະດີ","مقدمہ ختم کرو"]
+};
+Object.assign(caseTranslations, {
+  "前一段":["ช่วงก่อนหน้า","Segment précédent","Segmen Sebelumnya","ຊ່ວງກ່ອນໜ້າ","پچھلا حصہ"],
+  "后一段":["ช่วงถัดไป","Segment suivant","Segmen Berikutnya","ຊ່ວງຕໍ່ໄປ","اگلا حصہ"]
+});
+const english = {
+  "场景进度": "Scene Progress",
+  "可以开始了": "Ready to start",
+  "朱剑接下来会选择哪种策略？": "Which strategy should Zhu Jian choose next?",
+  "你的这个策略导致了不良后果。我们再看看另一种策略会有什么结果。": "This strategy did not work in this case. Explore what happens with the other strategy.",
+  "感谢你为朱剑选择了这个策略，促成了合作。让我们再看看另一种策略会导致什么后果。": "This strategy helped Zhu move the partnership forward. Explore what happens with the other strategy.",
+  "两种路径都看完了，你怎么看？": "You have explored both paths. What do you think?",
+  "场景反思": "Scene Reflection",
+  "提交答案": "Submit Answers",
+  "进入下一场景": "Continue to the Next Scene",
+  "查看总体反思": "Go to Final Reflection",
+  "💬 讨论模式：请和搭档讨论后记下你的立场，系统不强制作答。": "💬 Discuss with a partner and record your position. No submission is required.",
+  "✓ 理解正确": "✓ Correct",
+  "✗ 再想想": "✗ Take Another Look",
+  "📸 截图并下载学习记录": "📸 Download a Screenshot of Your Work",
+  "查看参考解析": "Show Suggested Interpretation",
+  "莫斯科 · 酒桌信任": "Moscow · Building Trust over Dinner",
+  "场景一：莫斯科 · 酒桌信任": "Scene 1: Moscow · Building Trust over Dinner",
+  "朱剑初到莫斯科，与安德烈在冬夜餐厅碰面。": "Zhu Jian has just arrived in Moscow and meets Andrei at a restaurant on a winter night.",
+  "趁热打铁，借酒意把合作框架拿出来谈": "Use the warm atmosphere to bring out the proposed cooperation framework.",
+  "先不谈生意，继续喝酒聊天，等安德烈主动开口": "Keep talking and wait for Andrei to bring up business.",
+  "结合安德烈的反应，这次商务宴请中哪些做法更合适？（多选）": "Which approaches fit this business dinner, given Andrei’s cues? (Select all that apply.)",
+  "喝酒只是社交，商务一律要回办公室谈": "The drinks are purely social, so business must wait until they are back in an office.",
+  "如果主人表示暂时不谈工作，先把这次晚餐用来建立关系": "Focus on building the relationship over dinner if the host signals that he would rather not discuss business.",
+  "其他（在讨论中补充）": "Other (explain during discussion).",
+  "当双方建立了足够信任且主人也愿意谈时，可以提出合作": "Bring up cooperation when there is enough trust and the host shows he is open to it.",
+  "安德烈明确表示这顿饭不谈工作，朱剑应尊重这一信号。随后，安德烈自己提出谈合作。在其他场合，如果双方准备好了，朱剑也可以主动提起。判断的依据是对方的意愿，饮酒并非建立信任的条件。": "Andrei explicitly asks to keep this dinner social, so Zhu should respect that cue. Later, Andrei starts the business conversation himself. In a different situation, Zhu might raise cooperation once both sides are ready. The principle is to read the other party’s cues. Drinking is not a condition for trust.",
+  "苏州 · 茶馆报价": "Suzhou · Pricing over Tea",
+  "场景二：苏州 · 茶馆报价": "Scene 2: Suzhou · Pricing over Tea",
+  "法国老牌贸易商杰克对轮椅价格提出质疑。": "Jack, an experienced French trader, questions how the wheelchair is priced.",
+  "判断杰克嫌贵，直接报个高价再让几个点": "Assume Jack thinks it is too expensive, quote a high price, then offer a discount.",
+  "不急着报价，先问清楚欧洲市场的分销链条": "Hold off on quoting and ask how wheelchair distribution works in Europe.",
+  "两种报价策略，哪一种更能回应本案例中杰克的顾虑？请和搭档讨论各方承担的风险，并记下你的立场。": "Which pricing approach better addresses Jack’s concerns in this case? Discuss what each party risks and record your position.",
+  "欧洲 · 价格之惑": "Europe · When a Low Price Raises Doubts",
+  "场景三：欧洲 · 价格之惑": "Scene 3: Europe · When a Low Price Raises Doubts",
+  "朱剑原以为低价是优势，却发现他遇到的欧洲客户对低价心存疑虑。": "Zhu expects a low price to be an advantage, but the customers he meets question what it signals.",
+  "涨价配质保，对标德国老牌厂家": "Raise the price, offer a warranty, and benchmark against established German manufacturers.",
+  "不报价，先请客户看工厂、见用户、试样机": "Hold off on quoting. Invite customers to see the factory, meet users, and try a sample.",
+  "在本案例中，为什么过低的价格可能使客户失去信任？（多选）": "Why might a very low price undermine trust among the customers in this case? (Select all that apply.)",
+  "欧洲消费者只买贵的，便宜没好货": "European consumers only buy expensive products because cheap products are always poor quality.",
+  "异常低价可能让客户质疑品牌可信度或售后保障": "An unusually low price may lead buyers to question the brand’s credibility or after-sales support.",
+  "欧洲市场有成熟的价格锚点，偏离太多会引起怀疑": "A price far below familiar market benchmarks can raise doubts.",
+  "价格远低于熟悉的市场参照，可能引发对耐用性或售后服务的疑虑。单纯提价也无法回答这些问题。现场参观、用户交流和样机试用，可以帮助客户直接了解产品及其服务。": "A price far below familiar benchmarks can raise questions about durability or after-sales service. A higher price alone cannot answer them. Let buyers inspect the factory, talk with users, and try a sample so that they can assess the product and support directly.",
+  "东京 · 关系入场券": "Tokyo · Building a Business Relationship",
+  "场景四：东京 · 关系入场券": "Scene 4: Tokyo · Building a Business Relationship",
+  "日本代理商上岛先生说：\"我们这里，不这样做生意。\"": "The Japanese agent, Mr. Uejima, says, “That is not how we do business here.”",
+  "配合上岛的节奏，先逛两天再谈生意": "Follow Uejima’s lead and spend time together in Tokyo before discussing business.",
+  "直接在桌上摆合同，问三个关键问题就签": "Put the contract on the table and ask to sign as soon as three key points are settled.",
+  "在朱剑和上岛的会面中，你如何理解谈生意前花时间相互了解？（多选）": "In Zhu’s meeting with Uejima, how should he understand the time spent getting to know each other before discussing business? (Select all that apply.)",
+  "效率太低，但这是日本的规矩，任何情况下都必须遵守": "It is inefficient, but it is a rule in Japan and must always be followed.",
+  "建立关系是评估合作的一部分": "Building a relationship can be part of evaluating a business partnership.",
+  "节奏取决于合作承诺和风险，长期合作可能需要更多时间": "The right pace depends on the commitment and risk involved. A long-term partnership may take more time.",
+  "上岛借相处的机会判断能否与朱剑长期合作。相互了解后，他主动提出谈合作。适当的节奏取决于合作对象和承诺程度，清晰的合同仍然重要。": "Uejima uses the visit to assess whether he can work with Zhu over the long term. After they have spent time together, Uejima raises the deal himself. The right pace depends on the partner and the level of commitment. A clear contract is still important.",
+  "新加坡 · 格局博弈": "Singapore · A Regional Strategy",
+  "场景五：新加坡 · 格局博弈": "Scene 5: Singapore · A Regional Strategy",
+  "林先生说：\"你这个价，做不下去。\"——但他不是在砍价。": "Mr. Lin says, “This deal won’t work at that price,” but his concern goes beyond the unit price.",
+  "把新加坡作为东南亚总部，和林先生谈大格局": "Propose Singapore as the Southeast Asian headquarters and discuss the regional opportunity with Lin.",
+  "以为先让一步才能表示诚意，于是降低单价": "Assume an initial concession is expected and cut the price as a gesture of goodwill.",
+  "林先生所说的“格局”具体指什么？请和搭档讨论，并把他的顾虑与其他四个场景的问题作比较。": "What does Mr. Lin mean by thinking on a regional scale? Compare his concern with the issues in the other four scenarios, then discuss with a partner.",
+  "莫斯科，冬夜。朱剑走进一家老牌餐厅，俄罗斯代理商安德烈已经在等他了。窗外飘着雪，壁炉烧得正旺。": "On a snowy winter night in Moscow, Zhu Jian enters an old restaurant where his Russian agent, Andrei, is waiting by a roaring fire.",
+  "安德烈高大魁梧，一杯伏特加下去，话匣子就开了。从莫斯科的冬天聊到他孙子的芭蕾课，从卫国战争聊到朱剑的老家。": "After a glass of vodka, Andrei opens up. They talk about Moscow winters, his grandson’s ballet lessons, the Great Patriotic War, and Zhu’s hometown.",
+  "酒过三巡，两个人已经称兄道弟。朱剑心想：俄罗斯人真热情，这事儿成了。": "After several rounds, they are talking like brothers. Zhu takes Andrei’s warmth as a sign that the deal is all but done.",
+  "朱剑趁着酒兴，从包里拿出合作方案：独家代理、年度框架价、售后条款，一条一条摆到安德烈面前。": "Zhu seizes the moment and shows Andrei his proposal for exclusive distribution, annual pricing, and after-sales service.",
+  "安德烈看完方案，脸上的笑收了。他把方案轻轻推回来，端起酒杯：朱，今天喝酒，不谈工作。": "Andrei stops smiling, pushes the proposal back, and raises his glass. ‘Tonight we drink, Zhu. No work.’",
+  "第二天，安德烈的秘书打来电话：朱先生，合作的事我们再研究研究。这一研究，就没了下文。": "The next day Andrei’s secretary says they need more time to consider the proposal. No further word comes.",
+  "朱剑把方案收回包里。安德烈很高兴，又叫了一轮伏特加：朱，再来一杯！": "Zhu puts the proposal away. Pleased, Andrei orders another round and invites him to join.",
+  "两人从卫国战争聊到孙子的芭蕾课，喝到后半夜，拍着肩膀称兄道弟。": "They talk about the war and Andrei’s grandson’s ballet lessons late into the night, now completely at ease with each other.",
+  "第三天早上，安德烈主动打电话：朱，昨天聊得好。我们谈谈合作吧。那天上午，所有条款全部敲定。": "On the third morning Andrei calls Zhu to talk business. They settle all the terms that morning.",
+  "2019年，苏州同里古镇的一家茶馆。法国贸易商杰克坐在朱剑对面，茶已经换了三道。": "In 2019, Zhu meets Jack, a French trader, in a teahouse in Tongli, Suzhou. They are already on their third round of tea.",
+  "杰克六十岁上下，白发梳得一丝不苟，是那种九十年代就开始往中国跑的老牌贸易商。桌上，杰克慢悠悠地转着茶杯，半天没碰朱剑递过去的样品图册。": "Jack is about sixty and has traded with China since the 1990s. He turns his teacup slowly without touching Zhu’s product catalogue.",
+  "朱先生，他终于开口，语气像在谈天气，你们的轮椅，质量我信。不过，在欧洲，价格不是这么个卖法。": "Jack finally says he trusts the quality of the wheelchairs but would approach pricing differently in Europe.",
+  "朱剑一听价格不这么个卖法，立刻反应过来：杰克是嫌贵。他心算了一下，报了个比国内高百分之三十的出厂价，又让了五个点。": "Zhu assumes the price is too high. He quotes an ex-factory price 30% above his domestic price, then discounts it by five percentage points.",
+  "杰克听完，笑了笑，端起茶杯：朱先生，你很精明。但这个数字，我在里昂仓库里压了三年都没卖完。朱剑心里一紧，又让了三个点。": "Jack says he would still have unsold stock in his Lyon warehouse after three years. Alarmed, Zhu discounts by another three points.",
+  "杰克放下茶杯，礼貌地起身：今天聊得很愉快。这样，我们内部讨论一下。之后半年，杰克那边一直是讨论中。": "Jack politely ends the meeting, promising an internal discussion. Zhu receives no decision for six months.",
+  "直到第二年广交会，朱剑在展位上看见杰克的儿子马丁，正拿着另一家中国轮椅厂的样品拍照，父子俩笑得很开心。": "At the next year’s Canton Fair, Zhu sees Jack and his son Martin smiling as Martin photographs a rival Chinese manufacturer’s sample.",
+  "朱剑没有急着报价。他问杰克：在欧洲，一台轮椅从出厂到患者手里，要经过几手？杰克眼睛亮了一下：进口商、批发商、康复中心、医生处方，再加两个物流商。": "Zhu asks how many hands a wheelchair passes through before reaching a European patient. Jack names importers, wholesalers, rehab centers, prescribers, and two logistics providers.",
+  "朱剑点点头：那您觉得，谁在这个链条里最不开心？杰克沉默了一会儿，笑了：康复中心，他们压价最狠，却要负责售后。": "Zhu asks who is least satisfied. Jack says it is the rehab centers. They face strong price pressure and are still responsible for after-sales service.",
+  "朱剑笑了：我的轮椅，不要您垫资。您拿样品去三家康复中心，患者试了愿意买，您再下单。杰克坐直了：你知道这意味着什么？": "Zhu offers samples for three rehab centers without asking Jack to pay up front. Jack can order after patients try the chairs and show demand.",
+  "朱剑说：意味着您不压货，不压资金。我把出厂价让给您一半的利润空间，但我不要独家。三个月后，杰克从里昂打来电话：朱，你的轮椅在三家康复中心都留下了。这个生意，我们做。": "Zhu offers to share half the margin but declines exclusivity. Three months later, Jack calls from Lyon: the three centers kept the chairs, and he wants to proceed.",
+  "朱剑带着样品到欧洲，以为价格优势是杀手锏。": "Zhu arrives in Europe with samples, expecting price to be his strongest advantage.",
+  "客户拿着价格单，皱着眉摇头。": "The customer studies the price list, frowns, and shakes his head.",
+  "朱剑到欧洲前，做足了功课：他的轮椅质量对标德国品牌，但价格只有一半。他以为这是杀手锏。结果第一场展会，他报完价，客户的第一反应不是太便宜了买它，而是这么便宜，能用多久？他开始困惑：在中国，价格低是优势；在欧洲，怎么反而成了嫌疑？": "Zhu believes his chairs match German brands at half the price. At the first trade show, buyers ask how long such an inexpensive chair can last. The low price that helped him at home now prompts doubts.",
+  "朱剑在咖啡馆里困惑。": "Zhu sits in a café trying to make sense of the response.",
+  "朱剑决定涨价，对标德国品牌。": "Zhu raises the price to match established German brands.",
+  "客户收到高价单，更怀疑了。": "The higher quote leaves buyers even more skeptical.",
+  "客户走向竞品展位。": "The customer walks over to a competitor’s booth.",
+  "朱剑邀请客户参观工厂。": "Zhu invites the customer to tour the factory.",
+  "客户参观生产线，印象深刻。": "The production line makes a strong impression.",
+  "带客户见真实用户。": "Zhu introduces the customer to people who use the chairs.",
+  "握手成交。": "They shake hands and close the deal.",
+  "东京，三月。朱剑见到了日本代理商上岛先生。上岛六十出头，头发花白，说话永远带三分笑，茶换了三轮，合作的事一个字没提。": "In Tokyo in March, Zhu meets Mr. Uejima, a Japanese agent in his sixties. Three rounds of tea pass without a word about cooperation.",
+  "朱剑忍不住了，把产品图册往前一递。上岛看了一眼，把图册轻轻推回来，笑着说：朱先生，我们这里，不这样做生意。": "Zhu offers the catalogue. Uejima glances at it, pushes it gently back, and says, ‘Mr. Zhu, that is not how we do business here.’",
+  "朱剑愣了。在中国，茶喝三轮合同都签了，在东京，茶喝三轮图册还没递出去。": "Zhu is surprised: at home they might have signed by the third round of tea, while here he has barely managed to offer a catalogue.",
+  "朱剑把合同收进包里。第二天早上，上岛来电话，说：朱先生，今天天气好，我带你去逛逛。两人去了浅草寺，又去了皇居周边散步。一整天，上岛一句生意没提，朱剑也一句没问。": "Zhu puts away the contract. The next morning Uejima takes him to Sensō-ji and for a walk near the Imperial Palace. Neither brings up business all day.",
+  "第三天早上，上岛主动敲开朱剑的房门：朱先生，昨天聊得好。我们谈合作吧。那天上午，价格、独家、售后，所有条款一个上午全部敲定。上岛说：前两天不是浪费时间，是确认你这个人值不值得合作。": "On the third morning Uejima proposes talking business. They settle price, exclusivity, and after-sales service that morning. Uejima says the visit helped him decide whether he could work with Zhu.",
+  "朱剑没把上岛的话当回事。茶还没喝完，他直接把合同摊在桌上：上岛先生，我们就三个关键问题，确认了就签。上岛脸上的笑收了，端起茶杯，半天没说话。": "Zhu lays out the contract before tea is over and asks Uejima to confirm three points and sign. Uejima stops smiling and falls silent.",
+  "那天下午，上岛客气地结束了会面。三个月后，朱剑从行业消息听说：上岛最终选了另一家中国供应商，那家的人在东京陪他逛了整整一周。": "Uejima ends the meeting politely. Three months later, Zhu hears he chose another Chinese supplier whose representatives spent a week with him in Tokyo.",
+  "新加坡，滨海湾。朱剑见到了代理商林先生。林先生是第三代华裔，普通话带点闽南口音，开门见山：朱总，你这个价，做不下去。": "At Marina Bay, Zhu meets Mr. Lin, a third-generation Chinese Singaporean whose Mandarin has a Hokkien accent. Lin says the deal will not work at the quoted price.",
+  "朱剑愣了：他报的价已经比欧洲低了百分之十五。林先生笑了：朱总，我不是嫌你贵，我是嫌你小。": "Zhu is surprised because the quote is already 15% below the European price. Lin says his concern is the small scale of the proposal, not that the price is too high.",
+  "朱剑没听懂。新加坡这么小的市场，做大做小有什么区别？": "Zhu wonders what thinking bigger would mean in a small market like Singapore.",
+  "朱剑没有急着让价。他问林先生：如果我把新加坡作为东南亚总部，你能覆盖多少个国家？林先生眼睛亮了：我可以帮你覆盖马来西亚、泰国、印尼、菲律宾，四个国家的渠道。": "Instead of discounting, Zhu asks what markets Lin could cover if Singapore were their Southeast Asian headquarters. Lin names Malaysia, Thailand, Indonesia, and the Philippines.",
+  "朱剑拍了板：价格我不让，但我给你东南亚五国的独家，利润空间我让出来一半。林先生站起来，伸出手：朱总，这才是做生意的格局。": "Zhu holds the price, offers exclusivity in five Southeast Asian countries, and shares half the margin. Lin stands up, shakes his hand, and welcomes the broader strategy.",
+  "朱剑以为林先生在砍价。他当场表态：一台轮椅，我再让五块钱。林先生脸上的笑淡了：朱总，我不是在跟你算一台轮椅的账，我是在跟你算一个市场的账。": "Zhu mistakes Lin’s concern for bargaining and offers five yuan off each chair. Lin says he is talking about an entire market, not the numbers on a single chair.",
+  "那次会面不欢而散。林先生最后说了一句：朱总，你把新加坡当一个小市场在做，我只能把你当一个小供应商来看。": "The meeting ends badly. Lin tells Zhu that if he treats Singapore as a small standalone market, Lin can only see him as a small supplier."
+};
+const discussionNotes = {
+  "s2": [
+    "In this case, asking how distribution works addresses the problem more directly. Rehab centers are under price pressure and must support patients after the sale. A sample trial gives Jack evidence of demand and reduces inventory and cash-flow risk. A discount alone does not solve these problems.",
+    "在本案例中，先了解分销链条更能回应杰克的顾虑。康复中心面临压价压力，还要承担售后。先试用样品可以验证患者需求，降低杰克的库存和资金压力，单纯让价解决不了这些问题。"
+  ],
+  "s5": [
+    "Lin is assessing whether a regional distribution network is worth building. A five-yuan discount changes the margin on one chair, while a Singapore hub with access to nearby markets changes the scale, costs and potential returns of the partnership. Compare that concern with relationship-building, distribution risk and buyer confidence in the other scenes.",
+    "林先生关心的是，建立区域分销网络是否值得投入。每台少五元只改变单件利润，而以新加坡为枢纽拓展周边市场，会改变合作规模、成本和潜在收益。可以把这一顾虑与其他场景中的关系建立、分销风险和客户信任做比较。"
+  ]
+};
+const sceneLanguage = document.getElementById('sceneLanguage');
+const caseLanguages = ["zh-CN","th","fr","id","lo","ur"];
+const staticLines = [...document.querySelectorAll('[data-static-key]')]
+  .map(line => ({line, original: line.innerHTML}));
+function escapeText(text) {
+  return String(text ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+}
+function bilingual(zh, en = english[zh], key = zh, prefix = '') {
+  return '<span class="bi-en" lang="en">'+escapeText(en)+'</span>'
+    +'<span class="bi-zh" lang="zh-CN" data-translation-key="'+escapeText(key)
+    +'" data-translation-prefix="'+escapeText(prefix)+'" data-original="'+escapeText(zh)+'">'
+    +escapeText(zh)+'</span>';
+}
+function setTranslatedLine(line,text,lang) {
+  line.textContent=text;
+  line.lang=lang;
+  line.dir=lang==='ur'?'rtl':'ltr';
+}
+function refreshCaseTranslations(root) {
+  const language=sceneLanguage.value;
+  const index=caseLanguages.indexOf(language)-1;
+  for(const line of root.querySelectorAll('[data-translation-key]')) {
+    const translated=caseTranslations[line.dataset.translationKey]?.[index];
+    setTranslatedLine(line, translated ? line.dataset.translationPrefix+translated : line.dataset.original,
+      translated ? language : 'zh-CN');
+  }
+}
+sceneLanguage.addEventListener('change', () => {
+  const language=sceneLanguage.value;
+  const index=caseLanguages.indexOf(language)-1;
+  for(const {line,original} of staticLines) {
+    const translated=caseTranslations[line.dataset.staticKey]?.[index];
+    if(translated) setTranslatedLine(line,translated,language);
+    else {
+      line.innerHTML=original;
+      line.lang='zh-CN';
+      line.dir='ltr';
+    }
+  }
+  document.querySelectorAll('#summaryScreen textarea').forEach(box=>{
+    box.placeholder=index<0 ? 'Optional / 选填' : 'Optional / '+caseTranslations['选填'][index];
+  });
+  refreshCaseTranslations(document);
+  refreshActiveSubtitle?.();
+});
+function reflectionNextLabel() {
+  return bilingual(currentScene === scenes.length - 1 ? '查看总体反思' : '进入下一场景');
+}
 const scenes = [
   { id:'s1', name:'莫斯科 · 酒桌信任', title:'场景一：莫斯科 · 酒桌信任', desc:'朱剑初到莫斯科，与安德烈在冬夜餐厅碰面。',
     intro:[{type:'imageaudio',image:'s1-moscow/s1_scene1.jpg',audio:'s1-moscow/s1_shot1_voice.wav'},{type:'imageaudio',image:'s1-moscow/s1_scene2.jpg',audio:'s1-moscow/s1_shot2_voice.wav'},{type:'imageaudio',image:'s1-moscow/s1_scene3.jpg',audio:'s1-moscow/s1_shot3_voice.wav'}],
@@ -132,7 +503,7 @@ const scenes = [
       {key:'A',label:'趁热打铁，借酒意把合作框架拿出来谈',outcome:'fail',path:[{type:'imageaudio',image:'s1-moscow/s1_scene4.jpg',audio:'s1-moscow/s1a_1_voice.wav'},{type:'imageaudio',image:'s1-moscow/s1_scene5.jpg',audio:'s1-moscow/s1a_2_voice.wav'},{type:'imageaudio',image:'s1-moscow/s1_scene6.jpg',audio:'s1-moscow/s1a_3_voice.wav'}]},
       {key:'B',label:'先不谈生意，继续喝酒聊天，等安德烈主动开口',outcome:'success',path:[{type:'imageaudio',image:'s1-moscow/s1_scene7.jpg',audio:'s1-moscow/s1b_1_voice.wav'},{type:'imageaudio',image:'s1-moscow/s1_scene8.jpg',audio:'s1-moscow/s1b_2_voice.wav'},{type:'imageaudio',image:'s1-moscow/s1_scene9.jpg',audio:'s1-moscow/s1b_3_voice.wav'}]}
     ],
-    reflect:{type:'checkbox',question:'在俄罗斯商务宴请中，哪种做法更合适？（多选）',options:['伏特加只是助兴，真正的生意还是要回办公室谈','酒桌就是喝酒交朋友的地方，不要在酒桌上谈工作','其他（在讨论中补充）','气氛到了、信任到位了，可以主动谈合作'],correct:[1,3],explanation:'俄罗斯商务文化的节奏是：酒桌是建立信任的核心场所。先在酒桌上交朋友——伏特加一杯接一杯，聊家乡聊家人，信任到位了生意自然来。一上桌就掏合同是大忌，对方会觉得你只认钱不认人。但反过来，伏特加不只是助兴，真正的信任就是在酒桌上建立的，不是回到办公室靠合同谈出来的。'}
+    reflect:{type:'checkbox',question:'结合安德烈的反应，这次商务宴请中哪些做法更合适？（多选）',options:['喝酒只是社交，商务一律要回办公室谈','如果主人表示暂时不谈工作，先把这次晚餐用来建立关系','其他（在讨论中补充）','当双方建立了足够信任且主人也愿意谈时，可以提出合作'],correct:[1,3],explanation:'安德烈明确表示这顿饭不谈工作，朱剑应尊重这一信号。随后，安德烈自己提出谈合作。在其他场合，如果双方准备好了，朱剑也可以主动提起。判断的依据是对方的意愿，饮酒并非建立信任的条件。'}
   },
   { id:'s2', name:'苏州 · 茶馆报价', title:'场景二：苏州 · 茶馆报价', desc:'法国老牌贸易商杰克对轮椅价格提出质疑。',
     intro:[{type:'imageaudio',image:'s2-france/s2_scene1.jpg',audio:'s2-france/s2_shot1_voice.wav'},{type:'imageaudio',image:'s2-france/s2_scene2.jpg',audio:'s2-france/s2_shot2_voice.wav'},{type:'imageaudio',image:'s2-france/s2_scene3.jpg',audio:'s2-france/s2_shot3_voice.wav'}],
@@ -140,15 +511,15 @@ const scenes = [
       {key:'A',label:'判断杰克嫌贵，直接报个高价再让几个点',outcome:'fail',path:[{type:'imageaudio',image:'s2-france/s2_scene4.jpg',audio:'s2-france/s2a_1_voice.wav'},{type:'imageaudio',image:'s2-france/s2_scene2.jpg',audio:'s2-france/s2a_2_voice.wav'},{type:'imageaudio',image:'s2-france/s2_scene3.jpg',audio:'s2-france/s2a_3_voice.wav'},{type:'imageaudio',image:'s2-france/s2_scene5.jpg',audio:'s2-france/s2a_4_voice.wav'}]},
       {key:'B',label:'不急着报价，先问清楚欧洲市场的分销链条',outcome:'success',path:[{type:'imageaudio',image:'s2-france/s2_scene4.jpg',audio:'s2-france/s2b_1_voice.wav'},{type:'imageaudio',image:'s2-france/s2_scene3.jpg',audio:'s2-france/s2b_2_voice.wav'},{type:'imageaudio',image:'s2-france/s2_scene4.jpg',audio:'s2-france/s2b_3_voice.wav'},{type:'imageaudio',image:'s2-france/s2_scene6.jpg',audio:'s2-france/s2b_4_voice.wav'}]}
     ],
-    reflect:{type:'discussion',question:'两种报价策略，你觉得哪种更适合欧洲市场？请和搭档讨论后记下你的立场。'}
+    reflect:{type:'discussion',question:'两种报价策略，哪一种更能回应本案例中杰克的顾虑？请和搭档讨论各方承担的风险，并记下你的立场。'}
   },
-  { id:'s3', name:'欧洲 · 价格之惑', title:'场景三：欧洲 · 价格之惑', desc:'在中国便宜是优势，在欧洲便宜反而是嫌疑。',
+  { id:'s3', name:'欧洲 · 价格之惑', title:'场景三：欧洲 · 价格之惑', desc:'朱剑原以为低价是优势，却发现他遇到的欧洲客户对低价心存疑虑。',
     intro:[{type:'imageaudio',image:'s3-pricing/s3_scene1.jpg',audio:'s3-pricing/s3_shot1_voice.wav'},{type:'imageaudio',image:'s3-pricing/s3_scene2.jpg',audio:'s3-pricing/s3_shot2_voice.wav'},{type:'imageaudio',image:'s3-pricing/s3_scene_intro_new.jpg',audio:'s3-pricing/s3_intro_new_voice.wav'},{type:'imageaudio',image:'s3-pricing/s3_scene3.jpg',audio:'s3-pricing/s3_shot3_voice.wav'}],
     choices:[
       {key:'A',label:'涨价配质保，对标德国老牌厂家',outcome:'fail',path:[{type:'imageaudio',image:'s3-pricing/s3_scene4.jpg',audio:'s3-pricing/s3a_1_voice.wav'},{type:'imageaudio',image:'s3-pricing/s3_scene5.jpg',audio:'s3-pricing/s3a_2_voice.wav'},{type:'imageaudio',image:'s3-pricing/s3_scene6.jpg',audio:'s3-pricing/s3a_3_voice.wav'}]},
       {key:'B',label:'不报价，先请客户看工厂、见用户、试样机',outcome:'success',path:[{type:'imageaudio',image:'s3-pricing/s3_scene7.jpg',audio:'s3-pricing/s3b_1_voice.wav'},{type:'imageaudio',image:'s3-pricing/s3_scene8.jpg',audio:'s3-pricing/s3b_2_voice.wav'},{type:'imageaudio',image:'s3-pricing/s3_scene9.jpg',audio:'s3-pricing/s3b_3_voice.wav'},{type:'imageaudio',image:'s3-pricing/s3_scene10.jpg',audio:'s3-pricing/s3b_4_voice.wav'}]}
     ],
-    reflect:{type:'checkbox',question:'在欧洲市场，价格低为什么反而会失去信任？（多选）',options:['欧洲消费者只买贵的，便宜没好货','价格低意味着品牌力不足，售后没保障','欧洲市场有成熟的价格锚点，偏离太多会引起怀疑','其他（在讨论中补充）'],correct:[1,2],explanation:'欧洲市场有成熟的价格锚点。轮椅作为医疗康复产品，消费者倾向于相信有品牌、有售后保障的产品。价格过低会让客户怀疑：是不是质量减配？是不是售后没人管？不是欧洲人只买贵的，而是低价偏离了他们心中『合格产品』的价格预期。'}
+    reflect:{type:'checkbox',question:'在本案例中，为什么过低的价格可能使客户失去信任？（多选）',options:['欧洲消费者只买贵的，便宜没好货','异常低价可能让客户质疑品牌可信度或售后保障','欧洲市场有成熟的价格锚点，偏离太多会引起怀疑','其他（在讨论中补充）'],correct:[1,2],explanation:'价格远低于熟悉的市场参照，可能引发对耐用性或售后服务的疑虑。单纯提价也无法回答这些问题。现场参观、用户交流和样机试用，可以帮助客户直接了解产品及其服务。'}
   },
   { id:'s4', name:'东京 · 关系入场券', title:'场景四：东京 · 关系入场券', desc:'日本代理商上岛先生说："我们这里，不这样做生意。"',
     intro:[{type:'imageaudio',image:'s4-japan/s4_scene1.jpg',audio:'s4-japan/s4_shot1_voice.wav'},{type:'imageaudio',image:'s4-japan/s4_scene2.jpg',audio:'s4-japan/s4_shot2_voice.wav'},{type:'imageaudio',image:'s4-japan/s4_scene3.jpg',audio:'s4-japan/s4_shot3_voice.wav'}],
@@ -156,66 +527,19 @@ const scenes = [
       {key:'A',label:'配合上岛的节奏，先逛两天再谈生意',outcome:'success',path:[{type:'imageaudio',image:'s4-japan/s4_scene4.jpg',audio:'s4-japan/s4a_1_voice.wav'},{type:'imageaudio',image:'s4-japan/s4_scene5.jpg',audio:'s4-japan/s4a_2_voice.wav'}]},
       {key:'B',label:'直接在桌上摆合同，问三个关键问题就签',outcome:'fail',path:[{type:'imageaudio',image:'s4-japan/s4_scene6.jpg',audio:'s4-japan/s4b_1_voice.wav'},{type:'imageaudio',image:'s4-japan/s4_scene7.jpg',audio:'s4-japan/s4b_2_voice.wav'}]}
     ],
-    reflect:{type:'checkbox',question:'在日本商务中，先谈关系再谈生意你怎么看？（多选）',options:['效率太低，但这是日本的规矩，必须入乡随俗','关系本身就是生意的一部分，不是浪费时间','看情况，小生意可以快，大生意需要慢','其他（在讨论中补充）'],correct:[1,2],explanation:'在日本商务中，信任是通过时间和相处建立的，不是靠合同条款建立的。陪逛浅草寺、不谈生意的两天，不是浪费时间，而是上岛在确认朱剑这个人值不值得合作。关系到位了，生意条款自然好谈；关系没到位，合同写得再细也没用。'}
+    reflect:{type:'checkbox',question:'在朱剑和上岛的会面中，你如何理解谈生意前花时间相互了解？（多选）',options:['效率太低，但这是日本的规矩，任何情况下都必须遵守','建立关系是评估合作的一部分','节奏取决于合作承诺和风险，长期合作可能需要更多时间','其他（在讨论中补充）'],correct:[1,2],explanation:'上岛借相处的机会判断能否与朱剑长期合作。相互了解后，他主动提出谈合作。适当的节奏取决于合作对象和承诺程度，清晰的合同仍然重要。'}
   },
   { id:'s5', name:'新加坡 · 格局博弈', title:'场景五：新加坡 · 格局博弈', desc:'林先生说："你这个价，做不下去。"——但他不是在砍价。',
     intro:[{type:'imageaudio',image:'s5-singapore/s5_scene1.jpg',audio:'s5-singapore/s5_shot1_voice.wav'},{type:'imageaudio',image:'s5-singapore/s5_scene2.jpg',audio:'s5-singapore/s5_shot2_voice.wav'},{type:'imageaudio',image:'s5-singapore/s5_scene3.jpg',audio:'s5-singapore/s5_shot3_voice.wav'}],
     choices:[
       {key:'A',label:'把新加坡作为东南亚总部，和林先生谈大格局',outcome:'success',path:[{type:'imageaudio',image:'s5-singapore/s5_scene4.jpg',audio:'s5-singapore/s5a_1_voice.wav'},{type:'imageaudio',image:'s5-singapore/s5_scene5.jpg',audio:'s5-singapore/s5a_2_voice.wav'}]},
-      {key:'B',label:'按照华人的做事方式，先让一步表诚意',outcome:'fail',path:[{type:'imageaudio',image:'s5-singapore/s5_scene6.jpg',audio:'s5-singapore/s5b_1_voice.wav'},{type:'imageaudio',image:'s5-singapore/s5_scene7.jpg',audio:'s5-singapore/s5b_2_voice.wav'}]}
+      {key:'B',label:'以为先让一步才能表示诚意，于是降低单价',outcome:'fail',path:[{type:'imageaudio',image:'s5-singapore/s5_scene6.jpg',audio:'s5-singapore/s5b_1_voice.wav'},{type:'imageaudio',image:'s5-singapore/s5_scene7.jpg',audio:'s5-singapore/s5b_2_voice.wav'}]}
     ],
-    reflect:{type:'discussion',question:'新加坡客户要的是"格局"不是"价格"，这和其他四个国家有什么本质不同？请和搭档讨论。'}
+    reflect:{type:'discussion',question:'林先生所说的“格局”具体指什么？请和搭档讨论，并把他的顾虑与其他四个场景的问题作比较。'}
   }
 ];
-const subtitleMap = {
-  's1-moscow/s1_shot1_voice.wav': '莫斯科，冬夜。朱剑走进一家老牌餐厅，俄罗斯代理商安德烈已经在等他了。窗外飘着雪，壁炉烧得正旺。',
-  's1-moscow/s1_shot2_voice.wav': '安德烈高大魁梧，一杯伏特加下去，话匣子就开了。从莫斯科的冬天聊到他孙子的芭蕾课，从卫国战争聊到朱剑的老家。',
-  's1-moscow/s1_shot3_voice.wav': '酒过三巡，两个人已经称兄道弟。朱剑心想：俄罗斯人真热情，这事儿成了。',
-  's1-moscow/s1a_1_voice.wav': '朱剑趁着酒兴，从包里拿出合作方案：独家代理、年度框架价、售后条款，一条一条摆到安德烈面前。',
-  's1-moscow/s1a_2_voice.wav': '安德烈看完方案，脸上的笑收了。他把方案轻轻推回来，端起酒杯：朱，今天喝酒，不谈工作。',
-  's1-moscow/s1a_3_voice.wav': '第二天，安德烈的秘书打来电话：朱先生，合作的事我们再研究研究。这一研究，就没了下文。',
-  's1-moscow/s1b_1_voice.wav': '朱剑把方案收回包里。安德烈很高兴，又叫了一轮伏特加：朱，再来一杯！',
-  's1-moscow/s1b_2_voice.wav': '两人从卫国战争聊到孙子的芭蕾课，喝到后半夜，拍着肩膀称兄道弟。',
-  's1-moscow/s1b_3_voice.wav': '第三天早上，安德烈主动打电话：朱，昨天聊得好。我们谈谈合作吧。那天上午，所有条款全部敲定。',
-  's2-france/s2_shot1_voice.wav': '2019年，苏州同里古镇的一家茶馆。法国贸易商杰克坐在朱剑对面，茶已经换了三道。',
-  's2-france/s2_shot2_voice.wav': '杰克六十岁上下，白发梳得一丝不苟，是那种九十年代就开始往中国跑的老牌贸易商。桌上，杰克慢悠悠地转着茶杯，半天没碰朱剑递过去的样品图册。',
-  's2-france/s2_shot3_voice.wav': '朱先生，他终于开口，语气像在谈天气，你们的轮椅，质量我信。不过，在欧洲，价格不是这么个卖法。',
-  's2-france/s2a_1_voice.wav': '朱剑一听价格不这么个卖法，立刻反应过来：杰克是嫌贵。他心算了一下，报了个比国内高百分之三十的出厂价，又让了五个点。',
-  's2-france/s2a_2_voice.wav': '杰克听完，笑了笑，端起茶杯：朱先生，你很精明。但这个数字，我在里昂仓库里压了三年都没卖完。朱剑心里一紧，又让了三个点。',
-  's2-france/s2a_3_voice.wav': '杰克放下茶杯，礼貌地起身：今天聊得很愉快。这样，我们内部讨论一下。之后半年，杰克那边一直是讨论中。',
-  's2-france/s2a_4_voice.wav': '直到第二年广交会，朱剑在展位上看见杰克的儿子马丁，正拿着另一家中国轮椅厂的样品拍照，父子俩笑得很开心。',
-  's2-france/s2b_1_voice.wav': '朱剑没有急着报价。他问杰克：在欧洲，一台轮椅从出厂到患者手里，要经过几手？杰克眼睛亮了一下：进口商、批发商、康复中心、医生处方，再加两个物流商。',
-  's2-france/s2b_2_voice.wav': '朱剑点点头：那您觉得，谁在这个链条里最不开心？杰克沉默了一会儿，笑了：康复中心，他们压价最狠，却要负责售后。',
-  's2-france/s2b_3_voice.wav': '朱剑笑了：我的轮椅，不要您垫资。您拿样品去三家康复中心，患者试了愿意买，您再下单。杰克坐直了：你知道这意味着什么？',
-  's2-france/s2b_4_voice.wav': '朱剑说：意味着您不压货，不压资金。我把出厂价让给您一半的利润空间，但我不要独家。三个月后，杰克从里昂打来电话：朱，你的轮椅在三家康复中心都留下了。这个生意，我们做。',
-  's3-pricing/s3_shot1_voice.wav': '朱剑带着样品到欧洲，以为价格优势是杀手锏。',
-  's3-pricing/s3_shot2_voice.wav': '客户拿着价格单，皱着眉摇头。',
-  's3-pricing/s3_intro_new_voice.wav': '朱剑到欧洲前，做足了功课：他的轮椅质量对标德国品牌，但价格只有一半。他以为这是杀手锏。结果第一场展会，他报完价，客户的第一反应不是太便宜了买它，而是这么便宜，能用多久？他开始困惑：在中国，价格低是优势；在欧洲，怎么反而成了嫌疑？',
-  's3-pricing/s3_shot3_voice.wav': '朱剑在咖啡馆里困惑。',
-  's3-pricing/s3a_1_voice.wav': '朱剑决定涨价，对标德国品牌。',
-  's3-pricing/s3a_2_voice.wav': '客户收到高价单，更怀疑了。',
-  's3-pricing/s3a_3_voice.wav': '客户走向竞品展位。',
-  's3-pricing/s3b_1_voice.wav': '朱剑邀请客户参观工厂。',
-  's3-pricing/s3b_2_voice.wav': '客户参观生产线，印象深刻。',
-  's3-pricing/s3b_3_voice.wav': '带客户见真实用户。',
-  's3-pricing/s3b_4_voice.wav': '握手成交。',
-  's4-japan/s4_shot1_voice.wav': '东京，三月。朱剑见到了日本代理商上岛先生。上岛六十出头，头发花白，说话永远带三分笑，茶换了三轮，合作的事一个字没提。',
-  's4-japan/s4_shot2_voice.wav': '朱剑忍不住了，把产品图册往前一递。上岛看了一眼，把图册轻轻推回来，笑着说：朱先生，我们这里，不这样做生意。',
-  's4-japan/s4_shot3_voice.wav': '朱剑愣了。在中国，茶喝三轮合同都签了，在东京，茶喝三轮图册还没递出去。',
-  's4-japan/s4a_1_voice.wav': '朱剑把合同收进包里。第二天早上，上岛来电话，说：朱先生，今天天气好，我带你去逛逛。两人去了浅草寺，又去了皇居周边散步。一整天，上岛一句生意没提，朱剑也一句没问。',
-  's4-japan/s4a_2_voice.wav': '第三天早上，上岛主动敲开朱剑的房门：朱先生，昨天聊得好。我们谈合作吧。那天上午，价格、独家、售后，所有条款一个上午全部敲定。上岛说：前两天不是浪费时间，是确认你这个人值不值得合作。',
-  's4-japan/s4b_1_voice.wav': '朱剑没把上岛的话当回事。茶还没喝完，他直接把合同摊在桌上：上岛先生，我们就三个关键问题，确认了就签。上岛脸上的笑收了，端起茶杯，半天没说话。',
-  's4-japan/s4b_2_voice.wav': '那天下午，上岛客气地结束了会面。三个月后，朱剑从行业消息听说：上岛最终选了另一家中国供应商，那家的人在东京陪他逛了整整一周。',
-  's5-singapore/s5_shot1_voice.wav': '新加坡，滨海湾。朱剑见到了代理商林先生。林先生是第三代华裔，普通话带点闽南口音，开门见山：朱总，你这个价，做不下去。',
-  's5-singapore/s5_shot2_voice.wav': '朱剑愣了：他报的价已经比欧洲低了百分之十五。林先生笑了：朱总，我不是嫌你贵，我是嫌你小。',
-  's5-singapore/s5_shot3_voice.wav': '朱剑没听懂。新加坡这么小的市场，做大做小有什么区别？',
-  's5-singapore/s5a_1_voice.wav': '朱剑没有急着让价。他问林先生：如果我把新加坡作为东南亚总部，你能覆盖多少个国家？林先生眼睛亮了：我可以帮你覆盖马来西亚、泰国、印尼、菲律宾，四个国家的渠道。',
-  's5-singapore/s5a_2_voice.wav': '朱剑拍了板：价格我不让，但我给你东南亚五国的独家，利润空间我让出来一半。林先生站起来，伸出手：朱总，这才是做生意的格局。',
-  's5-singapore/s5b_1_voice.wav': '朱剑以为林先生在砍价。他当场表态：一台轮椅，我再让五块钱。林先生脸上的笑淡了：朱总，我不是在跟你算一台轮椅的账，我是在跟你算一个市场的账。',
-  's5-singapore/s5b_2_voice.wav': '那次会面不欢而散。林先生最后说了一句：朱总，你把新加坡当一个小市场在做，我只能把你当一个小供应商来看。'
-};
-let currentScene=0, watchedPaths=[], pathIdx=0, playGen=0;
-let overlay=document.getElementById('overlay'), vid=document.getElementById('videoPlayer');
+let currentScene=0, watchedPaths=[], pathIdx=0;
+const overlay=document.getElementById('overlay');
 let unlockedScenes = 1;
 // 倒计时
 let countdownSec = 10;
@@ -229,17 +553,18 @@ const cdTimer = setInterval(() => {
     document.getElementById('startBtn').disabled = false;
     document.getElementById('startBtn').style.opacity = '1';
     document.getElementById('startBtn').style.cursor = 'pointer';
-    document.getElementById('countdown').textContent = '可以开始了';
+    const countdown=document.getElementById('countdown');
+    countdown.innerHTML=bilingual('可以开始了');
+    refreshCaseTranslations(countdown);
   }
 }, 1000);
 
 function startGame(){document.getElementById('startScreen').style.display='none';document.getElementById('mainLayout').style.display='grid';buildNav();loadScene(0);}
-function buildNav(){const nav=document.getElementById('sceneNav');nav.innerHTML='';scenes.forEach((s,i)=>{const d=document.createElement('div');d.className='scene-nav-item'+(i===currentScene?' active':'');if(i<unlockedScenes){d.textContent=(i+1)+'. '+s.name;d.onclick=()=>loadScene(i);}else{d.textContent='🔒 '+(i+1)+'. '+s.name;d.style.opacity='0.4';d.style.cursor='not-allowed';}nav.appendChild(d);});}
-function loadScene(idx){currentScene=idx;watchedPaths=[];buildNav();const s=scenes[idx];document.getElementById('sceneTitle').textContent=s.title;document.getElementById('sceneDesc').textContent=s.desc;overlay.classList.remove('show');overlay.innerHTML='';playSegments(s.intro,()=>{setTimeout(()=>showChoiceOverlay(null),500);});}
-function typewriter(el,text,speed,done){el.innerHTML='';let i=0;function tick(){if(i<text.length){el.innerHTML=text.substring(0,i+1)+'<span class="typewriter-cursor"></span>';i++;setTimeout(tick,speed);}else{el.innerHTML=text;if(done)done();}}tick();}
+function buildNav(){const nav=document.getElementById('sceneNav');nav.innerHTML='';scenes.forEach((s,i)=>{const d=document.createElement('div');d.className='scene-nav-item'+(i===currentScene?' active':'');if(i<unlockedScenes){d.innerHTML=bilingual((i+1)+'. '+s.name,(i+1)+'. '+english[s.name],s.name,(i+1)+'. ');d.onclick=()=>loadScene(i);}else{d.innerHTML=bilingual((i+1)+'. '+s.name,'🔒 '+(i+1)+'. '+english[s.name],s.name,(i+1)+'. ');d.style.opacity='0.4';d.style.cursor='not-allowed';}nav.appendChild(d);});}
+function loadScene(idx){document.getElementById('sceneHeader').appendChild(document.getElementById('languagePicker'));currentScene=idx;watchedPaths=[];buildNav();const s=scenes[idx];document.getElementById('sceneTitle').innerHTML=bilingual(s.title);document.getElementById('sceneDesc').innerHTML=bilingual(s.desc);overlay.classList.remove('show');overlay.innerHTML='';refreshCaseTranslations(document.getElementById('mainLayout'));playSegments(s.intro,()=>{setTimeout(()=>showChoiceOverlay(null),500);});}
 function showChoiceOverlay(chosenKey){const s=scenes[currentScene];overlay.innerHTML='';overlay.classList.add('show');const title=document.createElement('div');title.className='typewriter-text';overlay.appendChild(title);const btnWrap=document.createElement('div');btnWrap.style.cssText='display:flex;flex-direction:column;align-items:center;width:100%;';overlay.appendChild(btnWrap);
-if(chosenKey===null){typewriter(title,'朱剑接下来会选择哪种策略？',60);s.choices.forEach((c,i)=>{setTimeout(()=>{const btn=document.createElement('button');btn.className='choice-3d choice-neutral';btn.textContent='策略'+(i+1)+'：'+c.label;btn.onclick=()=>choosePath(c.key);btnWrap.appendChild(btn);},1200+i*300);});}
-else{const chosen=s.choices.find(c=>c.key===chosenKey);const other=s.choices.find(c=>c.key!==chosenKey);let msg=chosen.outcome==='fail'?'你的这个策略导致了不良后果。我们再看看另一种策略会有什么结果。':'感谢你为朱剑选择了这个策略，促成了合作。让我们再看看另一种策略会导致什么后果。';typewriter(title,msg,50,()=>{const btn=document.createElement('button');btn.className='choice-3d '+(other.outcome==='success'?'choice-success':'choice-fail');btn.textContent=other.label;btn.onclick=()=>choosePath(other.key);btnWrap.appendChild(btn);});}}
+if(chosenKey===null){title.innerHTML=bilingual('朱剑接下来会选择哪种策略？');s.choices.forEach((c,i)=>{setTimeout(()=>{const btn=document.createElement('button');btn.className='choice-3d choice-neutral';btn.innerHTML=bilingual('策略'+(i+1)+'：'+c.label,'Strategy '+(i+1)+': '+english[c.label],c.label,(i+1)+'. ');btn.onclick=()=>choosePath(c.key);btnWrap.appendChild(btn);refreshCaseTranslations(btnWrap);},1200+i*300);});}
+else{const chosen=s.choices.find(c=>c.key===chosenKey);const other=s.choices.find(c=>c.key!==chosenKey);let msg=chosen.outcome==='fail'?'你的这个策略导致了不良后果。我们再看看另一种策略会有什么结果。':'感谢你为朱剑选择了这个策略，促成了合作。让我们再看看另一种策略会导致什么后果。';title.innerHTML=bilingual(msg);const btn=document.createElement('button');btn.className='choice-3d '+(other.outcome==='success'?'choice-success':'choice-fail');btn.innerHTML=bilingual(other.label);btn.onclick=()=>choosePath(other.key);btnWrap.appendChild(btn);}refreshCaseTranslations(overlay);}
 function choosePath(key){overlay.classList.remove('show');overlay.innerHTML='';const s=scenes[currentScene];const c=s.choices.find(x=>x.key===key);playSegments(c.path,()=>{setTimeout(()=>{watchedPaths.push(key);if(watchedPaths.length<2){showChoiceOverlay(key);}else{showReflectOverlay();}},500);});}
 function showReflectOverlay(){
   const s=scenes[currentScene];
@@ -250,19 +575,22 @@ function showReflectOverlay(){
   overlay.appendChild(title);
   const card=document.createElement('div');
   card.className='reflect-card';
-  let html='<h3>场景反思</h3><div class="reflect-q"><strong>'+s.reflect.question+'</strong><br><br>';
+  let html='<h3>'+bilingual('场景反思')+'</h3><div class="reflect-q"><strong>'+bilingual(s.reflect.question)+'</strong><br><br>';
   if(s.reflect.type==='checkbox'){
     s.reflect.options.forEach((opt,i)=>{
-      html+='<label><input type="checkbox" name="r'+i+'" value="'+i+'">'+opt+'</label>';
+      html+='<label><input type="checkbox" name="r'+i+'" value="'+i+'"><span>'+bilingual(opt)+'</span></label>';
     });
-    html+='</div><button class="choice-3d choice-neutral" style="margin-top:16px;" onclick="submitReflect(this)">提交答案</button>';
+    html+='</div><button class="choice-3d choice-neutral" style="margin-top:16px;" onclick="submitReflect(this)">'+bilingual('提交答案')+'</button>';
   }else{
-    html+='<label style="color:#4a6cf7;">💬 讨论模式：请和搭档讨论后记下你的立场，系统不强制作答。</label>';
-    html+='</div><button class="choice-3d choice-neutral" style="margin-top:16px;" onclick="nextScene()">'+(currentScene===scenes.length-1?'查看总体反思':'进入下一场景')+'</button>';
+    html+='<label style="color:#4a6cf7;">'+bilingual('💬 讨论模式：请和搭档讨论后记下你的立场，系统不强制作答。')+'</label>';
+    const [en, zh] = discussionNotes[s.id];
+    html+='<details class="discussion-notes"><summary>'+bilingual('查看参考解析')+'</summary><div>'+bilingual(zh,en)+'</div></details>';
+    html+='</div><button class="choice-3d choice-neutral" style="margin-top:16px;" onclick="nextScene()">'+reflectionNextLabel()+'</button>';
   }
   card.innerHTML=html;
   overlay.appendChild(card);
-  typewriter(title,'两种路径都看完了，你怎么看？',50);
+  title.innerHTML=bilingual('两种路径都看完了，你怎么看？');
+  refreshCaseTranslations(overlay);
 }
 function submitReflect(btn){
   const s=scenes[currentScene];
@@ -273,14 +601,15 @@ function submitReflect(btn){
   const card=btn.parentElement;
   let feedback='';
   if(isRight){
-    feedback='<div style="margin-top:16px;padding:14px;background:rgba(82,196,26,0.15);border-radius:10px;border-left:4px solid #52c41a;"><strong style="color:#52c41a;">✓ 理解正确</strong><br><br><span style="font-size:14px;line-height:1.7;color:#ccc;">'+s.reflect.explanation+'</span></div>';
+    feedback='<div style="margin-top:16px;padding:14px;background:rgba(82,196,26,0.15);border-radius:10px;border-left:4px solid #52c41a;"><strong style="color:#52c41a;">'+bilingual('✓ 理解正确')+'</strong><br><br><span style="font-size:14px;line-height:1.7;color:#ccc;">'+bilingual(s.reflect.explanation)+'</span></div>';
   }else{
-    feedback='<div style="margin-top:16px;padding:14px;background:rgba(250,84,28,0.15);border-radius:10px;border-left:4px solid #fa541c;"><strong style="color:#fa541c;">✗ 再想想</strong><br><br><span style="font-size:14px;line-height:1.7;color:#ccc;">正确答案是选项2和选项3。'+s.reflect.explanation+'</span></div>';
+    feedback='<div style="margin-top:16px;padding:14px;background:rgba(250,84,28,0.15);border-radius:10px;border-left:4px solid #fa541c;"><strong style="color:#fa541c;">'+bilingual('✗ 再想想')+'</strong><br><br><span style="font-size:14px;line-height:1.7;color:#ccc;">'+bilingual('正确答案是第'+correct.map(i=>i+1).join('、')+'项。','Correct options: '+correct.map(i=>i+1).join(', ')+'.')+bilingual(s.reflect.explanation)+'</span></div>';
   }
-  feedback+='<button class=\"choice-3d choice-neutral\" style=\"margin-top:14px;\" onclick=\"saveScreenshot()">📸 截图并下载学习记录</button>';
-  feedback+='<button class="choice-3d choice-success" style="margin-top:14px;" onclick="nextScene()">'+(currentScene===scenes.length-1?'查看总体反思':'进入下一场景')+'</button>';
+  feedback+='<button class=\"choice-3d choice-neutral\" style=\"margin-top:14px;\" onclick=\"saveScreenshot()">'+bilingual('📸 截图并下载学习记录')+'</button>';
+  feedback+='<button class="choice-3d choice-success" style="margin-top:14px;" onclick="nextScene()">'+reflectionNextLabel()+'</button>';
   btn.style.display='none';
   card.insertAdjacentHTML('beforeend',feedback);
+  refreshCaseTranslations(card);
 }
 function saveScreenshot(){
   const overlay=document.getElementById('overlay');
@@ -291,48 +620,144 @@ function saveScreenshot(){
     link.click();
   });
 }
-function nextScene(){overlay.classList.remove('show');overlay.innerHTML='';if(currentScene<scenes.length-1){unlockedScenes=Math.max(unlockedScenes,currentScene+2);loadScene(currentScene+1);}else{document.getElementById('mainLayout').style.display='none';document.getElementById('summaryScreen').style.display='block';}}
-function playSegments(segs,done){const gen=++playGen;pathIdx=0;const pa=document.getElementById('playerArea');function next(){if(gen!==playGen)return;if(pathIdx>=segs.length){done();return;}const seg=segs[pathIdx];vid.style.display='none';const oldImg=pa.querySelector('img');if(oldImg)oldImg.remove();
-if(seg.type==='video'){vid.src=seg.src;vid.style.display='block';vid.onended=()=>{pathIdx++;next();};vid.play().catch(()=>{});}
-else if(seg.type==='audio'){const a=new Audio(seg.src);a.onended=()=>{pathIdx++;next();};a.play().catch(()=>{});}
-else if(seg.type==='imageaudio'){
-      const img=document.createElement('img');
-      img.src=seg.image;
-      img.style.animation='kb 12s ease-out forwards';
-      pa.appendChild(img);
-      const a=new Audio(seg.audio);
-      // 字幕条
-      const subBar=document.createElement('div');
-      subBar.className='subtitle-bar';
-      pa.appendChild(subBar);
-      // 字幕打字机
-      const subText=subtitleMap[seg.audio]||'';
-      let subIdx=0;
-      let subTimer=null;
-      function subTick(){
-        if(subIdx<=subText.length){
-          subBar.textContent=subText.substring(0,subIdx);
-          subIdx++;
-        }
-      }
-      a.addEventListener('loadedmetadata',()=>{
-        const dur=a.duration*1000;
-        const perChar=subText.length>0?dur/subText.length:100;
-        subTimer=setInterval(subTick,perChar);
-      });
-      a.play();
-      // 播放/暂停按钮
-      const ppBtn=document.createElement('button');
-      ppBtn.className='play-pause-btn';
-      ppBtn.textContent='⏸';
-      ppBtn.onclick=()=>{
-        if(a.paused){a.play();ppBtn.textContent='⏸';}
-        else{a.pause();ppBtn.textContent='▶';}
-      };
-      pa.appendChild(ppBtn);
-      a.onended=()=>{clearInterval(subTimer);ppBtn.remove();subBar.remove();pathIdx++;next();};
+function nextScene(){overlay.classList.remove('show');overlay.innerHTML='';if(currentScene<scenes.length-1){unlockedScenes=Math.max(unlockedScenes,currentScene+2);loadScene(currentScene+1);}else{document.getElementById('mainLayout').style.display='none';document.getElementById('summaryScreen').style.display='block';document.getElementById('summaryLanguage').appendChild(document.getElementById('languagePicker'));}}
+const narration = new Audio();
+narration.preload = 'auto';
+let currentAudioRef = null;
+let segmentEvents = null;
+let moveSegment = null;
+const previousSegment = document.getElementById('prevBtn');
+const nextSegment = document.getElementById('nextBtn');
+previousSegment.innerHTML = bilingual('前一段','◀ Previous Segment');
+nextSegment.innerHTML = bilingual('后一段','Next Segment ▶');
+previousSegment.onclick = () => moveSegment?.(-1);
+nextSegment.onclick = () => moveSegment?.(1);
+let refreshActiveSubtitle=null;
+const speeds=[0.5,0.75,1,1.5,2];
+let speedIndex=2;
+document.getElementById('speedBtn').onclick=()=>{
+  speedIndex=(speedIndex+1)%speeds.length;
+  const speed=speeds[speedIndex];
+  document.getElementById('speedBtn').textContent=speed+'×';
+  if(currentAudioRef) currentAudioRef.playbackRate=speed;
+};
+function attachTimedSubtitles(audio, bar, cues, signal) {
+  const en = document.createElement('span');
+  en.className = 'bi-en';
+  en.lang = 'en';
+  const translation = document.createElement('span');
+  translation.className = 'bi-zh';
+  bar.append(en, translation);
+  let lastCue;
+  let lastLanguage;
+  let frame = 0;
+
+  function update() {
+    if (signal.aborted) return;
+    const now = audio.currentTime;
+    const cue = cues.find(([start, end]) => start <= now && now < end);
+    const language = sceneLanguage.value;
+    if (cue === lastCue && language === lastLanguage) return;
+    lastCue = cue;
+    lastLanguage = language;
+    bar.hidden = !cue;
+    en.textContent = cue?.[2] ?? '';
+    setTranslatedLine(translation, cue?.[3 + caseLanguages.indexOf(language)] ?? '', language);
+  }
+  function tick() {
+    update();
+    if (!signal.aborted && !audio.paused && !audio.ended) {
+      frame = requestAnimationFrame(tick);
     }
-else if(seg.type==='videoaudio'){vid.src=seg.video;vid.style.display='block';const a=new Audio(seg.audio);vid.play();a.play();a.onended=()=>{pathIdx++;next();};}}next();}
+  }
+  audio.addEventListener('play', () => {
+    cancelAnimationFrame(frame);
+    tick();
+  }, {signal});
+  for (const event of ['timeupdate','seeked','ratechange','loadedmetadata','pause']) {
+    audio.addEventListener(event, update, {signal});
+  }
+  signal.addEventListener('abort', () => cancelAnimationFrame(frame), {once:true});
+  refreshActiveSubtitle = update;
+  update();
+}
+
+function playSegments(segments, done, first=0) {
+  const player = document.getElementById('playerArea');
+  const progress = document.getElementById('progressFill');
+  pathIdx = first;
+
+  function showSegment(index) {
+    segmentEvents?.abort();
+    narration.pause();
+    refreshActiveSubtitle = null;
+    player.querySelectorAll('.segment-media').forEach(node => node.remove());
+    pathIdx = index;
+    if (index >= segments.length) {
+      currentAudioRef = null;
+      moveSegment = null;
+      previousSegment.disabled = true;
+      nextSegment.disabled = true;
+      progress.style.width = '100%';
+      done();
+      return;
+    }
+    previousSegment.disabled = index === 0;
+    nextSegment.disabled = index === segments.length - 1;
+    progress.style.width = (index / segments.length * 100) + '%';
+
+    const segment = segments[index];
+    segmentEvents = new AbortController();
+    const {signal} = segmentEvents;
+    const image = document.createElement('img');
+    image.src = segment.image;
+    image.alt = '';
+    image.className = 'segment-media';
+    image.style.animation = 'kb 12s ease-out forwards';
+    const subtitle = document.createElement('div');
+    subtitle.className = 'segment-media subtitle-bar';
+    const play = document.createElement('button');
+    play.type = 'button';
+    play.className = 'segment-media play-pause-btn';
+    player.append(image, subtitle, play);
+
+    currentAudioRef = narration;
+    // Reuse the media element opened by the Start click across all scenes and branches.
+    narration.src = segment.audio;
+    narration.playbackRate = speeds[speedIndex];
+    const clip = segment.audio.split('/').pop().replace('_voice.wav', '');
+    attachTimedSubtitles(narration, subtitle, caseCues[clip], signal);
+
+    function syncPlayButton() {
+      if (signal.aborted) return;
+      play.textContent = narration.paused ? '▶' : '⏸';
+      play.setAttribute('aria-label', narration.paused ? 'Play narration' : 'Pause narration');
+    }
+    function playNarration() {
+      narration.play().catch(syncPlayButton);
+    }
+    play.onclick = () => {
+      if (narration.paused) playNarration();
+      else narration.pause();
+    };
+    narration.addEventListener('playing', syncPlayButton, {signal});
+    narration.addEventListener('pause', syncPlayButton, {signal});
+    narration.addEventListener('timeupdate', () => {
+      if (narration.duration) {
+        progress.style.width = ((index + narration.currentTime / narration.duration) / segments.length * 100) + '%';
+      }
+    }, {signal});
+    narration.addEventListener('ended', () => showSegment(index + 1), {signal, once:true});
+    syncPlayButton();
+    playNarration();
+  }
+
+  moveSegment = offset => {
+    const target = pathIdx + offset;
+    if (target >= 0 && target < segments.length) showSegment(target);
+  };
+  showSegment(first);
+}
 </script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
 </body>

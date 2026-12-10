@@ -46,14 +46,14 @@
   }
   function renderInfo(){
     const c=current,u=urls(c),a=getAuth(),n=counts[c.id]||0,full=n>=c.cap&&!Object.is(mine,c.id),mineText=mine===c.id?'✓ 这是你的选题':'';
-    info.innerHTML=`<h3>${c.zh}</h3><div class="en-title">${c.en}</div><div class="case-workshop-tags">${c.tags.map(t=>`<span>${t}</span>`).join('')}</div><p class="case-workshop-desc">${c.desc}</p><div class="case-workshop-status">已选：<b>${n} / ${c.cap}人</b><br>${mineText||'每名学生只能登记一个案例；截止前可以改选。'}</div><div class="case-workshop-actions"><button class="choose" type="button" ${full||!a?.id?'disabled':''}>${mine===c.id?'✓ 已选择本案例':full?'名额已满':'选择本案例'}</button><button class="download" type="button">⬇ 下载案例PDF</button><button class="script" type="button">⬇ 下载通用MD脚本</button></div><div id="caseWorkshopMessage" class="case-workshop-message">${a?.id?'':'请先从课程主程序登录后再登记选题。'}</div>`;
+    info.innerHTML=`<h3><span class="en" lang="en">${c.en}</span><span class="zh" lang="zh-CN">${c.zh}</span></h3><div class="case-workshop-tags">${c.tags.map(t=>`<span>${t}</span>`).join('')}</div><p class="case-workshop-desc">${c.desc}</p><div class="case-workshop-status">已选：<b>${n} / ${c.cap}人</b><br>${mineText||'每名学生只能登记一个案例；截止前可以改选。'}</div><div class="case-workshop-actions"><button class="choose" type="button" ${full||!a?.id?'disabled':''}>${mine===c.id?'✓ 已选择本案例':full?'名额已满':'选择本案例'}</button><button class="download" type="button">⬇ 下载案例PDF</button><button class="script" type="button">⬇ 下载通用MD脚本</button></div><div id="caseWorkshopMessage" class="case-workshop-message">${a?.id?'':'请先从课程主程序登录后再登记选题。'}</div>`;
     const fresh=$('#caseWorkshopMessage'); if(fresh){window.requestAnimationFrame(()=>{});} 
     info.querySelector('.choose')?.addEventListener('click',choose);
     info.querySelector('.download')?.addEventListener('click',event=>runDownload(event.currentTarget,u.pdf,c.key+'.pdf','pdf'));
     info.querySelector('.script')?.addEventListener('click',event=>runDownload(event.currentTarget,u.md,'互动视频案例通用制作脚本.md','md'));
   }
   async function runDownload(button,url,name,kind){
-    const label=button.textContent;button.disabled=true;button.textContent='正在准备下载…';try{await downloadFile(url,name,kind);}catch(error){setMsg(error.message,'error');}finally{button.disabled=false;button.textContent=label;}
+    const label=[...button.childNodes];button.disabled=true;button.textContent='正在准备下载…';try{await downloadFile(url,name,kind);}catch(error){setMsg(error.message,'error');}finally{button.disabled=false;button.replaceChildren(...label);}
   }
   async function choose(){
     const localMsg=info.querySelector('#caseWorkshopMessage'); const button=info.querySelector('.choose'); button.disabled=true;localMsg.textContent='正在登记…';localMsg.className='case-workshop-message';

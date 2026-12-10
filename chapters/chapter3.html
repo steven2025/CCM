@@ -282,15 +282,23 @@
   <span id="navLabel">第三章 · 跨文化沟通</span>
   <span id="pageNum" style="font-size:.85rem;color:var(--c-sub);margin:0 .5rem">1 / 64</span>
   <div class="nav-btns">
-    <button id="btnPrev">← 上一页</button>
-    <button id="btnNext">下一页 →</button>
+    <button id="btnPrev">← Previous</button>
+    <button id="btnNext">Next →</button>
   </div>
   <select id="pageJump" style="padding:.25rem .5rem;border:1px solid var(--c-line);border-radius:4px;font-size:.8rem;background:#fff;cursor:pointer;max-width:320px">
     <option value="-1">跳转页面...</option>
   </select>
+  <select id="chapter3Language" aria-label="Bilingual language">
+    <option value="zh-CN">English / 中文</option>
+    <option value="th" lang="th">English / ไทย</option>
+    <option value="fr" lang="fr">English / Français</option>
+    <option value="id" lang="id">English / Bahasa Indonesia</option>
+    <option value="lo" lang="lo">English / ລາວ</option>
+    <option value="ur" lang="ur">English / اردو</option>
+  </select>
   <div class="mode-toggle">
-    <button id="btnClass" class="active">课堂</button>
-    <button id="btnSelf">自主</button>
+    <button id="btnClass" class="active">Classroom</button>
+    <button id="btnSelf">Self-study</button>
   </div>
 </div>
 
@@ -398,7 +406,7 @@
   <div class="dlg anim" data-order="1">
     <div class="bubble-row">
       <div class="avatar david">D</div>
-      <div class="bubble"><div class="who">David 想说</div>"Can you <b>give me a hand</b> with the report?"</div>
+      <div class="bubble"><div class="who">David 想说</div><span class="c3-pair"><span class="c3-line" lang="en">"Can you <b>give me a hand</b> with the report?"</span><span class="c3-line" lang="zh-CN">“你能帮我改一下这份报告吗？”</span></span></div>
     </div>
     <div class="noise-strip">⬇ 消息穿过【语言】这层噪音 ⬇</div>
   </div>
@@ -431,7 +439,7 @@
   <div class="dlg anim" data-order="1">
     <div class="bubble-row">
       <div class="avatar david">D</div>
-      <div class="bubble"><div class="who">David 想说</div>"This report <b>needs to be better</b>."</div>
+      <div class="bubble"><div class="who">David 想说</div><span class="c3-pair"><span class="c3-line" lang="en">"This report <b>needs to be better</b>."</span><span class="c3-line" lang="zh-CN">“这份报告还需要改进。”</span></span></div>
     </div>
     <div class="noise-strip">⬇ 消息穿过【沟通风格】这层噪音 ⬇</div>
   </div>
@@ -497,7 +505,7 @@
   <div class="dlg anim" data-order="1">
     <div class="bubble-row">
       <div class="avatar david">D</div>
-      <div class="bubble"><div class="who">David 想说</div>"Just <b>take your time</b>. No rush."</div>
+      <div class="bubble"><div class="who">David 想说</div><span class="c3-pair"><span class="c3-line" lang="en">"Just <b>take your time</b>. No rush."</span><span class="c3-line" lang="zh-CN">“慢慢来，不着急。”</span></span></div>
     </div>
     <div class="noise-strip">⬇ 消息穿过【关系】这层噪音 ⬇</div>
   </div>
@@ -593,7 +601,7 @@
 
         <!-- 左 Frame of reference -->
         <div style="background:#c9dce8;padding:.35rem;border-radius:8px 0 0 8px;font-size:.68rem">
-          <b>参考框架</b><br>Frame of Ref.<br>
+          <b><span class="c3-pair"><span class="c3-line" lang="en">Frame of reference</span><span class="c3-line" lang="zh-CN">参考框架</span></span></b>
           <span style="font-size:.62rem">
             · 知识 Knowledge<br>
             · 经验 Experience<br>
@@ -609,10 +617,10 @@
 
         <!-- 中间噪音爆炸形 -->
         <div style="background:linear-gradient(135deg,#9ec5d8,#7ab0c9);clip-path:polygon(0% 20%,15% 10%,30% 25%,50% 5%,70% 20%,85% 5%,100% 25%,95% 50%,100% 75%,85% 95%,70% 80%,50% 95%,30% 75%,15% 90%,0% 70%,5% 50%);padding:.6rem .4rem;text-align:center;color:#fff;font-size:.68rem;line-height:1.5">
-          <b>LANGUAGE<br>语言</b><br>
-          <b>STYLES 风格</b><br>
-          <b>STEREOTYPES<br>刻板印象</b><br>
-          <b>RELATIONSHIPS<br>关系</b>
+          <b><span class="c3-pair"><span class="c3-line" lang="en">LANGUAGE</span><span class="c3-line" lang="zh-CN">语言</span></span></b><br>
+          <b><span class="c3-pair"><span class="c3-line" lang="en">STYLES</span><span class="c3-line" lang="zh-CN">风格</span></span></b><br>
+          <b><span class="c3-pair"><span class="c3-line" lang="en">STEREOTYPES</span><span class="c3-line" lang="zh-CN">刻板印象</span></span></b><br>
+          <b><span class="c3-pair"><span class="c3-line" lang="en">RELATIONSHIPS</span><span class="c3-line" lang="zh-CN">关系</span></span></b>
         </div>
 
         <!-- 右 Sender -->
@@ -622,7 +630,7 @@
 
         <!-- 右 Frame of reference -->
         <div style="background:#c9dce8;padding:.35rem;border-radius:0 8px 8px 0;font-size:.68rem">
-          <b>参考框架</b><br>Frame of Ref.<br>
+          <b><span class="c3-pair"><span class="c3-line" lang="en">Frame of reference</span><span class="c3-line" lang="zh-CN">参考框架</span></span></b>
           <span style="font-size:.62rem">
             · 知识 Knowledge<br>
             · 经验 Experience<br>
@@ -635,9 +643,9 @@
       <!-- 箭头标注 -->
       <div style="display:grid;grid-template-columns:110px 90px 1fr 90px 110px;gap:.25rem;margin-top:.15rem;font-size:.62rem;color:#1a6b8a;text-align:center">
         <div></div>
-        <div>Message intended<br>意图信息 →</div>
-        <div style="color:#b8742a">↑ Message received 收到的信息 ↑</div>
-        <div>← 意图信息<br>Message intended</div>
+        <div><span class="c3-pair"><span class="c3-line" lang="en">Intended message →</span><span class="c3-line" lang="zh-CN">意图信息 →</span></span></div>
+        <div style="color:#b8742a"><span class="c3-pair"><span class="c3-line" lang="en">↑ Message received ↑</span><span class="c3-line" lang="zh-CN">↑ 收到的信息 ↑</span></span></div>
+        <div><span class="c3-pair"><span class="c3-line" lang="en">← Intended message</span><span class="c3-line" lang="zh-CN">← 意图信息</span></span></div>
         <div></div>
       </div>
     </div>
@@ -698,7 +706,7 @@
   </div>
 
   <div class="card accent anim" data-order="3" style="margin-top:.3rem">
-    <span class="en" style="font-size:.85rem">Why we play it / 为什么玩</span>
+    <span class="en" style="font-size:.85rem">Why we play it: Even within one culture, information gets lost with each retelling. Cultural differences can compound that loss.</span>
     <span class="zh" style="font-size:.8rem">让你亲身体会：即使在同文化内，信息也会逐层损耗——跨文化只会更严重。</span>
   </div>
 </section>
@@ -717,7 +725,7 @@
   </div>
 
   <div class="card anim" data-order="3">
-    <span class="en" style="font-size:.85rem">In business / 商务语境下</span>
+    <span class="en" style="font-size:.85rem">In business, this refers to how smoothly people from different cultures interact.</span>
     <span class="zh" style="font-size:.8rem">指来自不同文化的人在商业环境中互动的顺畅程度。</span>
   </div>
 </section>
@@ -750,7 +758,7 @@
   </h1>
 
   <div class="scenario-box anim" data-order="2" style="max-width:680px">
-    <span class="en" style="font-size:.85rem;font-weight:600">Tokyo. David, an American tourist, walks up to the ticket counter.</span>
+    <span class="en" style="font-size:.85rem;font-weight:600">In Tokyo, David, an American tourist, approaches the ticket counter to buy a flight to Osaka.</span>
     <span class="zh" style="font-size:.8rem">东京。美国游客大卫走到售票窗口，要买一张从东京去大阪的机票。</span>
     <div class="quote" style="margin-top:.4rem">
       <span class="en" style="font-size:.85rem">The agent smiles, and starts talking about... trains. And buses.</span>
@@ -882,9 +890,9 @@
       </div>
     </div>
     <div class="pair">
-      <span class="lang zh">中</span>
+      <span class="lang">ZH</span>
       <div class="text">
-        <span class="en">"大家最近好像都挺忙的……这个会，要不咱们再看看？"</span>
+        <span class="en">Everyone seems rather busy lately… Perhaps we could give this meeting a little more thought?</span><span class="zh">大家最近好像都挺忙的……这个会，要不咱们再看看？</span><span class="en">The reasons or context come first; the conclusion is implied.</span>
         <span class="zh">理由/氛围铺垫 + 结论隐含。</span>
       </div>
     </div>
@@ -987,7 +995,7 @@
 
   <!-- 图书馆座位练习 -->
   <div style="margin-top:1.2rem;padding-top:.8rem;border-top:2px dashed var(--c-line)" class="anim" data-order="4">
-    <div style="font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--c-accent);font-weight:700;margin-bottom:.4rem">练习二 · 写建议 / Write a Suggestion</div>
+    <div style="font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--c-accent);font-weight:700;margin-bottom:.4rem"><span class="en">Exercise 2 · Write a Suggestion</span><span class="zh">练习二 · 写建议</span></div>
     <div class="scenario-box" style="margin:0 0 .5rem">
       <div style="font-size:.88rem;line-height:1.5">
         最近图书馆靠窗的座位总是被早到的同学占着，很多下午去的同学想晒太阳却没位置。你想向图书馆老师提个建议，让靠窗座位实行"每人最多坐 2 小时"的规则。
@@ -1057,7 +1065,7 @@
 <section class="slide" data-slide="12b" data-page-type="知识补充 · Bonus">
   <div class="section-label anim" data-order="0">知识补充 · Bonus</div>
   <h1 class="slide-title anim" data-order="1">
-    <span class="en">Face 面子</span>
+    <span class="en">Face and Face-Saving</span>
     <span class="zh">面子文化</span>
   </h1>
 
@@ -1098,7 +1106,7 @@
   </div>
 
   <div class="card primary anim" data-order="3">
-    <span class="en" style="font-size:.85rem">Takeaway</span>
+    <span class="en" style="font-size:.85rem">Directness need not be rude, and indirectness need not be dishonest. Cultures express politeness in different ways.</span>
     <span class="zh" style="font-size:.78rem">直接不是不礼貌，委婉也不是不诚实——只是不同文化把"礼貌"放在了句子的不同位置。</span>
   </div>
 </section>
@@ -2201,7 +2209,7 @@
   </h1>
 
   <div class="scenario-box anim" data-order="2">
-    <span class="en" style="font-size:.85rem">你已经学完了 3.1 的五个口头沟通差异。下面这个案例里，中国电动轮椅企业出海到 5 个国家，每个场景都会用到至少一个维度。</span>
+    <span class="en" style="font-size:.85rem">You have covered five dimensions of verbal communication in Section 3.1. In the next case, a Chinese power wheelchair company enters five markets. Each scenario illustrates at least one dimension.</span>
     <span class="zh" style="font-size:.8rem">你已经学完了 3.1 的五个口头沟通差异。下面这个案例里，中国电动轮椅企业出海到 5 个国家，每个场景都会用到至少一个维度。</span>
   </div>
 
@@ -2441,7 +2449,7 @@
       <div class="card accent" style="margin:0;padding:.5rem .7rem;cursor:pointer" onclick="window.open('https://baijiahao.baidu.com/s?id=1835496320450566588&wfr=spider&for=pc','_blank')">
         <div style="display:flex;justify-content:space-between;align-items:center">
           <div>
-            <span class="en" style="font-size:.82rem;font-weight:700">日本人的距离感</span>
+            <span class="en" style="font-size:.82rem;font-weight:700">Personal Space in Japan</span><span class="zh" style="font-size:.75rem">日本人的距离感</span><span class="en" style="font-size:.75rem">From subway etiquette to honorifics, see how people use space and language to avoid imposing on others.</span>
             <span class="zh" style="font-size:.75rem">从地铁到敬语，日本人如何用空间和语言"不打扰"彼此</span>
           </div>
           <span style="font-size:.72rem;color:var(--c-primary);font-weight:600;white-space:nowrap">延伸阅读 →</span>
@@ -3209,7 +3217,7 @@
     <div class="card primary"><b>路线 A · 我们已经是男女朋友了吗？</b><p>林悦与 Alex：关系定义、沟通与期待。</p></div>
     <div class="card accent"><b>路线 B · 条件很好，为什么没有心动？</b><p>陈昊与 Camille：个人感受、相处方式与偏见。</p></div>
   </div>
-  <div class="anim" data-order="4"><button type="button" class="ccm-aie-launch" data-aie-open data-aie-url="./aie-reflection/aie-reflection.html?v=20261024-13">开始 / 继续互动 · Start / Continue</button>
+  <div class="anim" data-order="4"><button type="button" class="ccm-aie-launch" data-aie-open data-aie-url="./aie-reflection/aie-reflection.html?v=20261024-17">开始 / 继续互动 · Start / Continue</button>
   <p style="font-size:.8rem;line-height:1.7;margin-top:12px">回答仅保存在当前浏览器，按登录账号区分；可在活动中导出个人报告，不提交教师。活动涉及成年人约会与关系讨论，可以跳过不愿回答的问题。</p></div>
 </section>
 
@@ -3459,6 +3467,7 @@
     const nav = slides[i].dataset.navLabel || (navLabels[i] ? navLabels[i][1] : '第三章');
     document.getElementById('navLabel').textContent = nav;
     document.getElementById('pageFootLabel').textContent = nav;
+    window.CCMChapter3RefreshNavigation?.();
     document.getElementById('pageFootNum').textContent = String(num).padStart(2,'0') + ' / ' + TOTAL;
     if(document.body.classList.contains('lecture')){
       const anims = slides[i].querySelectorAll('.anim');
@@ -4299,14 +4308,23 @@
   });
 </script>
 <link rel="stylesheet" href="../assets/chapter3-case-workshop.css?v=5">
-<script src="../assets/chapter3-case-workshop.js?v=5"></script>
+<script src="../assets/chapter3-case-workshop.js?v=6"></script>
 <link rel="stylesheet" href="../assets/chapter-notes.css?v=5">
 <script src="../assets/chapter-notes.js?v=7"></script>
 <link rel="stylesheet" href="../assets/chapter3-aie-reflection.css?v=20261020-3">
-<script src="../assets/chapter3-aie-reflection.js?v=20261020-3"></script>
+<script src="../assets/chapter3-aie-reflection.js?v=20261020-8"></script>
 <link rel="stylesheet" href="../assets/chapter3-typography.css?v=20261020-1">
 <script src="../assets/chapter3-typography.js?v=20261020-1"></script>
 <link rel="stylesheet" href="../assets/chapter3-work-submit.css?v=20261024-15">
 <script src="../assets/chapter3-work-submit.js?v=20261024-15"></script>
-<script src="../assets/course-reference-link.js?v=1"></script></body>
+<script src="../assets/course-reference-link.js?v=1"></script><link rel="stylesheet" href="../assets/chapter3-bilingual.css?v=6">
+<script src="../assets/chapter3-bilingual-data.js?v=1"></script>
+<script src="../assets/chapter3-bilingual.js?v=1"></script>
+<script src="../assets/chapter3-thai-data.js?v=1"></script>
+<script src="../assets/chapter3-french-data.js?v=1"></script>
+<script src="../assets/chapter3-indonesian-data.js?v=1"></script>
+<script src="../assets/chapter3-lao-data.js?v=1"></script>
+<script src="../assets/chapter3-urdu-data.js?v=1"></script>
+<script src="../assets/chapter3-thai.js?v=5"></script>
+</body>
 </html>
