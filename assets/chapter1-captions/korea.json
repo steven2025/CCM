@@ -1,0 +1,1041 @@
+{
+  "meta": {
+    "defaultLanguage": "EN",
+    "languages": {
+      "ID": "Bahasa Indonesia",
+      "LAO": "ລາວ",
+      "TH": "ไทย",
+      "EN": "English",
+      "ZH": "中文",
+      "FR": "Français",
+      "UR": "اردو"
+    },
+    "provenance": {
+      "ID": "existing COS SRT",
+      "LAO": "existing COS SRT",
+      "TH": "existing COS SRT",
+      "EN": "translation draft from ID",
+      "ZH": "translation draft from ID",
+      "FR": "translation draft from ID",
+      "UR": "translation draft from ID"
+    },
+    "llmReview": {
+      "EN": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "ZH": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "FR": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "UR": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      }
+    }
+  },
+  "subtitles": {
+    "ID": [
+      {
+        "start": 0.066,
+        "end": 1.8,
+        "text": "Namaku Lebby, aku dari Amerika."
+      },
+      {
+        "start": 1.8,
+        "end": 6.066,
+        "text": "Apa kejutan budaya terbesar yang kamu alami di Korea sejauh ini?"
+      },
+      {
+        "start": 6.466,
+        "end": 11.4,
+        "text": "Kalau buatku, em... aku pergi ke gym di sini, lalu..."
+      },
+      {
+        "start": 11.633,
+        "end": 12.5,
+        "text": "Di gym itu tuh,"
+      },
+      {
+        "start": 12.5,
+        "end": 13.4,
+        "text": "semua orang kayak,"
+      },
+      {
+        "start": 13.4,
+        "end": 16.733,
+        "text": "mandi bareng dan ganti baju bareng."
+      },
+      {
+        "start": 16.733,
+        "end": 17.9,
+        "text": "Buatku rasanya kayak..."
+      },
+      {
+        "start": 18.333,
+        "end": 21.8,
+        "text": "Oh, karena di Amerika kami nggak melakukan itu, jadi aku..."
+      },
+      {
+        "start": 21.866,
+        "end": 23.666,
+        "text": "Oke, hahaha."
+      },
+      {
+        "start": 23.666,
+        "end": 24.3,
+        "text": "Jadi..."
+      },
+      {
+        "start": 24.3,
+        "end": 27.066,
+        "text": "Aku benar-benar ingin penonton tahu soal ini."
+      },
+      {
+        "start": 27.066,
+        "end": 28.733,
+        "text": "Bisa bantu jelasin perbandingannya nggak?"
+      },
+      {
+        "start": 28.733,
+        "end": 30.5,
+        "text": "Antara mandi ala Amerika, em..."
+      },
+      {
+        "start": 30.5,
+        "end": 31.8,
+        "text": "dan di sini."
+      },
+      {
+        "start": 31.8,
+        "end": 32.866,
+        "text": "Jadi gini..."
+      },
+      {
+        "start": 32.866,
+        "end": 36.133,
+        "text": "Di gym di Amerika, kamu selesai olahraga, lalu..."
+      },
+      {
+        "start": 36.133,
+        "end": 38.133,
+        "text": "ada kamar mandi pribadi."
+      },
+      {
+        "start": 38.233,
+        "end": 39.533,
+        "text": "Itu area yang terpisah."
+      },
+      {
+        "start": 39.533,
+        "end": 42.7,
+        "text": "Kamu tutup tirai, mandi, lalu ganti baju di dalamnya."
+      },
+      {
+        "start": 42.866,
+        "end": 46.133,
+        "text": "Tapi di sini semuanya terbuka, dan..."
+      },
+      {
+        "start": 46.133,
+        "end": 47.433,
+        "text": "semua orang jalan lalu-lalang."
+      },
+      {
+        "start": 47.433,
+        "end": 48.5,
+        "text": "Jadi aku kayak..."
+      },
+      {
+        "start": 48.8,
+        "end": 52.0,
+        "text": "Wow, ini oke ya? Aku harus melakukan ini beneran? Jadi..."
+      },
+      {
+        "start": 52.1,
+        "end": 55.2,
+        "text": "Iya, ini menarik banget."
+      },
+      {
+        "start": 55.2,
+        "end": 58.466,
+        "text": "Oh iya, iya. Kami melakukannya, melakukannya, kami telanjang semua."
+      },
+      {
+        "start": 58.466,
+        "end": 59.0,
+        "text": "Iya."
+      },
+      {
+        "start": 59.0,
+        "end": 60.866,
+        "text": "Oke."
+      },
+      {
+        "start": 60.933,
+        "end": 63.166,
+        "text": "Mengerti. Menarik ya."
+      }
+    ],
+    "LAO": [
+      {
+        "start": 0.066,
+        "end": 1.8,
+        "text": "ຂ້ອຍຊື່ ເລັບບີ ມາຈາກອາເມຣິກາ"
+      },
+      {
+        "start": 1.8,
+        "end": 6.066,
+        "text": "ສິ່ງທີ່ເຮັດໃຫ້ເຈົ້າຊັອກດ້ານວັດທະນະທຳຫຼາຍທີ່ສຸດໃນເກົາຫຼີຈົນຕອນນີ້ແມ່ນຫຍັງ?"
+      },
+      {
+        "start": 6.466,
+        "end": 11.4,
+        "text": "ສຳລັບຂ້ອຍນະ ເອີ... ຂ້ອຍໄປຢິມຢູ່ນີ້ ແລ້ວກໍ..."
+      },
+      {
+        "start": 11.633,
+        "end": 12.5,
+        "text": "ໃນຢິມນີ້ແຫຼະ"
+      },
+      {
+        "start": 12.5,
+        "end": 13.4,
+        "text": "ທຸກຄົນກໍຄືວ່າ"
+      },
+      {
+        "start": 13.4,
+        "end": 16.733,
+        "text": "ອາບນ້ຳຮ່ວມກັນ ແລ້ວກໍປ່ຽນເສື້ອຜ້າດ້ວຍກັນ"
+      },
+      {
+        "start": 16.733,
+        "end": 17.9,
+        "text": "ສຳລັບຂ້ອຍມັນແບບວ່າ..."
+      },
+      {
+        "start": 18.333,
+        "end": 21.8,
+        "text": "ໂອ້ ເພາະທີ່ອາເມຣິກາພວກເຮົາບໍ່ເຮັດແບບນັ້ນ ຂ້ອຍເລີຍ..."
+      },
+      {
+        "start": 21.866,
+        "end": 23.666,
+        "text": "ໂອເຄ ຮ່າໆໆ"
+      },
+      {
+        "start": 23.666,
+        "end": 24.3,
+        "text": "ກໍ..."
+      },
+      {
+        "start": 24.3,
+        "end": 27.066,
+        "text": "ຂ້ອຍຢາກໃຫ້ຄົນເບິ່ງຮູ້ເລື່ອງນີ້ແທ້ໆ"
+      },
+      {
+        "start": 27.066,
+        "end": 28.733,
+        "text": "ຄືຊ່ວຍທຽບໃຫ້ແນ່ໄດ້ບໍ?"
+      },
+      {
+        "start": 28.733,
+        "end": 30.5,
+        "text": "ລະຫວ່າງການອາບນ້ຳແບບອາເມຣິກາ ເອີ..."
+      },
+      {
+        "start": 30.5,
+        "end": 31.8,
+        "text": "ກັບທີ່ນີ້"
+      },
+      {
+        "start": 31.8,
+        "end": 32.866,
+        "text": "ຄືວ່າ..."
+      },
+      {
+        "start": 32.866,
+        "end": 36.133,
+        "text": "ຢູ່ຢິມໃນອາເມຣິກາ ເຈົ້າອອກກຳລັງກາຍເສັດ ແລ້ວກໍ..."
+      },
+      {
+        "start": 36.133,
+        "end": 38.133,
+        "text": "ຈະມີຫ້ອງອາບນ້ຳສ່ວນຕົວ"
+      },
+      {
+        "start": 38.233,
+        "end": 39.533,
+        "text": "ມັນເປັນບ່ອນແຍກອອກຕ່າງຫາກ"
+      },
+      {
+        "start": 39.533,
+        "end": 42.7,
+        "text": "ເຈົ້າດຶງມ່ານປິດ ອາບນ້ຳ ແລ້ວກໍແຕ່ງຕົວຢູ່ໃນນັ້ນ"
+      },
+      {
+        "start": 42.866,
+        "end": 46.133,
+        "text": "ແຕ່ຢູ່ນີ້ຄືເປີດໂລ່ງໝົດເລີຍ ແລ້ວ..."
+      },
+      {
+        "start": 46.133,
+        "end": 47.433,
+        "text": "ທຸກຄົນກໍຍ່າງໄປຍ່າງມາ"
+      },
+      {
+        "start": 47.433,
+        "end": 48.5,
+        "text": "ຂ້ອຍເລີຍແບບວ່າ..."
+      },
+      {
+        "start": 48.8,
+        "end": 52.0,
+        "text": "ວ້າວ ແບບນີ້ມັນໂອເຄບໍ? ຂ້ອຍຕ້ອງເຮັດແບບນີ້ຈິງໆບໍ! ເລີຍ..."
+      },
+      {
+        "start": 52.1,
+        "end": 55.2,
+        "text": "ແມ່ນ ມັນນ່າສົນໃຈຫຼາຍ"
+      },
+      {
+        "start": 55.2,
+        "end": 58.466,
+        "text": "ໂອ້ ແມ່ນໆ ພວກເຮົາເຮັດ ເຮັດ ເຮົາໂປໂລຍໝົດເລີຍ"
+      },
+      {
+        "start": 58.466,
+        "end": 59.0,
+        "text": "ແມ່ນ"
+      },
+      {
+        "start": 59.0,
+        "end": 60.866,
+        "text": "ໂອເຄ"
+      },
+      {
+        "start": 60.933,
+        "end": 63.166,
+        "text": "ເຂົ້າໃຈແລ້ວ ນ່າສົນໃຈນະ"
+      }
+    ],
+    "TH": [
+      {
+        "start": 0.066,
+        "end": 1.8,
+        "text": "ฉันชื่อเล็บบี้ มาจากอเมริกา"
+      },
+      {
+        "start": 1.8,
+        "end": 6.066,
+        "text": "วัฒนธรรมช็อกที่ใหญ่ที่สุดของคุณในเกาหลีจนถึงตอนนี้คืออะไร"
+      },
+      {
+        "start": 6.466,
+        "end": 11.4,
+        "text": "สำหรับฉันนะ เอ่อ ฉันไปยิมที่นี่ แล้วก็..."
+      },
+      {
+        "start": 11.633,
+        "end": 12.5,
+        "text": "ในยิมนี่แบบว่า"
+      },
+      {
+        "start": 12.5,
+        "end": 13.4,
+        "text": "ทุกคนก็เหมือนกับ"
+      },
+      {
+        "start": 13.4,
+        "end": 16.733,
+        "text": "อาบน้ำรวมกัน แล้วก็เปลี่ยนเสื้อผ้าด้วยกัน"
+      },
+      {
+        "start": 16.733,
+        "end": 17.9,
+        "text": "สำหรับฉันแล้วมันแบบว่า..."
+      },
+      {
+        "start": 18.333,
+        "end": 21.8,
+        "text": "โอ้ เพราะที่อเมริกาเราไม่ทำแบบนั้น ฉันเลย..."
+      },
+      {
+        "start": 21.866,
+        "end": 23.666,
+        "text": "โอเคนะ ฮ่าๆๆ"
+      },
+      {
+        "start": 23.666,
+        "end": 24.3,
+        "text": "ก็..."
+      },
+      {
+        "start": 24.3,
+        "end": 27.066,
+        "text": "ฉันอยากให้ผู้ชมรู้เรื่องนี้จริงๆ"
+      },
+      {
+        "start": 27.066,
+        "end": 28.733,
+        "text": "คือช่วยเปรียบเทียบให้หน่อยได้ไหม"
+      },
+      {
+        "start": 28.733,
+        "end": 30.5,
+        "text": "ระหว่างการอาบน้ำแบบอเมริกัน เอ่อ..."
+      },
+      {
+        "start": 30.5,
+        "end": 31.8,
+        "text": "กับที่นี่"
+      },
+      {
+        "start": 31.8,
+        "end": 32.866,
+        "text": "คือว่า..."
+      },
+      {
+        "start": 32.866,
+        "end": 36.133,
+        "text": "ที่ยิมในอเมริกา คุณออกกำลังกายเสร็จ แล้วก็..."
+      },
+      {
+        "start": 36.133,
+        "end": 38.133,
+        "text": "จะมีห้องอาบน้ำส่วนตัว"
+      },
+      {
+        "start": 38.233,
+        "end": 39.533,
+        "text": "มันเป็นโซนแยกต่างหาก"
+      },
+      {
+        "start": 39.533,
+        "end": 42.7,
+        "text": "คุณปิดม่าน อาบน้ำ แล้วก็แต่งตัวในนั้น"
+      },
+      {
+        "start": 42.866,
+        "end": 46.133,
+        "text": "แต่ที่นี่คือเปิดโล่งหมดเลย แล้ว..."
+      },
+      {
+        "start": 46.133,
+        "end": 47.433,
+        "text": "ทุกคนก็เดินไปเดินมา"
+      },
+      {
+        "start": 47.433,
+        "end": 48.5,
+        "text": "ฉันเลยแบบว่า..."
+      },
+      {
+        "start": 48.8,
+        "end": 52.0,
+        "text": "ว้าว แบบนี้โอเคเหรอ? ฉันต้องทำแบบนี้จริงๆเหรอ! ก็เลย..."
+      },
+      {
+        "start": 52.1,
+        "end": 55.2,
+        "text": "ใช่ มันน่าสนใจจริงๆ"
+      },
+      {
+        "start": 55.2,
+        "end": 58.466,
+        "text": "อ๋อ ใช่ๆ เราทำ เราทำ เราเปลือยหมดเลย"
+      },
+      {
+        "start": 58.466,
+        "end": 59.0,
+        "text": "ใช่"
+      },
+      {
+        "start": 59.0,
+        "end": 60.866,
+        "text": "โอเค"
+      },
+      {
+        "start": 60.933,
+        "end": 63.166,
+        "text": "เข้าใจแล้ว น่าสนใจนะ"
+      }
+    ],
+    "EN": [
+      {
+        "start": 0.066,
+        "end": 1.8,
+        "text": "My name is Lebby. I’m from America."
+      },
+      {
+        "start": 1.8,
+        "end": 6.066,
+        "text": "What has been your biggest culture shock in Korea so far?"
+      },
+      {
+        "start": 6.466,
+        "end": 11.4,
+        "text": "For me… I go to a gym here, and…"
+      },
+      {
+        "start": 11.633,
+        "end": 12.5,
+        "text": "At that gym,"
+      },
+      {
+        "start": 12.5,
+        "end": 13.4,
+        "text": "everyone is, like,"
+      },
+      {
+        "start": 13.4,
+        "end": 16.733,
+        "text": "showering and changing together."
+      },
+      {
+        "start": 16.733,
+        "end": 17.9,
+        "text": "It makes me feel…"
+      },
+      {
+        "start": 18.333,
+        "end": 21.8,
+        "text": "Because in America we don’t do that, so I…"
+      },
+      {
+        "start": 21.866,
+        "end": 23.666,
+        "text": "Okay, ha ha."
+      },
+      {
+        "start": 23.666,
+        "end": 24.3,
+        "text": "So…"
+      },
+      {
+        "start": 24.3,
+        "end": 27.066,
+        "text": "I really want the audience to understand this."
+      },
+      {
+        "start": 27.066,
+        "end": 28.733,
+        "text": "Could you explain the difference"
+      },
+      {
+        "start": 28.733,
+        "end": 30.5,
+        "text": "between showering in America"
+      },
+      {
+        "start": 30.5,
+        "end": 31.8,
+        "text": "and here?"
+      },
+      {
+        "start": 31.8,
+        "end": 32.866,
+        "text": "Well…"
+      },
+      {
+        "start": 32.866,
+        "end": 36.133,
+        "text": "At a gym in America, after working out,"
+      },
+      {
+        "start": 36.133,
+        "end": 38.133,
+        "text": "there is a private shower cubicle."
+      },
+      {
+        "start": 38.233,
+        "end": 39.533,
+        "text": "It is a separate space."
+      },
+      {
+        "start": 39.533,
+        "end": 42.7,
+        "text": "You close the curtain, shower, and change inside."
+      },
+      {
+        "start": 42.866,
+        "end": 46.133,
+        "text": "But here everything is open, and"
+      },
+      {
+        "start": 46.133,
+        "end": 47.433,
+        "text": "people walk past."
+      },
+      {
+        "start": 47.433,
+        "end": 48.5,
+        "text": "So I was thinking…"
+      },
+      {
+        "start": 48.8,
+        "end": 52.0,
+        "text": "Wow, is this okay? Do I really have to do this?"
+      },
+      {
+        "start": 52.1,
+        "end": 55.2,
+        "text": "Yes, it’s very interesting."
+      },
+      {
+        "start": 55.2,
+        "end": 58.466,
+        "text": "Oh yes, we did it. We were all naked."
+      },
+      {
+        "start": 58.466,
+        "end": 59.0,
+        "text": "Yes."
+      },
+      {
+        "start": 59.0,
+        "end": 60.866,
+        "text": "Okay."
+      },
+      {
+        "start": 60.933,
+        "end": 63.166,
+        "text": "I understand. That’s interesting."
+      }
+    ],
+    "ZH": [
+      {
+        "start": 0.066,
+        "end": 1.8,
+        "text": "我叫莱比，来自美国。"
+      },
+      {
+        "start": 1.8,
+        "end": 6.066,
+        "text": "到目前为止，你在韩国遇到最大的文化冲击是什么？"
+      },
+      {
+        "start": 6.466,
+        "end": 11.4,
+        "text": "对我来说……我在这边去健身房，然后……"
+      },
+      {
+        "start": 11.633,
+        "end": 12.5,
+        "text": "在那家健身房里，"
+      },
+      {
+        "start": 12.5,
+        "end": 13.4,
+        "text": "大家都是……"
+      },
+      {
+        "start": 13.4,
+        "end": 16.733,
+        "text": "一起洗澡、一起换衣服。"
+      },
+      {
+        "start": 16.733,
+        "end": 17.9,
+        "text": "这让我觉得……"
+      },
+      {
+        "start": 18.333,
+        "end": 21.8,
+        "text": "因为在美国我们不这样，所以我……"
+      },
+      {
+        "start": 21.866,
+        "end": 23.666,
+        "text": "好，哈哈。"
+      },
+      {
+        "start": 23.666,
+        "end": 24.3,
+        "text": "所以……"
+      },
+      {
+        "start": 24.3,
+        "end": 27.066,
+        "text": "我很想让观众了解这一点。"
+      },
+      {
+        "start": 27.066,
+        "end": 28.733,
+        "text": "你能帮忙解释一下差别吗，"
+      },
+      {
+        "start": 28.733,
+        "end": 30.5,
+        "text": "也就是美国的洗澡方式，"
+      },
+      {
+        "start": 30.5,
+        "end": 31.8,
+        "text": "和这里的差别？"
+      },
+      {
+        "start": 31.8,
+        "end": 32.866,
+        "text": "是这样的……"
+      },
+      {
+        "start": 32.866,
+        "end": 36.133,
+        "text": "在美国的健身房，锻炼结束后，"
+      },
+      {
+        "start": 36.133,
+        "end": 38.133,
+        "text": "会有独立淋浴间。"
+      },
+      {
+        "start": 38.233,
+        "end": 39.533,
+        "text": "是隔开的空间。"
+      },
+      {
+        "start": 39.533,
+        "end": 42.7,
+        "text": "你拉上帘子，在里面洗澡、换衣服。"
+      },
+      {
+        "start": 42.866,
+        "end": 46.133,
+        "text": "但这里都是开放式的，"
+      },
+      {
+        "start": 46.133,
+        "end": 47.433,
+        "text": "大家走来走去。"
+      },
+      {
+        "start": 47.433,
+        "end": 48.5,
+        "text": "所以我当时想……"
+      },
+      {
+        "start": 48.8,
+        "end": 52.0,
+        "text": "哇，这样可以吗？我真的要这样做吗？"
+      },
+      {
+        "start": 52.1,
+        "end": 55.2,
+        "text": "是，这很有意思。"
+      },
+      {
+        "start": 55.2,
+        "end": 58.466,
+        "text": "对，我们这么做了，大家都没穿衣服。"
+      },
+      {
+        "start": 58.466,
+        "end": 59.0,
+        "text": "是的。"
+      },
+      {
+        "start": 59.0,
+        "end": 60.866,
+        "text": "好。"
+      },
+      {
+        "start": 60.933,
+        "end": 63.166,
+        "text": "明白了，真有意思。"
+      }
+    ],
+    "FR": [
+      {
+        "start": 0.066,
+        "end": 1.8,
+        "text": "Je m’appelle Lebby et je viens des États-Unis."
+      },
+      {
+        "start": 1.8,
+        "end": 6.066,
+        "text": "Quel a été votre plus grand choc culturel en Corée jusqu’ici ?"
+      },
+      {
+        "start": 6.466,
+        "end": 11.4,
+        "text": "Pour moi… Je fréquente une salle de sport ici, et…"
+      },
+      {
+        "start": 11.633,
+        "end": 12.5,
+        "text": "Dans cette salle,"
+      },
+      {
+        "start": 12.5,
+        "end": 13.4,
+        "text": "tout le monde, en fait,"
+      },
+      {
+        "start": 13.4,
+        "end": 16.733,
+        "text": "se douche et se change ensemble."
+      },
+      {
+        "start": 16.733,
+        "end": 17.9,
+        "text": "Cela me fait un drôle d’effet…"
+      },
+      {
+        "start": 18.333,
+        "end": 21.8,
+        "text": "Aux États-Unis, nous ne faisons pas cela, alors…"
+      },
+      {
+        "start": 21.866,
+        "end": 23.666,
+        "text": "D’accord, ha ha."
+      },
+      {
+        "start": 23.666,
+        "end": 24.3,
+        "text": "Alors…"
+      },
+      {
+        "start": 24.3,
+        "end": 27.066,
+        "text": "J’aimerais vraiment que le public comprenne."
+      },
+      {
+        "start": 27.066,
+        "end": 28.733,
+        "text": "Pouvez-vous expliquer la différence"
+      },
+      {
+        "start": 28.733,
+        "end": 30.5,
+        "text": "entre les douches aux États-Unis"
+      },
+      {
+        "start": 30.5,
+        "end": 31.8,
+        "text": "et ici ?"
+      },
+      {
+        "start": 31.8,
+        "end": 32.866,
+        "text": "Eh bien…"
+      },
+      {
+        "start": 32.866,
+        "end": 36.133,
+        "text": "Dans une salle américaine, après l’entraînement,"
+      },
+      {
+        "start": 36.133,
+        "end": 38.133,
+        "text": "il y a une cabine de douche privée."
+      },
+      {
+        "start": 38.233,
+        "end": 39.533,
+        "text": "C’est un espace séparé."
+      },
+      {
+        "start": 39.533,
+        "end": 42.7,
+        "text": "On tire le rideau, on se douche et on se change dedans."
+      },
+      {
+        "start": 42.866,
+        "end": 46.133,
+        "text": "Mais ici tout est ouvert, et"
+      },
+      {
+        "start": 46.133,
+        "end": 47.433,
+        "text": "les gens passent."
+      },
+      {
+        "start": 47.433,
+        "end": 48.5,
+        "text": "Je me suis donc dit…"
+      },
+      {
+        "start": 48.8,
+        "end": 52.0,
+        "text": "Est-ce normal ? Je dois vraiment faire cela ?"
+      },
+      {
+        "start": 52.1,
+        "end": 55.2,
+        "text": "Oui, c’est très intéressant."
+      },
+      {
+        "start": 55.2,
+        "end": 58.466,
+        "text": "Oui, nous l’avons fait. Nous étions tous nus."
+      },
+      {
+        "start": 58.466,
+        "end": 59.0,
+        "text": "Oui."
+      },
+      {
+        "start": 59.0,
+        "end": 60.866,
+        "text": "D’accord."
+      },
+      {
+        "start": 60.933,
+        "end": 63.166,
+        "text": "Je comprends. C’est intéressant."
+      }
+    ],
+    "UR": [
+      {
+        "start": 0.066,
+        "end": 1.8,
+        "text": "میرا نام لیبی ہے اور میں امریکہ سے ہوں۔"
+      },
+      {
+        "start": 1.8,
+        "end": 6.066,
+        "text": "کوریا میں اب تک سب سے بڑا ثقافتی جھٹکا کیا لگا؟"
+      },
+      {
+        "start": 6.466,
+        "end": 11.4,
+        "text": "میرے لیے… میں یہاں جم جاتی ہوں، اور…"
+      },
+      {
+        "start": 11.633,
+        "end": 12.5,
+        "text": "اس جم میں،"
+      },
+      {
+        "start": 12.5,
+        "end": 13.4,
+        "text": "سب لوگ یوں،"
+      },
+      {
+        "start": 13.4,
+        "end": 16.733,
+        "text": "ایک ساتھ نہاتے اور کپڑے بدلتے ہیں۔"
+      },
+      {
+        "start": 16.733,
+        "end": 17.9,
+        "text": "اس سے مجھے لگتا ہے…"
+      },
+      {
+        "start": 18.333,
+        "end": 21.8,
+        "text": "کیونکہ امریکہ میں ہم ایسا نہیں کرتے، تو میں…"
+      },
+      {
+        "start": 21.866,
+        "end": 23.666,
+        "text": "اچھا، ہاہا۔"
+      },
+      {
+        "start": 23.666,
+        "end": 24.3,
+        "text": "تو…"
+      },
+      {
+        "start": 24.3,
+        "end": 27.066,
+        "text": "میں چاہتی ہوں کہ ناظرین یہ سمجھیں۔"
+      },
+      {
+        "start": 27.066,
+        "end": 28.733,
+        "text": "کیا آپ فرق سمجھا سکتی ہیں،"
+      },
+      {
+        "start": 28.733,
+        "end": 30.5,
+        "text": "امریکہ میں نہانے کے طریقے"
+      },
+      {
+        "start": 30.5,
+        "end": 31.8,
+        "text": "اور یہاں کے درمیان؟"
+      },
+      {
+        "start": 31.8,
+        "end": 32.866,
+        "text": "بات یہ ہے…"
+      },
+      {
+        "start": 32.866,
+        "end": 36.133,
+        "text": "امریکہ کے جم میں ورزش کے بعد،"
+      },
+      {
+        "start": 36.133,
+        "end": 38.133,
+        "text": "الگ نجی شاور کی جگہ ہوتی ہے۔"
+      },
+      {
+        "start": 38.233,
+        "end": 39.533,
+        "text": "وہ الگ حصہ ہوتا ہے۔"
+      },
+      {
+        "start": 39.533,
+        "end": 42.7,
+        "text": "پردہ بند کر کے اندر نہاتے اور کپڑے بدلتے ہیں۔"
+      },
+      {
+        "start": 42.866,
+        "end": 46.133,
+        "text": "لیکن یہاں سب کھلا ہے، اور"
+      },
+      {
+        "start": 46.133,
+        "end": 47.433,
+        "text": "لوگ پاس سے گزرتے رہتے ہیں۔"
+      },
+      {
+        "start": 47.433,
+        "end": 48.5,
+        "text": "تو میں سوچ رہی تھی…"
+      },
+      {
+        "start": 48.8,
+        "end": 52.0,
+        "text": "کیا یہ ٹھیک ہے؟ مجھے واقعی ایسا کرنا ہوگا؟"
+      },
+      {
+        "start": 52.1,
+        "end": 55.2,
+        "text": "ہاں، یہ دلچسپ ہے۔"
+      },
+      {
+        "start": 55.2,
+        "end": 58.466,
+        "text": "ہاں، ہم نے کیا۔ ہم سب برہنہ تھے۔"
+      },
+      {
+        "start": 58.466,
+        "end": 59.0,
+        "text": "جی ہاں۔"
+      },
+      {
+        "start": 59.0,
+        "end": 60.866,
+        "text": "اچھا۔"
+      },
+      {
+        "start": 60.933,
+        "end": 63.166,
+        "text": "سمجھ گئی۔ دلچسپ ہے۔"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2553 @@
+{
+  "meta": {
+    "defaultLanguage": "NONE",
+    "languages": {
+      "EN": "English",
+      "ZH": "中文",
+      "TH": "ไทย",
+      "FR": "Français",
+      "ID": "Bahasa Indonesia",
+      "LAO": "ລາວ",
+      "UR": "اردو"
+    },
+    "sourceFile": "37-GEELY-VOLVO-EN.srt",
+    "translationStatus": "EN/ZH/TH/FR/ID/LAO/UR draft complete; review uncertain English source wording against audio before release",
+    "reviewNote": "All translated tracks use the same 72 source timestamps. Cues 9-12 reflect Chinese source meaning 国宝级的品牌; English source contains repaired ASR fragments and should be checked against audio. Urdu is RTL-rendered."
+  },
+  "subtitles": {
+    "EN": [
+      {
+        "start": 2.3,
+        "end": 4.133,
+        "text": "In the suburbs of Gothenburg, Sweden,"
+      },
+      {
+        "start": 4.133,
+        "end": 5.9,
+        "text": "75-year-old Thomas"
+      },
+      {
+        "start": 6.0,
+        "end": 8.1,
+        "text": "almost every day drives"
+      },
+      {
+        "start": 8.1,
+        "end": 11.066,
+        "text": "his nearly 80-year-old Volvo sedan"
+      },
+      {
+        "start": 11.066,
+        "end": 13.4,
+        "text": "along the country roads."
+      },
+      {
+        "start": 14.466,
+        "end": 16.9,
+        "text": "In his heart and in the hearts of many Swedes,"
+      },
+      {
+        "start": 17.133,
+        "end": 19.7,
+        "text": "Volvo is a source of lasting pride."
+      },
+      {
+        "start": 19.933,
+        "end": 23.433,
+        "text": "They share an inseparable emotional bond with it."
+      },
+      {
+        "start": 25.5,
+        "end": 26.3,
+        "text": "It’s—"
+      },
+      {
+        "start": 27.533,
+        "end": 30.533,
+        "text": "We see Volvo as something of"
+      },
+      {
+        "start": 30.6,
+        "end": 31.833,
+        "text": "a national treasure in Sweden."
+      },
+      {
+        "start": 31.833,
+        "end": 34.433,
+        "text": "It means a great deal to people."
+      },
+      {
+        "start": 34.433,
+        "end": 35.333,
+        "text": "It’s a family car."
+      },
+      {
+        "start": 35.333,
+        "end": 37.033,
+        "text": "A family car—reliable"
+      },
+      {
+        "start": 37.033,
+        "end": 39.233,
+        "text": "and safe."
+      },
+      {
+        "start": 39.233,
+        "end": 40.466,
+        "text": "I think it’s"
+      },
+      {
+        "start": 40.466,
+        "end": 43.2,
+        "text": "more or less a tradition for Swedish families."
+      },
+      {
+        "start": 43.2,
+        "end": 45.4,
+        "text": "When you reach a certain age,"
+      },
+      {
+        "start": 45.4,
+        "end": 47.133,
+        "text": "you have a Volvo."
+      },
+      {
+        "start": 48.9,
+        "end": 52.2,
+        "text": "Volvo, with its 80-year history, represents car safety."
+      },
+      {
+        "start": 52.3,
+        "end": 54.2,
+        "text": "It also has a close-knit union organization."
+      },
+      {
+        "start": 54.466,
+        "end": 56.233,
+        "text": "This national industrial brand"
+      },
+      {
+        "start": 56.233,
+        "end": 58.3,
+        "text": "is regarded as a national treasure in Sweden."
+      },
+      {
+        "start": 59.066,
+        "end": 61.633,
+        "text": "That is a key part of Volvo’s culture."
+      },
+      {
+        "start": 61.7,
+        "end": 65.4,
+        "text": "Its cultural significance goes far beyond that."
+      },
+      {
+        "start": 66.5,
+        "end": 69.733,
+        "text": "How should Geely, a young private company in China,"
+      },
+      {
+        "start": 69.8,
+        "end": 72.6,
+        "text": "manage Volvo?"
+      },
+      {
+        "start": 74.2,
+        "end": 76.233,
+        "text": "Volvo comes from Northern Europe"
+      },
+      {
+        "start": 77.066,
+        "end": 78.333,
+        "text": "and is deeply rooted in Sweden."
+      },
+      {
+        "start": 79.033,
+        "end": 81.1,
+        "text": "Without its own distinctive environment,"
+      },
+      {
+        "start": 81.5,
+        "end": 83.8,
+        "text": "Volvo would no longer be Volvo."
+      },
+      {
+        "start": 84.233,
+        "end": 86.7,
+        "text": "Their future should be like a relationship between brothers,"
+      },
+      {
+        "start": 87.033,
+        "end": 89.266,
+        "text": "not a father and son."
+      },
+      {
+        "start": 89.833,
+        "end": 91.233,
+        "text": "A partnership of equals,"
+      },
+      {
+        "start": 91.266,
+        "end": 92.733,
+        "text": "not a parent-child relationship."
+      },
+      {
+        "start": 92.833,
+        "end": 96.4,
+        "text": "This idea surprised many people."
+      },
+      {
+        "start": 98.266,
+        "end": 100.466,
+        "text": "In the usual understanding of mergers and acquisitions,"
+      },
+      {
+        "start": 100.5,
+        "end": 103.133,
+        "text": "cooperation between equals is rare."
+      },
+      {
+        "start": 104.666,
+        "end": 107.266,
+        "text": "Why did Geely chairman Li Shufu choose this approach?"
+      },
+      {
+        "start": 109.5,
+        "end": 113.333,
+        "text": "I think human civilization progresses"
+      },
+      {
+        "start": 113.866,
+        "end": 115.9,
+        "text": "through a subtle process."
+      },
+      {
+        "start": 116.233,
+        "end": 119.733,
+        "text": "It cannot be forced."
+      },
+      {
+        "start": 119.733,
+        "end": 121.5,
+        "text": "Forced,"
+      },
+      {
+        "start": 121.533,
+        "end": 123.066,
+        "text": "artificial integration is not the answer."
+      },
+      {
+        "start": 123.066,
+        "end": 124.5,
+        "text": "So, on this issue,"
+      },
+      {
+        "start": 124.6,
+        "end": 127.233,
+        "text": "we take a very simple approach."
+      },
+      {
+        "start": 127.233,
+        "end": 130.3,
+        "text": "We don’t force integration,"
+      },
+      {
+        "start": 130.3,
+        "end": 133.833,
+        "text": "and we’re not in a hurry to"
+      },
+      {
+        "start": 135.233,
+        "end": 137.1,
+        "text": "merge the two cultures."
+      },
+      {
+        "start": 137.933,
+        "end": 140.233,
+        "text": "Whatever people may think,"
+      },
+      {
+        "start": 140.3,
+        "end": 143.066,
+        "text": "letting Volvo’s own people manage the company has eased"
+      },
+      {
+        "start": 143.066,
+        "end": 146.5,
+        "text": "Volvo employees’ concerns."
+      },
+      {
+        "start": 146.5,
+        "end": 150.266,
+        "text": "“Geely is Geely, and Volvo is Volvo”—that’s the best way to put it."
+      },
+      {
+        "start": 150.433,
+        "end": 153.033,
+        "text": "There could hardly be a better comparison."
+      },
+      {
+        "start": 153.033,
+        "end": 154.4,
+        "text": "It’s like using a fork and knife"
+      },
+      {
+        "start": 154.4,
+        "end": 155.666,
+        "text": "alongside chopsticks."
+      },
+      {
+        "start": 155.9,
+        "end": 158.4,
+        "text": "Why mix them together? What would that achieve?"
+      },
+      {
+        "start": 158.4,
+        "end": 161.433,
+        "text": "If you combine a knife, a fork, and chopsticks…"
+      },
+      {
+        "start": 161.433,
+        "end": 162.466,
+        "text": "You’re absolutely right."
+      },
+      {
+        "start": 162.7,
+        "end": 164.933,
+        "text": "Each has its own strengths,"
+      },
+      {
+        "start": 165.2,
+        "end": 168.633,
+        "text": "and each works well with different foods."
+      },
+      {
+        "start": 173.4,
+        "end": 174.9,
+        "text": "Stefan Jacoby"
+      },
+      {
+        "start": 175.133,
+        "end": 178.0,
+        "text": "The CEO once mocked by Chinese netizens."
+      },
+      {
+        "start": 178.733,
+        "end": 179.8,
+        "text": "In his view,"
+      },
+      {
+        "start": 179.9,
+        "end": 183.533,
+        "text": "Geely and Volvo each have their own characteristics"
+      },
+      {
+        "start": 183.6,
+        "end": 185.066,
+        "text": "and their own wisdom."
+      },
+      {
+        "start": 186.233,
+        "end": 189.6,
+        "text": "Keeping them independent is the best choice after an acquisition."
+      },
+      {
+        "start": 194.933,
+        "end": 198.633,
+        "text": "Between Chinese and foreign companies,"
+      },
+      {
+        "start": 198.633,
+        "end": 201.8,
+        "text": "cultural differences can be substantial."
+      },
+      {
+        "start": 202.066,
+        "end": 205.933,
+        "text": "I think after an acquisition,"
+      },
+      {
+        "start": 205.933,
+        "end": 208.633,
+        "text": "not pursuing full integration"
+      },
+      {
+        "start": 208.633,
+        "end": 212.333,
+        "text": "may be the best choice in the short term."
+      }
+    ],
+    "ZH": [
+      {
+        "start": 2.3,
+        "end": 4.133,
+        "text": "瑞典哥德堡郊区，"
+      },
+      {
+        "start": 4.133,
+        "end": 5.9,
+        "text": "75岁的托马斯"
+      },
+      {
+        "start": 6.0,
+        "end": 8.1,
+        "text": "几乎每天都会开着"
+      },
+      {
+        "start": 8.1,
+        "end": 11.066,
+        "text": "他那辆近80年历史的沃尔沃轿车，"
+      },
+      {
+        "start": 11.066,
+        "end": 13.4,
+        "text": "行驶在乡间道路上。"
+      },
+      {
+        "start": 14.466,
+        "end": 16.9,
+        "text": "在他和许多瑞典人心中，"
+      },
+      {
+        "start": 17.133,
+        "end": 19.7,
+        "text": "沃尔沃是长久的骄傲。"
+      },
+      {
+        "start": 19.933,
+        "end": 23.433,
+        "text": "他们与它有着难以割舍的情感纽带。"
+      },
+      {
+        "start": 25.5,
+        "end": 26.3,
+        "text": "它……"
+      },
+      {
+        "start": 27.533,
+        "end": 30.533,
+        "text": "我们把沃尔沃看作"
+      },
+      {
+        "start": 30.6,
+        "end": 31.833,
+        "text": "瑞典的国宝级品牌，"
+      },
+      {
+        "start": 31.833,
+        "end": 34.433,
+        "text": "总之，它对人们意义重大。"
+      },
+      {
+        "start": 34.433,
+        "end": 35.333,
+        "text": "它是家庭用车。"
+      },
+      {
+        "start": 35.333,
+        "end": 37.033,
+        "text": "既是家庭用车，也可靠，"
+      },
+      {
+        "start": 37.033,
+        "end": 39.233,
+        "text": "而且安全。"
+      },
+      {
+        "start": 39.233,
+        "end": 40.466,
+        "text": "我觉得它更像是"
+      },
+      {
+        "start": 40.466,
+        "end": 43.2,
+        "text": "瑞典家庭的一种传统。"
+      },
+      {
+        "start": 43.2,
+        "end": 45.4,
+        "text": "到了某个年龄，"
+      },
+      {
+        "start": 45.4,
+        "end": 47.133,
+        "text": "你就会拥有一辆沃尔沃。"
+      },
+      {
+        "start": 48.9,
+        "end": 52.2,
+        "text": "有着80年历史的沃尔沃，是汽车安全的代表。"
+      },
+      {
+        "start": 52.3,
+        "end": 54.2,
+        "text": "它与工会组织关系紧密。"
+      },
+      {
+        "start": 54.466,
+        "end": 56.233,
+        "text": "这个民族工业品牌"
+      },
+      {
+        "start": 56.233,
+        "end": 58.3,
+        "text": "被视为瑞典的国宝。"
+      },
+      {
+        "start": 59.066,
+        "end": 61.633,
+        "text": "这是沃尔沃文化的重要组成部分。"
+      },
+      {
+        "start": 61.7,
+        "end": 65.4,
+        "text": "它所蕴含的文化价值远不止于此。"
+      },
+      {
+        "start": 66.5,
+        "end": 69.733,
+        "text": "中国年轻的民营企业吉利，"
+      },
+      {
+        "start": 69.8,
+        "end": 72.6,
+        "text": "应该如何管理沃尔沃？"
+      },
+      {
+        "start": 74.2,
+        "end": 76.233,
+        "text": "沃尔沃来自北欧，"
+      },
+      {
+        "start": 77.066,
+        "end": 78.333,
+        "text": "并扎根于瑞典。"
+      },
+      {
+        "start": 79.033,
+        "end": 81.1,
+        "text": "离开这片独特的土壤，"
+      },
+      {
+        "start": 81.5,
+        "end": 83.8,
+        "text": "沃尔沃就不再是沃尔沃。"
+      },
+      {
+        "start": 84.233,
+        "end": 86.7,
+        "text": "未来应是兄弟般的关系，"
+      },
+      {
+        "start": 87.033,
+        "end": 89.266,
+        "text": "而不是父子关系。"
+      },
+      {
+        "start": 89.833,
+        "end": 91.233,
+        "text": "是平等的伙伴关系，"
+      },
+      {
+        "start": 91.266,
+        "end": 92.733,
+        "text": "而非父子关系。"
+      },
+      {
+        "start": 92.833,
+        "end": 96.4,
+        "text": "这种看法让很多人意外。"
+      },
+      {
+        "start": 98.266,
+        "end": 100.466,
+        "text": "在人们对企业并购的传统理解中，"
+      },
+      {
+        "start": 100.5,
+        "end": 103.133,
+        "text": "兄弟式合作并不常见。"
+      },
+      {
+        "start": 104.666,
+        "end": 107.266,
+        "text": "李书福为什么选择这样做？"
+      },
+      {
+        "start": 109.5,
+        "end": 113.333,
+        "text": "我认为人类文明的进步"
+      },
+      {
+        "start": 113.866,
+        "end": 115.9,
+        "text": "是一个潜移默化的过程，"
+      },
+      {
+        "start": 116.233,
+        "end": 119.733,
+        "text": "不能强行推动。"
+      },
+      {
+        "start": 119.733,
+        "end": 121.5,
+        "text": "强行、"
+      },
+      {
+        "start": 121.533,
+        "end": 123.066,
+        "text": "生硬地融合并不可取。"
+      },
+      {
+        "start": 123.066,
+        "end": 124.5,
+        "text": "因此在这件事上，"
+      },
+      {
+        "start": 124.6,
+        "end": 127.233,
+        "text": "我们采取了很简单的做法。"
+      },
+      {
+        "start": 127.233,
+        "end": 130.3,
+        "text": "我们不强行整合，"
+      },
+      {
+        "start": 130.3,
+        "end": 133.833,
+        "text": "也不急于"
+      },
+      {
+        "start": 135.233,
+        "end": 137.1,
+        "text": "推动两种文化融合。"
+      },
+      {
+        "start": 137.933,
+        "end": 140.233,
+        "text": "不论人们怎么猜测，"
+      },
+      {
+        "start": 140.3,
+        "end": 143.066,
+        "text": "由沃尔沃人管理沃尔沃，已大大缓解了"
+      },
+      {
+        "start": 143.066,
+        "end": 146.5,
+        "text": "沃尔沃员工的顾虑。"
+      },
+      {
+        "start": 146.5,
+        "end": 150.266,
+        "text": "“吉利是吉利，沃尔沃是沃尔沃”，这是最好的说法。"
+      },
+      {
+        "start": 150.433,
+        "end": 153.033,
+        "text": "再没有更贴切的比喻了。"
+      },
+      {
+        "start": 153.033,
+        "end": 154.4,
+        "text": "就像刀叉"
+      },
+      {
+        "start": 154.4,
+        "end": 155.666,
+        "text": "和筷子。"
+      },
+      {
+        "start": 155.9,
+        "end": 158.4,
+        "text": "为什么要把它们混在一起？会有什么结果？"
+      },
+      {
+        "start": 158.4,
+        "end": 161.433,
+        "text": "如果把刀、叉和筷子混用……"
+      },
+      {
+        "start": 161.433,
+        "end": 162.466,
+        "text": "你说得完全正确。"
+      },
+      {
+        "start": 162.7,
+        "end": 164.933,
+        "text": "两者各有优势，"
+      },
+      {
+        "start": 165.2,
+        "end": 168.633,
+        "text": "也各自适合不同的食物。"
+      },
+      {
+        "start": 173.4,
+        "end": 174.9,
+        "text": "斯特凡·雅各比"
+      },
+      {
+        "start": 175.133,
+        "end": 178.0,
+        "text": "这位曾被中国网民嘲讽的首席执行官。"
+      },
+      {
+        "start": 178.733,
+        "end": 179.8,
+        "text": "在他看来，"
+      },
+      {
+        "start": 179.9,
+        "end": 183.533,
+        "text": "吉利和沃尔沃各有特色，"
+      },
+      {
+        "start": 183.6,
+        "end": 185.066,
+        "text": "也各有智慧。"
+      },
+      {
+        "start": 186.233,
+        "end": 189.6,
+        "text": "并购后保持独立，是最好的选择。"
+      },
+      {
+        "start": 194.933,
+        "end": 198.633,
+        "text": "中国企业与外国企业之间，"
+      },
+      {
+        "start": 198.633,
+        "end": 201.8,
+        "text": "文化差异可能很大。"
+      },
+      {
+        "start": 202.066,
+        "end": 205.933,
+        "text": "我认为收购之后，"
+      },
+      {
+        "start": 205.933,
+        "end": 208.633,
+        "text": "不进行全面整合"
+      },
+      {
+        "start": 208.633,
+        "end": 212.333,
+        "text": "短期内可能是更好的选择。"
+      }
+    ],
+    "TH": [
+      {
+        "start": 2.3,
+        "end": 4.133,
+        "text": "ชานเมืองเยอเทอบอร์ย ประเทศสวีเดน"
+      },
+      {
+        "start": 4.133,
+        "end": 5.9,
+        "text": "โทมัสวัย 75 ปี"
+      },
+      {
+        "start": 6.0,
+        "end": 8.1,
+        "text": "ขับรถคันนี้แทบทุกวัน"
+      },
+      {
+        "start": 8.1,
+        "end": 11.066,
+        "text": "รถเก๋งวอลโว่ที่มีอายุเกือบ 80 ปีของเขา"
+      },
+      {
+        "start": 11.066,
+        "end": 13.4,
+        "text": "ไปตามถนนชนบท"
+      },
+      {
+        "start": 14.466,
+        "end": 16.9,
+        "text": "ในใจของเขาและชาวสวีเดนอีกมากมาย"
+      },
+      {
+        "start": 17.133,
+        "end": 19.7,
+        "text": "วอลโว่คือความภาคภูมิใจที่ยั่งยืน"
+      },
+      {
+        "start": 19.933,
+        "end": 23.433,
+        "text": "พวกเขามีสายสัมพันธ์ทางใจกับรถคันนี้อย่างแยกไม่ออก"
+      },
+      {
+        "start": 25.5,
+        "end": 26.3,
+        "text": "มันคือ—"
+      },
+      {
+        "start": 27.533,
+        "end": 30.533,
+        "text": "เรามองว่าวอลโว่เป็น"
+      },
+      {
+        "start": 30.6,
+        "end": 31.833,
+        "text": "แบรนด์ระดับสมบัติของชาติ"
+      },
+      {
+        "start": 31.833,
+        "end": 34.433,
+        "text": "หรืออะไรทำนองนั้น มันมีความหมายต่อผู้คนมาก"
+      },
+      {
+        "start": 34.433,
+        "end": 35.333,
+        "text": "มันเป็นรถครอบครัว"
+      },
+      {
+        "start": 35.333,
+        "end": 37.033,
+        "text": "เป็นรถครอบครัวที่เชื่อถือได้"
+      },
+      {
+        "start": 37.033,
+        "end": 39.233,
+        "text": "และปลอดภัย"
+      },
+      {
+        "start": 39.233,
+        "end": 40.466,
+        "text": "ผมคิดว่ามันเป็น"
+      },
+      {
+        "start": 40.466,
+        "end": 43.2,
+        "text": "ธรรมเนียมของครอบครัวสวีเดนไม่มากก็น้อย"
+      },
+      {
+        "start": 43.2,
+        "end": 45.4,
+        "text": "เมื่อคุณถึงวัยหนึ่ง"
+      },
+      {
+        "start": 45.4,
+        "end": 47.133,
+        "text": "คุณก็จะมีรถวอลโว่"
+      },
+      {
+        "start": 48.9,
+        "end": 52.2,
+        "text": "วอลโว่ซึ่งมีประวัติยาวนาน 80 ปี เป็นตัวแทนของความปลอดภัยในรถยนต์"
+      },
+      {
+        "start": 52.3,
+        "end": 54.2,
+        "text": "และมีความสัมพันธ์ใกล้ชิดกับองค์กรสหภาพแรงงาน"
+      },
+      {
+        "start": 54.466,
+        "end": 56.233,
+        "text": "แบรนด์อุตสาหกรรมประจำชาตินี้"
+      },
+      {
+        "start": 56.233,
+        "end": 58.3,
+        "text": "ถือเป็นสมบัติของชาติสวีเดน"
+      },
+      {
+        "start": 59.066,
+        "end": 61.633,
+        "text": "นี่คือส่วนสำคัญของวัฒนธรรมวอลโว่"
+      },
+      {
+        "start": 61.7,
+        "end": 65.4,
+        "text": "คุณค่าทางวัฒนธรรมของแบรนด์ยังลึกซึ้งกว่านั้นมาก"
+      },
+      {
+        "start": 66.5,
+        "end": 69.733,
+        "text": "Geely ซึ่งเป็นบริษัทเอกชนรุ่นใหม่ของจีน"
+      },
+      {
+        "start": 69.8,
+        "end": 72.6,
+        "text": "ควรบริหารวอลโว่อย่างไร"
+      },
+      {
+        "start": 74.2,
+        "end": 76.233,
+        "text": "วอลโว่มาจากยุโรปเหนือ"
+      },
+      {
+        "start": 77.066,
+        "end": 78.333,
+        "text": "และหยั่งรากลึกในสวีเดน"
+      },
+      {
+        "start": 79.033,
+        "end": 81.1,
+        "text": "หากขาดสภาพแวดล้อมเฉพาะนี้"
+      },
+      {
+        "start": 81.5,
+        "end": 83.8,
+        "text": "วอลโว่ก็จะไม่ใช่วอลโว่"
+      },
+      {
+        "start": 84.233,
+        "end": 86.7,
+        "text": "อนาคตควรเป็นความสัมพันธ์แบบพี่น้อง"
+      },
+      {
+        "start": 87.033,
+        "end": 89.266,
+        "text": "ไม่ใช่แบบพ่อกับลูก"
+      },
+      {
+        "start": 89.833,
+        "end": 91.233,
+        "text": "เป็นความร่วมมืออย่างเท่าเทียม"
+      },
+      {
+        "start": 91.266,
+        "end": 92.733,
+        "text": "ไม่ใช่ความสัมพันธ์แบบผู้ปกครองกับลูก"
+      },
+      {
+        "start": 92.833,
+        "end": 96.4,
+        "text": "แนวคิดนี้ทำให้หลายคนประหลาดใจ"
+      },
+      {
+        "start": 98.266,
+        "end": 100.466,
+        "text": "ตามความเข้าใจทั่วไปเรื่องการควบรวมกิจการ"
+      },
+      {
+        "start": 100.5,
+        "end": 103.133,
+        "text": "ความร่วมมือแบบพี่น้องพบได้ไม่บ่อย"
+      },
+      {
+        "start": 104.666,
+        "end": 107.266,
+        "text": "ทำไมหลี่ซูฝู ประธาน Geely จึงเลือกแนวทางนี้"
+      },
+      {
+        "start": 109.5,
+        "end": 113.333,
+        "text": "ผมคิดว่าความก้าวหน้าของอารยธรรมมนุษย์"
+      },
+      {
+        "start": 113.866,
+        "end": 115.9,
+        "text": "เป็นกระบวนการที่ค่อยเป็นค่อยไป"
+      },
+      {
+        "start": 116.233,
+        "end": 119.733,
+        "text": "ไม่ใช่สิ่งที่บังคับกันได้"
+      },
+      {
+        "start": 119.733,
+        "end": 121.5,
+        "text": "การบังคับ"
+      },
+      {
+        "start": 121.533,
+        "end": 123.066,
+        "text": "หรือผสานกันอย่างฝืน ๆ ไม่ใช่คำตอบ"
+      },
+      {
+        "start": 123.066,
+        "end": 124.5,
+        "text": "ดังนั้น ในเรื่องนี้"
+      },
+      {
+        "start": 124.6,
+        "end": 127.233,
+        "text": "เราจึงใช้แนวทางที่เรียบง่ายมาก"
+      },
+      {
+        "start": 127.233,
+        "end": 130.3,
+        "text": "เราไม่บังคับให้ผสานกัน"
+      },
+      {
+        "start": 130.3,
+        "end": 133.833,
+        "text": "และไม่รีบร้อนที่จะ"
+      },
+      {
+        "start": 135.233,
+        "end": 137.1,
+        "text": "รวมวัฒนธรรมทั้งสองเข้าด้วยกัน"
+      },
+      {
+        "start": 137.933,
+        "end": 140.233,
+        "text": "ไม่ว่าผู้คนจะคาดเดาอย่างไร"
+      },
+      {
+        "start": 140.3,
+        "end": 143.066,
+        "text": "การให้คนของวอลโว่บริหารบริษัทช่วยบรรเทา"
+      },
+      {
+        "start": 143.066,
+        "end": 146.5,
+        "text": "ความกังวลของพนักงานวอลโว่ได้มาก"
+      },
+      {
+        "start": 146.5,
+        "end": 150.266,
+        "text": "“Geely ก็คือ Geely และ Volvo ก็คือ Volvo”—นี่คือคำอธิบายที่ดีที่สุด"
+      },
+      {
+        "start": 150.433,
+        "end": 153.033,
+        "text": "คงไม่มีการเปรียบเทียบใดเหมาะไปกว่านี้"
+      },
+      {
+        "start": 153.033,
+        "end": 154.4,
+        "text": "เหมือนการใช้มีดกับส้อม"
+      },
+      {
+        "start": 154.4,
+        "end": 155.666,
+        "text": "คู่กับตะเกียบ"
+      },
+      {
+        "start": 155.9,
+        "end": 158.4,
+        "text": "จะเอามาปนกันทำไม แล้วจะได้อะไรขึ้นมา"
+      },
+      {
+        "start": 158.4,
+        "end": 161.433,
+        "text": "ถ้าเอามีด ส้อม และตะเกียบมารวมกัน…"
+      },
+      {
+        "start": 161.433,
+        "end": 162.466,
+        "text": "คุณพูดถูกอย่างยิ่ง"
+      },
+      {
+        "start": 162.7,
+        "end": 164.933,
+        "text": "ทั้งสองแบบต่างก็มีข้อดี"
+      },
+      {
+        "start": 165.2,
+        "end": 168.633,
+        "text": "และต่างก็เหมาะกับอาหารคนละประเภท"
+      },
+      {
+        "start": 173.4,
+        "end": 174.9,
+        "text": "สเตฟาน ยาโคบี"
+      },
+      {
+        "start": 175.133,
+        "end": 178.0,
+        "text": "ผู้บริหารที่เคยถูกชาวเน็ตจีนล้อเลียน"
+      },
+      {
+        "start": 178.733,
+        "end": 179.8,
+        "text": "ในมุมมองของเขา"
+      },
+      {
+        "start": 179.9,
+        "end": 183.533,
+        "text": "Geely และ Volvo ต่างก็มีเอกลักษณ์ของตนเอง"
+      },
+      {
+        "start": 183.6,
+        "end": 185.066,
+        "text": "และมีภูมิปัญญาของตนเอง"
+      },
+      {
+        "start": 186.233,
+        "end": 189.6,
+        "text": "หลังซื้อกิจการ ควรให้ทั้งสองบริษัทบริหารงานอย่างอิสระ"
+      },
+      {
+        "start": 194.933,
+        "end": 198.633,
+        "text": "ระหว่างบริษัทจีนกับบริษัทต่างชาติ"
+      },
+      {
+        "start": 198.633,
+        "end": 201.8,
+        "text": "ความแตกต่างทางวัฒนธรรมอาจมีมาก"
+      },
+      {
+        "start": 202.066,
+        "end": 205.933,
+        "text": "ผมคิดว่าหลังการเข้าซื้อกิจการ"
+      },
+      {
+        "start": 205.933,
+        "end": 208.633,
+        "text": "การไม่เร่งผสานองค์กรอย่างเต็มรูปแบบ"
+      },
+      {
+        "start": 208.633,
+        "end": 212.333,
+        "text": "อาจเป็นทางเลือกที่ดีที่สุดในระยะสั้น"
+      }
+    ],
+    "FR": [
+      {
+        "start": 2.3,
+        "end": 4.133,
+        "text": "Dans la banlieue de Göteborg, en Suède,"
+      },
+      {
+        "start": 4.133,
+        "end": 5.9,
+        "text": "Thomas, âgé de 75 ans,"
+      },
+      {
+        "start": 6.0,
+        "end": 8.1,
+        "text": "conduit presque tous les jours"
+      },
+      {
+        "start": 8.1,
+        "end": 11.066,
+        "text": "sa berline Volvo qui a près de 80 ans"
+      },
+      {
+        "start": 11.066,
+        "end": 13.4,
+        "text": "sur les routes de campagne."
+      },
+      {
+        "start": 14.466,
+        "end": 16.9,
+        "text": "Dans son cœur et celui de nombreux Suédois,"
+      },
+      {
+        "start": 17.133,
+        "end": 19.7,
+        "text": "Volvo est une fierté durable."
+      },
+      {
+        "start": 19.933,
+        "end": 23.433,
+        "text": "Ils entretiennent avec elle un lien affectif indissociable."
+      },
+      {
+        "start": 25.5,
+        "end": 26.3,
+        "text": "C’est—"
+      },
+      {
+        "start": 27.533,
+        "end": 30.533,
+        "text": "Pour nous, Volvo est une marque"
+      },
+      {
+        "start": 30.6,
+        "end": 31.833,
+        "text": "qui fait partie du patrimoine national suédois."
+      },
+      {
+        "start": 31.833,
+        "end": 34.433,
+        "text": "Elle compte énormément pour les gens."
+      },
+      {
+        "start": 34.433,
+        "end": 35.333,
+        "text": "C’est une voiture familiale."
+      },
+      {
+        "start": 35.333,
+        "end": 37.033,
+        "text": "Une voiture familiale, fiable"
+      },
+      {
+        "start": 37.033,
+        "end": 39.233,
+        "text": "et sûre."
+      },
+      {
+        "start": 39.233,
+        "end": 40.466,
+        "text": "Je pense que c’est"
+      },
+      {
+        "start": 40.466,
+        "end": 43.2,
+        "text": "à peu près une tradition pour les familles suédoises."
+      },
+      {
+        "start": 43.2,
+        "end": 45.4,
+        "text": "À partir d’un certain âge,"
+      },
+      {
+        "start": 45.4,
+        "end": 47.133,
+        "text": "on a une Volvo."
+      },
+      {
+        "start": 48.9,
+        "end": 52.2,
+        "text": "Forte de 80 ans d’histoire, Volvo incarne la sécurité automobile."
+      },
+      {
+        "start": 52.3,
+        "end": 54.2,
+        "text": "La marque entretient aussi des liens étroits avec les syndicats."
+      },
+      {
+        "start": 54.466,
+        "end": 56.233,
+        "text": "Cette marque industrielle nationale"
+      },
+      {
+        "start": 56.233,
+        "end": 58.3,
+        "text": "est considérée comme un trésor national en Suède."
+      },
+      {
+        "start": 59.066,
+        "end": 61.633,
+        "text": "C’est un élément essentiel de la culture Volvo."
+      },
+      {
+        "start": 61.7,
+        "end": 65.4,
+        "text": "Sa valeur culturelle va bien au-delà."
+      },
+      {
+        "start": 66.5,
+        "end": 69.733,
+        "text": "Comment Geely, jeune entreprise privée chinoise,"
+      },
+      {
+        "start": 69.8,
+        "end": 72.6,
+        "text": "devrait-elle gérer Volvo ?"
+      },
+      {
+        "start": 74.2,
+        "end": 76.233,
+        "text": "Volvo vient d’Europe du Nord"
+      },
+      {
+        "start": 77.066,
+        "end": 78.333,
+        "text": "et est profondément ancrée en Suède."
+      },
+      {
+        "start": 79.033,
+        "end": 81.1,
+        "text": "Sans ce terreau particulier,"
+      },
+      {
+        "start": 81.5,
+        "end": 83.8,
+        "text": "Volvo ne serait plus Volvo."
+      },
+      {
+        "start": 84.233,
+        "end": 86.7,
+        "text": "Leur avenir devrait reposer sur une relation entre frères,"
+      },
+      {
+        "start": 87.033,
+        "end": 89.266,
+        "text": "et non entre père et fils."
+      },
+      {
+        "start": 89.833,
+        "end": 91.233,
+        "text": "Un partenariat entre égaux,"
+      },
+      {
+        "start": 91.266,
+        "end": 92.733,
+        "text": "pas une relation parent-enfant."
+      },
+      {
+        "start": 92.833,
+        "end": 96.4,
+        "text": "Cette idée a surpris beaucoup de monde."
+      },
+      {
+        "start": 98.266,
+        "end": 100.466,
+        "text": "Dans la conception habituelle des fusions-acquisitions,"
+      },
+      {
+        "start": 100.5,
+        "end": 103.133,
+        "text": "la coopération entre égaux est rare."
+      },
+      {
+        "start": 104.666,
+        "end": 107.266,
+        "text": "Pourquoi Li Shufu, président de Geely, a-t-il choisi cette voie ?"
+      },
+      {
+        "start": 109.5,
+        "end": 113.333,
+        "text": "Je pense que le progrès de la civilisation humaine"
+      },
+      {
+        "start": 113.866,
+        "end": 115.9,
+        "text": "est un processus subtil,"
+      },
+      {
+        "start": 116.233,
+        "end": 119.733,
+        "text": "qui ne peut pas être imposé."
+      },
+      {
+        "start": 119.733,
+        "end": 121.5,
+        "text": "Forcer"
+      },
+      {
+        "start": 121.533,
+        "end": 123.066,
+        "text": "l’intégration n’est pas la solution."
+      },
+      {
+        "start": 123.066,
+        "end": 124.5,
+        "text": "Sur cette question,"
+      },
+      {
+        "start": 124.6,
+        "end": 127.233,
+        "text": "nous adoptons une approche très simple."
+      },
+      {
+        "start": 127.233,
+        "end": 130.3,
+        "text": "Nous ne forçons pas l’intégration,"
+      },
+      {
+        "start": 130.3,
+        "end": 133.833,
+        "text": "et nous ne nous hâtons pas de"
+      },
+      {
+        "start": 135.233,
+        "end": 137.1,
+        "text": "fusionner les deux cultures."
+      },
+      {
+        "start": 137.933,
+        "end": 140.233,
+        "text": "Quelles que soient les suppositions,"
+      },
+      {
+        "start": 140.3,
+        "end": 143.066,
+        "text": "laisser les équipes de Volvo gérer leur entreprise a largement apaisé"
+      },
+      {
+        "start": 143.066,
+        "end": 146.5,
+        "text": "les inquiétudes des employés de Volvo."
+      },
+      {
+        "start": 146.5,
+        "end": 150.266,
+        "text": "« Geely reste Geely et Volvo reste Volvo » : c’est la meilleure façon de le dire."
+      },
+      {
+        "start": 150.433,
+        "end": 153.033,
+        "text": "On ne pourrait trouver meilleure comparaison."
+      },
+      {
+        "start": 153.033,
+        "end": 154.4,
+        "text": "C’est comme utiliser un couteau et une fourchette"
+      },
+      {
+        "start": 154.4,
+        "end": 155.666,
+        "text": "avec des baguettes."
+      },
+      {
+        "start": 155.9,
+        "end": 158.4,
+        "text": "Pourquoi les mélanger ? Qu’est-ce que cela apporterait ?"
+      },
+      {
+        "start": 158.4,
+        "end": 161.433,
+        "text": "Si l’on mélange couteau, fourchette et baguettes…"
+      },
+      {
+        "start": 161.433,
+        "end": 162.466,
+        "text": "Vous avez tout à fait raison."
+      },
+      {
+        "start": 162.7,
+        "end": 164.933,
+        "text": "Chacun a de grands atouts,"
+      },
+      {
+        "start": 165.2,
+        "end": 168.633,
+        "text": "et chacun convient à des aliments différents."
+      },
+      {
+        "start": 173.4,
+        "end": 174.9,
+        "text": "Stefan Jacoby,"
+      },
+      {
+        "start": 175.133,
+        "end": 178.0,
+        "text": "ce PDG autrefois raillé par les internautes chinois."
+      },
+      {
+        "start": 178.733,
+        "end": 179.8,
+        "text": "À ses yeux,"
+      },
+      {
+        "start": 179.9,
+        "end": 183.533,
+        "text": "Geely et Volvo ont chacune leurs caractéristiques"
+      },
+      {
+        "start": 183.6,
+        "end": 185.066,
+        "text": "et leur propre sagesse."
+      },
+      {
+        "start": 186.233,
+        "end": 189.6,
+        "text": "Préserver leur indépendance est le meilleur choix après une acquisition."
+      },
+      {
+        "start": 194.933,
+        "end": 198.633,
+        "text": "Entre entreprises chinoises et étrangères,"
+      },
+      {
+        "start": 198.633,
+        "end": 201.8,
+        "text": "les différences culturelles peuvent être importantes."
+      },
+      {
+        "start": 202.066,
+        "end": 205.933,
+        "text": "Je pense qu’après une acquisition,"
+      },
+      {
+        "start": 205.933,
+        "end": 208.633,
+        "text": "ne pas chercher une intégration complète"
+      },
+      {
+        "start": 208.633,
+        "end": 212.333,
+        "text": "peut être le meilleur choix à court terme."
+      }
+    ],
+    "ID": [
+      {
+        "start": 2.3,
+        "end": 4.133,
+        "text": "Di pinggiran Göteborg, Swedia,"
+      },
+      {
+        "start": 4.133,
+        "end": 5.9,
+        "text": "Thomas yang berusia 75 tahun"
+      },
+      {
+        "start": 6.0,
+        "end": 8.1,
+        "text": "hampir setiap hari mengendarai"
+      },
+      {
+        "start": 8.1,
+        "end": 11.066,
+        "text": "sedan Volvo miliknya yang hampir berusia 80 tahun"
+      },
+      {
+        "start": 11.066,
+        "end": 13.4,
+        "text": "di jalan pedesaan."
+      },
+      {
+        "start": 14.466,
+        "end": 16.9,
+        "text": "Di hati Thomas dan banyak orang Swedia,"
+      },
+      {
+        "start": 17.133,
+        "end": 19.7,
+        "text": "Volvo adalah kebanggaan yang bertahan lama."
+      },
+      {
+        "start": 19.933,
+        "end": 23.433,
+        "text": "Mereka memiliki ikatan emosional yang tak terpisahkan dengannya."
+      },
+      {
+        "start": 25.5,
+        "end": 26.3,
+        "text": "Volvo itu…"
+      },
+      {
+        "start": 27.533,
+        "end": 30.533,
+        "text": "Bagi kami, Volvo adalah merek"
+      },
+      {
+        "start": 30.6,
+        "end": 31.833,
+        "text": "yang dianggap sebagai harta nasional Swedia."
+      },
+      {
+        "start": 31.833,
+        "end": 34.433,
+        "text": "Volvo sangat berarti bagi banyak orang."
+      },
+      {
+        "start": 34.433,
+        "end": 35.333,
+        "text": "Ini mobil keluarga."
+      },
+      {
+        "start": 35.333,
+        "end": 37.033,
+        "text": "Mobil keluarga yang andal"
+      },
+      {
+        "start": 37.033,
+        "end": 39.233,
+        "text": "dan aman."
+      },
+      {
+        "start": 39.233,
+        "end": 40.466,
+        "text": "Menurut saya, Volvo"
+      },
+      {
+        "start": 40.466,
+        "end": 43.2,
+        "text": "kurang lebih sudah menjadi tradisi bagi keluarga Swedia."
+      },
+      {
+        "start": 43.2,
+        "end": 45.4,
+        "text": "Saat mencapai usia tertentu,"
+      },
+      {
+        "start": 45.4,
+        "end": 47.133,
+        "text": "Anda akan memiliki Volvo."
+      },
+      {
+        "start": 48.9,
+        "end": 52.2,
+        "text": "Dengan sejarah 80 tahun, Volvo menjadi simbol keselamatan mobil."
+      },
+      {
+        "start": 52.3,
+        "end": 54.2,
+        "text": "Volvo juga memiliki hubungan erat dengan organisasi serikat pekerja."
+      },
+      {
+        "start": 54.466,
+        "end": 56.233,
+        "text": "Merek industri nasional ini"
+      },
+      {
+        "start": 56.233,
+        "end": 58.3,
+        "text": "dianggap sebagai harta nasional Swedia."
+      },
+      {
+        "start": 59.066,
+        "end": 61.633,
+        "text": "Inilah bagian penting dari budaya Volvo."
+      },
+      {
+        "start": 61.7,
+        "end": 65.4,
+        "text": "Nilai budayanya jauh melampaui hal itu."
+      },
+      {
+        "start": 66.5,
+        "end": 69.733,
+        "text": "Bagaimana Geely, perusahaan swasta muda dari Tiongkok,"
+      },
+      {
+        "start": 69.8,
+        "end": 72.6,
+        "text": "sebaiknya mengelola Volvo?"
+      },
+      {
+        "start": 74.2,
+        "end": 76.233,
+        "text": "Volvo berasal dari Eropa Utara"
+      },
+      {
+        "start": 77.066,
+        "end": 78.333,
+        "text": "dan berakar kuat di Swedia."
+      },
+      {
+        "start": 79.033,
+        "end": 81.1,
+        "text": "Tanpa lingkungan khas ini,"
+      },
+      {
+        "start": 81.5,
+        "end": 83.8,
+        "text": "Volvo tidak akan lagi menjadi Volvo."
+      },
+      {
+        "start": 84.233,
+        "end": 86.7,
+        "text": "Masa depan mereka sebaiknya seperti hubungan antarsaudara,"
+      },
+      {
+        "start": 87.033,
+        "end": 89.266,
+        "text": "bukan hubungan ayah dan anak."
+      },
+      {
+        "start": 89.833,
+        "end": 91.233,
+        "text": "Kemitraan yang setara,"
+      },
+      {
+        "start": 91.266,
+        "end": 92.733,
+        "text": "bukan hubungan orang tua dan anak."
+      },
+      {
+        "start": 92.833,
+        "end": 96.4,
+        "text": "Pandangan ini mengejutkan banyak orang."
+      },
+      {
+        "start": 98.266,
+        "end": 100.466,
+        "text": "Dalam pemahaman umum tentang merger dan akuisisi,"
+      },
+      {
+        "start": 100.5,
+        "end": 103.133,
+        "text": "kerja sama setara jarang terjadi."
+      },
+      {
+        "start": 104.666,
+        "end": 107.266,
+        "text": "Mengapa Li Shufu, ketua Geely, memilih pendekatan ini?"
+      },
+      {
+        "start": 109.5,
+        "end": 113.333,
+        "text": "Menurut saya, kemajuan peradaban manusia"
+      },
+      {
+        "start": 113.866,
+        "end": 115.9,
+        "text": "berlangsung secara bertahap,"
+      },
+      {
+        "start": 116.233,
+        "end": 119.733,
+        "text": "bukan dengan paksaan."
+      },
+      {
+        "start": 119.733,
+        "end": 121.5,
+        "text": "Integrasi yang dipaksakan"
+      },
+      {
+        "start": 121.533,
+        "end": 123.066,
+        "text": "bukanlah jawabannya."
+      },
+      {
+        "start": 123.066,
+        "end": 124.5,
+        "text": "Dalam hal ini,"
+      },
+      {
+        "start": 124.6,
+        "end": 127.233,
+        "text": "kami memilih pendekatan yang sangat sederhana."
+      },
+      {
+        "start": 127.233,
+        "end": 130.3,
+        "text": "Kami tidak memaksakan integrasi,"
+      },
+      {
+        "start": 130.3,
+        "end": 133.833,
+        "text": "dan tidak terburu-buru untuk"
+      },
+      {
+        "start": 135.233,
+        "end": 137.1,
+        "text": "meleburkan kedua budaya."
+      },
+      {
+        "start": 137.933,
+        "end": 140.233,
+        "text": "Apa pun dugaan orang,"
+      },
+      {
+        "start": 140.3,
+        "end": 143.066,
+        "text": "membiarkan orang Volvo mengelola perusahaannya telah meredakan"
+      },
+      {
+        "start": 143.066,
+        "end": 146.5,
+        "text": "kekhawatiran para karyawan Volvo."
+      },
+      {
+        "start": 146.5,
+        "end": 150.266,
+        "text": "“Geely tetap Geely, Volvo tetap Volvo”—itulah cara terbaik untuk menjelaskannya."
+      },
+      {
+        "start": 150.433,
+        "end": 153.033,
+        "text": "Tidak ada perbandingan yang lebih tepat."
+      },
+      {
+        "start": 153.033,
+        "end": 154.4,
+        "text": "Seperti menggunakan pisau dan garpu"
+      },
+      {
+        "start": 154.4,
+        "end": 155.666,
+        "text": "bersama sumpit."
+      },
+      {
+        "start": 155.9,
+        "end": 158.4,
+        "text": "Mengapa harus dicampur? Apa hasilnya?"
+      },
+      {
+        "start": 158.4,
+        "end": 161.433,
+        "text": "Kalau pisau, garpu, dan sumpit digabungkan…"
+      },
+      {
+        "start": 161.433,
+        "end": 162.466,
+        "text": "Anda benar sekali."
+      },
+      {
+        "start": 162.7,
+        "end": 164.933,
+        "text": "Masing-masing memiliki keunggulan,"
+      },
+      {
+        "start": 165.2,
+        "end": 168.633,
+        "text": "dan cocok untuk jenis makanan yang berbeda."
+      },
+      {
+        "start": 173.4,
+        "end": 174.9,
+        "text": "Stefan Jacoby"
+      },
+      {
+        "start": 175.133,
+        "end": 178.0,
+        "text": "CEO yang pernah diejek warganet Tiongkok."
+      },
+      {
+        "start": 178.733,
+        "end": 179.8,
+        "text": "Menurutnya,"
+      },
+      {
+        "start": 179.9,
+        "end": 183.533,
+        "text": "Geely dan Volvo masing-masing punya ciri khas"
+      },
+      {
+        "start": 183.6,
+        "end": 185.066,
+        "text": "serta kebijaksanaan sendiri."
+      },
+      {
+        "start": 186.233,
+        "end": 189.6,
+        "text": "Mempertahankan kemandirian adalah pilihan terbaik setelah akuisisi."
+      },
+      {
+        "start": 194.933,
+        "end": 198.633,
+        "text": "Antara perusahaan Tiongkok dan perusahaan asing,"
+      },
+      {
+        "start": 198.633,
+        "end": 201.8,
+        "text": "perbedaan budaya bisa sangat besar."
+      },
+      {
+        "start": 202.066,
+        "end": 205.933,
+        "text": "Menurut saya, setelah akuisisi,"
+      },
+      {
+        "start": 205.933,
+        "end": 208.633,
+        "text": "tidak melakukan integrasi penuh"
+      },
+      {
+        "start": 208.633,
+        "end": 212.333,
+        "text": "mungkin merupakan pilihan terbaik dalam jangka pendek."
+      }
+    ],
+    "LAO": [
+      {
+        "start": 2.3,
+        "end": 4.133,
+        "text": "ຊານເມືອງເຢເຕບອຣີ ປະເທດສະວີເດັນ,"
+      },
+      {
+        "start": 4.133,
+        "end": 5.9,
+        "text": "ທ່ານ Thomas ອາຍຸ 75 ປີ"
+      },
+      {
+        "start": 6.0,
+        "end": 8.1,
+        "text": "ຂັບລົດຄັນນີ້ເກືອບທຸກມື້"
+      },
+      {
+        "start": 8.1,
+        "end": 11.066,
+        "text": "ລົດເກັງ Volvo ທີ່ມີອາຍຸເກືອບ 80 ປີຂອງລາວ"
+      },
+      {
+        "start": 11.066,
+        "end": 13.4,
+        "text": "ໄປຕາມຖະໜົນຊົນນະບົດ."
+      },
+      {
+        "start": 14.466,
+        "end": 16.9,
+        "text": "ໃນໃຈຂອງລາວ ແລະຊາວສະວີເດັນອີກຫຼາຍຄົນ,"
+      },
+      {
+        "start": 17.133,
+        "end": 19.7,
+        "text": "Volvo ເປັນຄວາມພູມໃຈທີ່ຍືນຍົງ."
+      },
+      {
+        "start": 19.933,
+        "end": 23.433,
+        "text": "ພວກເຂົາມີສາຍສຳພັນທາງໃຈກັບລົດຄັນນີ້ຢ່າງແຍກບໍ່ອອກ."
+      },
+      {
+        "start": 25.5,
+        "end": 26.3,
+        "text": "ມັນແມ່ນ—"
+      },
+      {
+        "start": 27.533,
+        "end": 30.533,
+        "text": "ພວກເຮົາຖືວ່າ Volvo ເປັນ"
+      },
+      {
+        "start": 30.6,
+        "end": 31.833,
+        "text": "ຍີ່ຫໍ້ລະດັບສົມບັດຂອງຊາດ,"
+      },
+      {
+        "start": 31.833,
+        "end": 34.433,
+        "text": "ຫຼືປະມານນັ້ນ. ມັນມີຄວາມໝາຍຫຼາຍຕໍ່ຜູ້ຄົນ."
+      },
+      {
+        "start": 34.433,
+        "end": 35.333,
+        "text": "ມັນເປັນລົດຄອບຄົວ."
+      },
+      {
+        "start": 35.333,
+        "end": 37.033,
+        "text": "ເປັນລົດຄອບຄົວທີ່ເຊື່ອໃຈໄດ້"
+      },
+      {
+        "start": 37.033,
+        "end": 39.233,
+        "text": "ແລະປອດໄພ."
+      },
+      {
+        "start": 39.233,
+        "end": 40.466,
+        "text": "ຂ້ອຍຄິດວ່າມັນ"
+      },
+      {
+        "start": 40.466,
+        "end": 43.2,
+        "text": "ເກືອບຈະເປັນປະເພນີຂອງຄອບຄົວສະວີເດັນ."
+      },
+      {
+        "start": 43.2,
+        "end": 45.4,
+        "text": "ເມື່ອເຖິງໄວທີ່ເໝາະສົມ,"
+      },
+      {
+        "start": 45.4,
+        "end": 47.133,
+        "text": "ທ່ານກໍຈະມີລົດ Volvo."
+      },
+      {
+        "start": 48.9,
+        "end": 52.2,
+        "text": "ດ້ວຍປະຫວັດຍາວນານ 80 ປີ Volvo ເປັນຕົວແທນຄວາມປອດໄພຂອງລົດ."
+      },
+      {
+        "start": 52.3,
+        "end": 54.2,
+        "text": "ຍັງມີຄວາມສຳພັນໃກ້ຊິດກັບອົງການສະຫະພັນແຮງງານ."
+      },
+      {
+        "start": 54.466,
+        "end": 56.233,
+        "text": "ຍີ່ຫໍ້ອຸດສາຫະກຳແຫ່ງຊາດນີ້"
+      },
+      {
+        "start": 56.233,
+        "end": 58.3,
+        "text": "ຖືກມອງວ່າເປັນສົມບັດຂອງຊາດສະວີເດັນ."
+      },
+      {
+        "start": 59.066,
+        "end": 61.633,
+        "text": "ນີ້ແມ່ນສ່ວນສຳຄັນຂອງວັດທະນະທຳ Volvo."
+      },
+      {
+        "start": 61.7,
+        "end": 65.4,
+        "text": "ຄຸນຄ່າທາງວັດທະນະທຳຂອງມັນຍັງລຶກຊຶ້ງກວ່ານັ້ນຫຼາຍ."
+      },
+      {
+        "start": 66.5,
+        "end": 69.733,
+        "text": "Geely ເຊິ່ງເປັນວິສາຫະກິດເອກະຊົນລຸ້ນໃໝ່ຂອງຈີນ,"
+      },
+      {
+        "start": 69.8,
+        "end": 72.6,
+        "text": "ຄວນບໍລິຫານ Volvo ແນວໃດ?"
+      },
+      {
+        "start": 74.2,
+        "end": 76.233,
+        "text": "Volvo ມາຈາກເອີຣົບເໜືອ"
+      },
+      {
+        "start": 77.066,
+        "end": 78.333,
+        "text": "ແລະມີຮາກຖານເລິກຢູ່ໃນສະວີເດັນ."
+      },
+      {
+        "start": 79.033,
+        "end": 81.1,
+        "text": "ຫາກຂາດສະພາບແວດລ້ອມອັນເປັນເອກະລັກນີ້,"
+      },
+      {
+        "start": 81.5,
+        "end": 83.8,
+        "text": "Volvo ກໍຈະບໍ່ແມ່ນ Volvo ອີກຕໍ່ໄປ."
+      },
+      {
+        "start": 84.233,
+        "end": 86.7,
+        "text": "ອະນາຄົດຄວນເປັນຄວາມສຳພັນແບບພີ່ນ້ອງ,"
+      },
+      {
+        "start": 87.033,
+        "end": 89.266,
+        "text": "ບໍ່ແມ່ນພໍ່ກັບລູກ."
+      },
+      {
+        "start": 89.833,
+        "end": 91.233,
+        "text": "ເປັນຄູ່ຮ່ວມມືທີ່ເທົ່າທຽມກັນ,"
+      },
+      {
+        "start": 91.266,
+        "end": 92.733,
+        "text": "ບໍ່ແມ່ນຄວາມສຳພັນແບບພໍ່ແມ່ກັບລູກ."
+      },
+      {
+        "start": 92.833,
+        "end": 96.4,
+        "text": "ແນວຄິດນີ້ເຮັດໃຫ້ຫຼາຍຄົນປະຫຼາດໃຈ."
+      },
+      {
+        "start": 98.266,
+        "end": 100.466,
+        "text": "ໃນຄວາມເຂົ້າໃຈທົ່ວໄປກ່ຽວກັບການຄວບລວມກິດຈະການ,"
+      },
+      {
+        "start": 100.5,
+        "end": 103.133,
+        "text": "ການຮ່ວມມືແບບເທົ່າທຽມກັນພົບໄດ້ບໍ່ເລື້ອຍ."
+      },
+      {
+        "start": 104.666,
+        "end": 107.266,
+        "text": "ເປັນຫຍັງປະທານ Geely ຫຼີຊູຟູຈຶ່ງເລືອກວິທີນີ້?"
+      },
+      {
+        "start": 109.5,
+        "end": 113.333,
+        "text": "ຂ້ອຍຄິດວ່າຄວາມກ້າວໜ້າຂອງອາລິຍະທຳມະນຸດ"
+      },
+      {
+        "start": 113.866,
+        "end": 115.9,
+        "text": "ເປັນຂະບວນການຄ່ອຍເປັນຄ່ອຍໄປ,"
+      },
+      {
+        "start": 116.233,
+        "end": 119.733,
+        "text": "ບໍ່ສາມາດບັງຄັບໄດ້."
+      },
+      {
+        "start": 119.733,
+        "end": 121.5,
+        "text": "ການບັງຄັບ"
+      },
+      {
+        "start": 121.533,
+        "end": 123.066,
+        "text": "ໃຫ້ປະສົມປະສານກັນບໍ່ແມ່ນຄຳຕອບ."
+      },
+      {
+        "start": 123.066,
+        "end": 124.5,
+        "text": "ສຳລັບເລື່ອງນີ້,"
+      },
+      {
+        "start": 124.6,
+        "end": 127.233,
+        "text": "ພວກເຮົາໃຊ້ແນວທາງທີ່ງ່າຍຫຼາຍ."
+      },
+      {
+        "start": 127.233,
+        "end": 130.3,
+        "text": "ພວກເຮົາບໍ່ບັງຄັບການລວມກັນ,"
+      },
+      {
+        "start": 130.3,
+        "end": 133.833,
+        "text": "ແລະບໍ່ຮີບຮ້ອນທີ່ຈະ"
+      },
+      {
+        "start": 135.233,
+        "end": 137.1,
+        "text": "ປະສົມວັດທະນະທຳທັງສອງເຂົ້າກັນ."
+      },
+      {
+        "start": 137.933,
+        "end": 140.233,
+        "text": "ບໍ່ວ່າຜູ້ຄົນຈະຄາດເດົາແນວໃດ,"
+      },
+      {
+        "start": 140.3,
+        "end": 143.066,
+        "text": "ການໃຫ້ຄົນຂອງ Volvo ບໍລິຫານບໍລິສັດໄດ້ຊ່ວຍບັນເທົາ"
+      },
+      {
+        "start": 143.066,
+        "end": 146.5,
+        "text": "ຄວາມກັງວົນຂອງພະນັກງານ Volvo."
+      },
+      {
+        "start": 146.5,
+        "end": 150.266,
+        "text": "“Geely ກໍແມ່ນ Geely ແລະ Volvo ກໍແມ່ນ Volvo”—ນີ້ແມ່ນຄຳອະທິບາຍທີ່ດີທີ່ສຸດ."
+      },
+      {
+        "start": 150.433,
+        "end": 153.033,
+        "text": "ຄົງບໍ່ມີການປຽບທຽບໃດທີ່ເໝາະກວ່ານີ້."
+      },
+      {
+        "start": 153.033,
+        "end": 154.4,
+        "text": "ມັນຄືການໃຊ້ມີດກັບສ້ອມ"
+      },
+      {
+        "start": 154.4,
+        "end": 155.666,
+        "text": "ຄູ່ກັບຕະກຽບ."
+      },
+      {
+        "start": 155.9,
+        "end": 158.4,
+        "text": "ຈະເອົາມາປົນກັນເຮັດຫຍັງ? ຈະໄດ້ຫຍັງ?"
+      },
+      {
+        "start": 158.4,
+        "end": 161.433,
+        "text": "ຖ້າເອົາມີດ ສ້ອມ ແລະຕະກຽບມາລວມກັນ…"
+      },
+      {
+        "start": 161.433,
+        "end": 162.466,
+        "text": "ທ່ານເວົ້າຖືກທີ່ສຸດ."
+      },
+      {
+        "start": 162.7,
+        "end": 164.933,
+        "text": "ແຕ່ລະຢ່າງມີຈຸດແຂງຂອງຕົນ,"
+      },
+      {
+        "start": 165.2,
+        "end": 168.633,
+        "text": "ແລະເໝາະກັບອາຫານຄົນລະປະເພດ."
+      },
+      {
+        "start": 173.4,
+        "end": 174.9,
+        "text": "Stefan Jacoby"
+      },
+      {
+        "start": 175.133,
+        "end": 178.0,
+        "text": "ຜູ້ບໍລິຫານທີ່ເຄີຍຖືກຊາວເນັດຈີນລໍ້ລຽນ."
+      },
+      {
+        "start": 178.733,
+        "end": 179.8,
+        "text": "ໃນມຸມມອງຂອງລາວ,"
+      },
+      {
+        "start": 179.9,
+        "end": 183.533,
+        "text": "Geely ແລະ Volvo ຕ່າງກໍມີເອກະລັກຂອງຕົນ"
+      },
+      {
+        "start": 183.6,
+        "end": 185.066,
+        "text": "ແລະມີປັນຍາຂອງຕົນ."
+      },
+      {
+        "start": 186.233,
+        "end": 189.6,
+        "text": "ຫຼັງຊື້ກິດຈະການ ຄວນໃຫ້ທັງສອງບໍລິຫານຢ່າງອິດສະຫຼະ"
+      },
+      {
+        "start": 194.933,
+        "end": 198.633,
+        "text": "ລະຫວ່າງບໍລິສັດຈີນ ແລະບໍລິສັດຕ່າງປະເທດ,"
+      },
+      {
+        "start": 198.633,
+        "end": 201.8,
+        "text": "ຄວາມແຕກຕ່າງທາງວັດທະນະທຳອາດຈະຫຼາຍ."
+      },
+      {
+        "start": 202.066,
+        "end": 205.933,
+        "text": "ຂ້ອຍຄິດວ່າຫຼັງການຊື້ກິດຈະການ,"
+      },
+      {
+        "start": 205.933,
+        "end": 208.633,
+        "text": "ການບໍ່ລວມອົງກອນຢ່າງເຕັມຮູບແບບ"
+      },
+      {
+        "start": 208.633,
+        "end": 212.333,
+        "text": "ອາດເປັນທາງເລືອກທີ່ດີກວ່າໃນໄລຍະສັ້ນ."
+      }
+    ],
+    "UR": [
+      {
+        "start": 2.3,
+        "end": 4.133,
+        "text": "سویڈن کے شہر گوتھنبرگ کے مضافات میں،"
+      },
+      {
+        "start": 4.133,
+        "end": 5.9,
+        "text": "پچہتر سالہ تھامس"
+      },
+      {
+        "start": 6.0,
+        "end": 8.1,
+        "text": "تقریباً ہر روز"
+      },
+      {
+        "start": 8.1,
+        "end": 11.066,
+        "text": "اپنی لگ بھگ اسی سال پرانی وولوو سیڈان"
+      },
+      {
+        "start": 11.066,
+        "end": 13.4,
+        "text": "دیہی سڑکوں پر چلاتے ہیں۔"
+      },
+      {
+        "start": 14.466,
+        "end": 16.9,
+        "text": "ان کے اور بہت سے سویڈش لوگوں کے دل میں،"
+      },
+      {
+        "start": 17.133,
+        "end": 19.7,
+        "text": "وولوو دیرپا فخر کی علامت ہے۔"
+      },
+      {
+        "start": 19.933,
+        "end": 23.433,
+        "text": "ان کا اس گاڑی سے گہرا جذباتی تعلق ہے۔"
+      },
+      {
+        "start": 25.5,
+        "end": 26.3,
+        "text": "یہ—"
+      },
+      {
+        "start": 27.533,
+        "end": 30.533,
+        "text": "ہمارے نزدیک وولوو"
+      },
+      {
+        "start": 30.6,
+        "end": 31.833,
+        "text": "قومی ورثے جیسا ایک برانڈ ہے،"
+      },
+      {
+        "start": 31.833,
+        "end": 34.433,
+        "text": "یا کچھ ایسا ہی؛ لوگوں کے لیے اس کی بڑی اہمیت ہے۔"
+      },
+      {
+        "start": 34.433,
+        "end": 35.333,
+        "text": "یہ ایک خاندانی گاڑی ہے۔"
+      },
+      {
+        "start": 35.333,
+        "end": 37.033,
+        "text": "ایک قابلِ اعتماد خاندانی گاڑی"
+      },
+      {
+        "start": 37.033,
+        "end": 39.233,
+        "text": "اور محفوظ بھی۔"
+      },
+      {
+        "start": 39.233,
+        "end": 40.466,
+        "text": "میرے خیال میں یہ"
+      },
+      {
+        "start": 40.466,
+        "end": 43.2,
+        "text": "سویڈش خاندانوں کی روایت بن چکی ہے۔"
+      },
+      {
+        "start": 43.2,
+        "end": 45.4,
+        "text": "جب آپ ایک خاص عمر کو پہنچتے ہیں،"
+      },
+      {
+        "start": 45.4,
+        "end": 47.133,
+        "text": "تو آپ کے پاس وولوو ہوتی ہے۔"
+      },
+      {
+        "start": 48.9,
+        "end": 52.2,
+        "text": "اسی سالہ تاریخ کے ساتھ، وولوو گاڑیوں کی حفاظت کی علامت ہے۔"
+      },
+      {
+        "start": 52.3,
+        "end": 54.2,
+        "text": "اس کے مزدور یونینوں کے ساتھ بھی قریبی روابط ہیں۔"
+      },
+      {
+        "start": 54.466,
+        "end": 56.233,
+        "text": "یہ قومی صنعتی برانڈ"
+      },
+      {
+        "start": 56.233,
+        "end": 58.3,
+        "text": "سویڈن کا قومی ورثہ سمجھا جاتا ہے۔"
+      },
+      {
+        "start": 59.066,
+        "end": 61.633,
+        "text": "یہ وولوو کی ثقافت کا ایک اہم حصہ ہے۔"
+      },
+      {
+        "start": 61.7,
+        "end": 65.4,
+        "text": "اس کی ثقافتی قدر اس سے کہیں زیادہ گہری ہے۔"
+      },
+      {
+        "start": 66.5,
+        "end": 69.733,
+        "text": "چین کی نسبتاً نئی نجی کمپنی جیلی"
+      },
+      {
+        "start": 69.8,
+        "end": 72.6,
+        "text": "وولوو کو کیسے چلائے؟"
+      },
+      {
+        "start": 74.2,
+        "end": 76.233,
+        "text": "وولوو کا تعلق شمالی یورپ سے ہے"
+      },
+      {
+        "start": 77.066,
+        "end": 78.333,
+        "text": "اور اس کی جڑیں سویڈن میں گہری ہیں۔"
+      },
+      {
+        "start": 79.033,
+        "end": 81.1,
+        "text": "اس خاص ماحول کے بغیر،"
+      },
+      {
+        "start": 81.5,
+        "end": 83.8,
+        "text": "وولوو، وولوو نہیں رہے گی۔"
+      },
+      {
+        "start": 84.233,
+        "end": 86.7,
+        "text": "ان کا مستقبل بھائیوں جیسے تعلق پر مبنی ہونا چاہیے،"
+      },
+      {
+        "start": 87.033,
+        "end": 89.266,
+        "text": "باپ بیٹے جیسے تعلق پر نہیں۔"
+      },
+      {
+        "start": 89.833,
+        "end": 91.233,
+        "text": "یہ برابر کے شراکت داروں کا رشتہ ہو،"
+      },
+      {
+        "start": 91.266,
+        "end": 92.733,
+        "text": "والدین اور اولاد کا نہیں۔"
+      },
+      {
+        "start": 92.833,
+        "end": 96.4,
+        "text": "اس خیال نے بہت سے لوگوں کو حیران کیا۔"
+      },
+      {
+        "start": 98.266,
+        "end": 100.466,
+        "text": "انضمام اور حصول کے عام تصور میں،"
+      },
+      {
+        "start": 100.5,
+        "end": 103.133,
+        "text": "برابری پر مبنی تعاون کم ہی دکھائی دیتا ہے۔"
+      },
+      {
+        "start": 104.666,
+        "end": 107.266,
+        "text": "جیلی کے چیئرمین لی شوفو نے یہ راستہ کیوں چنا؟"
+      },
+      {
+        "start": 109.5,
+        "end": 113.333,
+        "text": "میرے خیال میں انسانی تہذیب کی ترقی"
+      },
+      {
+        "start": 113.866,
+        "end": 115.9,
+        "text": "ایک بتدریج عمل ہے،"
+      },
+      {
+        "start": 116.233,
+        "end": 119.733,
+        "text": "اسے زبردستی نہیں کیا جا سکتا۔"
+      },
+      {
+        "start": 119.733,
+        "end": 121.5,
+        "text": "زبردستی"
+      },
+      {
+        "start": 121.533,
+        "end": 123.066,
+        "text": "انضمام کرنا درست راستہ نہیں۔"
+      },
+      {
+        "start": 123.066,
+        "end": 124.5,
+        "text": "اس معاملے میں،"
+      },
+      {
+        "start": 124.6,
+        "end": 127.233,
+        "text": "ہم نے ایک بہت سادہ طریقہ اپنایا۔"
+      },
+      {
+        "start": 127.233,
+        "end": 130.3,
+        "text": "ہم زبردستی انضمام نہیں کرتے،"
+      },
+      {
+        "start": 130.3,
+        "end": 133.833,
+        "text": "اور جلدی نہیں کرتے کہ"
+      },
+      {
+        "start": 135.233,
+        "end": 137.1,
+        "text": "دونوں ثقافتوں کو یکجا کر دیں۔"
+      },
+      {
+        "start": 137.933,
+        "end": 140.233,
+        "text": "لوگ جو بھی اندازے لگائیں،"
+      },
+      {
+        "start": 140.3,
+        "end": 143.066,
+        "text": "وولوو کا انتظام اسی کے عملے کے پاس رہنے سے"
+      },
+      {
+        "start": 143.066,
+        "end": 146.5,
+        "text": "ملازمین کی تشویش کافی کم ہوئی ہے۔"
+      },
+      {
+        "start": 146.5,
+        "end": 150.266,
+        "text": "“جیلی، جیلی ہے اور وولوو، وولوو”—اسے بیان کرنے کا یہی بہترین طریقہ ہے۔"
+      },
+      {
+        "start": 150.433,
+        "end": 153.033,
+        "text": "اس سے بہتر مثال شاید نہیں مل سکتی۔"
+      },
+      {
+        "start": 153.033,
+        "end": 154.4,
+        "text": "یہ چاقو اور کانٹے کے ساتھ"
+      },
+      {
+        "start": 154.4,
+        "end": 155.666,
+        "text": "چینی چاپ اسٹکس استعمال کرنے جیسا ہے۔"
+      },
+      {
+        "start": 155.9,
+        "end": 158.4,
+        "text": "انہیں ملانے کی کیا ضرورت؟ اس سے کیا حاصل ہوگا؟"
+      },
+      {
+        "start": 158.4,
+        "end": 161.433,
+        "text": "اگر چاقو، کانٹا اور چاپ اسٹکس اکٹھے کر دیے جائیں…"
+      },
+      {
+        "start": 161.433,
+        "end": 162.466,
+        "text": "آپ بالکل درست کہتے ہیں۔"
+      },
+      {
+        "start": 162.7,
+        "end": 164.933,
+        "text": "ہر ایک کی اپنی خوبیاں ہیں،"
+      },
+      {
+        "start": 165.2,
+        "end": 168.633,
+        "text": "اور ہر ایک مختلف کھانوں کے لیے موزوں ہے۔"
+      },
+      {
+        "start": 173.4,
+        "end": 174.9,
+        "text": "اسٹیفان یاکوبی"
+      },
+      {
+        "start": 175.133,
+        "end": 178.0,
+        "text": "وہ چیف ایگزیکٹو جن کا کبھی چینی انٹرنیٹ صارفین نے مذاق اڑایا۔"
+      },
+      {
+        "start": 178.733,
+        "end": 179.8,
+        "text": "ان کے خیال میں،"
+      },
+      {
+        "start": 179.9,
+        "end": 183.533,
+        "text": "جیلی اور وولوو کی اپنی اپنی خصوصیات ہیں"
+      },
+      {
+        "start": 183.6,
+        "end": 185.066,
+        "text": "اور اپنی اپنی بصیرت بھی۔"
+      },
+      {
+        "start": 186.233,
+        "end": 189.6,
+        "text": "خریداری کے بعد دونوں اداروں کی خودمختاری برقرار رکھنا بہتر ہے۔"
+      },
+      {
+        "start": 194.933,
+        "end": 198.633,
+        "text": "چینی اور غیر ملکی کمپنیوں کے درمیان،"
+      },
+      {
+        "start": 198.633,
+        "end": 201.8,
+        "text": "ثقافتی فرق بہت زیادہ ہو سکتا ہے۔"
+      },
+      {
+        "start": 202.066,
+        "end": 205.933,
+        "text": "میرے خیال میں حصول کے بعد،"
+      },
+      {
+        "start": 205.933,
+        "end": 208.633,
+        "text": "مکمل انضمام کی کوشش نہ کرنا"
+      },
+      {
+        "start": 208.633,
+        "end": 212.333,
+        "text": "مختصر مدت میں بہتر انتخاب ہو سکتا ہے۔"
+      }
+    ]
+  }
+}

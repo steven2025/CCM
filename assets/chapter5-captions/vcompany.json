@@ -1,0 +1,5005 @@
+{
+  "meta": {
+    "defaultLanguage": "NONE",
+    "languages": {
+      "EN": "English",
+      "ZH": "中文",
+      "TH": "ไทย",
+      "FR": "Français",
+      "ID": "Bahasa Indonesia",
+      "LAO": "ລາວ",
+      "UR": "اردو"
+    },
+    "sourceLanguages": [
+      "ZH"
+    ],
+    "translationStatus": "Draft translations. Audio review pending.",
+    "reviewCues": []
+  },
+  "subtitles": {
+    "EN": [
+      {
+        "start": 0.333,
+        "end": 2.466,
+        "text": "Shanghai, an office building."
+      },
+      {
+        "start": 2.666,
+        "end": 6.5,
+        "text": "On the ninth floor was Teenie Weenie, formerly owned by Korea’s E-Land Group."
+      },
+      {
+        "start": 6.733,
+        "end": 10.333,
+        "text": "Chinese apparel company VGRASS moved into the tenth floor."
+      },
+      {
+        "start": 10.6,
+        "end": 14.7,
+        "text": "In 2017, VGRASS acquired Teenie Weenie’s China business."
+      },
+      {
+        "start": 14.866,
+        "end": 18.333,
+        "text": "It aimed to expand from premium womenswear into mass-market casual wear."
+      },
+      {
+        "start": 18.733,
+        "end": 21.8,
+        "text": "The buyer had only about a third of the target’s assets"
+      },
+      {
+        "start": 21.933,
+        "end": 24.1,
+        "text": "and was under pressure from acquisition debt."
+      },
+      {
+        "start": 25.866,
+        "end": 26.666,
+        "text": "In June,"
+      },
+      {
+        "start": 26.766,
+        "end": 30.0,
+        "text": "HR manager Chen De carried his office supplies upstairs."
+      },
+      {
+        "start": 30.266,
+        "end": 31.9,
+        "text": "The companies merged their functional departments"
+      },
+      {
+        "start": 32.066,
+        "end": 33.733,
+        "text": "and organized operations by brand."
+      },
+      {
+        "start": 33.9,
+        "end": 35.733,
+        "text": "He would help design a shared HR system"
+      },
+      {
+        "start": 35.733,
+        "end": 37.4,
+        "text": "that both teams could use."
+      },
+      {
+        "start": 37.766,
+        "end": 39.333,
+        "text": "In this case, we call"
+      },
+      {
+        "start": 39.366,
+        "end": 42.2,
+        "text": "the former VGRASS team the Chinese team"
+      },
+      {
+        "start": 42.5,
+        "end": 45.866,
+        "text": "and the former Teenie Weenie team the Korean team."
+      },
+      {
+        "start": 46.266,
+        "end": 48.1,
+        "text": "These labels describe management backgrounds,"
+      },
+      {
+        "start": 48.1,
+        "end": 49.366,
+        "text": "not employee nationality."
+      },
+      {
+        "start": 49.9,
+        "end": 53.066,
+        "text": "The Korean team included Chinese employees like Chen De."
+      },
+      {
+        "start": 53.333,
+        "end": 54.5,
+        "text": "To ease the transition,"
+      },
+      {
+        "start": 54.566,
+        "end": 56.2,
+        "text": "the company signed a job security agreement."
+      },
+      {
+        "start": 56.3,
+        "end": 57.8,
+        "text": "It pledged no layoffs for three to four years"
+      },
+      {
+        "start": 58.066,
+        "end": 61.1,
+        "text": "and no fundamental changes to pay or other key policies."
+      },
+      {
+        "start": 61.3,
+        "end": 62.533,
+        "text": "Employees gained security,"
+      },
+      {
+        "start": 62.7,
+        "end": 64.133,
+        "text": "and the company gained time for integration."
+      },
+      {
+        "start": 64.266,
+        "end": 65.866,
+        "text": "But would sharing an office"
+      },
+      {
+        "start": 66.0,
+        "end": 67.766,
+        "text": "mean people could work together smoothly?"
+      },
+      {
+        "start": 70.033,
+        "end": 73.3,
+        "text": "The Korean team prepared data before meetings,"
+      },
+      {
+        "start": 73.4,
+        "end": 74.4,
+        "text": "reported in turn,"
+      },
+      {
+        "start": 74.533,
+        "end": 76.0,
+        "text": "listened to managers’ feedback"
+      },
+      {
+        "start": 76.2,
+        "end": 77.533,
+        "text": "and rarely commented further."
+      },
+      {
+        "start": 77.9,
+        "end": 80.0,
+        "text": "The Chinese team preferred spontaneous discussion."
+      },
+      {
+        "start": 80.033,
+        "end": 81.133,
+        "text": "Everyone spoke,"
+      },
+      {
+        "start": 81.3,
+        "end": 83.133,
+        "text": "sometimes debating all afternoon."
+      },
+      {
+        "start": 83.2,
+        "end": 84.9,
+        "text": "One side felt discussions took too long."
+      },
+      {
+        "start": 84.966,
+        "end": 86.566,
+        "text": "The other waited for colleagues to speak up."
+      },
+      {
+        "start": 86.833,
+        "end": 88.633,
+        "text": "Even targets meant different things."
+      },
+      {
+        "start": 88.933,
+        "end": 91.966,
+        "text": "The Korean team saw ambitious targets as aspirations and personal challenges."
+      },
+      {
+        "start": 92.166,
+        "end": 94.633,
+        "text": "The Chinese team negotiated targets based on actual capacity."
+      },
+      {
+        "start": 94.7,
+        "end": 96.1,
+        "text": "Once agreed, targets had to be met."
+      },
+      {
+        "start": 96.333,
+        "end": 97.566,
+        "text": "After attendance rules were standardized,"
+      },
+      {
+        "start": 97.733,
+        "end": 101.033,
+        "text": "the Korean team stopped morning reading and exercise."
+      },
+      {
+        "start": 101.2,
+        "end": 103.6,
+        "text": "At first, people enjoyed sleeping longer."
+      },
+      {
+        "start": 103.733,
+        "end": 105.533,
+        "text": "Later, they missed the energy of the old routine."
+      },
+      {
+        "start": 105.9,
+        "end": 107.2,
+        "text": "A year-end survey showed"
+      },
+      {
+        "start": 107.366,
+        "end": 110.166,
+        "text": "employees were still unsure about the new organization’s values."
+      },
+      {
+        "start": 114.966,
+        "end": 118.566,
+        "text": "Before restructuring, the Korean team had 20 stores in one Shanghai district."
+      },
+      {
+        "start": 118.833,
+        "end": 120.8,
+        "text": "Womenswear, menswear and childrenswear"
+      },
+      {
+        "start": 120.9,
+        "end": 122.533,
+        "text": "all came under one regional manager."
+      },
+      {
+        "start": 122.733,
+        "end": 125.766,
+        "text": "Splitting operations by sub-brand required three managers at that level."
+      },
+      {
+        "start": 125.966,
+        "end": 127.833,
+        "text": "The original manager’s responsibilities shrank,"
+      },
+      {
+        "start": 127.933,
+        "end": 129.366,
+        "text": "yet the organization lacked managers"
+      },
+      {
+        "start": 129.533,
+        "end": 131.233,
+        "text": "and staffing costs rose."
+      },
+      {
+        "start": 131.366,
+        "end": 132.633,
+        "text": "Job grades were hard to reconcile too."
+      },
+      {
+        "start": 132.9,
+        "end": 135.6,
+        "text": "The Chinese team required a real vacancy for promotion."
+      },
+      {
+        "start": 135.933,
+        "end": 137.5,
+        "text": "The Korean team valued recognition of competence."
+      },
+      {
+        "start": 137.833,
+        "end": 139.4,
+        "text": "Even with little change in duties,"
+      },
+      {
+        "start": 139.4,
+        "end": 140.833,
+        "text": "employees could move up a grade."
+      },
+      {
+        "start": 141.2,
+        "end": 143.0,
+        "text": "Once the systems merged,"
+      },
+      {
+        "start": 143.133,
+        "end": 144.7,
+        "text": "which grade would each person receive?"
+      },
+      {
+        "start": 144.8,
+        "end": 146.333,
+        "text": "Who could still advance?"
+      },
+      {
+        "start": 146.566,
+        "end": 150.233,
+        "text": "Titles affected income, authority, responsibilities and career prospects."
+      },
+      {
+        "start": 152.833,
+        "end": 154.533,
+        "text": "Bonuses were calculated in two ways."
+      },
+      {
+        "start": 154.766,
+        "end": 157.533,
+        "text": "The Korean team set a bonus pool based on business performance,"
+      },
+      {
+        "start": 157.766,
+        "end": 160.833,
+        "text": "then allocated it using forced distribution of performance ratings."
+      },
+      {
+        "start": 160.866,
+        "end": 162.333,
+        "text": "Bonuses varied considerably from year to year."
+      },
+      {
+        "start": 162.433,
+        "end": 165.4,
+        "text": "The Chinese team totaled individual target bonuses at the start of the year"
+      },
+      {
+        "start": 165.566,
+        "end": 167.6,
+        "text": "and adjusted payouts based on year-end appraisals."
+      },
+      {
+        "start": 167.6,
+        "end": 168.566,
+        "text": "Payouts were relatively stable."
+      },
+      {
+        "start": 168.733,
+        "end": 169.866,
+        "text": "Changing the formula"
+      },
+      {
+        "start": 170.2,
+        "end": 171.633,
+        "text": "could change how much employees"
+      },
+      {
+        "start": 171.633,
+        "end": 173.766,
+        "text": "expected to receive."
+      },
+      {
+        "start": 174.0,
+        "end": 175.533,
+        "text": "There were also pay gaps."
+      },
+      {
+        "start": 175.8,
+        "end": 179.033,
+        "text": "Among middle managers at the same grade, Korean nationals"
+      },
+      {
+        "start": 179.033,
+        "end": 182.0,
+        "text": "received several times the compensation of Chinese nationals."
+      },
+      {
+        "start": 182.2,
+        "end": 185.633,
+        "text": "This included expatriate allowances for housing and education."
+      },
+      {
+        "start": 186.133,
+        "end": 189.233,
+        "text": "The packages had been benchmarked against the Korean market."
+      },
+      {
+        "start": 189.433,
+        "end": 190.866,
+        "text": "With a new owner,"
+      },
+      {
+        "start": 191.0,
+        "end": 193.433,
+        "text": "would people still accept the gap?"
+      },
+      {
+        "start": 195.033,
+        "end": 197.133,
+        "text": "Harmonizing benefits was just as difficult."
+      },
+      {
+        "start": 197.433,
+        "end": 199.566,
+        "text": "The Chinese team envied benefits such as"
+      },
+      {
+        "start": 199.566,
+        "end": 201.866,
+        "text": "family health checks and scholarships for children."
+      },
+      {
+        "start": 202.266,
+        "end": 203.733,
+        "text": "The Korean team worried"
+      },
+      {
+        "start": 203.9,
+        "end": 206.933,
+        "text": "that harmonization might reduce their benefits."
+      },
+      {
+        "start": 207.133,
+        "end": 208.066,
+        "text": "If benefits improved,"
+      },
+      {
+        "start": 208.166,
+        "end": 209.766,
+        "text": "how would the company cover the cost?"
+      },
+      {
+        "start": 209.966,
+        "end": 210.9,
+        "text": "If benefits were cut,"
+      },
+      {
+        "start": 211.033,
+        "end": 212.433,
+        "text": "would employees accept it?"
+      },
+      {
+        "start": 212.633,
+        "end": 214.633,
+        "text": "If differences remained, how could management address"
+      },
+      {
+        "start": 214.633,
+        "end": 216.166,
+        "text": "employees’ expectations of fairness?"
+      },
+      {
+        "start": 216.533,
+        "end": 218.866,
+        "text": "Chen De had to balance fairness and retention"
+      },
+      {
+        "start": 218.966,
+        "end": 220.3,
+        "text": "with cost control"
+      },
+      {
+        "start": 220.433,
+        "end": 221.966,
+        "text": "and honor commitments made for the transition."
+      },
+      {
+        "start": 222.433,
+        "end": 225.066,
+        "text": "Pay, bonuses, grades and positions"
+      },
+      {
+        "start": 225.133,
+        "end": 226.833,
+        "text": "could not be changed in isolation."
+      },
+      {
+        "start": 228.5,
+        "end": 229.666,
+        "text": "When recruiting new employees,"
+      },
+      {
+        "start": 229.766,
+        "end": 231.1,
+        "text": "the teams disagreed again."
+      },
+      {
+        "start": 231.333,
+        "end": 234.6,
+        "text": "During campus recruitment, Chen De asked Mr. Weng, as usual,"
+      },
+      {
+        "start": 234.6,
+        "end": 236.066,
+        "text": "to arrange the final interview."
+      },
+      {
+        "start": 236.333,
+        "end": 237.566,
+        "text": "Mr. Weng replied,"
+      },
+      {
+        "start": 237.733,
+        "end": 240.0,
+        "text": "“Wouldn’t an interview with the department director suffice?”"
+      },
+      {
+        "start": 240.366,
+        "end": 242.366,
+        "text": "The Korean team used uniform selection criteria,"
+      },
+      {
+        "start": 242.533,
+        "end": 243.5,
+        "text": "personality tests"
+      },
+      {
+        "start": 243.6,
+        "end": 245.5,
+        "text": "and three interviews with HR,"
+      },
+      {
+        "start": 245.5,
+        "end": 247.7,
+        "text": "the department manager and the general manager."
+      },
+      {
+        "start": 247.933,
+        "end": 250.8,
+        "text": "The Chinese team largely left hiring to the recruiting department"
+      },
+      {
+        "start": 250.8,
+        "end": 251.966,
+        "text": "and prioritized efficiency."
+      },
+      {
+        "start": 252.066,
+        "end": 253.4,
+        "text": "One side emphasized standard procedures,"
+      },
+      {
+        "start": 253.5,
+        "end": 254.866,
+        "text": "the other flexibility."
+      },
+      {
+        "start": 255.3,
+        "end": 257.0,
+        "text": "The two teams had merged,"
+      },
+      {
+        "start": 257.133,
+        "end": 259.166,
+        "text": "yet they had no shared criteria"
+      },
+      {
+        "start": 259.266,
+        "end": 260.8,
+        "text": "for who would fit the new organization."
+      },
+      {
+        "start": 261.666,
+        "end": 262.633,
+        "text": "While recruitment practices"
+      },
+      {
+        "start": 262.8,
+        "end": 263.833,
+        "text": "were still being debated,"
+      },
+      {
+        "start": 264.033,
+        "end": 266.266,
+        "text": "existing employees began leaving."
+      },
+      {
+        "start": 266.533,
+        "end": 269.466,
+        "text": "Some managers struggled with changing work philosophies."
+      },
+      {
+        "start": 269.733,
+        "end": 272.133,
+        "text": "Some employees worried about future compensation."
+      },
+      {
+        "start": 272.533,
+        "end": 274.266,
+        "text": "The Chinese team’s former HR director"
+      },
+      {
+        "start": 274.4,
+        "end": 276.666,
+        "text": "became a department manager after the acquisition."
+      },
+      {
+        "start": 276.833,
+        "end": 279.433,
+        "text": "After six months, he saw no prospect of promotion"
+      },
+      {
+        "start": 279.666,
+        "end": 280.8,
+        "text": "and resigned."
+      },
+      {
+        "start": 281.266,
+        "end": 284.6,
+        "text": "Several of his subordinates then left together."
+      },
+      {
+        "start": 284.666,
+        "end": 286.2,
+        "text": "By early 2019,"
+      },
+      {
+        "start": 286.333,
+        "end": 287.666,
+        "text": "about two years after the acquisition,"
+      },
+      {
+        "start": 287.766,
+        "end": 290.566,
+        "text": "nearly 20% of key staff across the two teams had left."
+      },
+      {
+        "start": 290.6,
+        "end": 292.766,
+        "text": "The no-layoff pledge could not preserve"
+      },
+      {
+        "start": 292.766,
+        "end": 295.133,
+        "text": "everyone’s career expectations or sense of belonging."
+      },
+      {
+        "start": 295.533,
+        "end": 296.933,
+        "text": "Changing one person’s position"
+      },
+      {
+        "start": 297.0,
+        "end": 298.833,
+        "text": "could affect an entire team."
+      },
+      {
+        "start": 299.633,
+        "end": 303.033,
+        "text": "Teenie Weenie’s business later returned to growth."
+      },
+      {
+        "start": 303.266,
+        "end": 305.566,
+        "text": "New proposals for positions, grades and pay"
+      },
+      {
+        "start": 305.566,
+        "end": 307.8,
+        "text": "were still under discussion."
+      },
+      {
+        "start": 308.066,
+        "end": 310.166,
+        "text": "The acquisition was complete,"
+      },
+      {
+        "start": 310.166,
+        "end": 312.466,
+        "text": "but a shared HR system"
+      },
+      {
+        "start": 312.566,
+        "end": 313.8,
+        "text": "was still being built."
+      },
+      {
+        "start": 314.066,
+        "end": 316.6,
+        "text": "Imagine going back to before the signing."
+      },
+      {
+        "start": 316.733,
+        "end": 318.433,
+        "text": "As an HR consultant,"
+      },
+      {
+        "start": 318.766,
+        "end": 320.333,
+        "text": "what documents would you review first?"
+      },
+      {
+        "start": 320.533,
+        "end": 321.8,
+        "text": "Whom would you interview?"
+      },
+      {
+        "start": 322.0,
+        "end": 323.766,
+        "text": "Which differences should remain?"
+      },
+      {
+        "start": 323.966,
+        "end": 325.666,
+        "text": "Which rules need to be aligned?"
+      },
+      {
+        "start": 326.066,
+        "end": 329.533,
+        "text": "Which key employees need retention plans in advance?"
+      }
+    ],
+    "ZH": [
+      {
+        "start": 0.333,
+        "end": 2.466,
+        "text": "上海，一栋写字楼"
+      },
+      {
+        "start": 2.666,
+        "end": 6.5,
+        "text": "九楼的 Teenie Weenie（甜维你），原属韩国 THE E·LAND（衣恋集团）"
+      },
+      {
+        "start": 6.733,
+        "end": 10.333,
+        "text": "十楼，搬来了中国服装企业 VGRASS（维格娜丝）"
+      },
+      {
+        "start": 10.6,
+        "end": 14.7,
+        "text": "2017年，VGRASS 收购 Teenie Weenie 的在华业务"
+      },
+      {
+        "start": 14.866,
+        "end": 18.333,
+        "text": "希望从高端女装拓展到大众休闲服饰"
+      },
+      {
+        "start": 18.733,
+        "end": 21.8,
+        "text": "买方资产规模只有对方的三分之一左右"
+      },
+      {
+        "start": 21.933,
+        "end": 24.1,
+        "text": "还背着举债收购的压力"
+      },
+      {
+        "start": 25.866,
+        "end": 26.666,
+        "text": "六月"
+      },
+      {
+        "start": 26.766,
+        "end": 30.0,
+        "text": "人力资源经理陈德带着办公用品上楼"
+      },
+      {
+        "start": 30.266,
+        "end": 31.9,
+        "text": "双方职能部门合并"
+      },
+      {
+        "start": 32.066,
+        "end": 33.733,
+        "text": "业务按品牌划分"
+      },
+      {
+        "start": 33.9,
+        "end": 35.733,
+        "text": "他要参与设计一套共同"
+      },
+      {
+        "start": 35.733,
+        "end": 37.4,
+        "text": "运转的人力资源制度"
+      },
+      {
+        "start": 37.766,
+        "end": 39.333,
+        "text": "接下来，我们把原"
+      },
+      {
+        "start": 39.366,
+        "end": 42.2,
+        "text": "VGRASS（维格娜丝）团队简称为中方团队"
+      },
+      {
+        "start": 42.5,
+        "end": 45.866,
+        "text": "把原 Teenie Weenie（甜维你）团队简称为韩方团队"
+      },
+      {
+        "start": 46.266,
+        "end": 48.1,
+        "text": "这里区分的是管理背景"
+      },
+      {
+        "start": 48.1,
+        "end": 49.366,
+        "text": "不是员工国籍"
+      },
+      {
+        "start": 49.9,
+        "end": 53.066,
+        "text": "韩方团队中也有陈德这样的中国员工"
+      },
+      {
+        "start": 53.333,
+        "end": 54.5,
+        "text": "为了平稳过渡"
+      },
+      {
+        "start": 54.566,
+        "end": 56.2,
+        "text": "公司签了《保障合约》"
+      },
+      {
+        "start": 56.3,
+        "end": 57.8,
+        "text": "三四年内不裁员"
+      },
+      {
+        "start": 58.066,
+        "end": 61.1,
+        "text": "薪酬等基本制度不发生根本性改变"
+      },
+      {
+        "start": 61.3,
+        "end": 62.533,
+        "text": "大家有了保障"
+      },
+      {
+        "start": 62.7,
+        "end": 64.133,
+        "text": "整合也有了时间"
+      },
+      {
+        "start": 64.266,
+        "end": 65.866,
+        "text": "可人员坐到一起"
+      },
+      {
+        "start": 66.0,
+        "end": 67.766,
+        "text": "工作就能接到一起吗？"
+      },
+      {
+        "start": 70.033,
+        "end": 73.3,
+        "text": "开会时韩方团队事先备齐数据"
+      },
+      {
+        "start": 73.4,
+        "end": 74.4,
+        "text": "依次汇报"
+      },
+      {
+        "start": 74.533,
+        "end": 76.0,
+        "text": "听取上级反馈"
+      },
+      {
+        "start": 76.2,
+        "end": 77.533,
+        "text": "很少继续表态"
+      },
+      {
+        "start": 77.9,
+        "end": 80.0,
+        "text": "中方团队习惯现场讨论"
+      },
+      {
+        "start": 80.033,
+        "end": 81.133,
+        "text": "人人发言"
+      },
+      {
+        "start": 81.3,
+        "end": 83.133,
+        "text": "有时争论一整个下午"
+      },
+      {
+        "start": 83.2,
+        "end": 84.9,
+        "text": "一边觉得讨论太慢"
+      },
+      {
+        "start": 84.966,
+        "end": 86.566,
+        "text": "一边等着对方开口"
+      },
+      {
+        "start": 86.833,
+        "end": 88.633,
+        "text": "连目标也有两种含义"
+      },
+      {
+        "start": 88.933,
+        "end": 91.966,
+        "text": "韩方把高目标看作期望和自我要求"
+      },
+      {
+        "start": 92.166,
+        "end": 94.633,
+        "text": "中方强调按实际能力商定"
+      },
+      {
+        "start": 94.7,
+        "end": 96.1,
+        "text": "定下来就要兑现"
+      },
+      {
+        "start": 96.333,
+        "end": 97.566,
+        "text": "考勤统一后"
+      },
+      {
+        "start": 97.733,
+        "end": 101.033,
+        "text": "韩方原有的晨间读书早操都停了"
+      },
+      {
+        "start": 101.2,
+        "end": 103.6,
+        "text": "起初大家高兴能多睡一会儿"
+      },
+      {
+        "start": 103.733,
+        "end": 105.533,
+        "text": "后来却觉得少了朝气"
+      },
+      {
+        "start": 105.9,
+        "end": 107.2,
+        "text": "年底调查显示"
+      },
+      {
+        "start": 107.366,
+        "end": 110.166,
+        "text": "员工对新组织的价值观仍有困惑"
+      },
+      {
+        "start": 114.966,
+        "end": 118.566,
+        "text": "重组前韩方在上海某区域有20家店"
+      },
+      {
+        "start": 118.833,
+        "end": 120.8,
+        "text": "女装、男装、童装"
+      },
+      {
+        "start": 120.9,
+        "end": 122.533,
+        "text": "一个大区经理就能管"
+      },
+      {
+        "start": 122.733,
+        "end": 125.766,
+        "text": "按子品牌拆开后，要配三个同级经理"
+      },
+      {
+        "start": 125.966,
+        "end": 127.833,
+        "text": "原经理的管理范围缩小"
+      },
+      {
+        "start": 127.933,
+        "end": 129.366,
+        "text": "组织却又缺经理"
+      },
+      {
+        "start": 129.533,
+        "end": 131.233,
+        "text": "人员成本随之上升"
+      },
+      {
+        "start": 131.366,
+        "end": 132.633,
+        "text": "职级也难对接"
+      },
+      {
+        "start": 132.9,
+        "end": 135.6,
+        "text": "中方晋升，要有实际岗位需求"
+      },
+      {
+        "start": 135.933,
+        "end": 137.5,
+        "text": "韩方重视能力认可"
+      },
+      {
+        "start": 137.833,
+        "end": 139.4,
+        "text": "实际工作变化不大"
+      },
+      {
+        "start": 139.4,
+        "end": 140.833,
+        "text": "也可能晋升职级"
+      },
+      {
+        "start": 141.2,
+        "end": 143.0,
+        "text": "两套体系统一之后"
+      },
+      {
+        "start": 143.133,
+        "end": 144.7,
+        "text": "谁对应什么级别"
+      },
+      {
+        "start": 144.8,
+        "end": 146.333,
+        "text": "谁还有晋升机会？"
+      },
+      {
+        "start": 146.566,
+        "end": 150.233,
+        "text": "头衔背后，是收入、权责和职业前景"
+      },
+      {
+        "start": 152.833,
+        "end": 154.533,
+        "text": "奖金有两套算法"
+      },
+      {
+        "start": 154.766,
+        "end": 157.533,
+        "text": "韩方先按经营业绩确定奖金池"
+      },
+      {
+        "start": 157.766,
+        "end": 160.833,
+        "text": "再通过强制分布考核，分配到个人"
+      },
+      {
+        "start": 160.866,
+        "end": 162.333,
+        "text": "年度波动较大"
+      },
+      {
+        "start": 162.433,
+        "end": 165.4,
+        "text": "中方则在年初汇总个人目标奖金"
+      },
+      {
+        "start": 165.566,
+        "end": 167.6,
+        "text": "年底按考核结果折算"
+      },
+      {
+        "start": 167.6,
+        "end": 168.566,
+        "text": "相对稳定"
+      },
+      {
+        "start": 168.733,
+        "end": 169.866,
+        "text": "换一种算法"
+      },
+      {
+        "start": 170.2,
+        "end": 171.633,
+        "text": "员工对自己能拿多少"
+      },
+      {
+        "start": 171.633,
+        "end": 173.766,
+        "text": "钱的预期就可能改变"
+      },
+      {
+        "start": 174.0,
+        "end": 175.533,
+        "text": "还有薪酬差距"
+      },
+      {
+        "start": 175.8,
+        "end": 179.033,
+        "text": "案例中，同级中层经理，韩籍员工的"
+      },
+      {
+        "start": 179.033,
+        "end": 182.0,
+        "text": "薪酬福利是中国籍员工的好几倍"
+      },
+      {
+        "start": 182.2,
+        "end": 185.633,
+        "text": "其中包括住房、子女教育等外派补贴"
+      },
+      {
+        "start": 186.133,
+        "end": 189.233,
+        "text": "过去，这套待遇对标韩国市场"
+      },
+      {
+        "start": 189.433,
+        "end": 190.866,
+        "text": "如今换了东家"
+      },
+      {
+        "start": 191.0,
+        "end": 193.433,
+        "text": "原有的差距，还能被接受吗？"
+      },
+      {
+        "start": 195.033,
+        "end": 197.133,
+        "text": "福利统一，同样难办"
+      },
+      {
+        "start": 197.433,
+        "end": 199.566,
+        "text": "中方员工羡慕对方的家庭"
+      },
+      {
+        "start": 199.566,
+        "end": 201.866,
+        "text": "体检、子女奖学金等福利"
+      },
+      {
+        "start": 202.266,
+        "end": 203.733,
+        "text": "韩方员工却担心"
+      },
+      {
+        "start": 203.9,
+        "end": 206.933,
+        "text": "统一以后，自己的待遇会不会缩水？"
+      },
+      {
+        "start": 207.133,
+        "end": 208.066,
+        "text": "提高待遇"
+      },
+      {
+        "start": 208.166,
+        "end": 209.766,
+        "text": "公司的成本怎么办？"
+      },
+      {
+        "start": 209.966,
+        "end": 210.9,
+        "text": "降低待遇"
+      },
+      {
+        "start": 211.033,
+        "end": 212.433,
+        "text": "员工能不能接受？"
+      },
+      {
+        "start": 212.633,
+        "end": 214.633,
+        "text": "保留差异又怎样回应"
+      },
+      {
+        "start": 214.633,
+        "end": 216.166,
+        "text": "大家对公平的期待？"
+      },
+      {
+        "start": 216.533,
+        "end": 218.866,
+        "text": "陈德既要考虑公平和留才"
+      },
+      {
+        "start": 218.966,
+        "end": 220.3,
+        "text": "又要控制成本"
+      },
+      {
+        "start": 220.433,
+        "end": 221.966,
+        "text": "遵守过渡期的承诺"
+      },
+      {
+        "start": 222.433,
+        "end": 225.066,
+        "text": "薪酬、奖金、职级和岗位"
+      },
+      {
+        "start": 225.133,
+        "end": 226.833,
+        "text": "哪一项都不能单独改"
+      },
+      {
+        "start": 228.5,
+        "end": 229.666,
+        "text": "招新人时"
+      },
+      {
+        "start": 229.766,
+        "end": 231.1,
+        "text": "分歧又来了"
+      },
+      {
+        "start": 231.333,
+        "end": 234.6,
+        "text": "校招季，陈德照惯例，请翁先生"
+      },
+      {
+        "start": 234.6,
+        "end": 236.066,
+        "text": "安排最后一轮面试"
+      },
+      {
+        "start": 236.333,
+        "end": 237.566,
+        "text": "对方却反问："
+      },
+      {
+        "start": 237.733,
+        "end": 240.0,
+        "text": "部门总监面试，不就可以了吗？"
+      },
+      {
+        "start": 240.366,
+        "end": 242.366,
+        "text": "韩方有统一的选人标准"
+      },
+      {
+        "start": 242.533,
+        "end": 243.5,
+        "text": "性格测试"
+      },
+      {
+        "start": 243.6,
+        "end": 245.5,
+        "text": "还有人力资源、部门"
+      },
+      {
+        "start": 245.5,
+        "end": 247.7,
+        "text": "经理、总经理三轮面试"
+      },
+      {
+        "start": 247.933,
+        "end": 250.8,
+        "text": "中方则主要由用人部门决定录用"
+      },
+      {
+        "start": 250.8,
+        "end": 251.966,
+        "text": "更重视效率"
+      },
+      {
+        "start": 252.066,
+        "end": 253.4,
+        "text": "一边强调规范"
+      },
+      {
+        "start": 253.5,
+        "end": 254.866,
+        "text": "一边强调灵活"
+      },
+      {
+        "start": 255.3,
+        "end": 257.0,
+        "text": "两支团队合到了一起"
+      },
+      {
+        "start": 257.133,
+        "end": 259.166,
+        "text": "对什么样的人适合新组织"
+      },
+      {
+        "start": 259.266,
+        "end": 260.8,
+        "text": "却还没有共同标准"
+      },
+      {
+        "start": 261.666,
+        "end": 262.633,
+        "text": "新人怎么进"
+      },
+      {
+        "start": 262.8,
+        "end": 263.833,
+        "text": "还在讨论"
+      },
+      {
+        "start": 264.033,
+        "end": 266.266,
+        "text": "原来的人却陆续离开"
+      },
+      {
+        "start": 266.533,
+        "end": 269.466,
+        "text": "有的管理者难以接受工作理念的变化"
+      },
+      {
+        "start": 269.733,
+        "end": 272.133,
+        "text": "有的员工担心未来的薪酬待遇"
+      },
+      {
+        "start": 272.533,
+        "end": 274.266,
+        "text": "原中方人力资源总监"
+      },
+      {
+        "start": 274.4,
+        "end": 276.666,
+        "text": "在并购后降为部门经理"
+      },
+      {
+        "start": 276.833,
+        "end": 279.433,
+        "text": "工作半年后，看不到晋升希望"
+      },
+      {
+        "start": 279.666,
+        "end": 280.8,
+        "text": "他选择了离职"
+      },
+      {
+        "start": 281.266,
+        "end": 284.6,
+        "text": "随后，与他相关的下属也集体离开"
+      },
+      {
+        "start": 284.666,
+        "end": 286.2,
+        "text": "到2019年初"
+      },
+      {
+        "start": 286.333,
+        "end": 287.666,
+        "text": "并购约两年后"
+      },
+      {
+        "start": 287.766,
+        "end": 290.566,
+        "text": "双方核心员工已有近两成离开"
+      },
+      {
+        "start": 290.6,
+        "end": 292.766,
+        "text": "不裁员的承诺没能保住"
+      },
+      {
+        "start": 292.766,
+        "end": 295.133,
+        "text": "所有人的职业预期和组织认同"
+      },
+      {
+        "start": 295.533,
+        "end": 296.933,
+        "text": "调整一个人的位子"
+      },
+      {
+        "start": 297.0,
+        "end": 298.833,
+        "text": "可能影响一整个团队"
+      },
+      {
+        "start": 299.633,
+        "end": 303.033,
+        "text": "案例中的 Teenie Weenie 业务，后来恢复增长"
+      },
+      {
+        "start": 303.266,
+        "end": 305.566,
+        "text": "新的岗位、职级和薪酬"
+      },
+      {
+        "start": 305.566,
+        "end": 307.8,
+        "text": "方案也仍在讨论之中"
+      },
+      {
+        "start": 308.066,
+        "end": 310.166,
+        "text": "公司买下来了。一套能够"
+      },
+      {
+        "start": 310.166,
+        "end": 312.466,
+        "text": "共同运转的人力资源体系"
+      },
+      {
+        "start": 312.566,
+        "end": 313.8,
+        "text": "却还在建设"
+      },
+      {
+        "start": 314.066,
+        "end": 316.6,
+        "text": "如果把时间拨回签约之前"
+      },
+      {
+        "start": 316.733,
+        "end": 318.433,
+        "text": "你是人力资源顾问"
+      },
+      {
+        "start": 318.766,
+        "end": 320.333,
+        "text": "会先查哪些资料"
+      },
+      {
+        "start": 320.533,
+        "end": 321.8,
+        "text": "访谈哪些人？"
+      },
+      {
+        "start": 322.0,
+        "end": 323.766,
+        "text": "哪些差异需要保留"
+      },
+      {
+        "start": 323.966,
+        "end": 325.666,
+        "text": "哪些规则需要衔接？"
+      },
+      {
+        "start": 326.066,
+        "end": 329.533,
+        "text": "哪些关键员工，需要提前准备保留方案？"
+      }
+    ],
+    "TH": [
+      {
+        "start": 0.333,
+        "end": 2.466,
+        "text": "อาคารสำนักงานแห่งหนึ่งในเซี่ยงไฮ้"
+      },
+      {
+        "start": 2.666,
+        "end": 6.5,
+        "text": "ชั้นเก้าเป็นที่ตั้งของ Teenie Weenie เดิมอยู่ในเครือ E-Land ของเกาหลีใต้"
+      },
+      {
+        "start": 6.733,
+        "end": 10.333,
+        "text": "VGRASS บริษัทเสื้อผ้าจีนย้ายเข้ามาที่ชั้นสิบ"
+      },
+      {
+        "start": 10.6,
+        "end": 14.7,
+        "text": "ปี 2017 VGRASS ซื้อกิจการของ Teenie Weenie ในจีน"
+      },
+      {
+        "start": 14.866,
+        "end": 18.333,
+        "text": "หวังขยายจากเสื้อผ้าสตรีระดับบนสู่ชุดลำลองสำหรับตลาดทั่วไป"
+      },
+      {
+        "start": 18.733,
+        "end": 21.8,
+        "text": "ผู้ซื้อมีสินทรัพย์เพียงราวหนึ่งในสามของบริษัทที่ซื้อ"
+      },
+      {
+        "start": 21.933,
+        "end": 24.1,
+        "text": "และยังแบกรับหนี้จากการกู้เงินมาซื้อกิจการ"
+      },
+      {
+        "start": 25.866,
+        "end": 26.666,
+        "text": "เดือนมิถุนายน"
+      },
+      {
+        "start": 26.766,
+        "end": 30.0,
+        "text": "เฉินเต๋อ ผู้จัดการฝ่ายบุคคล ขนของใช้สำนักงานขึ้นชั้นบน"
+      },
+      {
+        "start": 30.266,
+        "end": 31.9,
+        "text": "ทั้งสองบริษัทรวมหน่วยงานที่ทำหน้าที่เดียวกัน"
+      },
+      {
+        "start": 32.066,
+        "end": 33.733,
+        "text": "ส่วนธุรกิจแยกตามแบรนด์"
+      },
+      {
+        "start": 33.9,
+        "end": 35.733,
+        "text": "เขาต้องร่วมออกแบบระบบบริหารทรัพยากรบุคคล"
+      },
+      {
+        "start": 35.733,
+        "end": 37.4,
+        "text": "ที่ทั้งสองทีมใช้ร่วมกันได้"
+      },
+      {
+        "start": 37.766,
+        "end": 39.333,
+        "text": "ในกรณีศึกษานี้ เราจะเรียก"
+      },
+      {
+        "start": 39.366,
+        "end": 42.2,
+        "text": "ทีมเดิมของ VGRASS ว่าทีมจีน"
+      },
+      {
+        "start": 42.5,
+        "end": 45.866,
+        "text": "และทีมเดิมของ Teenie Weenie ว่าทีมเกาหลี"
+      },
+      {
+        "start": 46.266,
+        "end": 48.1,
+        "text": "เราแบ่งตามพื้นฐานการบริหาร"
+      },
+      {
+        "start": 48.1,
+        "end": 49.366,
+        "text": "ไม่ใช่สัญชาติของพนักงาน"
+      },
+      {
+        "start": 49.9,
+        "end": 53.066,
+        "text": "ทีมเกาหลีก็มีพนักงานชาวจีนอย่างเฉินเต๋อ"
+      },
+      {
+        "start": 53.333,
+        "end": 54.5,
+        "text": "เพื่อให้การเปลี่ยนผ่านราบรื่น"
+      },
+      {
+        "start": 54.566,
+        "end": 56.2,
+        "text": "บริษัทลงนามในข้อตกลงคุ้มครองการจ้างงาน"
+      },
+      {
+        "start": 56.3,
+        "end": 57.8,
+        "text": "รับปากว่าจะไม่เลิกจ้างเป็นเวลา 3–4 ปี"
+      },
+      {
+        "start": 58.066,
+        "end": 61.1,
+        "text": "และไม่เปลี่ยนหลักการสำคัญของระบบค่าตอบแทนและนโยบายหลักอื่น ๆ"
+      },
+      {
+        "start": 61.3,
+        "end": 62.533,
+        "text": "พนักงานจึงมีหลักประกัน"
+      },
+      {
+        "start": 62.7,
+        "end": 64.133,
+        "text": "บริษัทก็มีเวลาผสานองค์กร"
+      },
+      {
+        "start": 64.266,
+        "end": 65.866,
+        "text": "แต่การนั่งทำงานด้วยกัน"
+      },
+      {
+        "start": 66.0,
+        "end": 67.766,
+        "text": "จะทำให้งานประสานกันได้ราบรื่นหรือไม่"
+      },
+      {
+        "start": 70.033,
+        "end": 73.3,
+        "text": "ทีมเกาหลีเตรียมข้อมูลให้พร้อมก่อนประชุม"
+      },
+      {
+        "start": 73.4,
+        "end": 74.4,
+        "text": "ผลัดกันรายงาน"
+      },
+      {
+        "start": 74.533,
+        "end": 76.0,
+        "text": "รับฟังความเห็นจากหัวหน้า"
+      },
+      {
+        "start": 76.2,
+        "end": 77.533,
+        "text": "แล้วแทบไม่ออกความเห็นต่อ"
+      },
+      {
+        "start": 77.9,
+        "end": 80.0,
+        "text": "ทีมจีนคุ้นกับการอภิปรายกันในที่ประชุม"
+      },
+      {
+        "start": 80.033,
+        "end": 81.133,
+        "text": "ทุกคนแสดงความคิดเห็น"
+      },
+      {
+        "start": 81.3,
+        "end": 83.133,
+        "text": "บางครั้งถกกันตลอดบ่าย"
+      },
+      {
+        "start": 83.2,
+        "end": 84.9,
+        "text": "ฝ่ายหนึ่งรู้สึกว่าการอภิปรายกินเวลามาก"
+      },
+      {
+        "start": 84.966,
+        "end": 86.566,
+        "text": "อีกฝ่ายก็รอให้อีกทีมออกความเห็น"
+      },
+      {
+        "start": 86.833,
+        "end": 88.633,
+        "text": "แม้แต่คำว่าเป้าหมายก็มีสองความหมาย"
+      },
+      {
+        "start": 88.933,
+        "end": 91.966,
+        "text": "ทีมเกาหลีมองเป้าสูงเป็นความคาดหวังและความท้าทายตนเอง"
+      },
+      {
+        "start": 92.166,
+        "end": 94.633,
+        "text": "ทีมจีนเน้นตกลงเป้าตามกำลังที่มีจริง"
+      },
+      {
+        "start": 94.7,
+        "end": 96.1,
+        "text": "เมื่อตกลงแล้วต้องทำให้ได้"
+      },
+      {
+        "start": 96.333,
+        "end": 97.566,
+        "text": "เมื่อใช้กฎการลงเวลาเดียวกัน"
+      },
+      {
+        "start": 97.733,
+        "end": 101.033,
+        "text": "ทีมเกาหลีก็เลิกอ่านหนังสือและออกกำลังกายยามเช้า"
+      },
+      {
+        "start": 101.2,
+        "end": 103.6,
+        "text": "แรก ๆ ทุกคนดีใจที่ได้นอนนานขึ้น"
+      },
+      {
+        "start": 103.733,
+        "end": 105.533,
+        "text": "ต่อมากลับรู้สึกว่าขาดความกระปรี้กระเปร่า"
+      },
+      {
+        "start": 105.9,
+        "end": 107.2,
+        "text": "ผลสำรวจปลายปีพบว่า"
+      },
+      {
+        "start": 107.366,
+        "end": 110.166,
+        "text": "พนักงานยังสับสนเรื่องค่านิยมขององค์กรใหม่"
+      },
+      {
+        "start": 114.966,
+        "end": 118.566,
+        "text": "ก่อนปรับโครงสร้าง ทีมเกาหลีมีร้าน 20 แห่งในเขตหนึ่งของเซี่ยงไฮ้"
+      },
+      {
+        "start": 118.833,
+        "end": 120.8,
+        "text": "เสื้อผ้าสตรี บุรุษ และเด็ก"
+      },
+      {
+        "start": 120.9,
+        "end": 122.533,
+        "text": "อยู่ในความดูแลของผู้จัดการภูมิภาคเพียงคนเดียว"
+      },
+      {
+        "start": 122.733,
+        "end": 125.766,
+        "text": "เมื่อแยกตามแบรนด์ย่อย ต้องใช้ผู้จัดการระดับเดียวกันสามคน"
+      },
+      {
+        "start": 125.966,
+        "end": 127.833,
+        "text": "ผู้จัดการเดิมมีขอบเขตงานแคบลง"
+      },
+      {
+        "start": 127.933,
+        "end": 129.366,
+        "text": "แต่องค์กรกลับขาดผู้จัดการ"
+      },
+      {
+        "start": 129.533,
+        "end": 131.233,
+        "text": "ต้นทุนบุคลากรจึงสูงขึ้น"
+      },
+      {
+        "start": 131.366,
+        "end": 132.633,
+        "text": "การเทียบระดับตำแหน่งก็ยากเช่นกัน"
+      },
+      {
+        "start": 132.9,
+        "end": 135.6,
+        "text": "ทีมจีนจะเลื่อนตำแหน่งเมื่อมีความจำเป็นต้องใช้ตำแหน่งนั้นจริง"
+      },
+      {
+        "start": 135.933,
+        "end": 137.5,
+        "text": "ทีมเกาหลีให้ความสำคัญกับการยอมรับความสามารถ"
+      },
+      {
+        "start": 137.833,
+        "end": 139.4,
+        "text": "แม้หน้าที่แทบไม่เปลี่ยน"
+      },
+      {
+        "start": 139.4,
+        "end": 140.833,
+        "text": "ก็อาจได้เลื่อนระดับ"
+      },
+      {
+        "start": 141.2,
+        "end": 143.0,
+        "text": "เมื่อรวมสองระบบเข้าด้วยกัน"
+      },
+      {
+        "start": 143.133,
+        "end": 144.7,
+        "text": "ใครควรอยู่ระดับไหน"
+      },
+      {
+        "start": 144.8,
+        "end": 146.333,
+        "text": "ใครยังมีโอกาสก้าวหน้า"
+      },
+      {
+        "start": 146.566,
+        "end": 150.233,
+        "text": "ตำแหน่งมีผลต่อรายได้ อำนาจ หน้าที่ และอนาคตในสายอาชีพ"
+      },
+      {
+        "start": 152.833,
+        "end": 154.533,
+        "text": "มีวิธีคำนวณโบนัสสองแบบ"
+      },
+      {
+        "start": 154.766,
+        "end": 157.533,
+        "text": "ทีมเกาหลีกำหนดวงเงินโบนัสตามผลประกอบการ"
+      },
+      {
+        "start": 157.766,
+        "end": 160.833,
+        "text": "แล้วจัดสรรรายบุคคลตามโควตาของแต่ละระดับผลประเมิน"
+      },
+      {
+        "start": 160.866,
+        "end": 162.333,
+        "text": "โบนัสจึงผันผวนมากในแต่ละปี"
+      },
+      {
+        "start": 162.433,
+        "end": 165.4,
+        "text": "ทีมจีนรวมยอดโบนัสเป้าหมายรายบุคคลตั้งแต่ต้นปี"
+      },
+      {
+        "start": 165.566,
+        "end": 167.6,
+        "text": "แล้วปรับยอดจ่ายตามผลประเมินปลายปี"
+      },
+      {
+        "start": 167.6,
+        "end": 168.566,
+        "text": "ยอดจ่ายจึงค่อนข้างคงที่"
+      },
+      {
+        "start": 168.733,
+        "end": 169.866,
+        "text": "การเปลี่ยนสูตร"
+      },
+      {
+        "start": 170.2,
+        "end": 171.633,
+        "text": "อาจทำให้พนักงานคาดการณ์"
+      },
+      {
+        "start": 171.633,
+        "end": 173.766,
+        "text": "ยอดเงินที่จะได้รับต่างไปจากเดิม"
+      },
+      {
+        "start": 174.0,
+        "end": 175.533,
+        "text": "ยังมีช่องว่างด้านค่าตอบแทน"
+      },
+      {
+        "start": 175.8,
+        "end": 179.033,
+        "text": "ในกลุ่มผู้จัดการระดับกลางชั้นเดียวกัน ผู้ถือสัญชาติเกาหลีใต้"
+      },
+      {
+        "start": 179.033,
+        "end": 182.0,
+        "text": "ได้ค่าตอบแทนและสวัสดิการเป็นหลายเท่าของผู้ถือสัญชาติจีน"
+      },
+      {
+        "start": 182.2,
+        "end": 185.633,
+        "text": "รวมถึงเงินช่วยเหลือค่าที่พักและค่าเล่าเรียนบุตรเมื่อไปทำงานต่างประเทศ"
+      },
+      {
+        "start": 186.133,
+        "end": 189.233,
+        "text": "เดิมใช้ตลาดเกาหลีใต้เป็นเกณฑ์"
+      },
+      {
+        "start": 189.433,
+        "end": 190.866,
+        "text": "เมื่อเปลี่ยนเจ้าของ"
+      },
+      {
+        "start": 191.0,
+        "end": 193.433,
+        "text": "ทุกคนจะยังยอมรับช่องว่างนี้ได้ไหม"
+      },
+      {
+        "start": 195.033,
+        "end": 197.133,
+        "text": "การปรับสวัสดิการให้เหมือนกันก็ยากไม่แพ้กัน"
+      },
+      {
+        "start": 197.433,
+        "end": 199.566,
+        "text": "ทีมจีนอยากได้สวัสดิการแบบอีกทีม"
+      },
+      {
+        "start": 199.566,
+        "end": 201.866,
+        "text": "เช่น ตรวจสุขภาพครอบครัวและทุนการศึกษาบุตร"
+      },
+      {
+        "start": 202.266,
+        "end": 203.733,
+        "text": "แต่ทีมเกาหลีกังวลว่า"
+      },
+      {
+        "start": 203.9,
+        "end": 206.933,
+        "text": "หากปรับให้เหมือนกัน สวัสดิการจะลดลงไหม"
+      },
+      {
+        "start": 207.133,
+        "end": 208.066,
+        "text": "ถ้าเพิ่มสวัสดิการ"
+      },
+      {
+        "start": 208.166,
+        "end": 209.766,
+        "text": "บริษัทจะรับภาระค่าใช้จ่ายอย่างไร"
+      },
+      {
+        "start": 209.966,
+        "end": 210.9,
+        "text": "ถ้าลดลง"
+      },
+      {
+        "start": 211.033,
+        "end": 212.433,
+        "text": "พนักงานจะยอมรับได้ไหม"
+      },
+      {
+        "start": 212.633,
+        "end": 214.633,
+        "text": "ถ้าคงความต่างไว้ จะตอบสนอง"
+      },
+      {
+        "start": 214.633,
+        "end": 216.166,
+        "text": "ความคาดหวังเรื่องความเป็นธรรมอย่างไร"
+      },
+      {
+        "start": 216.533,
+        "end": 218.866,
+        "text": "เฉินเต๋อต้องคำนึงถึงความเป็นธรรมและการรักษาคนเก่ง"
+      },
+      {
+        "start": 218.966,
+        "end": 220.3,
+        "text": "พร้อมกับควบคุมต้นทุน"
+      },
+      {
+        "start": 220.433,
+        "end": 221.966,
+        "text": "และทำตามสัญญาในช่วงเปลี่ยนผ่าน"
+      },
+      {
+        "start": 222.433,
+        "end": 225.066,
+        "text": "ค่าตอบแทน โบนัส ระดับ และตำแหน่งงาน"
+      },
+      {
+        "start": 225.133,
+        "end": 226.833,
+        "text": "ปรับแยกกันไม่ได้"
+      },
+      {
+        "start": 228.5,
+        "end": 229.666,
+        "text": "เมื่อรับพนักงานใหม่"
+      },
+      {
+        "start": 229.766,
+        "end": 231.1,
+        "text": "ทั้งสองทีมก็เห็นต่างกันอีก"
+      },
+      {
+        "start": 231.333,
+        "end": 234.6,
+        "text": "ช่วงรับสมัครตามมหาวิทยาลัย เฉินเต๋อขอให้คุณเวิง"
+      },
+      {
+        "start": 234.6,
+        "end": 236.066,
+        "text": "จัดสัมภาษณ์รอบสุดท้ายตามปกติ"
+      },
+      {
+        "start": 236.333,
+        "end": 237.566,
+        "text": "คุณเวิงกลับถามว่า"
+      },
+      {
+        "start": 237.733,
+        "end": 240.0,
+        "text": "“ให้ผู้อำนวยการฝ่ายสัมภาษณ์ก็พอแล้วไม่ใช่หรือ”"
+      },
+      {
+        "start": 240.366,
+        "end": 242.366,
+        "text": "ทีมเกาหลีใช้เกณฑ์คัดเลือกเดียวกัน"
+      },
+      {
+        "start": 242.533,
+        "end": 243.5,
+        "text": "มีแบบทดสอบบุคลิกภาพ"
+      },
+      {
+        "start": 243.6,
+        "end": 245.5,
+        "text": "และสัมภาษณ์สามรอบกับฝ่ายบุคคล"
+      },
+      {
+        "start": 245.5,
+        "end": 247.7,
+        "text": "ผู้จัดการฝ่าย และผู้จัดการทั่วไป"
+      },
+      {
+        "start": 247.933,
+        "end": 250.8,
+        "text": "ทีมจีนให้หน่วยงานที่ต้องการคนเป็นหลักในการตัดสินใจรับเข้าทำงาน"
+      },
+      {
+        "start": 250.8,
+        "end": 251.966,
+        "text": "โดยเน้นประสิทธิภาพ"
+      },
+      {
+        "start": 252.066,
+        "end": 253.4,
+        "text": "ฝ่ายหนึ่งเน้นขั้นตอนมาตรฐาน"
+      },
+      {
+        "start": 253.5,
+        "end": 254.866,
+        "text": "อีกฝ่ายเน้นความยืดหยุ่น"
+      },
+      {
+        "start": 255.3,
+        "end": 257.0,
+        "text": "ทั้งสองทีมรวมกันแล้ว"
+      },
+      {
+        "start": 257.133,
+        "end": 259.166,
+        "text": "แต่เรื่องคนแบบใดที่เหมาะกับองค์กรใหม่"
+      },
+      {
+        "start": 259.266,
+        "end": 260.8,
+        "text": "ยังไม่มีเกณฑ์ร่วมกัน"
+      },
+      {
+        "start": 261.666,
+        "end": 262.633,
+        "text": "ขณะที่วิธีรับคนใหม่"
+      },
+      {
+        "start": 262.8,
+        "end": 263.833,
+        "text": "ยังอยู่ระหว่างหารือ"
+      },
+      {
+        "start": 264.033,
+        "end": 266.266,
+        "text": "พนักงานเดิมก็ทยอยลาออก"
+      },
+      {
+        "start": 266.533,
+        "end": 269.466,
+        "text": "ผู้บริหารบางคนรับแนวคิดการทำงานที่เปลี่ยนไปได้ยาก"
+      },
+      {
+        "start": 269.733,
+        "end": 272.133,
+        "text": "พนักงานบางคนกังวลเรื่องค่าตอบแทนในอนาคต"
+      },
+      {
+        "start": 272.533,
+        "end": 274.266,
+        "text": "อดีตผู้อำนวยการฝ่ายบุคคลของทีมจีน"
+      },
+      {
+        "start": 274.4,
+        "end": 276.666,
+        "text": "ถูกลดตำแหน่งเป็นผู้จัดการฝ่ายหลังการซื้อกิจการ"
+      },
+      {
+        "start": 276.833,
+        "end": 279.433,
+        "text": "ทำงานได้ครึ่งปีก็ไม่เห็นโอกาสก้าวหน้า"
+      },
+      {
+        "start": 279.666,
+        "end": 280.8,
+        "text": "เขาจึงลาออก"
+      },
+      {
+        "start": 281.266,
+        "end": 284.6,
+        "text": "ลูกน้องอีกหลายคนก็ลาออกพร้อมกันตามมา"
+      },
+      {
+        "start": 284.666,
+        "end": 286.2,
+        "text": "ถึงต้นปี 2019"
+      },
+      {
+        "start": 286.333,
+        "end": 287.666,
+        "text": "ราวสองปีหลังการซื้อกิจการ"
+      },
+      {
+        "start": 287.766,
+        "end": 290.566,
+        "text": "พนักงานคนสำคัญของทั้งสองทีมลาออกไปเกือบ 20%"
+      },
+      {
+        "start": 290.6,
+        "end": 292.766,
+        "text": "คำสัญญาว่าจะไม่เลิกจ้างไม่อาจรักษา"
+      },
+      {
+        "start": 292.766,
+        "end": 295.133,
+        "text": "ความหวังในอาชีพและความรู้สึกเป็นส่วนหนึ่งขององค์กรของทุกคนไว้ได้"
+      },
+      {
+        "start": 295.533,
+        "end": 296.933,
+        "text": "การเปลี่ยนตำแหน่งของคนคนเดียว"
+      },
+      {
+        "start": 297.0,
+        "end": 298.833,
+        "text": "อาจกระทบทั้งทีม"
+      },
+      {
+        "start": 299.633,
+        "end": 303.033,
+        "text": "ธุรกิจของ Teenie Weenie กลับมาเติบโตในเวลาต่อมา"
+      },
+      {
+        "start": 303.266,
+        "end": 305.566,
+        "text": "แผนใหม่ด้านตำแหน่ง ระดับ และค่าตอบแทน"
+      },
+      {
+        "start": 305.566,
+        "end": 307.8,
+        "text": "ยังอยู่ระหว่างหารือ"
+      },
+      {
+        "start": 308.066,
+        "end": 310.166,
+        "text": "การซื้อกิจการเสร็จสิ้นแล้ว"
+      },
+      {
+        "start": 310.166,
+        "end": 312.466,
+        "text": "แต่ระบบบริหารบุคคลที่ใช้ร่วมกัน"
+      },
+      {
+        "start": 312.566,
+        "end": 313.8,
+        "text": "ยังอยู่ระหว่างพัฒนา"
+      },
+      {
+        "start": 314.066,
+        "end": 316.6,
+        "text": "ลองย้อนกลับไปก่อนลงนาม"
+      },
+      {
+        "start": 316.733,
+        "end": 318.433,
+        "text": "ถ้าคุณเป็นที่ปรึกษาด้านทรัพยากรบุคคล"
+      },
+      {
+        "start": 318.766,
+        "end": 320.333,
+        "text": "จะตรวจเอกสารใดก่อน"
+      },
+      {
+        "start": 320.533,
+        "end": 321.8,
+        "text": "จะสัมภาษณ์ใคร"
+      },
+      {
+        "start": 322.0,
+        "end": 323.766,
+        "text": "ควรรักษาความแตกต่างใดไว้"
+      },
+      {
+        "start": 323.966,
+        "end": 325.666,
+        "text": "ควรปรับกฎใดให้สอดคล้องกัน"
+      },
+      {
+        "start": 326.066,
+        "end": 329.533,
+        "text": "ต้องเตรียมแผนรักษาพนักงานคนสำคัญคนใดไว้ล่วงหน้า"
+      }
+    ],
+    "FR": [
+      {
+        "start": 0.333,
+        "end": 2.466,
+        "text": "Un immeuble de bureaux à Shanghai."
+      },
+      {
+        "start": 2.666,
+        "end": 6.5,
+        "text": "Au neuvième étage se trouvait Teenie Weenie, anciennement propriété du groupe coréen E-Land."
+      },
+      {
+        "start": 6.733,
+        "end": 10.333,
+        "text": "La société chinoise de vêtements VGRASS a déménagé au dixième étage."
+      },
+      {
+        "start": 10.6,
+        "end": 14.7,
+        "text": "En 2017, VGRASS rachète les activités chinoises de Teenie Weenie."
+      },
+      {
+        "start": 14.866,
+        "end": 18.333,
+        "text": "La marque veut étendre son offre féminine haut de gamme au prêt-à-porter décontracté grand public."
+      },
+      {
+        "start": 18.733,
+        "end": 21.8,
+        "text": "L’actif de l’acquéreur atteint à peine le tiers de celui de la cible."
+      },
+      {
+        "start": 21.933,
+        "end": 24.1,
+        "text": "La dette contractée pour le rachat pèse lourd."
+      },
+      {
+        "start": 25.866,
+        "end": 26.666,
+        "text": "En juin,"
+      },
+      {
+        "start": 26.766,
+        "end": 30.0,
+        "text": "Chen De, responsable RH, monte ses fournitures à l’étage."
+      },
+      {
+        "start": 30.266,
+        "end": 31.9,
+        "text": "Les fonctions support sont regroupées,"
+      },
+      {
+        "start": 32.066,
+        "end": 33.733,
+        "text": "les activités organisées par marque."
+      },
+      {
+        "start": 33.9,
+        "end": 35.733,
+        "text": "Il doit participer à la conception"
+      },
+      {
+        "start": 35.733,
+        "end": 37.4,
+        "text": "d’un système RH commun aux deux équipes."
+      },
+      {
+        "start": 37.766,
+        "end": 39.333,
+        "text": "Dans ce cas, nous appellerons"
+      },
+      {
+        "start": 39.366,
+        "end": 42.2,
+        "text": "l’ancienne équipe de VGRASS « équipe chinoise »"
+      },
+      {
+        "start": 42.5,
+        "end": 45.866,
+        "text": "et celle de Teenie Weenie « équipe coréenne »."
+      },
+      {
+        "start": 46.266,
+        "end": 48.1,
+        "text": "Ces termes désignent des traditions de management,"
+      },
+      {
+        "start": 48.1,
+        "end": 49.366,
+        "text": "pas la nationalité du personnel."
+      },
+      {
+        "start": 49.9,
+        "end": 53.066,
+        "text": "L'équipe coréenne comprenait des employés chinois comme Chen De."
+      },
+      {
+        "start": 53.333,
+        "end": 54.5,
+        "text": "Pour faciliter la transition,"
+      },
+      {
+        "start": 54.566,
+        "end": 56.2,
+        "text": "l’entreprise signe un accord de garantie de l’emploi."
+      },
+      {
+        "start": 56.3,
+        "end": 57.8,
+        "text": "Pas de licenciements pendant trois à quatre ans,"
+      },
+      {
+        "start": 58.066,
+        "end": 61.1,
+        "text": "ni de changement majeur des rémunérations ou des autres règles de base."
+      },
+      {
+        "start": 61.3,
+        "end": 62.533,
+        "text": "Le personnel est rassuré"
+      },
+      {
+        "start": 62.7,
+        "end": 64.133,
+        "text": "et l’entreprise gagne du temps pour l’intégration."
+      },
+      {
+        "start": 64.266,
+        "end": 65.866,
+        "text": "Mais partager un bureau"
+      },
+      {
+        "start": 66.0,
+        "end": 67.766,
+        "text": "suffit-il pour bien travailler ensemble ?"
+      },
+      {
+        "start": 70.033,
+        "end": 73.3,
+        "text": "Avant les réunions, l’équipe coréenne rassemble toutes les données."
+      },
+      {
+        "start": 73.4,
+        "end": 74.4,
+        "text": "Chacun présente son bilan à tour de rôle,"
+      },
+      {
+        "start": 74.533,
+        "end": 76.0,
+        "text": "écoute les remarques de la hiérarchie"
+      },
+      {
+        "start": 76.2,
+        "end": 77.533,
+        "text": "et intervient rarement ensuite."
+      },
+      {
+        "start": 77.9,
+        "end": 80.0,
+        "text": "L’équipe chinoise préfère débattre sur place."
+      },
+      {
+        "start": 80.033,
+        "end": 81.133,
+        "text": "Chacun prend la parole,"
+      },
+      {
+        "start": 81.3,
+        "end": 83.133,
+        "text": "parfois pendant tout un après-midi."
+      },
+      {
+        "start": 83.2,
+        "end": 84.9,
+        "text": "Les uns trouvent les débats trop longs,"
+      },
+      {
+        "start": 84.966,
+        "end": 86.566,
+        "text": "les autres attendent que leurs collègues s’expriment."
+      },
+      {
+        "start": 86.833,
+        "end": 88.633,
+        "text": "Même les objectifs n’ont pas le même sens."
+      },
+      {
+        "start": 88.933,
+        "end": 91.966,
+        "text": "Pour l’équipe coréenne, viser haut, c’est se lancer un défi."
+      },
+      {
+        "start": 92.166,
+        "end": 94.633,
+        "text": "L’équipe chinoise négocie en fonction des capacités réelles."
+      },
+      {
+        "start": 94.7,
+        "end": 96.1,
+        "text": "Une fois fixés, les objectifs engagent chacun."
+      },
+      {
+        "start": 96.333,
+        "end": 97.566,
+        "text": "Après l’harmonisation des horaires,"
+      },
+      {
+        "start": 97.733,
+        "end": 101.033,
+        "text": "l’équipe coréenne abandonne la lecture et la gymnastique du matin."
+      },
+      {
+        "start": 101.2,
+        "end": 103.6,
+        "text": "Au début, chacun apprécie de dormir un peu plus."
+      },
+      {
+        "start": 103.733,
+        "end": 105.533,
+        "text": "Puis le dynamisme de ces matinées leur manque."
+      },
+      {
+        "start": 105.9,
+        "end": 107.2,
+        "text": "L’enquête de fin d’année révèle"
+      },
+      {
+        "start": 107.366,
+        "end": 110.166,
+        "text": "que les valeurs de la nouvelle organisation restent floues."
+      },
+      {
+        "start": 114.966,
+        "end": 118.566,
+        "text": "Avant la réorganisation, l’équipe coréenne avait 20 magasins dans un quartier de Shanghai."
+      },
+      {
+        "start": 118.833,
+        "end": 120.8,
+        "text": "Les rayons femme, homme et enfant"
+      },
+      {
+        "start": 120.9,
+        "end": 122.533,
+        "text": "relevaient d’un seul responsable régional."
+      },
+      {
+        "start": 122.733,
+        "end": 125.766,
+        "text": "La division par sous-marque exige trois responsables de même rang."
+      },
+      {
+        "start": 125.966,
+        "end": 127.833,
+        "text": "Le premier voit son périmètre se réduire,"
+      },
+      {
+        "start": 127.933,
+        "end": 129.366,
+        "text": "mais l’entreprise manque de cadres"
+      },
+      {
+        "start": 129.533,
+        "end": 131.233,
+        "text": "et les frais de personnel augmentent."
+      },
+      {
+        "start": 131.366,
+        "end": 132.633,
+        "text": "Les niveaux hiérarchiques sont difficiles à harmoniser."
+      },
+      {
+        "start": 132.9,
+        "end": 135.6,
+        "text": "Côté chinois, une promotion exige un poste à pourvoir."
+      },
+      {
+        "start": 135.933,
+        "end": 137.5,
+        "text": "Côté coréen, on privilégie la reconnaissance des compétences."
+      },
+      {
+        "start": 137.833,
+        "end": 139.4,
+        "text": "Même à fonctions quasi inchangées,"
+      },
+      {
+        "start": 139.4,
+        "end": 140.833,
+        "text": "on peut passer au grade supérieur."
+      },
+      {
+        "start": 141.2,
+        "end": 143.0,
+        "text": "Une fois les deux grilles réunies,"
+      },
+      {
+        "start": 143.133,
+        "end": 144.7,
+        "text": "quel grade attribuer à chacun ?"
+      },
+      {
+        "start": 144.8,
+        "end": 146.333,
+        "text": "Qui pourra encore progresser ?"
+      },
+      {
+        "start": 146.566,
+        "end": 150.233,
+        "text": "Du titre dépendent revenu, pouvoir, responsabilités et carrière."
+      },
+      {
+        "start": 152.833,
+        "end": 154.533,
+        "text": "Deux méthodes de calcul des primes coexistent."
+      },
+      {
+        "start": 154.766,
+        "end": 157.533,
+        "text": "L’équipe coréenne fixe une enveloppe selon les résultats de l’entreprise,"
+      },
+      {
+        "start": 157.766,
+        "end": 160.833,
+        "text": "puis la répartit selon des quotas de notation individuelle."
+      },
+      {
+        "start": 160.866,
+        "end": 162.333,
+        "text": "Les montants varient fortement d’une année à l’autre."
+      },
+      {
+        "start": 162.433,
+        "end": 165.4,
+        "text": "L’équipe chinoise additionne les primes cibles individuelles en début d’année,"
+      },
+      {
+        "start": 165.566,
+        "end": 167.6,
+        "text": "puis ajuste les versements selon les évaluations de fin d’année."
+      },
+      {
+        "start": 167.6,
+        "end": 168.566,
+        "text": "Les montants restent relativement stables."
+      },
+      {
+        "start": 168.733,
+        "end": 169.866,
+        "text": "Changer de formule"
+      },
+      {
+        "start": 170.2,
+        "end": 171.633,
+        "text": "peut modifier le montant"
+      },
+      {
+        "start": 171.633,
+        "end": 173.766,
+        "text": "que les salariés pensent toucher."
+      },
+      {
+        "start": 174.0,
+        "end": 175.533,
+        "text": "Il existe aussi des écarts de rémunération."
+      },
+      {
+        "start": 175.8,
+        "end": 179.033,
+        "text": "À grade égal, les cadres intermédiaires de nationalité coréenne"
+      },
+      {
+        "start": 179.033,
+        "end": 182.0,
+        "text": "touchent plusieurs fois la rémunération globale de leurs collègues chinois."
+      },
+      {
+        "start": 182.2,
+        "end": 185.633,
+        "text": "Cela inclut les indemnités de logement et de scolarité liées à l’expatriation."
+      },
+      {
+        "start": 186.133,
+        "end": 189.233,
+        "text": "Ces conditions étaient alignées sur le marché coréen."
+      },
+      {
+        "start": 189.433,
+        "end": 190.866,
+        "text": "Après le changement de propriétaire,"
+      },
+      {
+        "start": 191.0,
+        "end": 193.433,
+        "text": "cet écart reste-t-il acceptable ?"
+      },
+      {
+        "start": 195.033,
+        "end": 197.133,
+        "text": "Harmoniser les avantages sociaux est tout aussi difficile."
+      },
+      {
+        "start": 197.433,
+        "end": 199.566,
+        "text": "L’équipe chinoise envie à l’autre équipe"
+      },
+      {
+        "start": 199.566,
+        "end": 201.866,
+        "text": "les bilans de santé familiaux et les bourses pour enfants."
+      },
+      {
+        "start": 202.266,
+        "end": 203.733,
+        "text": "L’équipe coréenne craint"
+      },
+      {
+        "start": 203.9,
+        "end": 206.933,
+        "text": "d’y perdre au moment de l’harmonisation."
+      },
+      {
+        "start": 207.133,
+        "end": 208.066,
+        "text": "Si les avantages augmentent,"
+      },
+      {
+        "start": 208.166,
+        "end": 209.766,
+        "text": "comment financer le surcoût ?"
+      },
+      {
+        "start": 209.966,
+        "end": 210.9,
+        "text": "S’ils diminuent,"
+      },
+      {
+        "start": 211.033,
+        "end": 212.433,
+        "text": "le personnel l’acceptera-t-il ?"
+      },
+      {
+        "start": 212.633,
+        "end": 214.633,
+        "text": "Si les écarts persistent, comment répondre"
+      },
+      {
+        "start": 214.633,
+        "end": 216.166,
+        "text": "aux attentes d’équité du personnel ?"
+      },
+      {
+        "start": 216.533,
+        "end": 218.866,
+        "text": "Chen De doit concilier équité et fidélisation,"
+      },
+      {
+        "start": 218.966,
+        "end": 220.3,
+        "text": "maîtriser les coûts"
+      },
+      {
+        "start": 220.433,
+        "end": 221.966,
+        "text": "et tenir les engagements pris pour la transition."
+      },
+      {
+        "start": 222.433,
+        "end": 225.066,
+        "text": "Rémunérations, primes, grades et postes"
+      },
+      {
+        "start": 225.133,
+        "end": 226.833,
+        "text": "ne peuvent être réformés séparément."
+      },
+      {
+        "start": 228.5,
+        "end": 229.666,
+        "text": "Le recrutement"
+      },
+      {
+        "start": 229.766,
+        "end": 231.1,
+        "text": "suscite de nouveaux désaccords."
+      },
+      {
+        "start": 231.333,
+        "end": 234.6,
+        "text": "Lors du recrutement universitaire, Chen De demande comme d’habitude à M. Weng"
+      },
+      {
+        "start": 234.6,
+        "end": 236.066,
+        "text": "d’organiser le dernier entretien."
+      },
+      {
+        "start": 236.333,
+        "end": 237.566,
+        "text": "Ce dernier lui répond par une question."
+      },
+      {
+        "start": 237.733,
+        "end": 240.0,
+        "text": "« Un entretien avec le directeur du service ne suffirait-il pas ? »"
+      },
+      {
+        "start": 240.366,
+        "end": 242.366,
+        "text": "L’équipe coréenne applique des critères de sélection uniformes,"
+      },
+      {
+        "start": 242.533,
+        "end": 243.5,
+        "text": "des tests de personnalité"
+      },
+      {
+        "start": 243.6,
+        "end": 245.5,
+        "text": "et trois entretiens, avec les RH,"
+      },
+      {
+        "start": 245.5,
+        "end": 247.7,
+        "text": "le chef de service et le directeur général."
+      },
+      {
+        "start": 247.933,
+        "end": 250.8,
+        "text": "L’équipe chinoise laisse surtout le service concerné décider de l’embauche"
+      },
+      {
+        "start": 250.8,
+        "end": 251.966,
+        "text": "pour gagner en efficacité."
+      },
+      {
+        "start": 252.066,
+        "end": 253.4,
+        "text": "Les uns privilégient les procédures,"
+      },
+      {
+        "start": 253.5,
+        "end": 254.866,
+        "text": "les autres la souplesse."
+      },
+      {
+        "start": 255.3,
+        "end": 257.0,
+        "text": "Les deux équipes ont fusionné,"
+      },
+      {
+        "start": 257.133,
+        "end": 259.166,
+        "text": "mais pour juger qui conviendrait à la nouvelle organisation,"
+      },
+      {
+        "start": 259.266,
+        "end": 260.8,
+        "text": "elles n’ont toujours pas de critères communs."
+      },
+      {
+        "start": 261.666,
+        "end": 262.633,
+        "text": "Alors que les modalités de recrutement"
+      },
+      {
+        "start": 262.8,
+        "end": 263.833,
+        "text": "font encore débat,"
+      },
+      {
+        "start": 264.033,
+        "end": 266.266,
+        "text": "des salariés en poste partent les uns après les autres."
+      },
+      {
+        "start": 266.533,
+        "end": 269.466,
+        "text": "Certains cadres acceptent mal les nouvelles façons de travailler."
+      },
+      {
+        "start": 269.733,
+        "end": 272.133,
+        "text": "Des salariés s’inquiètent pour leur rémunération future."
+      },
+      {
+        "start": 272.533,
+        "end": 274.266,
+        "text": "L’ancien DRH de l’équipe chinoise"
+      },
+      {
+        "start": 274.4,
+        "end": 276.666,
+        "text": "est rétrogradé au poste de chef de service après le rachat."
+      },
+      {
+        "start": 276.833,
+        "end": 279.433,
+        "text": "Après six mois sans perspective de promotion,"
+      },
+      {
+        "start": 279.666,
+        "end": 280.8,
+        "text": "il démissionne."
+      },
+      {
+        "start": 281.266,
+        "end": 284.6,
+        "text": "Plusieurs de ses collaborateurs partent ensuite ensemble."
+      },
+      {
+        "start": 284.666,
+        "end": 286.2,
+        "text": "Début 2019,"
+      },
+      {
+        "start": 286.333,
+        "end": 287.666,
+        "text": "environ deux ans après le rachat,"
+      },
+      {
+        "start": 287.766,
+        "end": 290.566,
+        "text": "près de 20 % des salariés clés des deux équipes sont partis."
+      },
+      {
+        "start": 290.6,
+        "end": 292.766,
+        "text": "La garantie de l’emploi n’a pas suffi à préserver"
+      },
+      {
+        "start": 292.766,
+        "end": 295.133,
+        "text": "les perspectives de carrière et le sentiment d’appartenance de tous."
+      },
+      {
+        "start": 295.533,
+        "end": 296.933,
+        "text": "Changer une seule personne de poste"
+      },
+      {
+        "start": 297.0,
+        "end": 298.833,
+        "text": "peut affecter toute une équipe."
+      },
+      {
+        "start": 299.633,
+        "end": 303.033,
+        "text": "Les activités de Teenie Weenie ont ensuite renoué avec la croissance."
+      },
+      {
+        "start": 303.266,
+        "end": 305.566,
+        "text": "Les nouvelles propositions sur les postes, grades et rémunérations"
+      },
+      {
+        "start": 305.566,
+        "end": 307.8,
+        "text": "restaient en discussion."
+      },
+      {
+        "start": 308.066,
+        "end": 310.166,
+        "text": "L’acquisition était achevée,"
+      },
+      {
+        "start": 310.166,
+        "end": 312.466,
+        "text": "mais le système RH commun"
+      },
+      {
+        "start": 312.566,
+        "end": 313.8,
+        "text": "était toujours en construction."
+      },
+      {
+        "start": 314.066,
+        "end": 316.6,
+        "text": "Revenons avant la signature."
+      },
+      {
+        "start": 316.733,
+        "end": 318.433,
+        "text": "En tant que spécialiste du conseil RH,"
+      },
+      {
+        "start": 318.766,
+        "end": 320.333,
+        "text": "quels documents examineriez-vous en premier ?"
+      },
+      {
+        "start": 320.533,
+        "end": 321.8,
+        "text": "Qui interrogeriez-vous ?"
+      },
+      {
+        "start": 322.0,
+        "end": 323.766,
+        "text": "Quelles différences préserver ?"
+      },
+      {
+        "start": 323.966,
+        "end": 325.666,
+        "text": "Quelles règles harmoniser ?"
+      },
+      {
+        "start": 326.066,
+        "end": 329.533,
+        "text": "Pour quels salariés clés prévoir dès maintenant un plan de fidélisation ?"
+      }
+    ],
+    "ID": [
+      {
+        "start": 0.333,
+        "end": 2.466,
+        "text": "Sebuah gedung perkantoran di Shanghai."
+      },
+      {
+        "start": 2.666,
+        "end": 6.5,
+        "text": "Di lantai sembilan ada Teenie Weenie, dulu milik Grup E-Land asal Korea Selatan."
+      },
+      {
+        "start": 6.733,
+        "end": 10.333,
+        "text": "VGRASS, perusahaan busana Tiongkok, pindah ke lantai sepuluh."
+      },
+      {
+        "start": 10.6,
+        "end": 14.7,
+        "text": "Pada 2017, VGRASS mengakuisisi bisnis Teenie Weenie di Tiongkok."
+      },
+      {
+        "start": 14.866,
+        "end": 18.333,
+        "text": "Targetnya, merambah pasar busana kasual umum dari segmen busana wanita premium."
+      },
+      {
+        "start": 18.733,
+        "end": 21.8,
+        "text": "Aset pembeli hanya sekitar sepertiga aset perusahaan sasaran."
+      },
+      {
+        "start": 21.933,
+        "end": 24.1,
+        "text": "Utang untuk membiayai akuisisi juga membebaninya."
+      },
+      {
+        "start": 25.866,
+        "end": 26.666,
+        "text": "Pada bulan Juni,"
+      },
+      {
+        "start": 26.766,
+        "end": 30.0,
+        "text": "Chen De, manajer SDM, membawa perlengkapan kantornya ke lantai atas."
+      },
+      {
+        "start": 30.266,
+        "end": 31.9,
+        "text": "Departemen dengan fungsi serupa digabung,"
+      },
+      {
+        "start": 32.066,
+        "end": 33.733,
+        "text": "sedangkan operasi bisnis dibagi menurut merek."
+      },
+      {
+        "start": 33.9,
+        "end": 35.733,
+        "text": "Ia ikut merancang satu sistem SDM"
+      },
+      {
+        "start": 35.733,
+        "end": 37.4,
+        "text": "yang bisa dijalankan kedua tim."
+      },
+      {
+        "start": 37.766,
+        "end": 39.333,
+        "text": "Dalam kasus ini, kita menyebut"
+      },
+      {
+        "start": 39.366,
+        "end": 42.2,
+        "text": "mantan tim VGRASS sebagai tim Tiongkok"
+      },
+      {
+        "start": 42.5,
+        "end": 45.866,
+        "text": "dan mantan tim Teenie Weenie sebagai tim Korea."
+      },
+      {
+        "start": 46.266,
+        "end": 48.1,
+        "text": "Sebutan ini merujuk pada latar belakang manajemen,"
+      },
+      {
+        "start": 48.1,
+        "end": 49.366,
+        "text": "bukan kewarganegaraan karyawan."
+      },
+      {
+        "start": 49.9,
+        "end": 53.066,
+        "text": "Tim Korea juga mencakup karyawan Tiongkok seperti Chen De."
+      },
+      {
+        "start": 53.333,
+        "end": 54.5,
+        "text": "Untuk memperlancar transisi,"
+      },
+      {
+        "start": 54.566,
+        "end": 56.2,
+        "text": "perusahaan menandatangani perjanjian jaminan kerja."
+      },
+      {
+        "start": 56.3,
+        "end": 57.8,
+        "text": "Tidak akan ada PHK selama tiga hingga empat tahun"
+      },
+      {
+        "start": 58.066,
+        "end": 61.1,
+        "text": "ataupun perubahan mendasar pada sistem imbalan dan kebijakan pokok lainnya."
+      },
+      {
+        "start": 61.3,
+        "end": 62.533,
+        "text": "Karyawan mendapat kepastian kerja,"
+      },
+      {
+        "start": 62.7,
+        "end": 64.133,
+        "text": "perusahaan mendapat waktu untuk melakukan integrasi."
+      },
+      {
+        "start": 64.266,
+        "end": 65.866,
+        "text": "Namun, apakah berbagi ruang kantor"
+      },
+      {
+        "start": 66.0,
+        "end": 67.766,
+        "text": "otomatis membuat kerja sama lancar?"
+      },
+      {
+        "start": 70.033,
+        "end": 73.3,
+        "text": "Tim Korea menyiapkan data sebelum rapat,"
+      },
+      {
+        "start": 73.4,
+        "end": 74.4,
+        "text": "melapor secara bergiliran,"
+      },
+      {
+        "start": 74.533,
+        "end": 76.0,
+        "text": "menyimak masukan atasan,"
+      },
+      {
+        "start": 76.2,
+        "end": 77.533,
+        "text": "lalu jarang berkomentar lagi."
+      },
+      {
+        "start": 77.9,
+        "end": 80.0,
+        "text": "Tim Tiongkok biasa berdiskusi langsung saat rapat."
+      },
+      {
+        "start": 80.033,
+        "end": 81.133,
+        "text": "Semua ikut bicara,"
+      },
+      {
+        "start": 81.3,
+        "end": 83.133,
+        "text": "kadang berdebat sepanjang sore."
+      },
+      {
+        "start": 83.2,
+        "end": 84.9,
+        "text": "Satu pihak menilai diskusi terlalu lama."
+      },
+      {
+        "start": 84.966,
+        "end": 86.566,
+        "text": "Pihak lain menunggu rekannya angkat bicara."
+      },
+      {
+        "start": 86.833,
+        "end": 88.633,
+        "text": "Bahkan target pun dimaknai berbeda."
+      },
+      {
+        "start": 88.933,
+        "end": 91.966,
+        "text": "Bagi tim Korea, target tinggi adalah aspirasi dan tantangan pribadi."
+      },
+      {
+        "start": 92.166,
+        "end": 94.633,
+        "text": "Tim Tiongkok menyepakati target sesuai kemampuan nyata."
+      },
+      {
+        "start": 94.7,
+        "end": 96.1,
+        "text": "Setelah disepakati, target wajib dicapai."
+      },
+      {
+        "start": 96.333,
+        "end": 97.566,
+        "text": "Setelah aturan kehadiran diseragamkan,"
+      },
+      {
+        "start": 97.733,
+        "end": 101.033,
+        "text": "tim Korea berhenti membaca dan senam bersama setiap pagi."
+      },
+      {
+        "start": 101.2,
+        "end": 103.6,
+        "text": "Awalnya, mereka senang bisa tidur lebih lama."
+      },
+      {
+        "start": 103.733,
+        "end": 105.533,
+        "text": "Kemudian mereka merindukan semangat dari rutinitas itu."
+      },
+      {
+        "start": 105.9,
+        "end": 107.2,
+        "text": "Survei akhir tahun menunjukkan"
+      },
+      {
+        "start": 107.366,
+        "end": 110.166,
+        "text": "karyawan masih bingung tentang nilai-nilai organisasi baru."
+      },
+      {
+        "start": 114.966,
+        "end": 118.566,
+        "text": "Sebelum restrukturisasi, tim Korea punya 20 toko di satu wilayah Shanghai."
+      },
+      {
+        "start": 118.833,
+        "end": 120.8,
+        "text": "Busana wanita, pria, dan anak"
+      },
+      {
+        "start": 120.9,
+        "end": 122.533,
+        "text": "cukup ditangani satu manajer wilayah."
+      },
+      {
+        "start": 122.733,
+        "end": 125.766,
+        "text": "Pemisahan per submerek membutuhkan tiga manajer setingkat."
+      },
+      {
+        "start": 125.966,
+        "end": 127.833,
+        "text": "Lingkup tanggung jawab manajer lama menyempit,"
+      },
+      {
+        "start": 127.933,
+        "end": 129.366,
+        "text": "tetapi perusahaan justru kekurangan manajer"
+      },
+      {
+        "start": 129.533,
+        "end": 131.233,
+        "text": "dan biaya pegawai naik."
+      },
+      {
+        "start": 131.366,
+        "end": 132.633,
+        "text": "Penyetaraan jenjang jabatan pun sulit."
+      },
+      {
+        "start": 132.9,
+        "end": 135.6,
+        "text": "Di tim Tiongkok, promosi mensyaratkan kebutuhan nyata akan posisi itu."
+      },
+      {
+        "start": 135.933,
+        "end": 137.5,
+        "text": "Tim Korea menekankan pengakuan atas kompetensi."
+      },
+      {
+        "start": 137.833,
+        "end": 139.4,
+        "text": "Meski tugas hampir tidak berubah,"
+      },
+      {
+        "start": 139.4,
+        "end": 140.833,
+        "text": "karyawan bisa naik jenjang."
+      },
+      {
+        "start": 141.2,
+        "end": 143.0,
+        "text": "Setelah kedua sistem disatukan,"
+      },
+      {
+        "start": 143.133,
+        "end": 144.7,
+        "text": "di jenjang mana setiap orang ditempatkan?"
+      },
+      {
+        "start": 144.8,
+        "end": 146.333,
+        "text": "Siapa yang masih berpeluang naik jenjang?"
+      },
+      {
+        "start": 146.566,
+        "end": 150.233,
+        "text": "Jabatan menentukan pendapatan, wewenang, tanggung jawab, dan prospek karier."
+      },
+      {
+        "start": 152.833,
+        "end": 154.533,
+        "text": "Ada dua cara menghitung bonus."
+      },
+      {
+        "start": 154.766,
+        "end": 157.533,
+        "text": "Tim Korea menentukan total dana bonus berdasarkan kinerja usaha,"
+      },
+      {
+        "start": 157.766,
+        "end": 160.833,
+        "text": "lalu membaginya menurut distribusi paksa nilai kinerja individu."
+      },
+      {
+        "start": 160.866,
+        "end": 162.333,
+        "text": "Bonus sangat berfluktuasi dari tahun ke tahun."
+      },
+      {
+        "start": 162.433,
+        "end": 165.4,
+        "text": "Awal tahun, tim Tiongkok menjumlahkan target bonus individu,"
+      },
+      {
+        "start": 165.566,
+        "end": 167.6,
+        "text": "lalu menyesuaikan pembayaran menurut evaluasi akhir tahun."
+      },
+      {
+        "start": 167.6,
+        "end": 168.566,
+        "text": "Nominalnya relatif stabil."
+      },
+      {
+        "start": 168.733,
+        "end": 169.866,
+        "text": "Perubahan rumus"
+      },
+      {
+        "start": 170.2,
+        "end": 171.633,
+        "text": "dapat mengubah perkiraan karyawan"
+      },
+      {
+        "start": 171.633,
+        "end": 173.766,
+        "text": "tentang bonus yang akan diterima."
+      },
+      {
+        "start": 174.0,
+        "end": 175.533,
+        "text": "Ada pula kesenjangan imbalan."
+      },
+      {
+        "start": 175.8,
+        "end": 179.033,
+        "text": "Di antara manajer menengah setingkat, warga Korea Selatan"
+      },
+      {
+        "start": 179.033,
+        "end": 182.0,
+        "text": "menerima gaji dan tunjangan beberapa kali lipat dari warga Tiongkok."
+      },
+      {
+        "start": 182.2,
+        "end": 185.633,
+        "text": "Ini termasuk tunjangan ekspatriat untuk perumahan dan pendidikan anak."
+      },
+      {
+        "start": 186.133,
+        "end": 189.233,
+        "text": "Dulu paket ini mengacu pada pasar Korea Selatan."
+      },
+      {
+        "start": 189.433,
+        "end": 190.866,
+        "text": "Setelah kepemilikan berganti,"
+      },
+      {
+        "start": 191.0,
+        "end": 193.433,
+        "text": "apakah kesenjangan itu masih dapat diterima?"
+      },
+      {
+        "start": 195.033,
+        "end": 197.133,
+        "text": "Menyelaraskan tunjangan pun sama sulitnya."
+      },
+      {
+        "start": 197.433,
+        "end": 199.566,
+        "text": "Tim Tiongkok menginginkan fasilitas yang dinikmati tim lain,"
+      },
+      {
+        "start": 199.566,
+        "end": 201.866,
+        "text": "seperti pemeriksaan kesehatan keluarga dan beasiswa anak."
+      },
+      {
+        "start": 202.266,
+        "end": 203.733,
+        "text": "Tim Korea justru khawatir"
+      },
+      {
+        "start": 203.9,
+        "end": 206.933,
+        "text": "tunjangannya berkurang setelah penyelarasan."
+      },
+      {
+        "start": 207.133,
+        "end": 208.066,
+        "text": "Jika tunjangan dinaikkan,"
+      },
+      {
+        "start": 208.166,
+        "end": 209.766,
+        "text": "bagaimana perusahaan menanggung biayanya?"
+      },
+      {
+        "start": 209.966,
+        "end": 210.9,
+        "text": "Jika diturunkan,"
+      },
+      {
+        "start": 211.033,
+        "end": 212.433,
+        "text": "apakah karyawan akan menerimanya?"
+      },
+      {
+        "start": 212.633,
+        "end": 214.633,
+        "text": "Jika perbedaan dibiarkan, bagaimana memenuhi"
+      },
+      {
+        "start": 214.633,
+        "end": 216.166,
+        "text": "harapan karyawan akan keadilan?"
+      },
+      {
+        "start": 216.533,
+        "end": 218.866,
+        "text": "Chen De harus menjaga keadilan dan mempertahankan talenta,"
+      },
+      {
+        "start": 218.966,
+        "end": 220.3,
+        "text": "sekaligus mengendalikan biaya"
+      },
+      {
+        "start": 220.433,
+        "end": 221.966,
+        "text": "dan menepati janji selama transisi."
+      },
+      {
+        "start": 222.433,
+        "end": 225.066,
+        "text": "Gaji, bonus, jenjang, dan posisi"
+      },
+      {
+        "start": 225.133,
+        "end": 226.833,
+        "text": "tidak bisa diubah secara terpisah."
+      },
+      {
+        "start": 228.5,
+        "end": 229.666,
+        "text": "Ketika merekrut karyawan baru,"
+      },
+      {
+        "start": 229.766,
+        "end": 231.1,
+        "text": "kedua tim kembali berbeda pendapat."
+      },
+      {
+        "start": 231.333,
+        "end": 234.6,
+        "text": "Saat rekrutmen kampus, seperti biasa Chen De meminta Pak Weng"
+      },
+      {
+        "start": 234.6,
+        "end": 236.066,
+        "text": "mengatur wawancara terakhir."
+      },
+      {
+        "start": 236.333,
+        "end": 237.566,
+        "text": "Pak Weng malah bertanya,"
+      },
+      {
+        "start": 237.733,
+        "end": 240.0,
+        "text": "“Bukankah wawancara dengan direktur departemen sudah cukup?”"
+      },
+      {
+        "start": 240.366,
+        "end": 242.366,
+        "text": "Tim Korea menerapkan kriteria seleksi seragam,"
+      },
+      {
+        "start": 242.533,
+        "end": 243.5,
+        "text": "tes kepribadian,"
+      },
+      {
+        "start": 243.6,
+        "end": 245.5,
+        "text": "dan tiga tahap wawancara dengan bagian SDM,"
+      },
+      {
+        "start": 245.5,
+        "end": 247.7,
+        "text": "manajer departemen, serta direktur utama."
+      },
+      {
+        "start": 247.933,
+        "end": 250.8,
+        "text": "Tim Tiongkok menyerahkan keputusan terutama kepada unit yang membutuhkan pegawai"
+      },
+      {
+        "start": 250.8,
+        "end": 251.966,
+        "text": "dan mengutamakan efisiensi."
+      },
+      {
+        "start": 252.066,
+        "end": 253.4,
+        "text": "Satu pihak menekankan prosedur baku,"
+      },
+      {
+        "start": 253.5,
+        "end": 254.866,
+        "text": "pihak lain mengutamakan fleksibilitas."
+      },
+      {
+        "start": 255.3,
+        "end": 257.0,
+        "text": "Kedua tim sudah bergabung,"
+      },
+      {
+        "start": 257.133,
+        "end": 259.166,
+        "text": "tetapi mengenai siapa yang cocok untuk organisasi baru,"
+      },
+      {
+        "start": 259.266,
+        "end": 260.8,
+        "text": "belum ada kriteria bersama."
+      },
+      {
+        "start": 261.666,
+        "end": 262.633,
+        "text": "Ketika prosedur penerimaan karyawan baru"
+      },
+      {
+        "start": 262.8,
+        "end": 263.833,
+        "text": "masih diperdebatkan,"
+      },
+      {
+        "start": 264.033,
+        "end": 266.266,
+        "text": "karyawan lama mulai pergi satu per satu."
+      },
+      {
+        "start": 266.533,
+        "end": 269.466,
+        "text": "Sebagian manajer sulit menerima perubahan prinsip kerja."
+      },
+      {
+        "start": 269.733,
+        "end": 272.133,
+        "text": "Sebagian karyawan mencemaskan imbalan mereka kelak."
+      },
+      {
+        "start": 272.533,
+        "end": 274.266,
+        "text": "Mantan direktur SDM tim Tiongkok"
+      },
+      {
+        "start": 274.4,
+        "end": 276.666,
+        "text": "turun jabatan menjadi manajer departemen setelah akuisisi."
+      },
+      {
+        "start": 276.833,
+        "end": 279.433,
+        "text": "Setelah enam bulan tanpa prospek promosi,"
+      },
+      {
+        "start": 279.666,
+        "end": 280.8,
+        "text": "ia mengundurkan diri."
+      },
+      {
+        "start": 281.266,
+        "end": 284.6,
+        "text": "Sejumlah bawahannya kemudian ikut pergi bersama."
+      },
+      {
+        "start": 284.666,
+        "end": 286.2,
+        "text": "Pada awal 2019,"
+      },
+      {
+        "start": 286.333,
+        "end": 287.666,
+        "text": "sekitar dua tahun setelah akuisisi,"
+      },
+      {
+        "start": 287.766,
+        "end": 290.566,
+        "text": "hampir 20% karyawan kunci kedua tim sudah keluar."
+      },
+      {
+        "start": 290.6,
+        "end": 292.766,
+        "text": "Janji tanpa PHK tidak cukup untuk menjaga"
+      },
+      {
+        "start": 292.766,
+        "end": 295.133,
+        "text": "harapan karier dan rasa memiliki semua karyawan."
+      },
+      {
+        "start": 295.533,
+        "end": 296.933,
+        "text": "Mengubah posisi satu orang"
+      },
+      {
+        "start": 297.0,
+        "end": 298.833,
+        "text": "bisa memengaruhi seluruh tim."
+      },
+      {
+        "start": 299.633,
+        "end": 303.033,
+        "text": "Bisnis Teenie Weenie kemudian kembali tumbuh."
+      },
+      {
+        "start": 303.266,
+        "end": 305.566,
+        "text": "Rancangan baru untuk posisi, jenjang, dan imbalan"
+      },
+      {
+        "start": 305.566,
+        "end": 307.8,
+        "text": "masih dibahas."
+      },
+      {
+        "start": 308.066,
+        "end": 310.166,
+        "text": "Akuisisi telah selesai,"
+      },
+      {
+        "start": 310.166,
+        "end": 312.466,
+        "text": "tetapi sistem SDM bersama"
+      },
+      {
+        "start": 312.566,
+        "end": 313.8,
+        "text": "masih dalam tahap pengembangan."
+      },
+      {
+        "start": 314.066,
+        "end": 316.6,
+        "text": "Bayangkan waktu kembali ke sebelum penandatanganan."
+      },
+      {
+        "start": 316.733,
+        "end": 318.433,
+        "text": "Sebagai konsultan SDM,"
+      },
+      {
+        "start": 318.766,
+        "end": 320.333,
+        "text": "dokumen apa yang akan Anda periksa terlebih dahulu?"
+      },
+      {
+        "start": 320.533,
+        "end": 321.8,
+        "text": "Siapa yang akan Anda wawancarai?"
+      },
+      {
+        "start": 322.0,
+        "end": 323.766,
+        "text": "Perbedaan apa yang perlu dipertahankan?"
+      },
+      {
+        "start": 323.966,
+        "end": 325.666,
+        "text": "Aturan apa yang harus diselaraskan?"
+      },
+      {
+        "start": 326.066,
+        "end": 329.533,
+        "text": "Untuk karyawan kunci mana Anda perlu menyiapkan rencana retensi sejak awal?"
+      }
+    ],
+    "LAO": [
+      {
+        "start": 0.333,
+        "end": 2.466,
+        "text": "ອາຄານຫ້ອງການແຫ່ງໜຶ່ງໃນຊຽງໄຮ້"
+      },
+      {
+        "start": 2.666,
+        "end": 6.5,
+        "text": "ຊັ້ນ 9 ແມ່ນ Teenie Weenie ເດີມຂຶ້ນກັບກຸ່ມ E-Land ຂອງເກົາຫຼີໃຕ້"
+      },
+      {
+        "start": 6.733,
+        "end": 10.333,
+        "text": "VGRASS ບໍລິສັດເສື້ອຜ້າຈີນຍ້າຍມາຢູ່ຊັ້ນ 10"
+      },
+      {
+        "start": 10.6,
+        "end": 14.7,
+        "text": "ປີ 2017 VGRASS ຊື້ກິດຈະການຂອງ Teenie Weenie ໃນຈີນ"
+      },
+      {
+        "start": 14.866,
+        "end": 18.333,
+        "text": "ຫວັງຂະຫຍາຍຈາກເສື້ອຜ້າຍິງລະດັບສູງສູ່ຊຸດລຳລອງທົ່ວໄປ"
+      },
+      {
+        "start": 18.733,
+        "end": 21.8,
+        "text": "ຊັບສິນຂອງຜູ້ຊື້ມີພຽງປະມານໜຶ່ງສ່ວນສາມຂອງຝ່າຍທີ່ຖືກຊື້"
+      },
+      {
+        "start": 21.933,
+        "end": 24.1,
+        "text": "ຍັງຕ້ອງແບກພາລະໜີ້ທີ່ກູ້ມາຊື້ກິດຈະການ"
+      },
+      {
+        "start": 25.866,
+        "end": 26.666,
+        "text": "ເດືອນມິຖຸນາ"
+      },
+      {
+        "start": 26.766,
+        "end": 30.0,
+        "text": "ເສິນເຕີ ຜູ້ຈັດການຝ່າຍບຸກຄະລາກອນ ຂົນເຄື່ອງໃຊ້ຂຶ້ນຊັ້ນເທິງ"
+      },
+      {
+        "start": 30.266,
+        "end": 31.9,
+        "text": "ສອງບໍລິສັດຮວມພະແນກທີ່ມີໜ້າທີ່ຄືກັນ"
+      },
+      {
+        "start": 32.066,
+        "end": 33.733,
+        "text": "ສ່ວນທຸລະກິດແຍກຕາມຍີ່ຫໍ້"
+      },
+      {
+        "start": 33.9,
+        "end": 35.733,
+        "text": "ລາວຕ້ອງຮ່ວມອອກແບບລະບົບບໍລິຫານບຸກຄະລາກອນ"
+      },
+      {
+        "start": 35.733,
+        "end": 37.4,
+        "text": "ທີ່ທັງສອງທີມໃຊ້ຮ່ວມກັນໄດ້"
+      },
+      {
+        "start": 37.766,
+        "end": 39.333,
+        "text": "ໃນກໍລະນີນີ້ ເຮົາຈະເອີ້ນ"
+      },
+      {
+        "start": 39.366,
+        "end": 42.2,
+        "text": "ທີມເດີມຂອງ VGRASS ວ່າທີມຈີນ"
+      },
+      {
+        "start": 42.5,
+        "end": 45.866,
+        "text": "ແລະທີມເດີມຂອງ Teenie Weenie ວ່າທີມເກົາຫຼີ"
+      },
+      {
+        "start": 46.266,
+        "end": 48.1,
+        "text": "ແບ່ງຕາມພື້ນຖານການບໍລິຫານ"
+      },
+      {
+        "start": 48.1,
+        "end": 49.366,
+        "text": "ບໍ່ແມ່ນສັນຊາດພະນັກງານ"
+      },
+      {
+        "start": 49.9,
+        "end": 53.066,
+        "text": "ທີມເກົາຫຼີກໍມີຄົນຈີນຄືເສິນເຕີ"
+      },
+      {
+        "start": 53.333,
+        "end": 54.5,
+        "text": "ເພື່ອໃຫ້ການປ່ຽນຜ່ານລາບລື່ນ"
+      },
+      {
+        "start": 54.566,
+        "end": 56.2,
+        "text": "ບໍລິສັດໄດ້ເຊັນສັນຍາຮັບປະກັນການຈ້າງງານ"
+      },
+      {
+        "start": 56.3,
+        "end": 57.8,
+        "text": "ຈະບໍ່ຫຼຸດພະນັກງານໃນໄລຍະ 3–4 ປີ"
+      },
+      {
+        "start": 58.066,
+        "end": 61.1,
+        "text": "ບໍ່ປ່ຽນຫຼັກການພື້ນຖານດ້ານຄ່າຕອບແທນແລະລະບົບຫຼັກອື່ນໆ"
+      },
+      {
+        "start": 61.3,
+        "end": 62.533,
+        "text": "ພະນັກງານມີຫຼັກປະກັນ"
+      },
+      {
+        "start": 62.7,
+        "end": 64.133,
+        "text": "ບໍລິສັດກໍມີເວລາປະສານສອງອົງກອນ"
+      },
+      {
+        "start": 64.266,
+        "end": 65.866,
+        "text": "ແຕ່ນັ່ງຢູ່ຫ້ອງດຽວກັນ"
+      },
+      {
+        "start": 66.0,
+        "end": 67.766,
+        "text": "ຈະເຮັດໃຫ້ປະສານວຽກກັນໄດ້ດີບໍ?"
+      },
+      {
+        "start": 70.033,
+        "end": 73.3,
+        "text": "ທີມເກົາຫຼີກຽມຂໍ້ມູນຄົບກ່ອນປະຊຸມ"
+      },
+      {
+        "start": 73.4,
+        "end": 74.4,
+        "text": "ຜັດກັນລາຍງານ"
+      },
+      {
+        "start": 74.533,
+        "end": 76.0,
+        "text": "ຟັງຄຳເຫັນຂອງຫົວໜ້າ"
+      },
+      {
+        "start": 76.2,
+        "end": 77.533,
+        "text": "ແລ້ວບໍ່ຄ່ອຍອອກຄຳເຫັນຕໍ່"
+      },
+      {
+        "start": 77.9,
+        "end": 80.0,
+        "text": "ທີມຈີນມັກປຶກສາກັນໃນທີ່ປະຊຸມ"
+      },
+      {
+        "start": 80.033,
+        "end": 81.133,
+        "text": "ທຸກຄົນອອກຄຳເຫັນ"
+      },
+      {
+        "start": 81.3,
+        "end": 83.133,
+        "text": "ບາງຄັ້ງຖົກຖຽງກັນໝົດຕອນບ່າຍ"
+      },
+      {
+        "start": 83.2,
+        "end": 84.9,
+        "text": "ຝ່າຍໜຶ່ງວ່າການປຶກສາໃຊ້ເວລາດົນ"
+      },
+      {
+        "start": 84.966,
+        "end": 86.566,
+        "text": "ອີກຝ່າຍລໍຖ້າໃຫ້ໝູ່ອອກຄຳເຫັນ"
+      },
+      {
+        "start": 86.833,
+        "end": 88.633,
+        "text": "ແມ່ນແຕ່ເປົ້າໝາຍກໍເຂົ້າໃຈຕ່າງກັນ"
+      },
+      {
+        "start": 88.933,
+        "end": 91.966,
+        "text": "ທີມເກົາຫຼີເຫັນເປົ້າສູງເປັນຄວາມຫວັງແລະການທ້າທາຍຕົນເອງ"
+      },
+      {
+        "start": 92.166,
+        "end": 94.633,
+        "text": "ທີມຈີນຕົກລົງຕາມກຳລັງຕົວຈິງ"
+      },
+      {
+        "start": 94.7,
+        "end": 96.1,
+        "text": "ຕົກລົງແລ້ວຕ້ອງເຮັດໃຫ້ໄດ້"
+      },
+      {
+        "start": 96.333,
+        "end": 97.566,
+        "text": "ເມື່ອໃຊ້ກົດລົງເວລາດຽວກັນ"
+      },
+      {
+        "start": 97.733,
+        "end": 101.033,
+        "text": "ທີມເກົາຫຼີກໍເຊົາອ່ານປຶ້ມແລະອອກກຳລັງກາຍຕອນເຊົ້າ"
+      },
+      {
+        "start": 101.2,
+        "end": 103.6,
+        "text": "ທຳອິດທຸກຄົນດີໃຈທີ່ໄດ້ນອນດົນຂຶ້ນ"
+      },
+      {
+        "start": 103.733,
+        "end": 105.533,
+        "text": "ຕໍ່ມາກັບຮູ້ສຶກວ່າຂາດຄວາມຄຶກຄື້ນ"
+      },
+      {
+        "start": 105.9,
+        "end": 107.2,
+        "text": "ຜົນສຳຫຼວດທ້າຍປີຊີ້ວ່າ"
+      },
+      {
+        "start": 107.366,
+        "end": 110.166,
+        "text": "ພະນັກງານຍັງສັບສົນເລື່ອງຄ່ານິຍົມຂອງອົງກອນໃໝ່"
+      },
+      {
+        "start": 114.966,
+        "end": 118.566,
+        "text": "ກ່ອນປັບໂຄງສ້າງ ທີມເກົາຫຼີມີ 20 ຮ້ານໃນເຂດໜຶ່ງຂອງຊຽງໄຮ້"
+      },
+      {
+        "start": 118.833,
+        "end": 120.8,
+        "text": "ເສື້ອຜ້າຍິງ ຊາຍ ແລະເດັກ"
+      },
+      {
+        "start": 120.9,
+        "end": 122.533,
+        "text": "ໃຊ້ຜູ້ຈັດການເຂດຄົນດຽວກໍພໍ"
+      },
+      {
+        "start": 122.733,
+        "end": 125.766,
+        "text": "ພໍແຍກຕາມຍີ່ຫໍ້ຍ່ອຍ ຕ້ອງມີຜູ້ຈັດການລະດັບດຽວກັນສາມຄົນ"
+      },
+      {
+        "start": 125.966,
+        "end": 127.833,
+        "text": "ຜູ້ຈັດການເດີມມີຂອບເຂດວຽກນ້ອຍລົງ"
+      },
+      {
+        "start": 127.933,
+        "end": 129.366,
+        "text": "ແຕ່ອົງກອນພັດຂາດຜູ້ຈັດການ"
+      },
+      {
+        "start": 129.533,
+        "end": 131.233,
+        "text": "ຄ່າໃຊ້ຈ່າຍດ້ານບຸກຄະລາກອນຈຶ່ງສູງຂຶ້ນ"
+      },
+      {
+        "start": 131.366,
+        "end": 132.633,
+        "text": "ການທຽບລະດັບຕຳແໜ່ງກໍຍາກ"
+      },
+      {
+        "start": 132.9,
+        "end": 135.6,
+        "text": "ທີມຈີນຈະເລື່ອນຕຳແໜ່ງເມື່ອຕ້ອງການຄົນແທ້"
+      },
+      {
+        "start": 135.933,
+        "end": 137.5,
+        "text": "ທີມເກົາຫຼີເນັ້ນການຍອມຮັບຄວາມສາມາດ"
+      },
+      {
+        "start": 137.833,
+        "end": 139.4,
+        "text": "ແມ່ນແຕ່ເມື່ອໜ້າທີ່ແທບບໍ່ປ່ຽນ"
+      },
+      {
+        "start": 139.4,
+        "end": 140.833,
+        "text": "ກໍອາດໄດ້ເລື່ອນຂັ້ນ"
+      },
+      {
+        "start": 141.2,
+        "end": 143.0,
+        "text": "ເມື່ອຮວມສອງລະບົບ"
+      },
+      {
+        "start": 143.133,
+        "end": 144.7,
+        "text": "ໃຜຈະໄດ້ຢູ່ຂັ້ນໃດ?"
+      },
+      {
+        "start": 144.8,
+        "end": 146.333,
+        "text": "ໃຜຍັງມີໂອກາດກ້າວໜ້າ?"
+      },
+      {
+        "start": 146.566,
+        "end": 150.233,
+        "text": "ຕຳແໜ່ງມີຜົນຕໍ່ລາຍຮັບ ອຳນາດ ໜ້າທີ່ ແລະອະນາຄົດ"
+      },
+      {
+        "start": 152.833,
+        "end": 154.533,
+        "text": "ເງິນໂບນັດມີສອງວິທີຄິດໄລ່"
+      },
+      {
+        "start": 154.766,
+        "end": 157.533,
+        "text": "ທີມເກົາຫຼີກຳນົດຍອດໂບນັດຕາມຜົນທຸລະກິດ"
+      },
+      {
+        "start": 157.766,
+        "end": 160.833,
+        "text": "ແລ້ວແບ່ງລາຍຄົນຕາມໂກຕາແຕ່ລະຂັ້ນຜົນປະເມີນ"
+      },
+      {
+        "start": 160.866,
+        "end": 162.333,
+        "text": "ຍອດເງິນຕ່າງກັນຫຼາຍໃນແຕ່ລະປີ"
+      },
+      {
+        "start": 162.433,
+        "end": 165.4,
+        "text": "ທີມຈີນລວມຍອດໂບນັດເປົ້າໝາຍລາຍຄົນຕອນຕົ້ນປີ"
+      },
+      {
+        "start": 165.566,
+        "end": 167.6,
+        "text": "ແລ້ວປັບຕາມຜົນປະເມີນທ້າຍປີ"
+      },
+      {
+        "start": 167.6,
+        "end": 168.566,
+        "text": "ຍອດຈ່າຍຂ້ອນຂ້າງຄົງທີ່"
+      },
+      {
+        "start": 168.733,
+        "end": 169.866,
+        "text": "ຖ້າປ່ຽນສູດ"
+      },
+      {
+        "start": 170.2,
+        "end": 171.633,
+        "text": "ພະນັກງານອາດຄາດຄະເນ"
+      },
+      {
+        "start": 171.633,
+        "end": 173.766,
+        "text": "ຈຳນວນເງິນທີ່ຈະໄດ້ຕ່າງຈາກເດີມ"
+      },
+      {
+        "start": 174.0,
+        "end": 175.533,
+        "text": "ຍັງມີຊ່ອງຫວ່າງດ້ານຄ່າຕອບແທນ"
+      },
+      {
+        "start": 175.8,
+        "end": 179.033,
+        "text": "ໃນກຸ່ມຜູ້ຈັດການຂັ້ນກາງລະດັບດຽວກັນ ຜູ້ມີສັນຊາດເກົາຫຼີໃຕ້"
+      },
+      {
+        "start": 179.033,
+        "end": 182.0,
+        "text": "ໄດ້ຄ່າຕອບແທນແລະສະຫວັດດີການຫຼາຍເທົ່າຂອງຄົນສັນຊາດຈີນ"
+      },
+      {
+        "start": 182.2,
+        "end": 185.633,
+        "text": "ລວມຄ່າທີ່ພັກແລະຄ່າຮຽນລູກເມື່ອໄປປະຈຳຕ່າງປະເທດ"
+      },
+      {
+        "start": 186.133,
+        "end": 189.233,
+        "text": "ແຕ່ກ່ອນອີງໃສ່ຕະຫຼາດເກົາຫຼີໃຕ້"
+      },
+      {
+        "start": 189.433,
+        "end": 190.866,
+        "text": "ເມື່ອປ່ຽນເຈົ້າຂອງ"
+      },
+      {
+        "start": 191.0,
+        "end": 193.433,
+        "text": "ຍັງຍອມຮັບຄວາມຕ່າງນີ້ໄດ້ບໍ?"
+      },
+      {
+        "start": 195.033,
+        "end": 197.133,
+        "text": "ການປັບສະຫວັດດີການໃຫ້ຄືກັນກໍຍາກ"
+      },
+      {
+        "start": 197.433,
+        "end": 199.566,
+        "text": "ທີມຈີນຢາກໄດ້ສິດປະໂຫຍດຄືອີກທີມ"
+      },
+      {
+        "start": 199.566,
+        "end": 201.866,
+        "text": "ເຊັ່ນ ກວດສຸຂະພາບຄອບຄົວ ແລະທຶນຮຽນຂອງລູກ"
+      },
+      {
+        "start": 202.266,
+        "end": 203.733,
+        "text": "ແຕ່ທີມເກົາຫຼີກັງວົນວ່າ"
+      },
+      {
+        "start": 203.9,
+        "end": 206.933,
+        "text": "ຖ້າປັບໃຫ້ຄືກັນ ສິດຂອງຕົນຈະຫຼຸດລົງບໍ?"
+      },
+      {
+        "start": 207.133,
+        "end": 208.066,
+        "text": "ຖ້າເພີ່ມສະຫວັດດີການ"
+      },
+      {
+        "start": 208.166,
+        "end": 209.766,
+        "text": "ບໍລິສັດຈະຮັບພາລະແນວໃດ?"
+      },
+      {
+        "start": 209.966,
+        "end": 210.9,
+        "text": "ຖ້າຫຼຸດລົງ"
+      },
+      {
+        "start": 211.033,
+        "end": 212.433,
+        "text": "ພະນັກງານຈະຍອມຮັບບໍ?"
+      },
+      {
+        "start": 212.633,
+        "end": 214.633,
+        "text": "ຖ້າຮັກສາຄວາມຕ່າງໄວ້ ຈະຕອບສະໜອງ"
+      },
+      {
+        "start": 214.633,
+        "end": 216.166,
+        "text": "ຄວາມຄາດຫວັງດ້ານຄວາມເປັນທຳແນວໃດ?"
+      },
+      {
+        "start": 216.533,
+        "end": 218.866,
+        "text": "ເສິນເຕີຕ້ອງຄຳນຶງເຖິງຄວາມເປັນທຳແລະຮັກສາຄົນເກັ່ງ"
+      },
+      {
+        "start": 218.966,
+        "end": 220.3,
+        "text": "ພ້ອມທັງຄວບຄຸມຕົ້ນທຶນ"
+      },
+      {
+        "start": 220.433,
+        "end": 221.966,
+        "text": "ແລະເຮັດຕາມສັນຍາໃນໄລຍະປ່ຽນຜ່ານ"
+      },
+      {
+        "start": 222.433,
+        "end": 225.066,
+        "text": "ຄ່າຕອບແທນ ໂບນັດ ຂັ້ນ ແລະຕຳແໜ່ງ"
+      },
+      {
+        "start": 225.133,
+        "end": 226.833,
+        "text": "ຈະປັບແຍກກັນບໍ່ໄດ້"
+      },
+      {
+        "start": 228.5,
+        "end": 229.666,
+        "text": "ພໍຮັບຄົນໃໝ່"
+      },
+      {
+        "start": 229.766,
+        "end": 231.1,
+        "text": "ສອງທີມກໍເຫັນຕ່າງກັນອີກ"
+      },
+      {
+        "start": 231.333,
+        "end": 234.6,
+        "text": "ຕອນຮັບຄົນຈາກມະຫາວິທະຍາໄລ ເສິນເຕີຂໍໃຫ້ທ່ານເວີງ"
+      },
+      {
+        "start": 234.6,
+        "end": 236.066,
+        "text": "ຈັດສຳພາດຮອບສຸດທ້າຍຕາມປົກກະຕິ"
+      },
+      {
+        "start": 236.333,
+        "end": 237.566,
+        "text": "ແຕ່ທ່ານເວີງຖາມກັບວ່າ"
+      },
+      {
+        "start": 237.733,
+        "end": 240.0,
+        "text": "ໃຫ້ຜູ້ອຳນວຍການຝ່າຍສຳພາດກໍພໍແລ້ວບໍ່ແມ່ນບໍ?"
+      },
+      {
+        "start": 240.366,
+        "end": 242.366,
+        "text": "ທີມເກົາຫຼີໃຊ້ເກນຄັດເລືອກດຽວກັນ"
+      },
+      {
+        "start": 242.533,
+        "end": 243.5,
+        "text": "ມີການທົດສອບບຸກຄະລິກ"
+      },
+      {
+        "start": 243.6,
+        "end": 245.5,
+        "text": "ແລະສຳພາດສາມຮອບ ກັບຝ່າຍບຸກຄະລາກອນ"
+      },
+      {
+        "start": 245.5,
+        "end": 247.7,
+        "text": "ຜູ້ຈັດການພະແນກ ແລະຜູ້ຈັດການໃຫຍ່"
+      },
+      {
+        "start": 247.933,
+        "end": 250.8,
+        "text": "ທີມຈີນໃຫ້ພະແນກທີ່ຕ້ອງການຄົນຕັດສິນເປັນຫຼັກ"
+      },
+      {
+        "start": 250.8,
+        "end": 251.966,
+        "text": "ໂດຍເນັ້ນປະສິດທິພາບ"
+      },
+      {
+        "start": 252.066,
+        "end": 253.4,
+        "text": "ຝ່າຍໜຶ່ງເນັ້ນຂັ້ນຕອນມາດຕະຖານ"
+      },
+      {
+        "start": 253.5,
+        "end": 254.866,
+        "text": "ອີກຝ່າຍເນັ້ນຄວາມຍືດຫຍຸ່ນ"
+      },
+      {
+        "start": 255.3,
+        "end": 257.0,
+        "text": "ສອງທີມຮວມກັນແລ້ວ"
+      },
+      {
+        "start": 257.133,
+        "end": 259.166,
+        "text": "ແຕ່ຄົນແບບໃດຈຶ່ງເໝາະກັບອົງກອນໃໝ່"
+      },
+      {
+        "start": 259.266,
+        "end": 260.8,
+        "text": "ຍັງບໍ່ມີເກນຮ່ວມກັນ"
+      },
+      {
+        "start": 261.666,
+        "end": 262.633,
+        "text": "ໃນຂະນະທີ່ວິທີຮັບຄົນໃໝ່"
+      },
+      {
+        "start": 262.8,
+        "end": 263.833,
+        "text": "ຍັງຢູ່ໃນການຫາລື"
+      },
+      {
+        "start": 264.033,
+        "end": 266.266,
+        "text": "ພະນັກງານເກົ່າກໍທະຍອຍລາອອກ"
+      },
+      {
+        "start": 266.533,
+        "end": 269.466,
+        "text": "ຜູ້ບໍລິຫານບາງຄົນຮັບແນວຄິດໃໝ່ໃນການເຮັດວຽກໄດ້ຍາກ"
+      },
+      {
+        "start": 269.733,
+        "end": 272.133,
+        "text": "ບາງຄົນກັງວົນເລື່ອງຄ່າຕອບແທນໃນອະນາຄົດ"
+      },
+      {
+        "start": 272.533,
+        "end": 274.266,
+        "text": "ອະດີດຜູ້ອຳນວຍການຝ່າຍບຸກຄະລາກອນທີມຈີນ"
+      },
+      {
+        "start": 274.4,
+        "end": 276.666,
+        "text": "ຖືກຫຼຸດຕຳແໜ່ງເປັນຜູ້ຈັດການພະແນກຫຼັງການຊື້ກິດຈະການ"
+      },
+      {
+        "start": 276.833,
+        "end": 279.433,
+        "text": "ຜ່ານໄປເຄິ່ງປີ ບໍ່ເຫັນໂອກາດກ້າວໜ້າ"
+      },
+      {
+        "start": 279.666,
+        "end": 280.8,
+        "text": "ລາວຈຶ່ງລາອອກ"
+      },
+      {
+        "start": 281.266,
+        "end": 284.6,
+        "text": "ຕໍ່ມາລູກນ້ອງຫຼາຍຄົນກໍລາອອກພ້ອມກັນ"
+      },
+      {
+        "start": 284.666,
+        "end": 286.2,
+        "text": "ຮອດຕົ້ນປີ 2019"
+      },
+      {
+        "start": 286.333,
+        "end": 287.666,
+        "text": "ປະມານສອງປີຫຼັງການຊື້ກິດຈະການ"
+      },
+      {
+        "start": 287.766,
+        "end": 290.566,
+        "text": "ພະນັກງານຫຼັກຂອງສອງທີມເກືອບ 20% ອອກໄປແລ້ວ"
+      },
+      {
+        "start": 290.6,
+        "end": 292.766,
+        "text": "ຄຳສັນຍາບໍ່ຫຼຸດຄົນບໍ່ອາດຮັກສາ"
+      },
+      {
+        "start": 292.766,
+        "end": 295.133,
+        "text": "ຄວາມຫວັງໃນອາຊີບແລະຄວາມຜູກພັນກັບອົງກອນຂອງທຸກຄົນ"
+      },
+      {
+        "start": 295.533,
+        "end": 296.933,
+        "text": "ປ່ຽນຕຳແໜ່ງຄົນດຽວ"
+      },
+      {
+        "start": 297.0,
+        "end": 298.833,
+        "text": "ອາດກະທົບໝົດທີມ"
+      },
+      {
+        "start": 299.633,
+        "end": 303.033,
+        "text": "ຕໍ່ມາທຸລະກິດ Teenie Weenie ກັບມາເຕີບໂຕ"
+      },
+      {
+        "start": 303.266,
+        "end": 305.566,
+        "text": "ແຜນໃໝ່ດ້ານຕຳແໜ່ງ ຂັ້ນ ແລະຄ່າຕອບແທນ"
+      },
+      {
+        "start": 305.566,
+        "end": 307.8,
+        "text": "ຍັງຢູ່ໃນການຫາລື"
+      },
+      {
+        "start": 308.066,
+        "end": 310.166,
+        "text": "ຊື້ກິດຈະການສຳເລັດແລ້ວ"
+      },
+      {
+        "start": 310.166,
+        "end": 312.466,
+        "text": "ແຕ່ລະບົບບໍລິຫານບຸກຄະລາກອນຮ່ວມ"
+      },
+      {
+        "start": 312.566,
+        "end": 313.8,
+        "text": "ຍັງສ້າງບໍ່ແລ້ວ"
+      },
+      {
+        "start": 314.066,
+        "end": 316.6,
+        "text": "ລອງຍ້ອນໄປກ່ອນເຊັນສັນຍາ"
+      },
+      {
+        "start": 316.733,
+        "end": 318.433,
+        "text": "ຖ້າທ່ານເປັນທີ່ປຶກສາດ້ານບຸກຄະລາກອນ"
+      },
+      {
+        "start": 318.766,
+        "end": 320.333,
+        "text": "ຈະກວດເອກະສານໃດກ່ອນ?"
+      },
+      {
+        "start": 320.533,
+        "end": 321.8,
+        "text": "ຈະສຳພາດໃຜ?"
+      },
+      {
+        "start": 322.0,
+        "end": 323.766,
+        "text": "ຄວນຮັກສາຄວາມຕ່າງໃດໄວ້?"
+      },
+      {
+        "start": 323.966,
+        "end": 325.666,
+        "text": "ຄວນປັບກົດໃດໃຫ້ສອດຄ່ອງກັນ?"
+      },
+      {
+        "start": 326.066,
+        "end": 329.533,
+        "text": "ຄວນກຽມແຜນຮັກສາພະນັກງານຫຼັກຄົນໃດລ່ວງໜ້າ?"
+      }
+    ],
+    "UR": [
+      {
+        "start": 0.333,
+        "end": 2.466,
+        "text": "شنگھائی میں ایک دفتری عمارت۔"
+      },
+      {
+        "start": 2.666,
+        "end": 6.5,
+        "text": "نویں منزل پر ٹینی وینی تھی، جو پہلے جنوبی کوریا کے ای لینڈ گروپ کی ملکیت تھی۔"
+      },
+      {
+        "start": 6.733,
+        "end": 10.333,
+        "text": "دسویں منزل پر ملبوسات کی چینی کمپنی وی گراس آ گئی۔"
+      },
+      {
+        "start": 10.6,
+        "end": 14.7,
+        "text": "2017 میں وی گراس نے چین میں ٹینی وینی کا کاروبار خرید لیا۔"
+      },
+      {
+        "start": 14.866,
+        "end": 18.333,
+        "text": "مقصد خواتین کے مہنگے ملبوسات سے عام روزمرہ لباس کی منڈی تک پہنچنا تھا۔"
+      },
+      {
+        "start": 18.733,
+        "end": 21.8,
+        "text": "خریدار کے اثاثے خریدی گئی کمپنی کے اثاثوں کا تقریباً ایک تہائی تھے۔"
+      },
+      {
+        "start": 21.933,
+        "end": 24.1,
+        "text": "خریداری کے لیے لیے گئے قرض کا بوجھ بھی تھا۔"
+      },
+      {
+        "start": 25.866,
+        "end": 26.666,
+        "text": "جون میں"
+      },
+      {
+        "start": 26.766,
+        "end": 30.0,
+        "text": "شعبۂ انسانی وسائل کے مینیجر چن دے دفتری سامان لے کر اوپر گئے۔"
+      },
+      {
+        "start": 30.266,
+        "end": 31.9,
+        "text": "دونوں کمپنیوں کے ہم نوع شعبے یکجا کر دیے گئے،"
+      },
+      {
+        "start": 32.066,
+        "end": 33.733,
+        "text": "جبکہ کاروباری کام برانڈ کے لحاظ سے تقسیم ہوئے۔"
+      },
+      {
+        "start": 33.9,
+        "end": 35.733,
+        "text": "انہیں انسانی وسائل کا ایک مشترکہ نظام بنانے میں حصہ لینا تھا"
+      },
+      {
+        "start": 35.733,
+        "end": 37.4,
+        "text": "جس پر دونوں ٹیمیں عمل کر سکیں۔"
+      },
+      {
+        "start": 37.766,
+        "end": 39.333,
+        "text": "اس مطالعے میں ہم"
+      },
+      {
+        "start": 39.366,
+        "end": 42.2,
+        "text": "وی گراس کی سابق ٹیم کو چینی ٹیم"
+      },
+      {
+        "start": 42.5,
+        "end": 45.866,
+        "text": "اور ٹینی وینی کی سابق ٹیم کو کوریائی ٹیم کہیں گے۔"
+      },
+      {
+        "start": 46.266,
+        "end": 48.1,
+        "text": "یہ تقسیم انتظامی پس منظر کی بنیاد پر ہے،"
+      },
+      {
+        "start": 48.1,
+        "end": 49.366,
+        "text": "ملازمین کی شہریت پر نہیں۔"
+      },
+      {
+        "start": 49.9,
+        "end": 53.066,
+        "text": "کوریائی ٹیم میں چن دے جیسے چینی ملازم بھی تھے۔"
+      },
+      {
+        "start": 53.333,
+        "end": 54.5,
+        "text": "منتقلی کا عمل آسان بنانے کے لیے"
+      },
+      {
+        "start": 54.566,
+        "end": 56.2,
+        "text": "کمپنی نے ملازمت کے تحفظ کا معاہدہ کیا۔"
+      },
+      {
+        "start": 56.3,
+        "end": 57.8,
+        "text": "تین سے چار سال تک چھانٹی نہیں ہوگی"
+      },
+      {
+        "start": 58.066,
+        "end": 61.1,
+        "text": "اور معاوضے سمیت بنیادی نظاموں میں کوئی بڑی تبدیلی نہیں ہوگی۔"
+      },
+      {
+        "start": 61.3,
+        "end": 62.533,
+        "text": "ملازمین کو تحفظ ملا"
+      },
+      {
+        "start": 62.7,
+        "end": 64.133,
+        "text": "اور کمپنی کو انضمام کا وقت۔"
+      },
+      {
+        "start": 64.266,
+        "end": 65.866,
+        "text": "مگر کیا ایک دفتر میں بیٹھنے سے"
+      },
+      {
+        "start": 66.0,
+        "end": 67.766,
+        "text": "مل کر کام کرنا بھی آسان ہو جاتا ہے؟"
+      },
+      {
+        "start": 70.033,
+        "end": 73.3,
+        "text": "کوریائی ٹیم اجلاس سے پہلے تمام اعداد و شمار تیار رکھتی،"
+      },
+      {
+        "start": 73.4,
+        "end": 74.4,
+        "text": "ارکان باری باری رپورٹ پیش کرتے،"
+      },
+      {
+        "start": 74.533,
+        "end": 76.0,
+        "text": "افسروں کی رائے سنتے"
+      },
+      {
+        "start": 76.2,
+        "end": 77.533,
+        "text": "اور پھر کم ہی کچھ کہتے۔"
+      },
+      {
+        "start": 77.9,
+        "end": 80.0,
+        "text": "چینی ٹیم اجلاس میں ہی بحث کی عادی تھی۔"
+      },
+      {
+        "start": 80.033,
+        "end": 81.133,
+        "text": "ہر شخص بولتا،"
+      },
+      {
+        "start": 81.3,
+        "end": 83.133,
+        "text": "کبھی بحث پوری سہ پہر چلتی۔"
+      },
+      {
+        "start": 83.2,
+        "end": 84.9,
+        "text": "ایک فریق کو بحث بہت طویل لگتی،"
+      },
+      {
+        "start": 84.966,
+        "end": 86.566,
+        "text": "دوسرا منتظر رہتا کہ ساتھی کچھ کہیں۔"
+      },
+      {
+        "start": 86.833,
+        "end": 88.633,
+        "text": "یہاں تک کہ اہداف کا مطلب بھی دونوں کے لیے مختلف تھا۔"
+      },
+      {
+        "start": 88.933,
+        "end": 91.966,
+        "text": "کوریائی ٹیم بلند اہداف کو اپنی آرزو اور ذاتی چیلنج سمجھتی تھی۔"
+      },
+      {
+        "start": 92.166,
+        "end": 94.633,
+        "text": "چینی ٹیم حقیقی صلاحیت کے مطابق اہداف طے کرتی تھی۔"
+      },
+      {
+        "start": 94.7,
+        "end": 96.1,
+        "text": "طے ہو جانے پر ان کا حصول لازم تھا۔"
+      },
+      {
+        "start": 96.333,
+        "end": 97.566,
+        "text": "حاضری کے اصول یکساں ہونے پر"
+      },
+      {
+        "start": 97.733,
+        "end": 101.033,
+        "text": "کوریائی ٹیم کا صبح کا مطالعہ اور ورزش بند ہو گئے۔"
+      },
+      {
+        "start": 101.2,
+        "end": 103.6,
+        "text": "پہلے تو سب زیادہ دیر سونے پر خوش تھے۔"
+      },
+      {
+        "start": 103.733,
+        "end": 105.533,
+        "text": "پھر انہیں صبح کی تازگی کی کمی محسوس ہوئی۔"
+      },
+      {
+        "start": 105.9,
+        "end": 107.2,
+        "text": "سال کے آخر میں سروے سے معلوم ہوا"
+      },
+      {
+        "start": 107.366,
+        "end": 110.166,
+        "text": "کہ عملہ اب بھی نئے ادارے کی اقدار کے بارے میں الجھن میں تھا۔"
+      },
+      {
+        "start": 114.966,
+        "end": 118.566,
+        "text": "تنظیم نو سے پہلے شنگھائی کے ایک علاقے میں کوریائی ٹیم کی 20 دکانیں تھیں۔"
+      },
+      {
+        "start": 118.833,
+        "end": 120.8,
+        "text": "خواتین، مردوں اور بچوں کے ملبوسات"
+      },
+      {
+        "start": 120.9,
+        "end": 122.533,
+        "text": "ایک ہی علاقائی مینیجر سنبھالتا تھا۔"
+      },
+      {
+        "start": 122.733,
+        "end": 125.766,
+        "text": "ذیلی برانڈ الگ ہوئے تو اسی درجے کے تین مینیجر درکار تھے۔"
+      },
+      {
+        "start": 125.966,
+        "end": 127.833,
+        "text": "پہلے مینیجر کا دائرۂ کار سکڑ گیا،"
+      },
+      {
+        "start": 127.933,
+        "end": 129.366,
+        "text": "مگر ادارے کو مینیجروں کی کمی کا سامنا تھا"
+      },
+      {
+        "start": 129.533,
+        "end": 131.233,
+        "text": "اور عملے پر خرچ بڑھ گیا۔"
+      },
+      {
+        "start": 131.366,
+        "end": 132.633,
+        "text": "ملازمت کے درجات میں مطابقت بھی مشکل تھی۔"
+      },
+      {
+        "start": 132.9,
+        "end": 135.6,
+        "text": "چینی ٹیم میں ترقی کے لیے عہدے کی حقیقی ضرورت لازم تھی۔"
+      },
+      {
+        "start": 135.933,
+        "end": 137.5,
+        "text": "کوریائی ٹیم قابلیت کے اعتراف کو اہم سمجھتی تھی۔"
+      },
+      {
+        "start": 137.833,
+        "end": 139.4,
+        "text": "فرائض میں معمولی تبدیلی پر بھی"
+      },
+      {
+        "start": 139.4,
+        "end": 140.833,
+        "text": "ملازم کا درجہ بڑھ سکتا تھا۔"
+      },
+      {
+        "start": 141.2,
+        "end": 143.0,
+        "text": "دونوں نظام یکجا ہونے پر"
+      },
+      {
+        "start": 143.133,
+        "end": 144.7,
+        "text": "کسے کون سا درجہ ملے گا؟"
+      },
+      {
+        "start": 144.8,
+        "end": 146.333,
+        "text": "اب کس کے پاس ترقی کا موقع ہے؟"
+      },
+      {
+        "start": 146.566,
+        "end": 150.233,
+        "text": "عہدے سے آمدنی، اختیار، ذمہ داریاں اور پیشہ ورانہ مستقبل جڑے ہیں۔"
+      },
+      {
+        "start": 152.833,
+        "end": 154.533,
+        "text": "بونس کا حساب دو طریقوں سے ہوتا تھا۔"
+      },
+      {
+        "start": 154.766,
+        "end": 157.533,
+        "text": "کوریائی ٹیم کاروباری نتائج سے بونس کی کل رقم طے کرتی،"
+      },
+      {
+        "start": 157.766,
+        "end": 160.833,
+        "text": "پھر کارکردگی کے ہر درجے کے مقررہ کوٹے کے مطابق انفرادی حصہ دیتی۔"
+      },
+      {
+        "start": 160.866,
+        "end": 162.333,
+        "text": "سال بہ سال رقم میں خاصا فرق ہوتا۔"
+      },
+      {
+        "start": 162.433,
+        "end": 165.4,
+        "text": "چینی ٹیم سال کے شروع میں انفرادی بونس کے اہداف جمع کرتی،"
+      },
+      {
+        "start": 165.566,
+        "end": 167.6,
+        "text": "پھر سالانہ جائزے کے مطابق ادائیگی میں ردوبدل کرتی۔"
+      },
+      {
+        "start": 167.6,
+        "end": 168.566,
+        "text": "ادائیگیاں نسبتاً مستحکم تھیں۔"
+      },
+      {
+        "start": 168.733,
+        "end": 169.866,
+        "text": "فارمولا بدلنے سے"
+      },
+      {
+        "start": 170.2,
+        "end": 171.633,
+        "text": "ملازمین کا یہ اندازہ بدل سکتا تھا"
+      },
+      {
+        "start": 171.633,
+        "end": 173.766,
+        "text": "کہ انہیں کتنی رقم ملے گی۔"
+      },
+      {
+        "start": 174.0,
+        "end": 175.533,
+        "text": "معاوضے میں بھی فرق تھا۔"
+      },
+      {
+        "start": 175.8,
+        "end": 179.033,
+        "text": "درمیانی انتظامیہ میں یکساں درجے کے جنوبی کوریائی شہریوں کو"
+      },
+      {
+        "start": 179.033,
+        "end": 182.0,
+        "text": "چینی شہریوں سے کئی گنا زیادہ تنخواہ اور مراعات ملتی تھیں۔"
+      },
+      {
+        "start": 182.2,
+        "end": 185.633,
+        "text": "ان میں بیرون ملک تعیناتی پر رہائش اور بچوں کی تعلیم کے الاؤنس بھی تھے۔"
+      },
+      {
+        "start": 186.133,
+        "end": 189.233,
+        "text": "پہلے معاوضے کا معیار جنوبی کوریا کی منڈی تھی۔"
+      },
+      {
+        "start": 189.433,
+        "end": 190.866,
+        "text": "مالک بدلنے کے بعد"
+      },
+      {
+        "start": 191.0,
+        "end": 193.433,
+        "text": "کیا یہ فرق اب بھی قابل قبول تھا؟"
+      },
+      {
+        "start": 195.033,
+        "end": 197.133,
+        "text": "مراعات یکساں کرنا بھی اتنا ہی مشکل تھا۔"
+      },
+      {
+        "start": 197.433,
+        "end": 199.566,
+        "text": "چینی ٹیم بھی دوسری ٹیم جیسی سہولتیں چاہتی تھی،"
+      },
+      {
+        "start": 199.566,
+        "end": 201.866,
+        "text": "مثلاً گھر والوں کا طبی معائنہ اور بچوں کے تعلیمی وظائف۔"
+      },
+      {
+        "start": 202.266,
+        "end": 203.733,
+        "text": "کوریائی ٹیم کو خدشہ تھا"
+      },
+      {
+        "start": 203.9,
+        "end": 206.933,
+        "text": "کہ یکسانیت سے ان کی مراعات کم ہو جائیں گی۔"
+      },
+      {
+        "start": 207.133,
+        "end": 208.066,
+        "text": "مراعات بڑھائیں تو"
+      },
+      {
+        "start": 208.166,
+        "end": 209.766,
+        "text": "کمپنی خرچ کیسے اٹھائے گی؟"
+      },
+      {
+        "start": 209.966,
+        "end": 210.9,
+        "text": "کم کریں تو"
+      },
+      {
+        "start": 211.033,
+        "end": 212.433,
+        "text": "کیا عملہ قبول کرے گا؟"
+      },
+      {
+        "start": 212.633,
+        "end": 214.633,
+        "text": "فرق برقرار رہے تو"
+      },
+      {
+        "start": 214.633,
+        "end": 216.166,
+        "text": "عملے کی انصاف کی توقعات کیسے پوری ہوں گی؟"
+      },
+      {
+        "start": 216.533,
+        "end": 218.866,
+        "text": "چن دے کو انصاف اور باصلاحیت عملے کو برقرار رکھنے کا خیال رکھنا تھا،"
+      },
+      {
+        "start": 218.966,
+        "end": 220.3,
+        "text": "اخراجات قابو میں رکھنے تھے"
+      },
+      {
+        "start": 220.433,
+        "end": 221.966,
+        "text": "اور عبوری دور کے وعدے نبھانے تھے۔"
+      },
+      {
+        "start": 222.433,
+        "end": 225.066,
+        "text": "معاوضے، بونس، درجات اور عہدوں میں"
+      },
+      {
+        "start": 225.133,
+        "end": 226.833,
+        "text": "الگ الگ تبدیلی ممکن نہیں تھی۔"
+      },
+      {
+        "start": 228.5,
+        "end": 229.666,
+        "text": "نئی بھرتی کے وقت"
+      },
+      {
+        "start": 229.766,
+        "end": 231.1,
+        "text": "پھر اختلاف پیدا ہوا۔"
+      },
+      {
+        "start": 231.333,
+        "end": 234.6,
+        "text": "جامعات سے بھرتی کے موسم میں چن دے نے حسب معمول مسٹر وینگ سے"
+      },
+      {
+        "start": 234.6,
+        "end": 236.066,
+        "text": "آخری انٹرویو کا انتظام کرنے کو کہا۔"
+      },
+      {
+        "start": 236.333,
+        "end": 237.566,
+        "text": "انہوں نے جواباً پوچھا،"
+      },
+      {
+        "start": 237.733,
+        "end": 240.0,
+        "text": "”کیا شعبے کے ڈائریکٹر کا انٹرویو کافی نہیں؟“"
+      },
+      {
+        "start": 240.366,
+        "end": 242.366,
+        "text": "کوریائی ٹیم انتخاب کے یکساں معیار،"
+      },
+      {
+        "start": 242.533,
+        "end": 243.5,
+        "text": "شخصیت کے ٹیسٹ"
+      },
+      {
+        "start": 243.6,
+        "end": 245.5,
+        "text": "اور تین انٹرویو رکھتی تھی، پہلے انسانی وسائل کے شعبے سے،"
+      },
+      {
+        "start": 245.5,
+        "end": 247.7,
+        "text": "پھر شعبے کے مینیجر اور آخر میں جنرل مینیجر سے۔"
+      },
+      {
+        "start": 247.933,
+        "end": 250.8,
+        "text": "چینی ٹیم زیادہ تر فیصلہ اسی شعبے پر چھوڑتی جسے عملہ درکار تھا۔"
+      },
+      {
+        "start": 250.8,
+        "end": 251.966,
+        "text": "اس کی ترجیح کام میں تیزی اور کارکردگی تھی۔"
+      },
+      {
+        "start": 252.066,
+        "end": 253.4,
+        "text": "ایک طرف طے شدہ طریقۂ کار پر زور تھا،"
+      },
+      {
+        "start": 253.5,
+        "end": 254.866,
+        "text": "دوسری طرف لچک پر۔"
+      },
+      {
+        "start": 255.3,
+        "end": 257.0,
+        "text": "دونوں ٹیمیں یکجا ہو چکی تھیں،"
+      },
+      {
+        "start": 257.133,
+        "end": 259.166,
+        "text": "مگر نئے ادارے کے لیے کون موزوں ہے،"
+      },
+      {
+        "start": 259.266,
+        "end": 260.8,
+        "text": "اس کا مشترکہ معیار اب بھی نہیں تھا۔"
+      },
+      {
+        "start": 261.666,
+        "end": 262.633,
+        "text": "نئے ملازمین کی بھرتی کا طریقہ"
+      },
+      {
+        "start": 262.8,
+        "end": 263.833,
+        "text": "ابھی زیر بحث تھا"
+      },
+      {
+        "start": 264.033,
+        "end": 266.266,
+        "text": "کہ پرانے ملازمین یکے بعد دیگرے جانے لگے۔"
+      },
+      {
+        "start": 266.533,
+        "end": 269.466,
+        "text": "بعض مینیجروں کے لیے کام کی نئی سوچ اپنانا مشکل تھا۔"
+      },
+      {
+        "start": 269.733,
+        "end": 272.133,
+        "text": "کچھ ملازم آئندہ معاوضے سے پریشان تھے۔"
+      },
+      {
+        "start": 272.533,
+        "end": 274.266,
+        "text": "چینی ٹیم کے سابق ڈائریکٹر برائے انسانی وسائل کو"
+      },
+      {
+        "start": 274.4,
+        "end": 276.666,
+        "text": "خریداری کے بعد تنزلی دے کر شعبے کا مینیجر بنا دیا گیا۔"
+      },
+      {
+        "start": 276.833,
+        "end": 279.433,
+        "text": "چھ ماہ بعد ترقی کی کوئی امید نظر نہ آئی"
+      },
+      {
+        "start": 279.666,
+        "end": 280.8,
+        "text": "تو انہوں نے استعفیٰ دے دیا۔"
+      },
+      {
+        "start": 281.266,
+        "end": 284.6,
+        "text": "پھر ان کے کئی ماتحت بھی ایک ساتھ چلے گئے۔"
+      },
+      {
+        "start": 284.666,
+        "end": 286.2,
+        "text": "2019 کے آغاز تک،"
+      },
+      {
+        "start": 286.333,
+        "end": 287.666,
+        "text": "خریداری کے تقریباً دو سال بعد،"
+      },
+      {
+        "start": 287.766,
+        "end": 290.566,
+        "text": "دونوں ٹیموں کے تقریباً 20 فیصد کلیدی ملازمین جا چکے تھے۔"
+      },
+      {
+        "start": 290.6,
+        "end": 292.766,
+        "text": "چھانٹی نہ کرنے کا وعدہ بھی سب کی"
+      },
+      {
+        "start": 292.766,
+        "end": 295.133,
+        "text": "ترقی کی امید اور ادارے سے وابستگی برقرار نہ رکھ سکا۔"
+      },
+      {
+        "start": 295.533,
+        "end": 296.933,
+        "text": "ایک شخص کا عہدہ بدلنے سے"
+      },
+      {
+        "start": 297.0,
+        "end": 298.833,
+        "text": "پوری ٹیم متاثر ہو سکتی ہے۔"
+      },
+      {
+        "start": 299.633,
+        "end": 303.033,
+        "text": "ٹینی وینی کا کاروبار بعد میں پھر بڑھنے لگا۔"
+      },
+      {
+        "start": 303.266,
+        "end": 305.566,
+        "text": "عہدوں، درجات اور معاوضوں کی نئی تجاویز"
+      },
+      {
+        "start": 305.566,
+        "end": 307.8,
+        "text": "اب بھی زیر بحث تھیں۔"
+      },
+      {
+        "start": 308.066,
+        "end": 310.166,
+        "text": "خریداری مکمل ہو گئی تھی،"
+      },
+      {
+        "start": 310.166,
+        "end": 312.466,
+        "text": "مگر انسانی وسائل کا مشترکہ نظام"
+      },
+      {
+        "start": 312.566,
+        "end": 313.8,
+        "text": "ابھی بن رہا تھا۔"
+      },
+      {
+        "start": 314.066,
+        "end": 316.6,
+        "text": "تصور کریں کہ ابھی معاہدے پر دستخط نہیں ہوئے۔"
+      },
+      {
+        "start": 316.733,
+        "end": 318.433,
+        "text": "انسانی وسائل کے مشیر کی حیثیت سے"
+      },
+      {
+        "start": 318.766,
+        "end": 320.333,
+        "text": "آپ پہلے کون سی دستاویزات دیکھیں گے؟"
+      },
+      {
+        "start": 320.533,
+        "end": 321.8,
+        "text": "کن لوگوں سے بات کریں گے؟"
+      },
+      {
+        "start": 322.0,
+        "end": 323.766,
+        "text": "کون سے فرق برقرار رہنے چاہئیں؟"
+      },
+      {
+        "start": 323.966,
+        "end": 325.666,
+        "text": "کن اصولوں میں ہم آہنگی ضروری ہے؟"
+      },
+      {
+        "start": 326.066,
+        "end": 329.533,
+        "text": "کن اہم ملازمین کو برقرار رکھنے کی پیشگی منصوبہ بندی کریں گے؟"
+      }
+    ]
+  }
+}

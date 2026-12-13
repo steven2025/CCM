@@ -1,0 +1,798 @@
+{
+  "videoId": "nose-greeting",
+  "source": "chapter3/SRT/碰鼻礼-CN.srt",
+  "translationStatus": "draft-review-needed",
+  "tracks": {
+    "en": [
+      {
+        "startMs": 2133,
+        "endMs": 4533,
+        "text": "Do you know how people in the UAE greet one another?"
+      },
+      {
+        "startMs": 4600,
+        "endMs": 6200,
+        "text": "You may think, ‘Why even ask?’"
+      },
+      {
+        "startMs": 6200,
+        "endMs": 8400,
+        "text": "Even a three-year-old here knows how to say hello."
+      },
+      {
+        "startMs": 8400,
+        "endMs": 11966,
+        "text": "If you have visited the UAE, you might say ‘as-salāmu ʿalaykum.’"
+      },
+      {
+        "startMs": 11966,
+        "endMs": 13766,
+        "text": "But when two close friends meet in the UAE,"
+      },
+      {
+        "startMs": 13766,
+        "endMs": 16866,
+        "text": "a simple hello and handshake are clearly not enough."
+      },
+      {
+        "startMs": 16900,
+        "endMs": 18866,
+        "text": "They are expected to embrace and exchange a nose greeting"
+      },
+      {
+        "startMs": 18866,
+        "endMs": 20300,
+        "text": "to show warmth."
+      },
+      {
+        "startMs": 20300,
+        "endMs": 24500,
+        "text": "This distinctive greeting has been practiced in Arab countries for thousands of years."
+      },
+      {
+        "startMs": 24600,
+        "endMs": 27166,
+        "text": "People touch noses and foreheads when they meet"
+      },
+      {
+        "startMs": 27166,
+        "endMs": 28900,
+        "text": "to express the joy of seeing each other again."
+      },
+      {
+        "startMs": 28900,
+        "endMs": 32133,
+        "text": "The nose greeting symbolizes affection, solidarity, and peace."
+      },
+      {
+        "startMs": 32500,
+        "endMs": 34000,
+        "text": "The more times they touch noses, and the longer they do so,"
+      },
+      {
+        "startMs": 34000,
+        "endMs": 35266,
+        "text": "the closer their relationship is understood to be,"
+      },
+      {
+        "startMs": 35266,
+        "endMs": 36533,
+        "text": "and the greater the respect shown."
+      },
+      {
+        "startMs": 36533,
+        "endMs": 38133,
+        "text": "Unlike Thailand’s wai,"
+      },
+      {
+        "startMs": 38133,
+        "endMs": 40566,
+        "text": "the cheek-kissing greeting in the Netherlands, or handshakes and bows in China,"
+      },
+      {
+        "startMs": 40566,
+        "endMs": 43133,
+        "text": "Arab countries have their own distinctive way of greeting."
+      },
+      {
+        "startMs": 43133,
+        "endMs": 44533,
+        "text": "If you ever have the chance to visit the UAE,"
+      },
+      {
+        "startMs": 44533,
+        "endMs": 45800,
+        "text": "remember to follow local customs."
+      },
+      {
+        "startMs": 45800,
+        "endMs": 47333,
+        "text": "Touch noses to show friendship."
+      },
+      {
+        "startMs": 47366,
+        "endMs": 48366,
+        "text": "Like and follow for more."
+      }
+    ],
+    "zh": [
+      {
+        "startMs": 2133,
+        "endMs": 4533,
+        "text": "您知道阿联酋人是怎么打招呼的吗"
+      },
+      {
+        "startMs": 4600,
+        "endMs": 6200,
+        "text": "也许你会说这个还用讲吗"
+      },
+      {
+        "startMs": 6200,
+        "endMs": 8400,
+        "text": "国内三岁小孩子都知道会说hello"
+      },
+      {
+        "startMs": 8400,
+        "endMs": 11966,
+        "text": "如果你来过阿联酋旅游你也许会说\"as-salāmu ʿalaykum\""
+      },
+      {
+        "startMs": 11966,
+        "endMs": 13766,
+        "text": "但在阿联酋两个好朋友相见"
+      },
+      {
+        "startMs": 13766,
+        "endMs": 16866,
+        "text": "光靠简单几句的你好和握手是显然不够的"
+      },
+      {
+        "startMs": 16900,
+        "endMs": 18866,
+        "text": "必须相互拥抱再进行碰鼻礼"
+      },
+      {
+        "startMs": 18866,
+        "endMs": 20300,
+        "text": "才能彰显出热情来"
+      },
+      {
+        "startMs": 20300,
+        "endMs": 24500,
+        "text": "碰鼻礼这种特殊的问候方式在阿拉伯国家已经有几千年的历史"
+      },
+      {
+        "startMs": 24600,
+        "endMs": 27166,
+        "text": "双方在见面时互相碰鼻子和额头"
+      },
+      {
+        "startMs": 27166,
+        "endMs": 28900,
+        "text": "表示久别重逢的快乐"
+      },
+      {
+        "startMs": 28900,
+        "endMs": 32133,
+        "text": "相互碰鼻子象征着赞美团结和和平"
+      },
+      {
+        "startMs": 32500,
+        "endMs": 34000,
+        "text": "碰的次数越多时间越长"
+      },
+      {
+        "startMs": 34000,
+        "endMs": 35266,
+        "text": "代表关系越亲近"
+      },
+      {
+        "startMs": 35266,
+        "endMs": 36533,
+        "text": "受到的礼遇越高"
+      },
+      {
+        "startMs": 36533,
+        "endMs": 38133,
+        "text": "不同于泰国的合十礼"
+      },
+      {
+        "startMs": 38133,
+        "endMs": 40566,
+        "text": "荷兰的吻面礼,中国人的握手、鞠躬"
+      },
+      {
+        "startMs": 40566,
+        "endMs": 43133,
+        "text": "阿拉伯国家有着自己独特的见面方式"
+      },
+      {
+        "startMs": 43133,
+        "endMs": 44533,
+        "text": "如果有机会来到阿联酋"
+      },
+      {
+        "startMs": 44533,
+        "endMs": 45800,
+        "text": "请记得入乡随俗"
+      },
+      {
+        "startMs": 45800,
+        "endMs": 47333,
+        "text": "碰碰鼻子以示友好"
+      },
+      {
+        "startMs": 47366,
+        "endMs": 48366,
+        "text": "点个赞关注我"
+      }
+    ],
+    "th": [
+      {
+        "startMs": 2133,
+        "endMs": 4533,
+        "text": "คุณรู้ไหมว่าชาวสหรัฐอาหรับเอมิเรตส์ทักทายกันอย่างไร"
+      },
+      {
+        "startMs": 4600,
+        "endMs": 6200,
+        "text": "คุณอาจคิดว่า เรื่องนี้ต้องถามด้วยหรือ"
+      },
+      {
+        "startMs": 6200,
+        "endMs": 8400,
+        "text": "เด็กสามขวบที่บ้านเรายังรู้จักพูดว่า hello เลย"
+      },
+      {
+        "startMs": 8400,
+        "endMs": 11966,
+        "text": "ถ้าคุณเคยไปเที่ยวสหรัฐอาหรับเอมิเรตส์ อาจพูดว่า อัสสลามุอะลัยกุม"
+      },
+      {
+        "startMs": 11966,
+        "endMs": 13766,
+        "text": "แต่เมื่อเพื่อนสนิทสองคนที่นั่นพบกัน"
+      },
+      {
+        "startMs": 13766,
+        "endMs": 16866,
+        "text": "แค่กล่าวสวัสดีและจับมือกันนั้นยังไม่พอ"
+      },
+      {
+        "startMs": 16900,
+        "endMs": 18866,
+        "text": "พวกเขาต้องกอดและทักทายด้วยการแตะจมูก"
+      },
+      {
+        "startMs": 18866,
+        "endMs": 20300,
+        "text": "เพื่อแสดงความอบอุ่น"
+      },
+      {
+        "startMs": 20300,
+        "endMs": 24500,
+        "text": "การทักทายแบบนี้มีประวัติหลายพันปีในประเทศอาหรับ"
+      },
+      {
+        "startMs": 24600,
+        "endMs": 27166,
+        "text": "เมื่อพบกัน ทั้งสองฝ่ายแตะจมูกและหน้าผากกัน"
+      },
+      {
+        "startMs": 27166,
+        "endMs": 28900,
+        "text": "เพื่อแสดงความยินดีที่ได้พบกันอีก"
+      },
+      {
+        "startMs": 28900,
+        "endMs": 32133,
+        "text": "การแตะจมูกสื่อถึงความชื่นชม ความสามัคคี และสันติภาพ"
+      },
+      {
+        "startMs": 32500,
+        "endMs": 34000,
+        "text": "ยิ่งแตะหลายครั้งและนานเท่าไร"
+      },
+      {
+        "startMs": 34000,
+        "endMs": 35266,
+        "text": "ก็ยิ่งแสดงว่าสนิทสนมกันมาก"
+      },
+      {
+        "startMs": 35266,
+        "endMs": 36533,
+        "text": "และให้เกียรติกันมาก"
+      },
+      {
+        "startMs": 36533,
+        "endMs": 38133,
+        "text": "ต่างจากการไหว้ของไทย"
+      },
+      {
+        "startMs": 38133,
+        "endMs": 40566,
+        "text": "การหอมแก้มของชาวดัตช์ หรือการจับมือและโค้งคำนับของชาวจีน"
+      },
+      {
+        "startMs": 40566,
+        "endMs": 43133,
+        "text": "ประเทศอาหรับมีวิธีทักทายที่เป็นเอกลักษณ์"
+      },
+      {
+        "startMs": 43133,
+        "endMs": 44533,
+        "text": "หากมีโอกาสไปสหรัฐอาหรับเอมิเรตส์"
+      },
+      {
+        "startMs": 44533,
+        "endMs": 45800,
+        "text": "อย่าลืมปฏิบัติตามธรรมเนียมท้องถิ่น"
+      },
+      {
+        "startMs": 45800,
+        "endMs": 47333,
+        "text": "แตะจมูกเพื่อแสดงมิตรไมตรี"
+      },
+      {
+        "startMs": 47366,
+        "endMs": 48366,
+        "text": "กดถูกใจและติดตามด้วยนะ"
+      }
+    ],
+    "fr": [
+      {
+        "startMs": 2133,
+        "endMs": 4533,
+        "text": "Savez-vous comment les habitants des Émirats arabes unis se saluent ?"
+      },
+      {
+        "startMs": 4600,
+        "endMs": 6200,
+        "text": "Vous pensez peut-être que la question est inutile."
+      },
+      {
+        "startMs": 6200,
+        "endMs": 8400,
+        "text": "Chez nous, même un enfant de trois ans sait dire bonjour."
+      },
+      {
+        "startMs": 8400,
+        "endMs": 11966,
+        "text": "Si vous y avez voyagé, vous direz peut-être « as-salāmu ʿalaykum »."
+      },
+      {
+        "startMs": 11966,
+        "endMs": 13766,
+        "text": "Mais lorsque deux amis proches s’y retrouvent,"
+      },
+      {
+        "startMs": 13766,
+        "endMs": 16866,
+        "text": "quelques mots et une poignée de main ne suffisent pas."
+      },
+      {
+        "startMs": 16900,
+        "endMs": 18866,
+        "text": "Ils doivent s’étreindre et se toucher le nez"
+      },
+      {
+        "startMs": 18866,
+        "endMs": 20300,
+        "text": "pour témoigner leur chaleur."
+      },
+      {
+        "startMs": 20300,
+        "endMs": 24500,
+        "text": "Cette salutation particulière existe depuis des millénaires dans les pays arabes."
+      },
+      {
+        "startMs": 24600,
+        "endMs": 27166,
+        "text": "Les deux personnes se touchent le nez et le front"
+      },
+      {
+        "startMs": 27166,
+        "endMs": 28900,
+        "text": "pour exprimer leur joie de se retrouver."
+      },
+      {
+        "startMs": 28900,
+        "endMs": 32133,
+        "text": "Ce geste symbolise l’estime, la solidarité et la paix."
+      },
+      {
+        "startMs": 32500,
+        "endMs": 34000,
+        "text": "Plus les contacts sont nombreux et prolongés,"
+      },
+      {
+        "startMs": 34000,
+        "endMs": 35266,
+        "text": "plus la relation est considérée comme proche"
+      },
+      {
+        "startMs": 35266,
+        "endMs": 36533,
+        "text": "et plus grand est l’honneur témoigné."
+      },
+      {
+        "startMs": 36533,
+        "endMs": 38133,
+        "text": "Contrairement au wai thaïlandais,"
+      },
+      {
+        "startMs": 38133,
+        "endMs": 40566,
+        "text": "à la bise néerlandaise, aux poignées de main et aux salutations inclinées chinoises,"
+      },
+      {
+        "startMs": 40566,
+        "endMs": 43133,
+        "text": "les pays arabes ont leur propre façon de se saluer."
+      },
+      {
+        "startMs": 43133,
+        "endMs": 44533,
+        "text": "Si vous avez l’occasion de visiter les Émirats arabes unis,"
+      },
+      {
+        "startMs": 44533,
+        "endMs": 45800,
+        "text": "pensez à suivre les coutumes locales."
+      },
+      {
+        "startMs": 45800,
+        "endMs": 47333,
+        "text": "Touchez-vous le nez en signe d’amitié."
+      },
+      {
+        "startMs": 47366,
+        "endMs": 48366,
+        "text": "Aimez cette vidéo et abonnez-vous."
+      }
+    ],
+    "id": [
+      {
+        "startMs": 2133,
+        "endMs": 4533,
+        "text": "Tahukah Anda bagaimana orang Uni Emirat Arab saling menyapa?"
+      },
+      {
+        "startMs": 4600,
+        "endMs": 6200,
+        "text": "Mungkin Anda berpikir, apa perlunya bertanya?"
+      },
+      {
+        "startMs": 6200,
+        "endMs": 8400,
+        "text": "Di negara kita, anak tiga tahun pun tahu cara mengucapkan halo."
+      },
+      {
+        "startMs": 8400,
+        "endMs": 11966,
+        "text": "Jika pernah ke Uni Emirat Arab, Anda mungkin mengucapkan assalamualaikum."
+      },
+      {
+        "startMs": 11966,
+        "endMs": 13766,
+        "text": "Namun, ketika dua sahabat di sana bertemu,"
+      },
+      {
+        "startMs": 13766,
+        "endMs": 16866,
+        "text": "sekadar menyapa dan berjabat tangan jelas tidak cukup."
+      },
+      {
+        "startMs": 16900,
+        "endMs": 18866,
+        "text": "Mereka perlu berpelukan dan saling menyentuhkan hidung"
+      },
+      {
+        "startMs": 18866,
+        "endMs": 20300,
+        "text": "untuk menunjukkan kehangatan."
+      },
+      {
+        "startMs": 20300,
+        "endMs": 24500,
+        "text": "Salam khas ini telah dipraktikkan di negara-negara Arab selama ribuan tahun."
+      },
+      {
+        "startMs": 24600,
+        "endMs": 27166,
+        "text": "Saat bertemu, mereka menyentuhkan hidung dan dahi"
+      },
+      {
+        "startMs": 27166,
+        "endMs": 28900,
+        "text": "untuk mengungkapkan kegembiraan bertemu kembali."
+      },
+      {
+        "startMs": 28900,
+        "endMs": 32133,
+        "text": "Sentuhan hidung melambangkan penghargaan, persatuan, dan perdamaian."
+      },
+      {
+        "startMs": 32500,
+        "endMs": 34000,
+        "text": "Semakin sering dan semakin lama sentuhannya,"
+      },
+      {
+        "startMs": 34000,
+        "endMs": 35266,
+        "text": "semakin dekat hubungan mereka"
+      },
+      {
+        "startMs": 35266,
+        "endMs": 36533,
+        "text": "dan semakin besar penghormatan yang diberikan."
+      },
+      {
+        "startMs": 36533,
+        "endMs": 38133,
+        "text": "Berbeda dari wai di Thailand,"
+      },
+      {
+        "startMs": 38133,
+        "endMs": 40566,
+        "text": "cium pipi di Belanda, atau jabat tangan dan membungkuk di Tiongkok,"
+      },
+      {
+        "startMs": 40566,
+        "endMs": 43133,
+        "text": "negara-negara Arab memiliki salam khas mereka sendiri."
+      },
+      {
+        "startMs": 43133,
+        "endMs": 44533,
+        "text": "Jika berkesempatan mengunjungi Uni Emirat Arab,"
+      },
+      {
+        "startMs": 44533,
+        "endMs": 45800,
+        "text": "ingatlah untuk mengikuti kebiasaan setempat."
+      },
+      {
+        "startMs": 45800,
+        "endMs": 47333,
+        "text": "Sentuhkan hidung sebagai tanda persahabatan."
+      },
+      {
+        "startMs": 47366,
+        "endMs": 48366,
+        "text": "Sukai video ini dan ikuti saya."
+      }
+    ],
+    "lo": [
+      {
+        "startMs": 2133,
+        "endMs": 4533,
+        "text": "ທ່ານຮູ້ບໍວ່າຄົນສະຫະລັດອາຣັບເອມີເຣດທັກທາຍກັນແນວໃດ?"
+      },
+      {
+        "startMs": 4600,
+        "endMs": 6200,
+        "text": "ທ່ານອາດຄິດວ່າ ເລື່ອງນີ້ຕ້ອງຖາມດ້ວຍບໍ?"
+      },
+      {
+        "startMs": 6200,
+        "endMs": 8400,
+        "text": "ຢູ່ບ້ານເຮົາ ເດັກສາມປີກໍຮູ້ຈັກທັກທາຍແລ້ວ."
+      },
+      {
+        "startMs": 8400,
+        "endMs": 11966,
+        "text": "ຖ້າເຄີຍໄປທ່ຽວທີ່ນັ້ນ ທ່ານອາດເວົ້າວ່າ as-salāmu ʿalaykum."
+      },
+      {
+        "startMs": 11966,
+        "endMs": 13766,
+        "text": "ແຕ່ເມື່ອໝູ່ສະໜິດສອງຄົນພົບກັນ"
+      },
+      {
+        "startMs": 13766,
+        "endMs": 16866,
+        "text": "ພຽງທັກທາຍແລະຈັບມືກໍຍັງບໍ່ພໍ."
+      },
+      {
+        "startMs": 16900,
+        "endMs": 18866,
+        "text": "ພວກເຂົາຕ້ອງກອດແລະແຕະດັງກັນ"
+      },
+      {
+        "startMs": 18866,
+        "endMs": 20300,
+        "text": "ເພື່ອສະແດງຄວາມອົບອຸ່ນ."
+      },
+      {
+        "startMs": 20300,
+        "endMs": 24500,
+        "text": "ການທັກທາຍນີ້ມີມາຫຼາຍພັນປີໃນປະເທດອາຣັບ."
+      },
+      {
+        "startMs": 24600,
+        "endMs": 27166,
+        "text": "ເມື່ອພົບກັນ ທັງສອງແຕະດັງແລະໜ້າຜາກກັນ"
+      },
+      {
+        "startMs": 27166,
+        "endMs": 28900,
+        "text": "ເພື່ອສະແດງຄວາມດີໃຈທີ່ໄດ້ພົບກັນອີກ."
+      },
+      {
+        "startMs": 28900,
+        "endMs": 32133,
+        "text": "ການແຕະດັງໝາຍເຖິງຄວາມຊື່ນຊົມ ຄວາມສາມັກຄີ ແລະສັນຕິພາບ."
+      },
+      {
+        "startMs": 32500,
+        "endMs": 34000,
+        "text": "ຍິ່ງແຕະຫຼາຍຄັ້ງແລະດົນ"
+      },
+      {
+        "startMs": 34000,
+        "endMs": 35266,
+        "text": "ກໍຍິ່ງສະແດງວ່າສະໜິດສະໜົມ"
+      },
+      {
+        "startMs": 35266,
+        "endMs": 36533,
+        "text": "ແລະໃຫ້ກຽດກັນຫຼາຍ."
+      },
+      {
+        "startMs": 36533,
+        "endMs": 38133,
+        "text": "ຕ່າງຈາກການໄຫວ້ຂອງໄທ"
+      },
+      {
+        "startMs": 38133,
+        "endMs": 40566,
+        "text": "ການຈູບແກ້ມຂອງໂຮນລັງ ຫຼືຈັບມືແລະຄຳນັບຂອງຈີນ"
+      },
+      {
+        "startMs": 40566,
+        "endMs": 43133,
+        "text": "ປະເທດອາຣັບມີວິທີທັກທາຍທີ່ເປັນເອກະລັກ."
+      },
+      {
+        "startMs": 43133,
+        "endMs": 44533,
+        "text": "ຖ້າມີໂອກາດໄປທີ່ນັ້ນ"
+      },
+      {
+        "startMs": 44533,
+        "endMs": 45800,
+        "text": "ຢ່າລືມປະຕິບັດຕາມທຳນຽມທ້ອງຖິ່ນ."
+      },
+      {
+        "startMs": 45800,
+        "endMs": 47333,
+        "text": "ແຕະດັງເພື່ອສະແດງມິດຕະພາບ."
+      },
+      {
+        "startMs": 47366,
+        "endMs": 48366,
+        "text": "ກົດຖືກໃຈແລະຕິດຕາມຂ້ອຍ."
+      }
+    ],
+    "ur": [
+      {
+        "startMs": 2133,
+        "endMs": 4533,
+        "text": "کیا آپ جانتے ہیں کہ متحدہ عرب امارات میں لوگ کیسے سلام کرتے ہیں؟"
+      },
+      {
+        "startMs": 4600,
+        "endMs": 6200,
+        "text": "شاید آپ کہیں، یہ بھی کوئی پوچھنے کی بات ہے؟"
+      },
+      {
+        "startMs": 6200,
+        "endMs": 8400,
+        "text": "ہمارے ہاں تو تین سال کا بچہ بھی ہیلو کہنا جانتا ہے۔"
+      },
+      {
+        "startMs": 8400,
+        "endMs": 11966,
+        "text": "اگر آپ وہاں گئے ہیں تو شاید السلام علیکم کہتے ہوں۔"
+      },
+      {
+        "startMs": 11966,
+        "endMs": 13766,
+        "text": "لیکن وہاں جب دو قریبی دوست ملتے ہیں،"
+      },
+      {
+        "startMs": 13766,
+        "endMs": 16866,
+        "text": "تو صرف سلام اور مصافحہ کافی نہیں ہوتا۔"
+      },
+      {
+        "startMs": 16900,
+        "endMs": 18866,
+        "text": "وہ گلے ملتے ہیں اور ناک سے ناک ملاتے ہیں"
+      },
+      {
+        "startMs": 18866,
+        "endMs": 20300,
+        "text": "تاکہ گرم جوشی ظاہر ہو۔"
+      },
+      {
+        "startMs": 20300,
+        "endMs": 24500,
+        "text": "عرب ملکوں میں یہ مخصوص سلام ہزاروں سال سے رائج ہے۔"
+      },
+      {
+        "startMs": 24600,
+        "endMs": 27166,
+        "text": "ملتے وقت دونوں ناک اور پیشانی ملاتے ہیں"
+      },
+      {
+        "startMs": 27166,
+        "endMs": 28900,
+        "text": "تاکہ دوبارہ ملنے کی خوشی ظاہر کریں۔"
+      },
+      {
+        "startMs": 28900,
+        "endMs": 32133,
+        "text": "یہ انداز قدر دانی، یکجہتی اور امن کی علامت ہے۔"
+      },
+      {
+        "startMs": 32500,
+        "endMs": 34000,
+        "text": "جتنی زیادہ بار اور جتنی دیر ناک ملائیں،"
+      },
+      {
+        "startMs": 34000,
+        "endMs": 35266,
+        "text": "اتنی ہی قریبی دوستی سمجھی جاتی ہے"
+      },
+      {
+        "startMs": 35266,
+        "endMs": 36533,
+        "text": "اور اتنا ہی زیادہ احترام ظاہر ہوتا ہے۔"
+      },
+      {
+        "startMs": 36533,
+        "endMs": 38133,
+        "text": "تھائی لینڈ کے وائی سے مختلف،"
+      },
+      {
+        "startMs": 38133,
+        "endMs": 40566,
+        "text": "نیدرلینڈز میں گال چومنے اور چین میں مصافحہ اور جھک کر سلام کرنے سے مختلف،"
+      },
+      {
+        "startMs": 40566,
+        "endMs": 43133,
+        "text": "عرب ملکوں کا سلام کرنے کا اپنا مخصوص انداز ہے۔"
+      },
+      {
+        "startMs": 43133,
+        "endMs": 44533,
+        "text": "اگر آپ کو متحدہ عرب امارات جانے کا موقع ملے،"
+      },
+      {
+        "startMs": 44533,
+        "endMs": 45800,
+        "text": "تو مقامی رسم و رواج کی پیروی یاد رکھیے۔"
+      },
+      {
+        "startMs": 45800,
+        "endMs": 47333,
+        "text": "دوستی کے اظہار کے لیے ناک ملائیے۔"
+      },
+      {
+        "startMs": 47366,
+        "endMs": 48366,
+        "text": "لائک کریں اور مجھے فالو کریں۔"
+      }
+    ]
+  },
+  "reviewStatus": {
+    "th": "llm-reviewed-against-source-text",
+    "fr": "llm-reviewed-against-source-text",
+    "id": "llm-reviewed-against-source-text",
+    "lo": "llm-reviewed-against-source-text",
+    "ur": "llm-reviewed-against-source-text"
+  }
+}

@@ -1,0 +1,1006 @@
+{
+  "meta": {
+    "defaultLanguage": "EN",
+    "languages": {
+      "ID": "Bahasa Indonesia",
+      "LAO": "ລາວ",
+      "TH": "ไทย",
+      "EN": "English",
+      "ZH": "中文",
+      "FR": "Français",
+      "UR": "اردو"
+    },
+    "provenance": {
+      "ID": "existing COS SRT",
+      "LAO": "existing COS SRT",
+      "TH": "existing COS SRT",
+      "EN": "translation draft from ID",
+      "ZH": "translation draft from ID",
+      "FR": "translation draft from ID",
+      "UR": "translation draft from ID"
+    },
+    "llmReview": {
+      "EN": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "ZH": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "FR": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "UR": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      }
+    }
+  },
+  "subtitles": {
+    "ID": [
+      {
+        "start": 0.333,
+        "end": 1.7,
+        "text": "Hai, ini Claudia"
+      },
+      {
+        "start": 1.7,
+        "end": 5.3,
+        "text": "dan hari ini mari kita bicara tentang perbedaan di kantor"
+      },
+      {
+        "start": 5.6,
+        "end": 7.033,
+        "text": "Cina dan Eropa"
+      },
+      {
+        "start": 8.033,
+        "end": 9.266,
+        "text": "perbedaan No.1"
+      },
+      {
+        "start": 9.433,
+        "end": 11.5,
+        "text": "di Eropa sebagai karyawan"
+      },
+      {
+        "start": 11.5,
+        "end": 13.9,
+        "text": "jika Anda tidak tahu bagaimana melakukan sesuatu"
+      },
+      {
+        "start": 13.9,
+        "end": 17.533,
+        "text": "Anda mungkin mendatangi atasan Anda dan berkata dengan bebas"
+      },
+      {
+        "start": 17.533,
+        "end": 20.733,
+        "text": "hai bos, saya tidak yakin bagaimana melakukan tugas ini"
+      },
+      {
+        "start": 20.733,
+        "end": 23.266,
+        "text": "bisakah Anda mengajari saya atau memberi tahu saya"
+      },
+      {
+        "start": 24.0,
+        "end": 27.666,
+        "text": "dan bos biasanya akan membantu Anda"
+      },
+      {
+        "start": 28.5,
+        "end": 31.666,
+        "text": "di Tiongkok kebiasaannya sedikit berbeda"
+      },
+      {
+        "start": 31.7,
+        "end": 33.7,
+        "text": "karyawan tidak pernah cenderung bertanya"
+      },
+      {
+        "start": 33.733,
+        "end": 35.8,
+        "text": "bos mereka tentang bagaimana melakukan sesuatu"
+      },
+      {
+        "start": 35.8,
+        "end": 40.1,
+        "text": "komunikasi antara manajemen dan karyawan"
+      },
+      {
+        "start": 40.1,
+        "end": 43.6,
+        "text": "gaya komunikasi setelah jam kerja"
+      },
+      {
+        "start": 43.633,
+        "end": 48.9,
+        "text": "jadi email bukanlah sesuatu yang penting di Tiongkok"
+      },
+      {
+        "start": 49.6,
+        "end": 52.4,
+        "text": "email ketika dikirim di Eropa"
+      },
+      {
+        "start": 52.4,
+        "end": 55.0,
+        "text": "pertanyaan-pertanyaan tersebut tidak diharapkan untuk segera dijawab"
+      },
+      {
+        "start": 55.0,
+        "end": 57.6,
+        "text": "dan kecuali itu sesuatu yang sangat mendesak"
+      },
+      {
+        "start": 57.9,
+        "end": 59.466,
+        "text": "bos"
+      },
+      {
+        "start": 59.466,
+        "end": 65.0,
+        "text": "atau manajemen tidak akan menghubungi karyawan setelah jam kerja"
+      },
+      {
+        "start": 65.033,
+        "end": 66.5,
+        "text": "jika itu sesuatu yang berhubungan dengan proyek"
+      },
+      {
+        "start": 66.5,
+        "end": 68.7,
+        "text": "mereka akan menunggu sampai Anda kembali bekerja"
+      },
+      {
+        "start": 68.7,
+        "end": 69.866,
+        "text": "untuk menghubungi Anda"
+      },
+      {
+        "start": 70.233,
+        "end": 72.333,
+        "text": "di Tiongkok namun ada WeiXin (Wechat)"
+      },
+      {
+        "start": 72.333,
+        "end": 75.033,
+        "text": "dan WeiXin (Wechat) selalu memberikan notifikasi"
+      },
+      {
+        "start": 75.466,
+        "end": 78.633,
+        "text": "sering kali itu adalah sesuatu yang berhubungan dengan pekerjaan"
+      }
+    ],
+    "LAO": [
+      {
+        "start": 0.333,
+        "end": 1.7,
+        "text": "ສະບາຍດີ ນີ້ແມ່ນ Claudia"
+      },
+      {
+        "start": 1.7,
+        "end": 5.3,
+        "text": "ແລະມື້ນີ້ໃຫ້ເວົ້າກ່ຽວກັບຄວາມແຕກຕ່າງໃນຫ້ອງການ"
+      },
+      {
+        "start": 5.6,
+        "end": 7.033,
+        "text": "ຈີນ​ແລະ​ເອີ​ຣົບ"
+      },
+      {
+        "start": 8.033,
+        "end": 9.266,
+        "text": "ຄວາມແຕກຕ່າງອັນດັບ 1"
+      },
+      {
+        "start": 9.433,
+        "end": 11.5,
+        "text": "ໃນເອີຣົບເປັນພະນັກງານ"
+      },
+      {
+        "start": 11.5,
+        "end": 13.9,
+        "text": "ຖ້າທ່ານບໍ່ຮູ້ວິທີເຮັດບາງສິ່ງບາງຢ່າງ"
+      },
+      {
+        "start": 13.9,
+        "end": 17.533,
+        "text": "ເຈົ້າອາດຈະມາຫາເຈົ້ານາຍຂອງເຈົ້າ ແລະເວົ້າຢ່າງເສລີ"
+      },
+      {
+        "start": 17.533,
+        "end": 20.733,
+        "text": "hey boss ຂ້ອຍບໍ່ແນ່ໃຈວ່າຈະເຮັດວຽກນີ້ໄດ້ແນວໃດ"
+      },
+      {
+        "start": 20.733,
+        "end": 23.266,
+        "text": "ເຈົ້າສາມາດສອນຂ້ອຍຫຼືບອກຂ້ອຍໄດ້ບໍ"
+      },
+      {
+        "start": 24.0,
+        "end": 27.666,
+        "text": "ແລະໂດຍທົ່ວໄປແລ້ວນາຍຈ້າງຈະຊ່ວຍເຈົ້າໄດ້"
+      },
+      {
+        "start": 28.5,
+        "end": 31.666,
+        "text": "ໃນປະເທດຈີນປະເພນີແມ່ນແຕກຕ່າງກັນເລັກນ້ອຍ"
+      },
+      {
+        "start": 31.7,
+        "end": 33.7,
+        "text": "ພະນັກງານບໍ່ເຄີຍມີແນວໂນ້ມທີ່ຈະຖາມ"
+      },
+      {
+        "start": 33.733,
+        "end": 35.8,
+        "text": "ນາຍຈ້າງຂອງເຂົາເຈົ້າກ່ຽວກັບວິທີການເຮັດບາງສິ່ງບາງຢ່າງ"
+      },
+      {
+        "start": 35.8,
+        "end": 40.1,
+        "text": "ການ​ສື່​ສານ​ລະ​ຫວ່າງ​ຜູ້​ບໍ​ລິ​ຫານ​ແລະ​ພະ​ນັກ​ງານ​"
+      },
+      {
+        "start": 40.1,
+        "end": 43.6,
+        "text": "ຮູບແບບການສື່ສານຫຼັງຈາກຊົ່ວໂມງເຮັດວຽກ"
+      },
+      {
+        "start": 43.633,
+        "end": 48.9,
+        "text": "ສະນັ້ນອີເມລ໌ບໍ່ແມ່ນສິ່ງທີ່ແທ້ຈິງຢູ່ໃນປະເທດຈີນ"
+      },
+      {
+        "start": 49.6,
+        "end": 52.4,
+        "text": "ອີເມວເມື່ອພວກເຂົາຖືກສົ່ງໄປໃນເອີຣົບ"
+      },
+      {
+        "start": 52.4,
+        "end": 55.0,
+        "text": "ເຂົາເຈົ້າບໍ່ໄດ້ຄາດວ່າຈະໄດ້ຮັບການຕອບທັນທີ"
+      },
+      {
+        "start": 55.0,
+        "end": 57.6,
+        "text": "ແລະເວັ້ນເສຍແຕ່ວ່າມັນເປັນສິ່ງທີ່ຮີບດ່ວນທີ່ສຸດ"
+      },
+      {
+        "start": 57.9,
+        "end": 59.466,
+        "text": "ເຈົ້ານາຍ"
+      },
+      {
+        "start": 59.466,
+        "end": 65.0,
+        "text": "ຫຼືຜູ້ຈັດການຈະບໍ່ຕິດຕໍ່ກັບພະນັກງານຫຼັງຈາກຊົ່ວໂມງເຮັດວຽກ"
+      },
+      {
+        "start": 65.033,
+        "end": 66.5,
+        "text": "ຖ້າມັນເປັນໂຄງການທີ່ກ່ຽວຂ້ອງ"
+      },
+      {
+        "start": 66.5,
+        "end": 68.7,
+        "text": "ພວກເຂົາຈະລໍຖ້າຈົນກວ່າເຈົ້າກັບໄປເຮັດວຽກ"
+      },
+      {
+        "start": 68.7,
+        "end": 69.866,
+        "text": "ເພື່ອຕິດຕໍ່ທ່ານ"
+      },
+      {
+        "start": 70.233,
+        "end": 72.333,
+        "text": "ຢ່າງໃດກໍຕາມ, ໃນປະເທດຈີນມີ WeiXin (Wechat)"
+      },
+      {
+        "start": 72.333,
+        "end": 75.033,
+        "text": "ແລະ WeiXin (Wechat) ແມ່ນສະເຫມີໃຫ້ການແຈ້ງເຕືອນ"
+      },
+      {
+        "start": 75.466,
+        "end": 78.633,
+        "text": "ຫຼາຍໆຄັ້ງມັນເປັນສິ່ງທີ່ກ່ຽວຂ້ອງກັບການເຮັດວຽກ"
+      }
+    ],
+    "TH": [
+      {
+        "start": 0.333,
+        "end": 1.7,
+        "text": "สวัสดีนี่คือคลอเดีย"
+      },
+      {
+        "start": 1.7,
+        "end": 5.3,
+        "text": "และวันนี้เราจะมาพูดถึงความแตกต่างที่ออฟฟิศกัน"
+      },
+      {
+        "start": 5.6,
+        "end": 7.033,
+        "text": "จีนและยุโรป"
+      },
+      {
+        "start": 8.033,
+        "end": 9.266,
+        "text": "ความแตกต่างหมายเลข 1"
+      },
+      {
+        "start": 9.433,
+        "end": 11.5,
+        "text": "ในยุโรปในฐานะพนักงาน"
+      },
+      {
+        "start": 11.5,
+        "end": 13.9,
+        "text": "ถ้าคุณไม่รู้วิธีทำอะไรบางอย่าง"
+      },
+      {
+        "start": 13.9,
+        "end": 17.533,
+        "text": "คุณอาจเข้าไปหาเจ้านายของคุณและพูดได้อย่างอิสระ"
+      },
+      {
+        "start": 17.533,
+        "end": 20.733,
+        "text": "เฮ้หัวหน้า ฉันไม่แน่ใจว่าจะทำงานนี้ยังไง"
+      },
+      {
+        "start": 20.733,
+        "end": 23.266,
+        "text": "คุณช่วยสอนฉันหรือบอกฉันได้ไหม"
+      },
+      {
+        "start": 24.0,
+        "end": 27.666,
+        "text": "และเจ้านายมักจะช่วยเหลือคุณมากที่สุด"
+      },
+      {
+        "start": 28.5,
+        "end": 31.666,
+        "text": "ในประเทศจีนประเพณีจะแตกต่างออกไปเล็กน้อย"
+      },
+      {
+        "start": 31.7,
+        "end": 33.7,
+        "text": "พนักงานไม่เคยมีแนวโน้มที่จะถาม"
+      },
+      {
+        "start": 33.733,
+        "end": 35.8,
+        "text": "เจ้านายของพวกเขาเกี่ยวกับวิธีการทำอะไรบางอย่าง"
+      },
+      {
+        "start": 35.8,
+        "end": 40.1,
+        "text": "การสื่อสารระหว่างผู้บริหารและพนักงาน"
+      },
+      {
+        "start": 40.1,
+        "end": 43.6,
+        "text": "รูปแบบการสื่อสารหลังเวลาทำงาน"
+      },
+      {
+        "start": 43.633,
+        "end": 48.9,
+        "text": "ดังนั้นอีเมลจึงไม่ใช่สิ่งที่ประเทศจีนจริงๆ"
+      },
+      {
+        "start": 49.6,
+        "end": 52.4,
+        "text": "อีเมลเมื่อส่งในยุโรป"
+      },
+      {
+        "start": 52.4,
+        "end": 55.0,
+        "text": "ไม่คาดว่าจะได้รับคำตอบทันที"
+      },
+      {
+        "start": 55.0,
+        "end": 57.6,
+        "text": "และเว้นแต่จะมีเรื่องเร่งด่วนมาก"
+      },
+      {
+        "start": 57.9,
+        "end": 59.466,
+        "text": "เจ้านาย"
+      },
+      {
+        "start": 59.466,
+        "end": 65.0,
+        "text": "หรือฝ่ายบริหารจะไม่ติดต่อกับพนักงานนอกเวลาทำงาน"
+      },
+      {
+        "start": 65.033,
+        "end": 66.5,
+        "text": "ถ้ามันเป็นเรื่องที่เกี่ยวข้องกับโครงการ"
+      },
+      {
+        "start": 66.5,
+        "end": 68.7,
+        "text": "พวกเขาจะรอจนกว่าคุณจะกลับไปทำงาน"
+      },
+      {
+        "start": 68.7,
+        "end": 69.866,
+        "text": "เพื่อติดต่อคุณ"
+      },
+      {
+        "start": 70.233,
+        "end": 72.333,
+        "text": "ในประเทศจีนก็มี WeiXin (Wechat)"
+      },
+      {
+        "start": 72.333,
+        "end": 75.033,
+        "text": "และ WeiXin (Wechat) คอยแจ้งเตือนอยู่เสมอ"
+      },
+      {
+        "start": 75.466,
+        "end": 78.633,
+        "text": "หลายครั้งมันเป็นเรื่องที่เกี่ยวข้องกับงาน"
+      }
+    ],
+    "EN": [
+      {
+        "start": 0.333,
+        "end": 1.7,
+        "text": "Hi, I’m Claudia."
+      },
+      {
+        "start": 1.7,
+        "end": 5.3,
+        "text": "Today, let’s talk about differences in office life"
+      },
+      {
+        "start": 5.6,
+        "end": 7.033,
+        "text": "between China and Europe."
+      },
+      {
+        "start": 8.033,
+        "end": 9.266,
+        "text": "Difference number one."
+      },
+      {
+        "start": 9.433,
+        "end": 11.5,
+        "text": "In Europe, as an employee,"
+      },
+      {
+        "start": 11.5,
+        "end": 13.9,
+        "text": "if you don’t know how to do something,"
+      },
+      {
+        "start": 13.9,
+        "end": 17.533,
+        "text": "you might freely approach your boss and say,"
+      },
+      {
+        "start": 17.533,
+        "end": 20.733,
+        "text": "Hey, I’m not sure how to do this task."
+      },
+      {
+        "start": 20.733,
+        "end": 23.266,
+        "text": "Could you show me or explain it?"
+      },
+      {
+        "start": 24.0,
+        "end": 27.666,
+        "text": "Your boss will usually help."
+      },
+      {
+        "start": 28.5,
+        "end": 31.666,
+        "text": "In China, the practice is a little different."
+      },
+      {
+        "start": 31.7,
+        "end": 33.7,
+        "text": "Employees tend not to ask"
+      },
+      {
+        "start": 33.733,
+        "end": 35.8,
+        "text": "their boss how to do something."
+      },
+      {
+        "start": 35.8,
+        "end": 40.1,
+        "text": "Communication between managers and employees."
+      },
+      {
+        "start": 40.1,
+        "end": 43.6,
+        "text": "Communication outside working hours."
+      },
+      {
+        "start": 43.633,
+        "end": 48.9,
+        "text": "Email is not such a big thing in China."
+      },
+      {
+        "start": 49.6,
+        "end": 52.4,
+        "text": "In Europe, when an email is sent,"
+      },
+      {
+        "start": 52.4,
+        "end": 55.0,
+        "text": "an immediate reply is not expected."
+      },
+      {
+        "start": 55.0,
+        "end": 57.6,
+        "text": "Unless something is very urgent,"
+      },
+      {
+        "start": 57.9,
+        "end": 59.466,
+        "text": "the boss"
+      },
+      {
+        "start": 59.466,
+        "end": 65.0,
+        "text": "or management will not contact employees after work."
+      },
+      {
+        "start": 65.033,
+        "end": 66.5,
+        "text": "If it concerns a project,"
+      },
+      {
+        "start": 66.5,
+        "end": 68.7,
+        "text": "they will wait until you return to work"
+      },
+      {
+        "start": 68.7,
+        "end": 69.866,
+        "text": "before contacting you."
+      },
+      {
+        "start": 70.233,
+        "end": 72.333,
+        "text": "In China, however, there is WeChat."
+      },
+      {
+        "start": 72.333,
+        "end": 75.033,
+        "text": "WeChat notifications keep coming,"
+      },
+      {
+        "start": 75.466,
+        "end": 78.633,
+        "text": "and they are often about work."
+      }
+    ],
+    "ZH": [
+      {
+        "start": 0.333,
+        "end": 1.7,
+        "text": "大家好，我是克劳迪亚。"
+      },
+      {
+        "start": 1.7,
+        "end": 5.3,
+        "text": "今天来聊聊办公室里的差异，"
+      },
+      {
+        "start": 5.6,
+        "end": 7.033,
+        "text": "也就是中国和欧洲的差异。"
+      },
+      {
+        "start": 8.033,
+        "end": 9.266,
+        "text": "第一个区别。"
+      },
+      {
+        "start": 9.433,
+        "end": 11.5,
+        "text": "在欧洲，作为员工，"
+      },
+      {
+        "start": 11.5,
+        "end": 13.9,
+        "text": "如果你不知道某件事该怎么做，"
+      },
+      {
+        "start": 13.9,
+        "end": 17.533,
+        "text": "你可以直接找上司说，"
+      },
+      {
+        "start": 17.533,
+        "end": 20.733,
+        "text": "老板，我不太确定这项任务怎么做。"
+      },
+      {
+        "start": 20.733,
+        "end": 23.266,
+        "text": "你能教我或者解释一下吗？"
+      },
+      {
+        "start": 24.0,
+        "end": 27.666,
+        "text": "上司通常会帮助你。"
+      },
+      {
+        "start": 28.5,
+        "end": 31.666,
+        "text": "在中国，习惯有些不同。"
+      },
+      {
+        "start": 31.7,
+        "end": 33.7,
+        "text": "员工往往不太会问"
+      },
+      {
+        "start": 33.733,
+        "end": 35.8,
+        "text": "上司某件事应该怎么做。"
+      },
+      {
+        "start": 35.8,
+        "end": 40.1,
+        "text": "管理者与员工之间的沟通。"
+      },
+      {
+        "start": 40.1,
+        "end": 43.6,
+        "text": "下班后的沟通方式。"
+      },
+      {
+        "start": 43.633,
+        "end": 48.9,
+        "text": "在中国，电子邮件没有那么普遍。"
+      },
+      {
+        "start": 49.6,
+        "end": 52.4,
+        "text": "在欧洲，发出邮件后，"
+      },
+      {
+        "start": 52.4,
+        "end": 55.0,
+        "text": "并不期待对方立即回复。"
+      },
+      {
+        "start": 55.0,
+        "end": 57.6,
+        "text": "除非事情特别紧急，"
+      },
+      {
+        "start": 57.9,
+        "end": 59.466,
+        "text": "上司"
+      },
+      {
+        "start": 59.466,
+        "end": 65.0,
+        "text": "或管理层不会在下班后联系员工。"
+      },
+      {
+        "start": 65.033,
+        "end": 66.5,
+        "text": "如果是项目相关的事情，"
+      },
+      {
+        "start": 66.5,
+        "end": 68.7,
+        "text": "他们会等你回来上班，"
+      },
+      {
+        "start": 68.7,
+        "end": 69.866,
+        "text": "再联系你。"
+      },
+      {
+        "start": 70.233,
+        "end": 72.333,
+        "text": "但在中国，有微信。"
+      },
+      {
+        "start": 72.333,
+        "end": 75.033,
+        "text": "微信通知会不断弹出，"
+      },
+      {
+        "start": 75.466,
+        "end": 78.633,
+        "text": "而且常常与工作有关。"
+      }
+    ],
+    "FR": [
+      {
+        "start": 0.333,
+        "end": 1.7,
+        "text": "Bonjour, je suis Claudia."
+      },
+      {
+        "start": 1.7,
+        "end": 5.3,
+        "text": "Aujourd’hui, parlons des différences au bureau"
+      },
+      {
+        "start": 5.6,
+        "end": 7.033,
+        "text": "entre la Chine et l’Europe."
+      },
+      {
+        "start": 8.033,
+        "end": 9.266,
+        "text": "Première différence."
+      },
+      {
+        "start": 9.433,
+        "end": 11.5,
+        "text": "En Europe, comme salarié,"
+      },
+      {
+        "start": 11.5,
+        "end": 13.9,
+        "text": "si vous ne savez pas faire quelque chose,"
+      },
+      {
+        "start": 13.9,
+        "end": 17.533,
+        "text": "vous pouvez aller librement voir votre responsable et dire,"
+      },
+      {
+        "start": 17.533,
+        "end": 20.733,
+        "text": "Je ne sais pas bien comment effectuer cette tâche."
+      },
+      {
+        "start": 20.733,
+        "end": 23.266,
+        "text": "Pouvez-vous me montrer ou m’expliquer ?"
+      },
+      {
+        "start": 24.0,
+        "end": 27.666,
+        "text": "Le responsable vous aidera généralement."
+      },
+      {
+        "start": 28.5,
+        "end": 31.666,
+        "text": "En Chine, les habitudes sont un peu différentes."
+      },
+      {
+        "start": 31.7,
+        "end": 33.7,
+        "text": "Les salariés ont moins tendance à demander"
+      },
+      {
+        "start": 33.733,
+        "end": 35.8,
+        "text": "à leur responsable comment procéder."
+      },
+      {
+        "start": 35.8,
+        "end": 40.1,
+        "text": "La communication entre responsables et salariés."
+      },
+      {
+        "start": 40.1,
+        "end": 43.6,
+        "text": "La communication en dehors des heures de travail."
+      },
+      {
+        "start": 43.633,
+        "end": 48.9,
+        "text": "En Chine, les courriels ne sont pas aussi courants."
+      },
+      {
+        "start": 49.6,
+        "end": 52.4,
+        "text": "En Europe, lorsqu’un courriel est envoyé,"
+      },
+      {
+        "start": 52.4,
+        "end": 55.0,
+        "text": "on n’attend pas de réponse immédiate."
+      },
+      {
+        "start": 55.0,
+        "end": 57.6,
+        "text": "Sauf urgence particulière,"
+      },
+      {
+        "start": 57.9,
+        "end": 59.466,
+        "text": "le responsable"
+      },
+      {
+        "start": 59.466,
+        "end": 65.0,
+        "text": "ou la direction ne contacte pas les salariés après le travail."
+      },
+      {
+        "start": 65.033,
+        "end": 66.5,
+        "text": "S’il s’agit d’un projet,"
+      },
+      {
+        "start": 66.5,
+        "end": 68.7,
+        "text": "ils attendent votre retour au travail"
+      },
+      {
+        "start": 68.7,
+        "end": 69.866,
+        "text": "pour vous contacter."
+      },
+      {
+        "start": 70.233,
+        "end": 72.333,
+        "text": "En Chine, en revanche, il y a WeChat."
+      },
+      {
+        "start": 72.333,
+        "end": 75.033,
+        "text": "Les notifications WeChat arrivent constamment,"
+      },
+      {
+        "start": 75.466,
+        "end": 78.633,
+        "text": "souvent au sujet du travail."
+      }
+    ],
+    "UR": [
+      {
+        "start": 0.333,
+        "end": 1.7,
+        "text": "ہیلو، میں کلاڈیا ہوں۔"
+      },
+      {
+        "start": 1.7,
+        "end": 5.3,
+        "text": "آج دفتر کی زندگی کے فرق پر بات کرتے ہیں،"
+      },
+      {
+        "start": 5.6,
+        "end": 7.033,
+        "text": "چین اور یورپ کے درمیان۔"
+      },
+      {
+        "start": 8.033,
+        "end": 9.266,
+        "text": "پہلا فرق۔"
+      },
+      {
+        "start": 9.433,
+        "end": 11.5,
+        "text": "یورپ میں ملازم کے طور پر،"
+      },
+      {
+        "start": 11.5,
+        "end": 13.9,
+        "text": "اگر کوئی کام کرنا نہیں آتا،"
+      },
+      {
+        "start": 13.9,
+        "end": 17.533,
+        "text": "تو آپ آسانی سے اپنے افسر سے کہہ سکتے ہیں،"
+      },
+      {
+        "start": 17.533,
+        "end": 20.733,
+        "text": "مجھے یہ کام کرنے کا طریقہ پوری طرح معلوم نہیں۔"
+      },
+      {
+        "start": 20.733,
+        "end": 23.266,
+        "text": "کیا آپ سکھا یا سمجھا سکتے ہیں؟"
+      },
+      {
+        "start": 24.0,
+        "end": 27.666,
+        "text": "افسر عموماً مدد کرے گا۔"
+      },
+      {
+        "start": 28.5,
+        "end": 31.666,
+        "text": "چین میں رواج کچھ مختلف ہے۔"
+      },
+      {
+        "start": 31.7,
+        "end": 33.7,
+        "text": "ملازمین عموماً کم ہی پوچھتے ہیں،"
+      },
+      {
+        "start": 33.733,
+        "end": 35.8,
+        "text": "کہ افسر یہ کام کیسے کریں۔"
+      },
+      {
+        "start": 35.8,
+        "end": 40.1,
+        "text": "انتظامیہ اور ملازمین میں گفتگو۔"
+      },
+      {
+        "start": 40.1,
+        "end": 43.6,
+        "text": "کام کے اوقات کے بعد رابطہ۔"
+      },
+      {
+        "start": 43.633,
+        "end": 48.9,
+        "text": "چین میں ای میل اتنی عام نہیں۔"
+      },
+      {
+        "start": 49.6,
+        "end": 52.4,
+        "text": "یورپ میں ای میل بھیجی جائے،"
+      },
+      {
+        "start": 52.4,
+        "end": 55.0,
+        "text": "تو فوری جواب کی توقع نہیں ہوتی۔"
+      },
+      {
+        "start": 55.0,
+        "end": 57.6,
+        "text": "جب تک بہت ہنگامی بات نہ ہو،"
+      },
+      {
+        "start": 57.9,
+        "end": 59.466,
+        "text": "افسر"
+      },
+      {
+        "start": 59.466,
+        "end": 65.0,
+        "text": "یا انتظامیہ چھٹی کے بعد ملازمین سے رابطہ نہیں کرتی۔"
+      },
+      {
+        "start": 65.033,
+        "end": 66.5,
+        "text": "اگر معاملہ منصوبے کا ہو،"
+      },
+      {
+        "start": 66.5,
+        "end": 68.7,
+        "text": "تو آپ کے کام پر لوٹنے کا انتظار کریں گے،"
+      },
+      {
+        "start": 68.7,
+        "end": 69.866,
+        "text": "پھر رابطہ کریں گے۔"
+      },
+      {
+        "start": 70.233,
+        "end": 72.333,
+        "text": "لیکن چین میں وی چیٹ ہے۔"
+      },
+      {
+        "start": 72.333,
+        "end": 75.033,
+        "text": "وی چیٹ کی اطلاعات مسلسل آتی ہیں،"
+      },
+      {
+        "start": 75.466,
+        "end": 78.633,
+        "text": "اور اکثر کام سے متعلق ہوتی ہیں۔"
+      }
+    ]
+  }
+}

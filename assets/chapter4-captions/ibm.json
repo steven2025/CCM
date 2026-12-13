@@ -1,0 +1,2797 @@
+{
+  "meta": {
+    "defaultLanguage": "NONE",
+    "languages": {
+      "EN": "English",
+      "ZH": "中文",
+      "TH": "ไทย",
+      "FR": "Français",
+      "ID": "Bahasa Indonesia",
+      "LAO": "ລາວ",
+      "UR": "اردو"
+    },
+    "sourceFile": "IBM-NEW.srt",
+    "translationStatus": "Draft translations aligned to EN cue times. Audio and language review pending."
+  },
+  "subtitles": {
+    "EN": [
+      {
+        "start": 0.7,
+        "end": 2.4,
+        "text": "leaving them alone why is that"
+      },
+      {
+        "start": 3.366,
+        "end": 5.566,
+        "text": "why did they acquire them why"
+      },
+      {
+        "start": 6.533,
+        "end": 10.0,
+        "text": "Jack Welch, hailed as the world’s number one CEO,"
+      },
+      {
+        "start": 10.333,
+        "end": 13.266,
+        "text": "during nearly 20 years at the helm of General Electric,"
+      },
+      {
+        "start": 13.7,
+        "end": 17.533,
+        "text": "GE completed a total of 993 mergers and acquisitions."
+      },
+      {
+        "start": 18.2,
+        "end": 21.8,
+        "text": "Its market value climbed from $13 billion"
+      },
+      {
+        "start": 21.8,
+        "end": 25.0,
+        "text": "to a peak of $560 billion."
+      },
+      {
+        "start": 25.966,
+        "end": 27.6,
+        "text": "Before each merger or acquisition,"
+      },
+      {
+        "start": 27.733,
+        "end": 32.766,
+        "text": "his first priority was whether the two corporate cultures could be integrated."
+      },
+      {
+        "start": 33.766,
+        "end": 36.6,
+        "text": "If the cultures of the two companies differed too much,"
+      },
+      {
+        "start": 36.8,
+        "end": 39.966,
+        "text": "Jack Welch’s answer was to walk away quickly."
+      },
+      {
+        "start": 41.3,
+        "end": 42.533,
+        "text": "everyone has their own style"
+      },
+      {
+        "start": 42.966,
+        "end": 47.133,
+        "text": "maybe the Chinese company doesn't feel it has the talent"
+      },
+      {
+        "start": 48.2,
+        "end": 50.333,
+        "text": "to take on the Volvo brand"
+      },
+      {
+        "start": 50.966,
+        "end": 53.933,
+        "text": "so it's best to left to Volvo to do it"
+      },
+      {
+        "start": 54.0,
+        "end": 56.9,
+        "text": "but they'll miss a lot of the technology integration"
+      },
+      {
+        "start": 57.733,
+        "end": 60.966,
+        "text": "they'll miss the cost benefits of one finance group"
+      },
+      {
+        "start": 61.666,
+        "end": 63.5,
+        "text": "they'll miss the talent"
+      },
+      {
+        "start": 63.6,
+        "end": 65.9,
+        "text": "development of one human resource group"
+      },
+      {
+        "start": 68.2,
+        "end": 69.066,
+        "text": "Every two weeks,"
+      },
+      {
+        "start": 69.066,
+        "end": 73.133,
+        "text": "new employees like these join Lenovo’s U.S. headquarters"
+      },
+      {
+        "start": 73.466,
+        "end": 76.3,
+        "text": "to receive their first introduction to Lenovo."
+      },
+      {
+        "start": 77.333,
+        "end": 80.7,
+        "text": "Today, at every Lenovo office around the world,"
+      },
+      {
+        "start": 80.966,
+        "end": 83.933,
+        "text": "we see employees with different skin colors,"
+      },
+      {
+        "start": 84.1,
+        "end": 86.0,
+        "text": "from countries around the globe."
+      },
+      {
+        "start": 87.066,
+        "end": 90.466,
+        "text": "At the time, Lenovo and IBM each had"
+      },
+      {
+        "start": 90.466,
+        "end": 92.566,
+        "text": "a strong corporate culture,"
+      },
+      {
+        "start": 92.866,
+        "end": 95.166,
+        "text": "alongside cultural differences between China and the U.S."
+      },
+      {
+        "start": 96.1,
+        "end": 98.266,
+        "text": "Liu Chuanzhi firmly chose"
+      },
+      {
+        "start": 98.266,
+        "end": 100.2,
+        "text": "the path of cultural integration."
+      },
+      {
+        "start": 101.933,
+        "end": 103.9,
+        "text": "But in 2008,"
+      },
+      {
+        "start": 104.133,
+        "end": 105.933,
+        "text": "Lenovo suffered a major loss."
+      },
+      {
+        "start": 106.566,
+        "end": 110.0,
+        "text": "Liu Chuanzhi explained it this way:"
+      },
+      {
+        "start": 111.066,
+        "end": 113.2,
+        "text": "The financial crisis itself was only a trigger,"
+      },
+      {
+        "start": 113.2,
+        "end": 114.566,
+        "text": "not the real powder keg."
+      },
+      {
+        "start": 114.933,
+        "end": 116.266,
+        "text": "The real problems in management"
+      },
+      {
+        "start": 116.266,
+        "end": 117.4,
+        "text": "and the cultural clashes"
+      },
+      {
+        "start": 117.6,
+        "end": 119.7,
+        "text": "became the true powder keg."
+      },
+      {
+        "start": 122.166,
+        "end": 124.766,
+        "text": "Liu Chuanzhi then returned to the company."
+      },
+      {
+        "start": 125.133,
+        "end": 126.733,
+        "text": "The first issue he tackled directly"
+      },
+      {
+        "start": 126.766,
+        "end": 128.766,
+        "text": "was building the corporate culture."
+      },
+      {
+        "start": 132.066,
+        "end": 134.466,
+        "text": "On his first visit to Europe to study the business,"
+      },
+      {
+        "start": 134.6,
+        "end": 136.766,
+        "text": "a conversation with a European executive"
+      },
+      {
+        "start": 136.866,
+        "end": 139.866,
+        "text": "made him catch his breath."
+      },
+      {
+        "start": 141.8,
+        "end": 144.366,
+        "text": "In the past, when the CEO spoke,"
+      },
+      {
+        "start": 144.366,
+        "end": 145.3,
+        "text": "everyone would agree."
+      },
+      {
+        "start": 145.6,
+        "end": 147.5,
+        "text": "I asked, “Why did you agree?”"
+      },
+      {
+        "start": 147.5,
+        "end": 149.766,
+        "text": "They said, “It was out of respect for the CEO.”"
+      },
+      {
+        "start": 150.1,
+        "end": 151.266,
+        "text": "“What if you could not deliver?”"
+      },
+      {
+        "start": 151.266,
+        "end": 152.866,
+        "text": "“Why would the CEO not hold you accountable?”"
+      },
+      {
+        "start": 152.866,
+        "end": 155.266,
+        "text": "They said, “That was the leader’s tolerance toward us.”"
+      },
+      {
+        "start": 156.9,
+        "end": 159.866,
+        "text": "When companies normalize saying yes but not delivering,"
+      },
+      {
+        "start": 159.966,
+        "end": 162.0,
+        "text": "and let matters quietly fade away,"
+      },
+      {
+        "start": 162.333,
+        "end": 165.466,
+        "text": "how could performance avoid collapsing?"
+      },
+      {
+        "start": 166.4,
+        "end": 167.4,
+        "text": "Say what you do and do what you say."
+      },
+      {
+        "start": 167.533,
+        "end": 170.6,
+        "text": "This must become part of the international culture."
+      },
+      {
+        "start": 171.133,
+        "end": 173.966,
+        "text": "After seven years of hard work,"
+      },
+      {
+        "start": 174.266,
+        "end": 177.1,
+        "text": "Lenovo has combined external influences"
+      },
+      {
+        "start": 177.1,
+        "end": 179.4,
+        "text": "with its own core values,"
+      },
+      {
+        "start": 179.8,
+        "end": 183.4,
+        "text": "creating a more open, new Lenovo culture."
+      },
+      {
+        "start": 183.9,
+        "end": 186.4,
+        "text": "At its core: say what you do and do what you say,"
+      },
+      {
+        "start": 186.7,
+        "end": 188.0,
+        "text": "and give your very best."
+      },
+      {
+        "start": 189.7,
+        "end": 193.066,
+        "text": "and i think creating that foundation of the Lenovo way and"
+      },
+      {
+        "start": 193.066,
+        "end": 195.866,
+        "text": "a clarity around our strategy and protect and attack"
+      },
+      {
+        "start": 196.4,
+        "end": 198.2,
+        "text": "this kind of bound us together"
+      },
+      {
+        "start": 198.2,
+        "end": 201.166,
+        "text": "i think we're more we're more alike than we're different"
+      },
+      {
+        "start": 202.0,
+        "end": 204.7,
+        "text": "Lenovo Group COO Rory Read"
+      },
+      {
+        "start": 205.0,
+        "end": 207.766,
+        "text": "had worked at IBM for 23 years"
+      },
+      {
+        "start": 208.0,
+        "end": 210.966,
+        "text": "and at Lenovo for 10. In this American’s view,"
+      },
+      {
+        "start": 211.566,
+        "end": 214.3,
+        "text": "people in the West and the East"
+      },
+      {
+        "start": 214.5,
+        "end": 216.966,
+        "text": "have far more in common than differences."
+      },
+      {
+        "start": 218.733,
+        "end": 222.133,
+        "text": "i found that whether you're from the east or the"
+      },
+      {
+        "start": 222.133,
+        "end": 224.666,
+        "text": "west we're more alike than we're different"
+      },
+      {
+        "start": 225.066,
+        "end": 226.533,
+        "text": "we're very similar"
+      },
+      {
+        "start": 226.666,
+        "end": 228.466,
+        "text": "all people across the planet"
+      },
+      {
+        "start": 228.533,
+        "end": 230.466,
+        "text": "we want to work for an important company"
+      },
+      {
+        "start": 230.866,
+        "end": 232.0,
+        "text": "we want to be valued"
+      },
+      {
+        "start": 232.2,
+        "end": 233.5,
+        "text": "we want to be respected"
+      },
+      {
+        "start": 233.666,
+        "end": 234.933,
+        "text": "and we want to be trusted"
+      }
+    ],
+    "ZH": [
+      {
+        "start": 0.7,
+        "end": 2.4,
+        "text": "让他们保持独立，为什么？"
+      },
+      {
+        "start": 3.366,
+        "end": 5.566,
+        "text": "他们为什么要收购他们？为什么？"
+      },
+      {
+        "start": 6.533,
+        "end": 10.0,
+        "text": "被誉为全球第一CEO的杰克韦尔奇"
+      },
+      {
+        "start": 10.333,
+        "end": 13.266,
+        "text": "在执掌通用电气的近20年中"
+      },
+      {
+        "start": 13.7,
+        "end": 17.533,
+        "text": "通用电气共完成了993次兼并"
+      },
+      {
+        "start": 18.2,
+        "end": 21.8,
+        "text": "市值从130亿美元一路攀升"
+      },
+      {
+        "start": 21.8,
+        "end": 25.0,
+        "text": "到最高时的5,600亿美元"
+      },
+      {
+        "start": 25.966,
+        "end": 27.6,
+        "text": "在每一次并购前"
+      },
+      {
+        "start": 27.733,
+        "end": 32.766,
+        "text": "他优先考虑的就是两家企业的文化能否融合"
+      },
+      {
+        "start": 33.766,
+        "end": 36.6,
+        "text": "如果两个企业的文化差异太大"
+      },
+      {
+        "start": 36.8,
+        "end": 39.966,
+        "text": "杰克韦尔奇的答案是迅速扔掉"
+      },
+      {
+        "start": 41.3,
+        "end": 42.533,
+        "text": "每个人都有自己的风格。"
+      },
+      {
+        "start": 42.966,
+        "end": 47.133,
+        "text": "也许中国公司觉得自己没有足够的人才"
+      },
+      {
+        "start": 48.2,
+        "end": 50.333,
+        "text": "来接手沃尔沃这个品牌。"
+      },
+      {
+        "start": 50.966,
+        "end": 53.933,
+        "text": "因此最好让沃尔沃自己来经营。"
+      },
+      {
+        "start": 54.0,
+        "end": 56.9,
+        "text": "但这样会错过许多技术整合的机会。"
+      },
+      {
+        "start": 57.733,
+        "end": 60.966,
+        "text": "也会失去统一财务团队带来的成本优势。"
+      },
+      {
+        "start": 61.666,
+        "end": 63.5,
+        "text": "还会错失人才培养的机会，"
+      },
+      {
+        "start": 63.6,
+        "end": 65.9,
+        "text": "这本是统一人力资源部门能带来的优势。"
+      },
+      {
+        "start": 68.2,
+        "end": 69.066,
+        "text": "每隔两周"
+      },
+      {
+        "start": 69.066,
+        "end": 73.133,
+        "text": "都会有这样的新员工走进联想美国的总部"
+      },
+      {
+        "start": 73.466,
+        "end": 76.3,
+        "text": "在这里接受进入联想的第一课"
+      },
+      {
+        "start": 77.333,
+        "end": 80.7,
+        "text": "今天在联想全球的每一间分公司"
+      },
+      {
+        "start": 80.966,
+        "end": 83.933,
+        "text": "我们随处都能看到这样不同肤色"
+      },
+      {
+        "start": 84.1,
+        "end": 86.0,
+        "text": "来自不同国度的雇员"
+      },
+      {
+        "start": 87.066,
+        "end": 90.466,
+        "text": "当年面对着联想与IBM双方"
+      },
+      {
+        "start": 90.466,
+        "end": 92.566,
+        "text": "各自强势的企业文化"
+      },
+      {
+        "start": 92.866,
+        "end": 95.166,
+        "text": "以及中美之间的文化差异"
+      },
+      {
+        "start": 96.1,
+        "end": 98.266,
+        "text": "柳传志坚定的选择了"
+      },
+      {
+        "start": 98.266,
+        "end": 100.2,
+        "text": "文化融合这条道路"
+      },
+      {
+        "start": 101.933,
+        "end": 103.9,
+        "text": "但是就在2008年"
+      },
+      {
+        "start": 104.133,
+        "end": 105.933,
+        "text": "联想出现了巨亏"
+      },
+      {
+        "start": 106.566,
+        "end": 110.0,
+        "text": "对此柳传志是这样解读的"
+      },
+      {
+        "start": 111.066,
+        "end": 113.2,
+        "text": "所以金融危机本身是个导火索"
+      },
+      {
+        "start": 113.2,
+        "end": 114.566,
+        "text": "而不是真的火药库"
+      },
+      {
+        "start": 114.933,
+        "end": 116.266,
+        "text": "其实管理中的问题"
+      },
+      {
+        "start": 116.266,
+        "end": 117.4,
+        "text": "文化中的碰撞"
+      },
+      {
+        "start": 117.6,
+        "end": 119.7,
+        "text": "真的成了真正火药库"
+      },
+      {
+        "start": 122.166,
+        "end": 124.766,
+        "text": "随后柳传志重新出山"
+      },
+      {
+        "start": 125.133,
+        "end": 126.733,
+        "text": "首先直接插手的"
+      },
+      {
+        "start": 126.766,
+        "end": 128.766,
+        "text": "就是企业文化的建设"
+      },
+      {
+        "start": 132.066,
+        "end": 134.466,
+        "text": "在飞往欧洲考察的第一站"
+      },
+      {
+        "start": 134.6,
+        "end": 136.766,
+        "text": "和一位欧洲高管的对话"
+      },
+      {
+        "start": 136.866,
+        "end": 139.866,
+        "text": "让他不禁倒吸了一口冷气"
+      },
+      {
+        "start": 141.8,
+        "end": 144.366,
+        "text": "过去就是领导人CEO一说"
+      },
+      {
+        "start": 144.366,
+        "end": 145.3,
+        "text": "大家就答应"
+      },
+      {
+        "start": 145.6,
+        "end": 147.5,
+        "text": "啊我问你为什么答应"
+      },
+      {
+        "start": 147.5,
+        "end": 149.766,
+        "text": "说这是对CEO的尊重"
+      },
+      {
+        "start": 150.1,
+        "end": 151.266,
+        "text": "啊做不到了"
+      },
+      {
+        "start": 151.266,
+        "end": 152.866,
+        "text": "CEO为什么就不跟你算账了呢"
+      },
+      {
+        "start": 152.866,
+        "end": 155.266,
+        "text": "说那是领导对我们的宽容"
+      },
+      {
+        "start": 156.9,
+        "end": 159.866,
+        "text": "企业盛行这种说到做不到"
+      },
+      {
+        "start": 159.966,
+        "end": 162.0,
+        "text": "最后不了了之的文化"
+      },
+      {
+        "start": 162.333,
+        "end": 165.466,
+        "text": "业绩焉能不垮得一塌糊涂呢"
+      },
+      {
+        "start": 166.4,
+        "end": 167.4,
+        "text": "说到做到"
+      },
+      {
+        "start": 167.533,
+        "end": 170.6,
+        "text": "一定要放为这国际文化里边的一点"
+      },
+      {
+        "start": 171.133,
+        "end": 173.966,
+        "text": "如今经过7年的摸爬滚打"
+      },
+      {
+        "start": 174.266,
+        "end": 177.1,
+        "text": "联想已经将外来文化与"
+      },
+      {
+        "start": 177.1,
+        "end": 179.4,
+        "text": "联想的核心价值观结合"
+      },
+      {
+        "start": 179.8,
+        "end": 183.4,
+        "text": "形成了更加开放的新联想文化"
+      },
+      {
+        "start": 183.9,
+        "end": 186.4,
+        "text": "核心便是说到做到"
+      },
+      {
+        "start": 186.7,
+        "end": 188.0,
+        "text": "尽心尽力"
+      },
+      {
+        "start": 189.7,
+        "end": 193.066,
+        "text": "我认为，建立联想之道的基础，"
+      },
+      {
+        "start": 193.066,
+        "end": 195.866,
+        "text": "并明确我们的战略：保护优势、主动出击，"
+      },
+      {
+        "start": 196.4,
+        "end": 198.2,
+        "text": "这种做法把我们凝聚在一起。"
+      },
+      {
+        "start": 198.2,
+        "end": 201.166,
+        "text": "我觉得我们相同之处远多于不同之处。"
+      },
+      {
+        "start": 202.0,
+        "end": 204.7,
+        "text": "联想集团首席运营官罗睿德"
+      },
+      {
+        "start": 205.0,
+        "end": 207.766,
+        "text": "这位曾在IBM工作了23年"
+      },
+      {
+        "start": 208.0,
+        "end": 210.966,
+        "text": "又在联想工作了10年的美国人眼中"
+      },
+      {
+        "start": 211.566,
+        "end": 214.3,
+        "text": "西方人与东方人相同点"
+      },
+      {
+        "start": 214.5,
+        "end": 216.966,
+        "text": "永远大于他们之间的不同"
+      },
+      {
+        "start": 218.733,
+        "end": 222.133,
+        "text": "我发现，无论你来自东方还是西方，"
+      },
+      {
+        "start": 222.133,
+        "end": 224.666,
+        "text": "我们的相似之处都多于不同之处。"
+      },
+      {
+        "start": 225.066,
+        "end": 226.533,
+        "text": "我们非常相似。"
+      },
+      {
+        "start": 226.666,
+        "end": 228.466,
+        "text": "世界各地的人们"
+      },
+      {
+        "start": 228.533,
+        "end": 230.466,
+        "text": "都希望为一家重要的公司工作，"
+      },
+      {
+        "start": 230.866,
+        "end": 232.0,
+        "text": "希望自己的价值被认可，"
+      },
+      {
+        "start": 232.2,
+        "end": 233.5,
+        "text": "希望得到尊重，"
+      },
+      {
+        "start": 233.666,
+        "end": 234.933,
+        "text": "也希望得到信任。"
+      }
+    ],
+    "TH": [
+      {
+        "start": 0.7,
+        "end": 2.4,
+        "text": "ทำไมจึงปล่อยให้พวกเขาบริหารเอง?"
+      },
+      {
+        "start": 3.366,
+        "end": 5.566,
+        "text": "แล้วจะซื้อกิจการไปทำไม?"
+      },
+      {
+        "start": 6.533,
+        "end": 10.0,
+        "text": "แจ็ค เวลช ที่ได้รับการยกย่องเป็นผู้บริหารอันดับ 1 ของโลก"
+      },
+      {
+        "start": 10.333,
+        "end": 13.266,
+        "text": "ในช่วงเวลาเกือบ 20 ปีที่คุมบริษัท เจเนรัล อีเล็กทริก"
+      },
+      {
+        "start": 13.7,
+        "end": 17.533,
+        "text": "GE ควบรวมและซื้อกิจการรวม 993 ครั้ง"
+      },
+      {
+        "start": 18.2,
+        "end": 21.8,
+        "text": "มูลค่าตลาดเพิ่มจาก 13,000 ล้านดอลลาร์"
+      },
+      {
+        "start": 21.8,
+        "end": 25.0,
+        "text": "ขึ้นไปสูงสุดถึง 560,000 ล้านดอลลาร์"
+      },
+      {
+        "start": 25.966,
+        "end": 27.6,
+        "text": "ก่อนควบรวมหรือซื้อกิจการแต่ละครั้ง"
+      },
+      {
+        "start": 27.733,
+        "end": 32.766,
+        "text": "เขาจะดูก่อนว่าวัฒนธรรมทั้งสององค์กรผสานกันได้ไหม"
+      },
+      {
+        "start": 33.766,
+        "end": 36.6,
+        "text": "ถ้าวัฒนธรรมของสองบริษัทแตกต่างมากเกินไป"
+      },
+      {
+        "start": 36.8,
+        "end": 39.966,
+        "text": "แจ็ก เวลช์จะยุติการเจรจาทันที"
+      },
+      {
+        "start": 41.3,
+        "end": 42.533,
+        "text": "ทุกคนมีสไตล์ของตัวเอง"
+      },
+      {
+        "start": 42.966,
+        "end": 47.133,
+        "text": "บริษัทจีนอาจมองว่าตนขาดบุคลากรที่พร้อม"
+      },
+      {
+        "start": 48.2,
+        "end": 50.333,
+        "text": "จะรับช่วงบริหารแบรนด์ Volvo"
+      },
+      {
+        "start": 50.966,
+        "end": 53.933,
+        "text": "จึงเห็นว่าควรให้ Volvo บริหารเอง"
+      },
+      {
+        "start": 54.0,
+        "end": 56.9,
+        "text": "แต่ก็จะพลาดโอกาสผสานเทคโนโลยีหลายด้าน"
+      },
+      {
+        "start": 57.733,
+        "end": 60.966,
+        "text": "พลาดโอกาสลดต้นทุนจากการรวมฝ่ายการเงิน"
+      },
+      {
+        "start": 61.666,
+        "end": 63.5,
+        "text": "และพลาดโอกาสพัฒนาบุคลากร"
+      },
+      {
+        "start": 63.6,
+        "end": 65.9,
+        "text": "ที่การรวมฝ่ายทรัพยากรบุคคลจะเอื้อให้เกิดขึ้น"
+      },
+      {
+        "start": 68.2,
+        "end": 69.066,
+        "text": "ทุกสองสัปดาห์"
+      },
+      {
+        "start": 69.066,
+        "end": 73.133,
+        "text": "พนักงานใหม่จะมาที่สำนักงานใหญ่ของ Lenovo ในสหรัฐฯ"
+      },
+      {
+        "start": 73.466,
+        "end": 76.3,
+        "text": "เพื่อเข้ารับการปฐมนิเทศ"
+      },
+      {
+        "start": 77.333,
+        "end": 80.7,
+        "text": "วันนี้ในทุกสํานักงานของ Lenovo ทั่วโลก"
+      },
+      {
+        "start": 80.966,
+        "end": 83.933,
+        "text": "เราเห็นพนักงานที่มีสีผิวที่แตกต่างกัน"
+      },
+      {
+        "start": 84.1,
+        "end": 86.0,
+        "text": "จากประเทศทั่วโลก"
+      },
+      {
+        "start": 87.066,
+        "end": 90.466,
+        "text": "ในตอนนั้น Lenovo และ IBM มี"
+      },
+      {
+        "start": 90.466,
+        "end": 92.566,
+        "text": "วัฒนธรรมบริษัทที่แข็งแรง"
+      },
+      {
+        "start": 92.866,
+        "end": 95.166,
+        "text": "พร้อมกับความแตกต่างทางวัฒนธรรมระหว่างจีนและสหรัฐอเมริกา"
+      },
+      {
+        "start": 96.1,
+        "end": 98.266,
+        "text": "หลิ่ว ฉวนจื้อ ตัดสินใจอย่างแน่วแน่"
+      },
+      {
+        "start": 98.266,
+        "end": 100.2,
+        "text": "ที่จะผสานวัฒนธรรมองค์กร"
+      },
+      {
+        "start": 101.933,
+        "end": 103.9,
+        "text": "แต่ในปี 2008"
+      },
+      {
+        "start": 104.133,
+        "end": 105.933,
+        "text": "Lenovo ขาดทุนอย่างหนัก"
+      },
+      {
+        "start": 106.566,
+        "end": 110.0,
+        "text": "หลิ่ว ฉวนจื้อ อธิบายว่า"
+      },
+      {
+        "start": 111.066,
+        "end": 113.2,
+        "text": "วิกฤตการเงินเป็นเพียงชนวน"
+      },
+      {
+        "start": 113.2,
+        "end": 114.566,
+        "text": "ไม่ใช่คลังดินปืนที่แท้จริง"
+      },
+      {
+        "start": 114.933,
+        "end": 116.266,
+        "text": "ปัญหาด้านการบริหาร"
+      },
+      {
+        "start": 116.266,
+        "end": 117.4,
+        "text": "และความขัดแย้งทางวัฒนธรรม"
+      },
+      {
+        "start": 117.6,
+        "end": 119.7,
+        "text": "ต่างหากที่เป็นคลังดินปืนตัวจริง"
+      },
+      {
+        "start": 122.166,
+        "end": 124.766,
+        "text": "จากนั้นหลิ่ว ฉวนจื้อ ก็กลับมาบริหารอีกครั้ง"
+      },
+      {
+        "start": 125.133,
+        "end": 126.733,
+        "text": "เรื่องแรกที่เขาลงมือจัดการเอง"
+      },
+      {
+        "start": 126.766,
+        "end": 128.766,
+        "text": "คือการสร้างวัฒนธรรมองค์กร"
+      },
+      {
+        "start": 132.066,
+        "end": 134.466,
+        "text": "ที่จุดหมายแรกของการดูงานในยุโรป"
+      },
+      {
+        "start": 134.6,
+        "end": 136.766,
+        "text": "บทสนทนากับผู้บริหารชาวยุโรปคนหนึ่ง"
+      },
+      {
+        "start": 136.866,
+        "end": 139.866,
+        "text": "ทำให้เขาถึงกับตกใจ"
+      },
+      {
+        "start": 141.8,
+        "end": 144.366,
+        "text": "เมื่อก่อนพอซีอีโอพูดอะไร"
+      },
+      {
+        "start": 144.366,
+        "end": 145.3,
+        "text": "ทุกคนก็รับปาก"
+      },
+      {
+        "start": 145.6,
+        "end": 147.5,
+        "text": "ผมถามว่า “ทำไมถึงรับปาก”"
+      },
+      {
+        "start": 147.5,
+        "end": 149.766,
+        "text": "พวกเขาตอบว่า “เพื่อแสดงความเคารพซีอีโอ”"
+      },
+      {
+        "start": 150.1,
+        "end": 151.266,
+        "text": "แล้วถ้าทำตามที่รับปากไว้ไม่ได้ล่ะ?"
+      },
+      {
+        "start": 151.266,
+        "end": 152.866,
+        "text": "“ทำไมซีอีโอไม่เรียกคุณมารับผิดชอบ”"
+      },
+      {
+        "start": 152.866,
+        "end": 155.266,
+        "text": "พวกเขาตอบว่า “เพราะหัวหน้าผ่อนปรนให้เรา”"
+      },
+      {
+        "start": 156.9,
+        "end": 159.866,
+        "text": "ถ้าคนในองค์กรรับปากแล้วไม่ทำจนเป็นเรื่องปกติ"
+      },
+      {
+        "start": 159.966,
+        "end": 162.0,
+        "text": "และปล่อยให้เรื่องเงียบหายไป"
+      },
+      {
+        "start": 162.333,
+        "end": 165.466,
+        "text": "ผลประกอบการจะไม่ตกต่ำได้อย่างไร"
+      },
+      {
+        "start": 166.4,
+        "end": 167.4,
+        "text": "พูดในสิ่งที่ทำ ทำในสิ่งที่พูด"
+      },
+      {
+        "start": 167.533,
+        "end": 170.6,
+        "text": "มันต้องกลายเป็นส่วนหนึ่งของวัฒนธรรมระหว่างประเทศ"
+      },
+      {
+        "start": 171.133,
+        "end": 173.966,
+        "text": "หลังจาก 7 ปีทํางานหนัก"
+      },
+      {
+        "start": 174.266,
+        "end": 177.1,
+        "text": "Lenovo ผสานวัฒนธรรมจากภายนอก"
+      },
+      {
+        "start": 177.1,
+        "end": 179.4,
+        "text": "เข้ากับค่านิยมหลักของตน"
+      },
+      {
+        "start": 179.8,
+        "end": 183.4,
+        "text": "จนเกิดวัฒนธรรมใหม่ของ Lenovo ที่เปิดกว้างขึ้น"
+      },
+      {
+        "start": 183.9,
+        "end": 186.4,
+        "text": "หัวใจคือพูดในสิ่งที่ทำ ทำในสิ่งที่พูด"
+      },
+      {
+        "start": 186.7,
+        "end": 188.0,
+        "text": "และทุ่มเทอย่างเต็มที่"
+      },
+      {
+        "start": 189.7,
+        "end": 193.066,
+        "text": "ผมคิดว่าการวางรากฐานวิถีของ Lenovo"
+      },
+      {
+        "start": 193.066,
+        "end": 195.866,
+        "text": "และกลยุทธ์ «ป้องกันและรุก» ที่ชัดเจน"
+      },
+      {
+        "start": 196.4,
+        "end": 198.2,
+        "text": "ทำให้เราเป็นหนึ่งเดียวกัน"
+      },
+      {
+        "start": 198.2,
+        "end": 201.166,
+        "text": "ผมว่าเรามีอะไรเหมือนกันมากกว่าที่ต่างกัน"
+      },
+      {
+        "start": 202.0,
+        "end": 204.7,
+        "text": "รอรี รีด ประธานเจ้าหน้าที่ฝ่ายปฏิบัติการของ Lenovo"
+      },
+      {
+        "start": 205.0,
+        "end": 207.766,
+        "text": "เคยทํางานที่ IBM มา 23 ปี"
+      },
+      {
+        "start": 208.0,
+        "end": 210.966,
+        "text": "และที่ Lenovo อีก 10 ปี ในมุมมองของชาวอเมริกันคนนี้"
+      },
+      {
+        "start": 211.566,
+        "end": 214.3,
+        "text": "คน ในตะวันตก และตะวันออก"
+      },
+      {
+        "start": 214.5,
+        "end": 216.966,
+        "text": "มีสิ่งที่เหมือนกันมากกว่าความแตกต่าง"
+      },
+      {
+        "start": 218.733,
+        "end": 222.133,
+        "text": "ผมพบว่า ไม่ว่าคุณมาจากตะวันออกหรือ"
+      },
+      {
+        "start": 222.133,
+        "end": 224.666,
+        "text": "ทางตะวันตก เราเหมือนกันมากกว่าที่เราแตกต่างกัน"
+      },
+      {
+        "start": 225.066,
+        "end": 226.533,
+        "text": "เราคล้ายกันมาก"
+      },
+      {
+        "start": 226.666,
+        "end": 228.466,
+        "text": "ทุกคนทั่วโลก"
+      },
+      {
+        "start": 228.533,
+        "end": 230.466,
+        "text": "เราอยากทํางานให้บริษัทสําคัญ"
+      },
+      {
+        "start": 230.866,
+        "end": 232.0,
+        "text": "เราอยากให้คนเห็นคุณค่าของเรา"
+      },
+      {
+        "start": 232.2,
+        "end": 233.5,
+        "text": "เราอยากได้รับการเคารพ"
+      },
+      {
+        "start": 233.666,
+        "end": 234.933,
+        "text": "และเราต้องการที่จะได้รับความไว้ใจ"
+      }
+    ],
+    "FR": [
+      {
+        "start": 0.7,
+        "end": 2.4,
+        "text": "Pourquoi les laisser se gérer seuls ?"
+      },
+      {
+        "start": 3.366,
+        "end": 5.566,
+        "text": "Alors, pourquoi les avoir rachetés ?"
+      },
+      {
+        "start": 6.533,
+        "end": 10.0,
+        "text": "Jack Welch était considéré comme le meilleur PDG au monde."
+      },
+      {
+        "start": 10.333,
+        "end": 13.266,
+        "text": "En près de vingt ans sous sa direction,"
+      },
+      {
+        "start": 13.7,
+        "end": 17.533,
+        "text": "General Electric a réalisé 993 fusions et acquisitions."
+      },
+      {
+        "start": 18.2,
+        "end": 21.8,
+        "text": "Sa capitalisation boursière est passée de 13 milliards de dollars"
+      },
+      {
+        "start": 21.8,
+        "end": 25.0,
+        "text": "à un pic de 560 milliards."
+      },
+      {
+        "start": 25.966,
+        "end": 27.6,
+        "text": "Avant chaque fusion ou acquisition,"
+      },
+      {
+        "start": 27.733,
+        "end": 32.766,
+        "text": "il examinait d’abord la compatibilité des cultures d’entreprise."
+      },
+      {
+        "start": 33.766,
+        "end": 36.6,
+        "text": "Si l’écart était trop grand,"
+      },
+      {
+        "start": 36.8,
+        "end": 39.966,
+        "text": "Jack Welch renonçait aussitôt à l’opération."
+      },
+      {
+        "start": 41.3,
+        "end": 42.533,
+        "text": "Tout le monde a son propre style."
+      },
+      {
+        "start": 42.966,
+        "end": 47.133,
+        "text": "Peut-être que l’entreprise chinoise estime manquer de cadres"
+      },
+      {
+        "start": 48.2,
+        "end": 50.333,
+        "text": "capables de reprendre la marque Volvo."
+      },
+      {
+        "start": 50.966,
+        "end": 53.933,
+        "text": "Elle préfère donc en laisser la gestion à Volvo."
+      },
+      {
+        "start": 54.0,
+        "end": 56.9,
+        "text": "Mais elle perd ainsi des occasions d’intégrer les technologies,"
+      },
+      {
+        "start": 57.733,
+        "end": 60.966,
+        "text": "les économies liées à un service financier commun"
+      },
+      {
+        "start": 61.666,
+        "end": 63.5,
+        "text": "et les possibilités de développement des talents"
+      },
+      {
+        "start": 63.6,
+        "end": 65.9,
+        "text": "qu’offrirait un service RH commun."
+      },
+      {
+        "start": 68.2,
+        "end": 69.066,
+        "text": "Toutes les deux semaines,"
+      },
+      {
+        "start": 69.066,
+        "end": 73.133,
+        "text": "de nouvelles recrues arrivent au siège américain de Lenovo"
+      },
+      {
+        "start": 73.466,
+        "end": 76.3,
+        "text": "pour leur première séance d’intégration."
+      },
+      {
+        "start": 77.333,
+        "end": 80.7,
+        "text": "Aujourd'hui, dans tous les bureaux de Lenovo dans le monde,"
+      },
+      {
+        "start": 80.966,
+        "end": 83.933,
+        "text": "Nous voyons des employés avec des couleurs de peau différentes,"
+      },
+      {
+        "start": 84.1,
+        "end": 86.0,
+        "text": "Des pays du monde entier."
+      },
+      {
+        "start": 87.066,
+        "end": 90.466,
+        "text": "À l'époque, Lenovo et IBM avaient chacun"
+      },
+      {
+        "start": 90.466,
+        "end": 92.566,
+        "text": "Une culture d'entreprise forte,"
+      },
+      {
+        "start": 92.866,
+        "end": 95.166,
+        "text": "À cela s’ajoutaient les différences culturelles entre Chine et États-Unis."
+      },
+      {
+        "start": 96.1,
+        "end": 98.266,
+        "text": "Liu Chuanzhi a choisi avec fermeté"
+      },
+      {
+        "start": 98.266,
+        "end": 100.2,
+        "text": "Le chemin de l'intégration culturelle."
+      },
+      {
+        "start": 101.933,
+        "end": 103.9,
+        "text": "Mais en 2008,"
+      },
+      {
+        "start": 104.133,
+        "end": 105.933,
+        "text": "Lenovo a subi une perte majeure."
+      },
+      {
+        "start": 106.566,
+        "end": 110.0,
+        "text": "Liu Chuanzhi l'a expliqué de cette façon:"
+      },
+      {
+        "start": 111.066,
+        "end": 113.2,
+        "text": "La crise financière n’a été que l’étincelle,"
+      },
+      {
+        "start": 113.2,
+        "end": 114.566,
+        "text": "pas la poudrière."
+      },
+      {
+        "start": 114.933,
+        "end": 116.266,
+        "text": "Les problèmes de gestion"
+      },
+      {
+        "start": 116.266,
+        "end": 117.4,
+        "text": "et les chocs culturels,"
+      },
+      {
+        "start": 117.6,
+        "end": 119.7,
+        "text": "voilà la véritable poudrière."
+      },
+      {
+        "start": 122.166,
+        "end": 124.766,
+        "text": "Liu Chuanzhi est ensuite retourné dans l'entreprise."
+      },
+      {
+        "start": 125.133,
+        "end": 126.733,
+        "text": "Sa première intervention directe"
+      },
+      {
+        "start": 126.766,
+        "end": 128.766,
+        "text": "a porté sur la culture d’entreprise."
+      },
+      {
+        "start": 132.066,
+        "end": 134.466,
+        "text": "Dès la première étape de sa tournée en Europe,"
+      },
+      {
+        "start": 134.6,
+        "end": 136.766,
+        "text": "un échange avec un dirigeant européen"
+      },
+      {
+        "start": 136.866,
+        "end": 139.866,
+        "text": "l’a laissé sans voix."
+      },
+      {
+        "start": 141.8,
+        "end": 144.366,
+        "text": "Dans le passé, quand le PDG parlait,"
+      },
+      {
+        "start": 144.366,
+        "end": 145.3,
+        "text": "tout le monde disait oui."
+      },
+      {
+        "start": 145.6,
+        "end": 147.5,
+        "text": "J’ai demandé pourquoi ils avaient accepté."
+      },
+      {
+        "start": 147.5,
+        "end": 149.766,
+        "text": "« Par respect pour le PDG », m’a-t-on répondu."
+      },
+      {
+        "start": 150.1,
+        "end": 151.266,
+        "text": "Et si vous ne pouviez pas tenir vos engagements ?"
+      },
+      {
+        "start": 151.266,
+        "end": 152.866,
+        "text": "« Pourquoi le PDG ne vous demandait-il pas de comptes ? »"
+      },
+      {
+        "start": 152.866,
+        "end": 155.266,
+        "text": "« C’était sa façon de se montrer indulgent envers nous. »"
+      },
+      {
+        "start": 156.9,
+        "end": 159.866,
+        "text": "Quand il devient normal de ne pas tenir ses engagements"
+      },
+      {
+        "start": 159.966,
+        "end": 162.0,
+        "text": "et que tout reste sans suite,"
+      },
+      {
+        "start": 162.333,
+        "end": 165.466,
+        "text": "comment les résultats pourraient-ils ne pas s’effondrer ?"
+      },
+      {
+        "start": 166.4,
+        "end": 167.4,
+        "text": "Dire ce que l’on fait et faire ce que l’on dit."
+      },
+      {
+        "start": 167.533,
+        "end": 170.6,
+        "text": "Cela doit faire partie de la culture internationale."
+      },
+      {
+        "start": 171.133,
+        "end": 173.966,
+        "text": "Après sept ans de travail acharné,"
+      },
+      {
+        "start": 174.266,
+        "end": 177.1,
+        "text": "Lenovo a intégré des apports culturels extérieurs"
+      },
+      {
+        "start": 177.1,
+        "end": 179.4,
+        "text": "à ses propres valeurs fondamentales,"
+      },
+      {
+        "start": 179.8,
+        "end": 183.4,
+        "text": "créant ainsi une culture d’entreprise plus ouverte."
+      },
+      {
+        "start": 183.9,
+        "end": 186.4,
+        "text": "Le principe clé : dire ce qu’on fait et faire ce qu’on dit,"
+      },
+      {
+        "start": 186.7,
+        "end": 188.0,
+        "text": "et donner le meilleur de soi."
+      },
+      {
+        "start": 189.7,
+        "end": 193.066,
+        "text": "Je pense que les principes de la « méthode Lenovo »"
+      },
+      {
+        "start": 193.066,
+        "end": 195.866,
+        "text": "et notre stratégie claire de défense et d’offensive"
+      },
+      {
+        "start": 196.4,
+        "end": 198.2,
+        "text": "nous ont soudés."
+      },
+      {
+        "start": 198.2,
+        "end": 201.166,
+        "text": "Je pense que nous sommes plus semblables que différents"
+      },
+      {
+        "start": 202.0,
+        "end": 204.7,
+        "text": "Rory Read, directeur des opérations du groupe Lenovo,"
+      },
+      {
+        "start": 205.0,
+        "end": 207.766,
+        "text": "a travaillé 23 ans chez IBM"
+      },
+      {
+        "start": 208.0,
+        "end": 210.966,
+        "text": "et 10 ans chez Lenovo. Pour cet Américain,"
+      },
+      {
+        "start": 211.566,
+        "end": 214.3,
+        "text": "les Occidentaux et les Orientaux"
+      },
+      {
+        "start": 214.5,
+        "end": 216.966,
+        "text": "ont bien plus de points communs que de différences."
+      },
+      {
+        "start": 218.733,
+        "end": 222.133,
+        "text": "J’ai constaté que, d’Orient ou d’Occident,"
+      },
+      {
+        "start": 222.133,
+        "end": 224.666,
+        "text": "nous avons plus de ressemblances que de différences."
+      },
+      {
+        "start": 225.066,
+        "end": 226.533,
+        "text": "On est très semblables."
+      },
+      {
+        "start": 226.666,
+        "end": 228.466,
+        "text": "Partout dans le monde,"
+      },
+      {
+        "start": 228.533,
+        "end": 230.466,
+        "text": "Nous voulons travailler pour une entreprise importante"
+      },
+      {
+        "start": 230.866,
+        "end": 232.0,
+        "text": "Nous voulons être appréciés"
+      },
+      {
+        "start": 232.2,
+        "end": 233.5,
+        "text": "Nous voulons être respectés"
+      },
+      {
+        "start": 233.666,
+        "end": 234.933,
+        "text": "et nous voulons qu’on nous fasse confiance."
+      }
+    ],
+    "ID": [
+      {
+        "start": 0.7,
+        "end": 2.4,
+        "text": "Mengapa mereka dibiarkan mengelola sendiri?"
+      },
+      {
+        "start": 3.366,
+        "end": 5.566,
+        "text": "Lalu, untuk apa mengakuisisi perusahaan itu?"
+      },
+      {
+        "start": 6.533,
+        "end": 10.0,
+        "text": "Jack Welch dikenal sebagai CEO terbaik di dunia."
+      },
+      {
+        "start": 10.333,
+        "end": 13.266,
+        "text": "Selama hampir 20 tahun di bawah kepemimpinannya,"
+      },
+      {
+        "start": 13.7,
+        "end": 17.533,
+        "text": "General Electric melakukan 993 merger dan akuisisi."
+      },
+      {
+        "start": 18.2,
+        "end": 21.8,
+        "text": "Kapitalisasi pasarnya naik dari 13 miliar dolar AS"
+      },
+      {
+        "start": 21.8,
+        "end": 25.0,
+        "text": "hingga mencapai puncak 560 miliar dolar AS."
+      },
+      {
+        "start": 25.966,
+        "end": 27.6,
+        "text": "Sebelum setiap merger atau akuisisi,"
+      },
+      {
+        "start": 27.733,
+        "end": 32.766,
+        "text": "Prioritas pertamanya adalah apakah kedua budaya perusahaan dapat diintegrasikan."
+      },
+      {
+        "start": 33.766,
+        "end": 36.6,
+        "text": "Jika budaya kedua perusahaan terlalu berbeda,"
+      },
+      {
+        "start": 36.8,
+        "end": 39.966,
+        "text": "Jack Welch segera membatalkan rencana itu."
+      },
+      {
+        "start": 41.3,
+        "end": 42.533,
+        "text": "Setiap orang memiliki gaya mereka sendiri"
+      },
+      {
+        "start": 42.966,
+        "end": 47.133,
+        "text": "Mungkin perusahaan Tiongkok itu merasa kekurangan tenaga ahli"
+      },
+      {
+        "start": 48.2,
+        "end": 50.333,
+        "text": "untuk mengelola merek Volvo."
+      },
+      {
+        "start": 50.966,
+        "end": 53.933,
+        "text": "Jadi, sebaiknya Volvo tetap mengelolanya sendiri."
+      },
+      {
+        "start": 54.0,
+        "end": 56.9,
+        "text": "Namun, banyak peluang integrasi teknologi akan hilang,"
+      },
+      {
+        "start": 57.733,
+        "end": 60.966,
+        "text": "begitu pula penghematan dari penyatuan tim keuangan"
+      },
+      {
+        "start": 61.666,
+        "end": 63.5,
+        "text": "serta peluang pengembangan talenta"
+      },
+      {
+        "start": 63.6,
+        "end": 65.9,
+        "text": "yang ditawarkan oleh tim SDM terpadu."
+      },
+      {
+        "start": 68.2,
+        "end": 69.066,
+        "text": "Setiap dua minggu,"
+      },
+      {
+        "start": 69.066,
+        "end": 73.133,
+        "text": "Karyawan baru seperti ini bergabung dengan kantor pusat Lenovo di AS"
+      },
+      {
+        "start": 73.466,
+        "end": 76.3,
+        "text": "untuk mengikuti orientasi awal di Lenovo."
+      },
+      {
+        "start": 77.333,
+        "end": 80.7,
+        "text": "Hari ini, di setiap kantor Lenovo di seluruh dunia,"
+      },
+      {
+        "start": 80.966,
+        "end": 83.933,
+        "text": "Kita melihat karyawan dengan warna kulit yang berbeda,"
+      },
+      {
+        "start": 84.1,
+        "end": 86.0,
+        "text": "Dari negara-negara di seluruh dunia."
+      },
+      {
+        "start": 87.066,
+        "end": 90.466,
+        "text": "Pada saat itu, Lenovo dan IBM masing-masing memiliki"
+      },
+      {
+        "start": 90.466,
+        "end": 92.566,
+        "text": "Budaya perusahaan yang kuat,"
+      },
+      {
+        "start": 92.866,
+        "end": 95.166,
+        "text": "Ditambah lagi perbedaan budaya antara Tiongkok dan AS."
+      },
+      {
+        "start": 96.1,
+        "end": 98.266,
+        "text": "Liu Chuanzhi dengan tegas memilih"
+      },
+      {
+        "start": 98.266,
+        "end": 100.2,
+        "text": "Jalur integrasi budaya."
+      },
+      {
+        "start": 101.933,
+        "end": 103.9,
+        "text": "Tapi pada tahun 2008,"
+      },
+      {
+        "start": 104.133,
+        "end": 105.933,
+        "text": "Lenovo mengalami kerugian besar."
+      },
+      {
+        "start": 106.566,
+        "end": 110.0,
+        "text": "Liu Chuanzhi menjelaskan hal itu dengan cara ini:"
+      },
+      {
+        "start": 111.066,
+        "end": 113.2,
+        "text": "Krisis keuangan hanya pemicu,"
+      },
+      {
+        "start": 113.2,
+        "end": 114.566,
+        "text": "bukan sumber ledakannya."
+      },
+      {
+        "start": 114.933,
+        "end": 116.266,
+        "text": "Masalah manajemen"
+      },
+      {
+        "start": 116.266,
+        "end": 117.4,
+        "text": "dan benturan budaya"
+      },
+      {
+        "start": 117.6,
+        "end": 119.7,
+        "text": "itulah sumber ledakan yang sesungguhnya."
+      },
+      {
+        "start": 122.166,
+        "end": 124.766,
+        "text": "Liu Chuanzhi kemudian kembali ke perusahaan."
+      },
+      {
+        "start": 125.133,
+        "end": 126.733,
+        "text": "Hal pertama yang ia tangani langsung"
+      },
+      {
+        "start": 126.766,
+        "end": 128.766,
+        "text": "adalah membangun budaya perusahaan."
+      },
+      {
+        "start": 132.066,
+        "end": 134.466,
+        "text": "Pada persinggahan pertama dalam kunjungannya ke Eropa,"
+      },
+      {
+        "start": 134.6,
+        "end": 136.766,
+        "text": "percakapan dengan seorang eksekutif Eropa"
+      },
+      {
+        "start": 136.866,
+        "end": 139.866,
+        "text": "membuatnya terperanjat."
+      },
+      {
+        "start": 141.8,
+        "end": 144.366,
+        "text": "Di masa lalu, ketika CEO berbicara,"
+      },
+      {
+        "start": 144.366,
+        "end": 145.3,
+        "text": "Semua orang akan setuju."
+      },
+      {
+        "start": 145.6,
+        "end": 147.5,
+        "text": "Saya bertanya, “Mengapa Anda menyanggupinya?”"
+      },
+      {
+        "start": 147.5,
+        "end": 149.766,
+        "text": "Jawab mereka, “Karena kami menghormati CEO.”"
+      },
+      {
+        "start": 150.1,
+        "end": 151.266,
+        "text": "Bagaimana kalau Anda tidak bisa menepati janji?"
+      },
+      {
+        "start": 151.266,
+        "end": 152.866,
+        "text": "“Mengapa CEO tidak meminta pertanggungjawaban Anda?”"
+      },
+      {
+        "start": 152.866,
+        "end": 155.266,
+        "text": "“Itu bentuk kelonggaran yang beliau berikan kepada kami.”"
+      },
+      {
+        "start": 156.9,
+        "end": 159.866,
+        "text": "Jika mengumbar janji tanpa menepatinya menjadi kebiasaan"
+      },
+      {
+        "start": 159.966,
+        "end": 162.0,
+        "text": "dan semuanya dibiarkan tanpa tindak lanjut,"
+      },
+      {
+        "start": 162.333,
+        "end": 165.466,
+        "text": "bagaimana mungkin kinerja tidak anjlok?"
+      },
+      {
+        "start": 166.4,
+        "end": 167.4,
+        "text": "Katakan apa yang Anda lakukan dan lakukan apa yang Anda katakan."
+      },
+      {
+        "start": 167.533,
+        "end": 170.6,
+        "text": "Ini harus menjadi bagian dari budaya internasional."
+      },
+      {
+        "start": 171.133,
+        "end": 173.966,
+        "text": "Setelah tujuh tahun kerja keras,"
+      },
+      {
+        "start": 174.266,
+        "end": 177.1,
+        "text": "Lenovo berhasil memadukan unsur budaya dari luar"
+      },
+      {
+        "start": 177.1,
+        "end": 179.4,
+        "text": "dengan nilai-nilai intinya sendiri"
+      },
+      {
+        "start": 179.8,
+        "end": 183.4,
+        "text": "sehingga lahir budaya Lenovo yang lebih terbuka."
+      },
+      {
+        "start": 183.9,
+        "end": 186.4,
+        "text": "Intinya, katakan apa yang kita lakukan dan tepati ucapan kita,"
+      },
+      {
+        "start": 186.7,
+        "end": 188.0,
+        "text": "Dan berikan yang terbaik."
+      },
+      {
+        "start": 189.7,
+        "end": 193.066,
+        "text": "Menurut saya, landasan bersama berupa prinsip kerja Lenovo"
+      },
+      {
+        "start": 193.066,
+        "end": 195.866,
+        "text": "dan strategi yang jelas untuk bertahan dan menyerang"
+      },
+      {
+        "start": 196.4,
+        "end": 198.2,
+        "text": "telah mempersatukan kami."
+      },
+      {
+        "start": 198.2,
+        "end": 201.166,
+        "text": "Menurut saya, persamaan kita lebih banyak daripada perbedaan kita."
+      },
+      {
+        "start": 202.0,
+        "end": 204.7,
+        "text": "Rory Read, Direktur Operasional Grup Lenovo,"
+      },
+      {
+        "start": 205.0,
+        "end": 207.766,
+        "text": "pernah bekerja selama 23 tahun di IBM"
+      },
+      {
+        "start": 208.0,
+        "end": 210.966,
+        "text": "dan 10 tahun di Lenovo. Menurut pria asal AS ini,"
+      },
+      {
+        "start": 211.566,
+        "end": 214.3,
+        "text": "Orang-orang di Barat dan Timur"
+      },
+      {
+        "start": 214.5,
+        "end": 216.966,
+        "text": "Memiliki lebih banyak kesamaan daripada perbedaan."
+      },
+      {
+        "start": 218.733,
+        "end": 222.133,
+        "text": "Saya menyadari bahwa dari Timur atau Barat sekalipun,"
+      },
+      {
+        "start": 222.133,
+        "end": 224.666,
+        "text": "kita punya lebih banyak persamaan daripada perbedaan."
+      },
+      {
+        "start": 225.066,
+        "end": 226.533,
+        "text": "Kita sangat mirip."
+      },
+      {
+        "start": 226.666,
+        "end": 228.466,
+        "text": "Di seluruh dunia,"
+      },
+      {
+        "start": 228.533,
+        "end": 230.466,
+        "text": "kita ingin bekerja di perusahaan yang berpengaruh,"
+      },
+      {
+        "start": 230.866,
+        "end": 232.0,
+        "text": "Kita ingin dihargai"
+      },
+      {
+        "start": 232.2,
+        "end": 233.5,
+        "text": "Kita ingin dihormati"
+      },
+      {
+        "start": 233.666,
+        "end": 234.933,
+        "text": "Dan kita ingin dipercaya"
+      }
+    ],
+    "LAO": [
+      {
+        "start": 0.7,
+        "end": 2.4,
+        "text": "ເປັນຫຍັງຈຶ່ງປ່ອຍໃຫ້ພວກເຂົາບໍລິຫານເອງ?"
+      },
+      {
+        "start": 3.366,
+        "end": 5.566,
+        "text": "ແລ້ວຈະຊື້ກິດຈະການນັ້ນເຮັດຫຍັງ?"
+      },
+      {
+        "start": 6.533,
+        "end": 10.0,
+        "text": "ທ່ານ Jack Welch, ທີ່ຖືກຍ້ອງຍໍເປັນ CEO ອັນດັບ 1 ຂອງໂລກ,"
+      },
+      {
+        "start": 10.333,
+        "end": 13.266,
+        "text": "ໃນເກືອບ 20 ປີທີ່ເພິ່ນບໍລິຫານ General Electric"
+      },
+      {
+        "start": 13.7,
+        "end": 17.533,
+        "text": "GE ໄດ້ຄວບຮວມແລະຊື້ກິດຈະການ 993 ຄັ້ງ"
+      },
+      {
+        "start": 18.2,
+        "end": 21.8,
+        "text": "ມູນຄ່າຕະຫຼາດຂອງມັນໄດ້ເພີ່ມຂຶ້ນຈາກ $ 13 ຕື້"
+      },
+      {
+        "start": 21.8,
+        "end": 25.0,
+        "text": "ເຖິງລະດັບສູງສຸດຂອງ 560 ຕື້ໂດລາ."
+      },
+      {
+        "start": 25.966,
+        "end": 27.6,
+        "text": "ກ່ອນຈະຄວບຮວມຫຼືຊື້ກິດຈະການ"
+      },
+      {
+        "start": 27.733,
+        "end": 32.766,
+        "text": "ເພິ່ນເບິ່ງກ່ອນວ່າວັດທະນະທຳທັງສອງຈະປະສານກັນໄດ້ບໍ່"
+      },
+      {
+        "start": 33.766,
+        "end": 36.6,
+        "text": "ຖ້າວັດທະນະທໍາຂອງສອງບໍລິສັດແຕກຕ່າງກັນຫຼາຍ,"
+      },
+      {
+        "start": 36.8,
+        "end": 39.966,
+        "text": "Jack Welch ຈະຍົກເລີກແຜນທັນທີ"
+      },
+      {
+        "start": 41.3,
+        "end": 42.533,
+        "text": "ທຸກຄົນມີແບບຂອງເຂົາເຈົ້າເອງ"
+      },
+      {
+        "start": 42.966,
+        "end": 47.133,
+        "text": "ບໍລິສັດຈີນອາດຄິດວ່າຕົນຂາດບຸກຄະລາກອນ"
+      },
+      {
+        "start": 48.2,
+        "end": 50.333,
+        "text": "ທີ່ຈະຮັບຊ່ວງບໍລິຫານແບຣນ Volvo"
+      },
+      {
+        "start": 50.966,
+        "end": 53.933,
+        "text": "ຈຶ່ງຄວນໃຫ້ Volvo ບໍລິຫານເອງ"
+      },
+      {
+        "start": 54.0,
+        "end": 56.9,
+        "text": "ແຕ່ຈະເສຍໂອກາດປະສານເຕັກໂນໂລຊີ"
+      },
+      {
+        "start": 57.733,
+        "end": 60.966,
+        "text": "ເສຍໂອກາດຫຼຸດຕົ້ນທຶນຈາກການຮວມຝ່າຍການເງິນ"
+      },
+      {
+        "start": 61.666,
+        "end": 63.5,
+        "text": "ແລະເສຍໂອກາດພັດທະນາພະນັກງານ"
+      },
+      {
+        "start": 63.6,
+        "end": 65.9,
+        "text": "ທີ່ຈະໄດ້ຈາກການຮວມຝ່າຍບຸກຄະລາກອນ"
+      },
+      {
+        "start": 68.2,
+        "end": 69.066,
+        "text": "ທຸກໆສອງອາທິດ,"
+      },
+      {
+        "start": 69.066,
+        "end": 73.133,
+        "text": "ພະນັກງານໃໝ່ມາທີ່ສຳນັກງານໃຫຍ່ຂອງ Lenovo ໃນສະຫະລັດ"
+      },
+      {
+        "start": 73.466,
+        "end": 76.3,
+        "text": "ເພື່ອຮຽນຮູ້ກ່ຽວກັບບໍລິສັດເປັນຄັ້ງທຳອິດ"
+      },
+      {
+        "start": 77.333,
+        "end": 80.7,
+        "text": "ມື້ນີ້, ໃນທຸກໆຫ້ອງການຂອງ Lenovo ໃນທົ່ວໂລກ,"
+      },
+      {
+        "start": 80.966,
+        "end": 83.933,
+        "text": "ພວກເຮົາເຫັນພະນັກງານທີ່ມີສີຜິວທີ່ແຕກຕ່າງກັນ,"
+      },
+      {
+        "start": 84.1,
+        "end": 86.0,
+        "text": "ຈາກບັນດາປະເທດໃນທົ່ວໂລກ."
+      },
+      {
+        "start": 87.066,
+        "end": 90.466,
+        "text": "ໃນເວລານັ້ນ, Lenovo ແລະ IBM ແຕ່ລະມີ"
+      },
+      {
+        "start": 90.466,
+        "end": 92.566,
+        "text": "ວັດທະນະທໍາຂອງບໍລິສັດທີ່ເຂັ້ມແຂງ,"
+      },
+      {
+        "start": 92.866,
+        "end": 95.166,
+        "text": "ພ້ອມກັບຄວາມແຕກຕ່າງທາງດ້ານວັດທະນະທໍາລະຫວ່າງຈີນແລະສະຫະລັດ"
+      },
+      {
+        "start": 96.1,
+        "end": 98.266,
+        "text": "Liu Chuanzhi ຕັດສິນໃຈຢ່າງແນ່ວແນ່"
+      },
+      {
+        "start": 98.266,
+        "end": 100.2,
+        "text": "ທີ່ຈະປະສານວັດທະນະທຳອົງກອນ"
+      },
+      {
+        "start": 101.933,
+        "end": 103.9,
+        "text": "ແຕ່ໃນປີ 2008,"
+      },
+      {
+        "start": 104.133,
+        "end": 105.933,
+        "text": "Lenovo ຂາດທຶນຢ່າງໜັກ"
+      },
+      {
+        "start": 106.566,
+        "end": 110.0,
+        "text": "ທ່ານ Liu Chuanzhi ໄດ້ອະທິບາຍມັນດັ່ງນີ້:"
+      },
+      {
+        "start": 111.066,
+        "end": 113.2,
+        "text": "ວິກິດການການເງິນເປັນພຽງຊະນວນ"
+      },
+      {
+        "start": 113.2,
+        "end": 114.566,
+        "text": "ບໍ່ແມ່ນຕົ້ນຕໍຂອງບັນຫາ"
+      },
+      {
+        "start": 114.933,
+        "end": 116.266,
+        "text": "ບັນຫາທີ່ແທ້ຈິງໃນການຄຸ້ມຄອງ"
+      },
+      {
+        "start": 116.266,
+        "end": 117.4,
+        "text": "ແລະ ການປະທະກັນທາງດ້ານວັດທະນະທໍາ"
+      },
+      {
+        "start": 117.6,
+        "end": 119.7,
+        "text": "ຕ່າງຫາກທີ່ເປັນຕົ້ນຕໍຂອງບັນຫາ"
+      },
+      {
+        "start": 122.166,
+        "end": 124.766,
+        "text": "Liu Chuanzhi ຫຼັງຈາກນັ້ນໄດ້ກັບຄືນສູ່ບໍລິສັດ."
+      },
+      {
+        "start": 125.133,
+        "end": 126.733,
+        "text": "ບັນຫາ ທໍາ ອິດທີ່ລາວໄດ້ແກ້ໄຂໂດຍກົງ"
+      },
+      {
+        "start": 126.766,
+        "end": 128.766,
+        "text": "ແມ່ນການສ້າງວັດທະນະທໍາຂອງບໍລິສັດ."
+      },
+      {
+        "start": 132.066,
+        "end": 134.466,
+        "text": "ໃນຈຸດທຳອິດຂອງການໄປເບິ່ງວຽກຢູ່ເອີຣົບ"
+      },
+      {
+        "start": 134.6,
+        "end": 136.766,
+        "text": "ການສົນທະນາກັບຜູ້ບໍລິຫານເອີຣົບ"
+      },
+      {
+        "start": 136.866,
+        "end": 139.866,
+        "text": "ເຮັດໃຫ້ເພິ່ນຕົກໃຈຫຼາຍ"
+      },
+      {
+        "start": 141.8,
+        "end": 144.366,
+        "text": "ແຕ່ກ່ອນ ເມື່ອ CEO ເວົ້າຫຍັງ"
+      },
+      {
+        "start": 144.366,
+        "end": 145.3,
+        "text": "ທຸກຄົນກໍຮັບປາກ"
+      },
+      {
+        "start": 145.6,
+        "end": 147.5,
+        "text": "ຂ້ອຍຖາມວ່າ ເປັນຫຍັງຈຶ່ງຮັບປາກ?"
+      },
+      {
+        "start": 147.5,
+        "end": 149.766,
+        "text": "ເຂົາເຈົ້າເວົ້າວ່າ \"ມັນເປັນຄວາມເຄົາລົບຕໍ່ຜູ້ບໍລິຫານ\"."
+      },
+      {
+        "start": 150.1,
+        "end": 151.266,
+        "text": "ຖ້າເຮັດຕາມທີ່ຮັບປາກໄວ້ບໍ່ໄດ້ເດ?"
+      },
+      {
+        "start": 151.266,
+        "end": 152.866,
+        "text": "ເປັນຫຍັງ CEO ຈຶ່ງບໍ່ໃຫ້ທ່ານຮັບຜິດຊອບ?"
+      },
+      {
+        "start": 152.866,
+        "end": 155.266,
+        "text": "ເຂົາຕອບວ່າ ຫົວໜ້າຜ່ອນຜັນໃຫ້ເຮົາ"
+      },
+      {
+        "start": 156.9,
+        "end": 159.866,
+        "text": "ເມື່ອການຮັບປາກແລ້ວບໍ່ເຮັດກາຍເປັນເລື່ອງປົກກະຕິ"
+      },
+      {
+        "start": 159.966,
+        "end": 162.0,
+        "text": "ແລ້ວປ່ອຍໃຫ້ເລື່ອງງຽບໄປ"
+      },
+      {
+        "start": 162.333,
+        "end": 165.466,
+        "text": "ຜົນງານຈະບໍ່ຕົກຕ່ຳໄດ້ແນວໃດ?"
+      },
+      {
+        "start": 166.4,
+        "end": 167.4,
+        "text": "ເວົ້າໃນສິ່ງທີ່ເຮັດ ແລະເຮັດໃນສິ່ງທີ່ເວົ້າ"
+      },
+      {
+        "start": 167.533,
+        "end": 170.6,
+        "text": "ສິ່ງນີ້ຕ້ອງກາຍເປັນສ່ວນຫນຶ່ງຂອງວັດທະນະທໍາສາກົນ."
+      },
+      {
+        "start": 171.133,
+        "end": 173.966,
+        "text": "ຫລັງຈາກໄດ້ເຮັດວຽກ ຫນັກ 7 ປີ,"
+      },
+      {
+        "start": 174.266,
+        "end": 177.1,
+        "text": "Lenovo ໄດ້ປະສານວັດທະນະທຳຈາກພາຍນອກ"
+      },
+      {
+        "start": 177.1,
+        "end": 179.4,
+        "text": "ເຂົ້າກັບຄ່ານິຍົມຫຼັກຂອງຕົນ"
+      },
+      {
+        "start": 179.8,
+        "end": 183.4,
+        "text": "ສ້າງວັດທະນະທໍາ Lenovo ທີ່ເປີດກວ້າງກວ່າເກົ່າ."
+      },
+      {
+        "start": 183.9,
+        "end": 186.4,
+        "text": "ຫົວໃຈສຳຄັນຄື ເວົ້າແນວໃດເຮັດແນວນັ້ນ"
+      },
+      {
+        "start": 186.7,
+        "end": 188.0,
+        "text": "ແລະທຸ່ມເທຢ່າງເຕັມທີ່"
+      },
+      {
+        "start": 189.7,
+        "end": 193.066,
+        "text": "ຂ້ອຍຄິດວ່າຫຼັກການເຮັດວຽກຂອງ Lenovo"
+      },
+      {
+        "start": 193.066,
+        "end": 195.866,
+        "text": "ແລະຍຸດທະສາດ «ຕັ້ງຮັບແລະບຸກ» ທີ່ຊັດເຈນ"
+      },
+      {
+        "start": 196.4,
+        "end": 198.2,
+        "text": "ແບບນີ້ເຮັດໃຫ້ພວກເຮົາເຂົ້າກັນໄດ້"
+      },
+      {
+        "start": 198.2,
+        "end": 201.166,
+        "text": "ຂ້ອຍຄິດວ່າ ພວກເຮົາຍັງຄ້າຍຄືກັນຫຼາຍກ່ວາພວກເຮົາແຕກຕ່າງ"
+      },
+      {
+        "start": 202.0,
+        "end": 204.7,
+        "text": "Rory Read ຜູ້ບໍລິຫານຝ່າຍປະຕິບັດການຂອງ Lenovo"
+      },
+      {
+        "start": 205.0,
+        "end": 207.766,
+        "text": "ໄດ້ເຮັດວຽກຢູ່ IBM ເປັນເວລາ 23 ປີ"
+      },
+      {
+        "start": 208.0,
+        "end": 210.966,
+        "text": "ແລະທີ່ Lenovo 10 ປີ. ໃນທັດສະນະຂອງຊາວອາເມລິກາຜູ້ນີ້"
+      },
+      {
+        "start": 211.566,
+        "end": 214.3,
+        "text": "ຄົນຕາເວັນຕົກແລະຕາເວັນອອກ"
+      },
+      {
+        "start": 214.5,
+        "end": 216.966,
+        "text": "ມີຫຼາຍຢ່າງຮ່ວມກັນກ່ວາຄວາມແຕກຕ່າງ."
+      },
+      {
+        "start": 218.733,
+        "end": 222.133,
+        "text": "ຂ້ອຍພົບວ່າ ບໍ່ວ່າຈະມາຈາກຕາເວັນອອກຫຼືຕາເວັນຕົກ"
+      },
+      {
+        "start": 222.133,
+        "end": 224.666,
+        "text": "ເຮົາມີຈຸດຮ່ວມຫຼາຍກວ່າຈຸດຕ່າງ"
+      },
+      {
+        "start": 225.066,
+        "end": 226.533,
+        "text": "ພວກເຮົາຍັງຄ້າຍຄືກັນ"
+      },
+      {
+        "start": 226.666,
+        "end": 228.466,
+        "text": "ທຸກຄົນໃນໂລກ"
+      },
+      {
+        "start": 228.533,
+        "end": 230.466,
+        "text": "ພວກເຮົາຢາກເຮັດວຽກສໍາລັບບໍລິສັດທີ່ສໍາຄັນ"
+      },
+      {
+        "start": 230.866,
+        "end": 232.0,
+        "text": "ເຮົາຢາກໃຫ້ຄົນເຫັນຄຸນຄ່າຂອງເຮົາ"
+      },
+      {
+        "start": 232.2,
+        "end": 233.5,
+        "text": "ຢາກໄດ້ຮັບຄວາມເຄົາລົບ"
+      },
+      {
+        "start": 233.666,
+        "end": 234.933,
+        "text": "ແລະຢາກໄດ້ຮັບຄວາມໄວ້ວາງໃຈ"
+      }
+    ],
+    "UR": [
+      {
+        "start": 0.7,
+        "end": 2.4,
+        "text": "انہیں خود انتظام چلانے کیوں دیا؟"
+      },
+      {
+        "start": 3.366,
+        "end": 5.566,
+        "text": "پھر اس کمپنی کو خریدا ہی کیوں؟"
+      },
+      {
+        "start": 6.533,
+        "end": 10.0,
+        "text": "جیک ویلچ کو دنیا کا بہترین سی ای او کہا جاتا تھا۔"
+      },
+      {
+        "start": 10.333,
+        "end": 13.266,
+        "text": "ان کی تقریباً 20 سالہ سربراہی میں"
+      },
+      {
+        "start": 13.7,
+        "end": 17.533,
+        "text": "جنرل الیکٹرک نے انضمام اور خریداری کے 993 سودے کیے۔"
+      },
+      {
+        "start": 18.2,
+        "end": 21.8,
+        "text": "کمپنی کی بازاری مالیت 13 ارب ڈالر سے بڑھ کر"
+      },
+      {
+        "start": 21.8,
+        "end": 25.0,
+        "text": "560 ارب ڈالر کی بلند ترین سطح تک پہنچی۔"
+      },
+      {
+        "start": 25.966,
+        "end": 27.6,
+        "text": "ہر انضمام یا خریداری سے پہلے"
+      },
+      {
+        "start": 27.733,
+        "end": 32.766,
+        "text": "وہ دیکھتے کہ دونوں اداروں کی ثقافتیں یکجا ہو سکتی ہیں یا نہیں۔"
+      },
+      {
+        "start": 33.766,
+        "end": 36.6,
+        "text": "اگر دونوں کمپنیوں کی ثقافتیں بہت مختلف تھیں،"
+      },
+      {
+        "start": 36.8,
+        "end": 39.966,
+        "text": "تو جیک ویلچ فوراً سودے سے دست بردار ہو جاتے۔"
+      },
+      {
+        "start": 41.3,
+        "end": 42.533,
+        "text": "ہر ایک کا اپنا انداز ہے"
+      },
+      {
+        "start": 42.966,
+        "end": 47.133,
+        "text": "شاید چینی کمپنی کے خیال میں اس کے پاس ایسے ماہرین نہیں"
+      },
+      {
+        "start": 48.2,
+        "end": 50.333,
+        "text": "جو وولوو برانڈ کا انتظام سنبھال سکیں۔"
+      },
+      {
+        "start": 50.966,
+        "end": 53.933,
+        "text": "اس لیے بہتر ہے کہ وولوو خود انتظام چلائے۔"
+      },
+      {
+        "start": 54.0,
+        "end": 56.9,
+        "text": "مگر یوں ٹیکنالوجی یکجا کرنے کے کئی مواقع ضائع ہوں گے،"
+      },
+      {
+        "start": 57.733,
+        "end": 60.966,
+        "text": "ایک مشترکہ مالیاتی شعبے سے ہونے والی بچت بھی،"
+      },
+      {
+        "start": 61.666,
+        "end": 63.5,
+        "text": "اور ملازمین کی صلاحیتیں نکھارنے کے وہ مواقع بھی"
+      },
+      {
+        "start": 63.6,
+        "end": 65.9,
+        "text": "جو مشترکہ شعبۂ انسانی وسائل سے ملتے۔"
+      },
+      {
+        "start": 68.2,
+        "end": 69.066,
+        "text": "ہر دو ہفتوں میں،"
+      },
+      {
+        "start": 69.066,
+        "end": 73.133,
+        "text": "نئے ملازمین لینووو کے امریکی صدر دفتر آتے ہیں"
+      },
+      {
+        "start": 73.466,
+        "end": 76.3,
+        "text": "تاکہ کمپنی سے ابتدائی تعارف حاصل کریں۔"
+      },
+      {
+        "start": 77.333,
+        "end": 80.7,
+        "text": "آج، دنیا بھر میں لینووو کے ہر دفتر میں،"
+      },
+      {
+        "start": 80.966,
+        "end": 83.933,
+        "text": "ہم مختلف رنگوں کے ملازمین کو دیکھتے ہیں،"
+      },
+      {
+        "start": 84.1,
+        "end": 86.0,
+        "text": "دنیا بھر کے ممالک سے۔"
+      },
+      {
+        "start": 87.066,
+        "end": 90.466,
+        "text": "اس وقت لینووو اور آئی بی ایم دونوں کی"
+      },
+      {
+        "start": 90.466,
+        "end": 92.566,
+        "text": "اپنی مضبوط ادارہ جاتی ثقافت تھی۔"
+      },
+      {
+        "start": 92.866,
+        "end": 95.166,
+        "text": "چین اور امریکہ کے ثقافتی فرق بھی موجود تھے۔"
+      },
+      {
+        "start": 96.1,
+        "end": 98.266,
+        "text": "لیو چوان ژی نے پوری ثابت قدمی سے"
+      },
+      {
+        "start": 98.266,
+        "end": 100.2,
+        "text": "ثقافتی انضمام کی راہ چنی۔"
+      },
+      {
+        "start": 101.933,
+        "end": 103.9,
+        "text": "لیکن 2008 میں،"
+      },
+      {
+        "start": 104.133,
+        "end": 105.933,
+        "text": "لینووو کو بڑا نقصان ہوا۔"
+      },
+      {
+        "start": 106.566,
+        "end": 110.0,
+        "text": "لیو چوان ژی نے اس کی یہ وجہ بتائی۔"
+      },
+      {
+        "start": 111.066,
+        "end": 113.2,
+        "text": "مالی بحران تو محض چنگاری تھا،"
+      },
+      {
+        "start": 113.2,
+        "end": 114.566,
+        "text": "بارود کا اصل ڈھیر نہیں۔"
+      },
+      {
+        "start": 114.933,
+        "end": 116.266,
+        "text": "انتظامی مسائل"
+      },
+      {
+        "start": 116.266,
+        "end": 117.4,
+        "text": "اور ثقافتی تصادم"
+      },
+      {
+        "start": 117.6,
+        "end": 119.7,
+        "text": "ہی بارود کا اصل ڈھیر تھے۔"
+      },
+      {
+        "start": 122.166,
+        "end": 124.766,
+        "text": "پھر لیو چوان ژی نے دوبارہ قیادت سنبھالی۔"
+      },
+      {
+        "start": 125.133,
+        "end": 126.733,
+        "text": "سب سے پہلے انہوں نے خود"
+      },
+      {
+        "start": 126.766,
+        "end": 128.766,
+        "text": "ادارے کی ثقافت کی تشکیل پر توجہ دی۔"
+      },
+      {
+        "start": 132.066,
+        "end": 134.466,
+        "text": "یورپ کے دورے کے پہلے ہی پڑاؤ پر"
+      },
+      {
+        "start": 134.6,
+        "end": 136.766,
+        "text": "ایک یورپی عہدیدار سے گفتگو نے"
+      },
+      {
+        "start": 136.866,
+        "end": 139.866,
+        "text": "انہیں چونکا دیا۔"
+      },
+      {
+        "start": 141.8,
+        "end": 144.366,
+        "text": "پہلے جب سی ای او کچھ کہتے"
+      },
+      {
+        "start": 144.366,
+        "end": 145.3,
+        "text": "تو سب حامی بھر لیتے تھے۔"
+      },
+      {
+        "start": 145.6,
+        "end": 147.5,
+        "text": "میں نے پوچھا، ”آپ نے حامی کیوں بھری؟“"
+      },
+      {
+        "start": 147.5,
+        "end": 149.766,
+        "text": "جواب ملا، ”سی ای او کے احترام میں۔“"
+      },
+      {
+        "start": 150.1,
+        "end": 151.266,
+        "text": "اگر آپ اپنا وعدہ پورا نہ کر سکیں تو؟"
+      },
+      {
+        "start": 151.266,
+        "end": 152.866,
+        "text": "”پھر سی ای او آپ سے جواب طلب کیوں نہیں کرتے تھے؟“"
+      },
+      {
+        "start": 152.866,
+        "end": 155.266,
+        "text": "”وہ ہمارے ساتھ رعایت برتتے تھے۔“"
+      },
+      {
+        "start": 156.9,
+        "end": 159.866,
+        "text": "جب ادارے میں وعدے کر کے پورے نہ کرنا معمول بن جائے"
+      },
+      {
+        "start": 159.966,
+        "end": 162.0,
+        "text": "اور کوئی بازپرس بھی نہ ہو"
+      },
+      {
+        "start": 162.333,
+        "end": 165.466,
+        "text": "تو کارکردگی کیسے نہ گرے؟"
+      },
+      {
+        "start": 166.4,
+        "end": 167.4,
+        "text": "جو کرتے ہیں وہ کہیں اور جو کہتے ہیں وہ کریں۔"
+      },
+      {
+        "start": 167.533,
+        "end": 170.6,
+        "text": "یہ بین الاقوامی ثقافت کا حصہ بننا چاہیے۔"
+      },
+      {
+        "start": 171.133,
+        "end": 173.966,
+        "text": "سات سال کی محنت کے بعد،"
+      },
+      {
+        "start": 174.266,
+        "end": 177.1,
+        "text": "لینووو نے دوسری ثقافتوں کے عناصر کو"
+      },
+      {
+        "start": 177.1,
+        "end": 179.4,
+        "text": "اپنی بنیادی اقدار کے ساتھ یکجا کیا،"
+      },
+      {
+        "start": 179.8,
+        "end": 183.4,
+        "text": "جس سے ایک زیادہ کشادہ ذہن ثقافت نے جنم لیا۔"
+      },
+      {
+        "start": 183.9,
+        "end": 186.4,
+        "text": "بنیادی اصول ہے کہ جو کریں وہ کہیں اور جو کہیں وہ کریں،"
+      },
+      {
+        "start": 186.7,
+        "end": 188.0,
+        "text": "اور پوری کوشش کریں۔"
+      },
+      {
+        "start": 189.7,
+        "end": 193.066,
+        "text": "میری نظر میں لینووو کے مشترکہ اصولوں"
+      },
+      {
+        "start": 193.066,
+        "end": 195.866,
+        "text": "اور دفاع اور پیش قدمی کی واضح حکمت عملی"
+      },
+      {
+        "start": 196.4,
+        "end": 198.2,
+        "text": "نے ہمیں متحد کر دیا۔"
+      },
+      {
+        "start": 198.2,
+        "end": 201.166,
+        "text": "مجھے لگتا ہے ہم میں فرق کم اور مماثلتیں زیادہ ہیں۔"
+      },
+      {
+        "start": 202.0,
+        "end": 204.7,
+        "text": "لینووو گروپ کے چیف آپریٹنگ آفیسر روری ریڈ نے"
+      },
+      {
+        "start": 205.0,
+        "end": 207.766,
+        "text": "23 سال تک آئی بی ایم میں کام کیا تھا"
+      },
+      {
+        "start": 208.0,
+        "end": 210.966,
+        "text": "اور لینووو میں 10 سال۔ اس امریکی کی نظر میں"
+      },
+      {
+        "start": 211.566,
+        "end": 214.3,
+        "text": "مشرق اور مغرب کے لوگوں میں"
+      },
+      {
+        "start": 214.5,
+        "end": 216.966,
+        "text": "اختلافات سے کہیں زیادہ مشترکات ہیں."
+      },
+      {
+        "start": 218.733,
+        "end": 222.133,
+        "text": "میں نے دیکھا کہ چاہے ہم مشرق سے ہوں یا مغرب سے،"
+      },
+      {
+        "start": 222.133,
+        "end": 224.666,
+        "text": "ہم میں اختلافات سے زیادہ مماثلتیں ہیں۔"
+      },
+      {
+        "start": 225.066,
+        "end": 226.533,
+        "text": "ہم بہت ملتے جلتے ہیں"
+      },
+      {
+        "start": 226.666,
+        "end": 228.466,
+        "text": "دنیا بھر میں ہم سب"
+      },
+      {
+        "start": 228.533,
+        "end": 230.466,
+        "text": "ہم ایک اہم کمپنی کے لئے کام کرنا چاہتے ہیں"
+      },
+      {
+        "start": 230.866,
+        "end": 232.0,
+        "text": "ہم چاہتے ہیں کہ ہماری قدر کی جائے،"
+      },
+      {
+        "start": 232.2,
+        "end": 233.5,
+        "text": "ہمیں عزت دی جائے"
+      },
+      {
+        "start": 233.666,
+        "end": 234.933,
+        "text": "اور ہم چاہتے ہیں کہ ہم پر اعتماد کیا جائے"
+      }
+    ]
+  }
+}

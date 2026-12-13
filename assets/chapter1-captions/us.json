@@ -1,0 +1,1441 @@
+{
+  "meta": {
+    "defaultLanguage": "EN",
+    "languages": {
+      "EN": "English",
+      "ZH": "中文",
+      "TH": "ไทย",
+      "FR": "Français",
+      "ID": "Bahasa Indonesia",
+      "LAO": "ລາວ",
+      "UR": "اردو"
+    },
+    "provenance": {
+      "EN": "speech recognition draft",
+      "ZH": "translation draft from EN",
+      "TH": "translation draft from EN",
+      "FR": "translation draft from EN",
+      "ID": "translation draft from EN",
+      "LAO": "translation draft from EN",
+      "UR": "translation draft from EN"
+    },
+    "llmReview": {
+      "EN": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "ZH": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "TH": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "FR": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "ID": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "LAO": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "UR": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      }
+    }
+  },
+  "subtitles": {
+    "EN": [
+      {
+        "start": 0.24,
+        "end": 4.86,
+        "text": "When I first went to the U.S. to study, I quickly noticed many differences"
+      },
+      {
+        "start": 4.86,
+        "end": 9.92,
+        "text": "in daily life. First, water. There are water dispensers"
+      },
+      {
+        "start": 9.92,
+        "end": 14.7,
+        "text": "everywhere, but the water is always cold. Hot water is hard to find."
+      },
+      {
+        "start": 15.46,
+        "end": 19.58,
+        "text": "Americans don’t seem to mind. Even women during their"
+      },
+      {
+        "start": 19.58,
+        "end": 24.44,
+        "text": "periods drink cold water as usual. And if they have"
+      },
+      {
+        "start": 24.44,
+        "end": 27.9,
+        "text": "period pain, they may just take painkillers."
+      },
+      {
+        "start": 27.9,
+        "end": 30.38,
+        "text": "That is very different from what we do in China."
+      },
+      {
+        "start": 31.26,
+        "end": 33.1,
+        "text": "Then there is dealing with the weather."
+      },
+      {
+        "start": 33.52,
+        "end": 35.9,
+        "text": "Where I studied, it snowed a lot."
+      },
+      {
+        "start": 36.48,
+        "end": 38.92,
+        "text": "But American students did not wear many layers."
+      },
+      {
+        "start": 39.48,
+        "end": 42.6,
+        "text": "When it rained, they did not like carrying umbrellas."
+      },
+      {
+        "start": 42.9,
+        "end": 47.2,
+        "text": "We Chinese students really did not want to get wet,"
+      },
+      {
+        "start": 47.54,
+        "end": 49.16,
+        "text": "so we always tried to stay dry."
+      },
+      {
+        "start": 49.96,
+        "end": 51.86,
+        "text": "Food was another major difference."
+      },
+      {
+        "start": 52.4,
+        "end": 54.82,
+        "text": "Salads were common in the cafeteria."
+      },
+      {
+        "start": 55.68,
+        "end": 60.48,
+        "text": "Americans ate them regularly, while we did not. So we actually"
+      },
+      {
+        "start": 60.48,
+        "end": 60.84,
+        "text": "asked"
+      },
+      {
+        "start": 60.84,
+        "end": 65.38,
+        "text": "the school for a pot to cook lettuce and other vegetables."
+      },
+      {
+        "start": 66.16,
+        "end": 67.16,
+        "text": "It was rather"
+      },
+      {
+        "start": 67.16,
+        "end": 72.24,
+        "text": "funny, because only we Chinese and other Asian students were cooking"
+      },
+      {
+        "start": 72.24,
+        "end": 72.78,
+        "text": "vegetables"
+      },
+      {
+        "start": 72.78,
+        "end": 78.68,
+        "text": "in the corner, while Americans ate them raw. I also noticed punctuality"
+      },
+      {
+        "start": 78.68,
+        "end": 78.98,
+        "text": "has"
+      },
+      {
+        "start": 78.98,
+        "end": 84.2,
+        "text": "different meanings. In China, we usually aim to be on time or a little early."
+      },
+      {
+        "start": 84.82,
+        "end": 85.7,
+        "text": "But in the U.S.,"
+      },
+      {
+        "start": 86.1,
+        "end": 91.8,
+        "text": "being a few minutes late can sometimes be acceptable. As for talking to"
+      },
+      {
+        "start": 91.8,
+        "end": 92.22,
+        "text": "other people,"
+      },
+      {
+        "start": 92.58,
+        "end": 97.62,
+        "text": "Americans tend to be more direct and express their thoughts and feelings straight"
+      },
+      {
+        "start": 97.62,
+        "end": 97.9,
+        "text": "away."
+      },
+      {
+        "start": 98.64,
+        "end": 103.6,
+        "text": "We Chinese are more reserved and choose our words carefully,"
+      },
+      {
+        "start": 103.74,
+        "end": 104.62,
+        "text": "especially when"
+      },
+      {
+        "start": 104.62,
+        "end": 108.28,
+        "text": "talking to unfamiliar people or in formal settings."
+      },
+      {
+        "start": 109.3,
+        "end": 111.4,
+        "text": "Another issue is personal space."
+      },
+      {
+        "start": 111.86,
+        "end": 115.76,
+        "text": "Americans prefer more distance when talking."
+      },
+      {
+        "start": 116.58,
+        "end": 120.02,
+        "text": "We Chinese are often comfortable standing closer."
+      },
+      {
+        "start": 121.1,
+        "end": 123.36,
+        "text": "I find these differences interesting."
+      },
+      {
+        "start": 123.56,
+        "end": 127.82,
+        "text": "They enrich my experience abroad and help me understand"
+      },
+      {
+        "start": 127.82,
+        "end": 128.96,
+        "text": "the different ways people"
+      },
+      {
+        "start": 128.96,
+        "end": 129.74,
+        "text": "live their lives."
+      }
+    ],
+    "ZH": [
+      {
+        "start": 0.24,
+        "end": 4.86,
+        "text": "刚去美国留学时，我很快注意到很多差异，"
+      },
+      {
+        "start": 4.86,
+        "end": 9.92,
+        "text": "都是日常生活里的。先说喝水，饮水机"
+      },
+      {
+        "start": 9.92,
+        "end": 14.7,
+        "text": "到处都有，但水总是冷的，热水很难找。"
+      },
+      {
+        "start": 15.46,
+        "end": 19.58,
+        "text": "美国人似乎不太在意。女性即使在"
+      },
+      {
+        "start": 19.58,
+        "end": 24.44,
+        "text": "经期也照样喝冷水。如果出现"
+      },
+      {
+        "start": 24.44,
+        "end": 27.9,
+        "text": "痛经，她们可能就吃止痛药。"
+      },
+      {
+        "start": 27.9,
+        "end": 30.38,
+        "text": "这和我们在中国的习惯很不同。"
+      },
+      {
+        "start": 31.26,
+        "end": 33.1,
+        "text": "再说应对天气的方式。"
+      },
+      {
+        "start": 33.52,
+        "end": 35.9,
+        "text": "我留学的地方经常下雪。"
+      },
+      {
+        "start": 36.48,
+        "end": 38.92,
+        "text": "但美国学生不会穿很多层衣服。"
+      },
+      {
+        "start": 39.48,
+        "end": 42.6,
+        "text": "下雨时，他们也不喜欢带伞。"
+      },
+      {
+        "start": 42.9,
+        "end": 47.2,
+        "text": "我们中国学生却很不想淋湿，"
+      },
+      {
+        "start": 47.54,
+        "end": 49.16,
+        "text": "所以总想保持干爽。"
+      },
+      {
+        "start": 49.96,
+        "end": 51.86,
+        "text": "饮食也是一大差异。"
+      },
+      {
+        "start": 52.4,
+        "end": 54.82,
+        "text": "食堂里沙拉很常见。"
+      },
+      {
+        "start": 55.68,
+        "end": 60.48,
+        "text": "美国人常吃，但我们不太习惯。于是我们真的"
+      },
+      {
+        "start": 60.48,
+        "end": 60.84,
+        "text": "去请求"
+      },
+      {
+        "start": 60.84,
+        "end": 65.38,
+        "text": "学校给一个锅，把生菜和其他蔬菜煮熟。"
+      },
+      {
+        "start": 66.16,
+        "end": 67.16,
+        "text": "这件事有点"
+      },
+      {
+        "start": 67.16,
+        "end": 72.24,
+        "text": "好笑，因为只有我们中国和其他亚洲学生在煮"
+      },
+      {
+        "start": 72.24,
+        "end": 72.78,
+        "text": "蔬菜，"
+      },
+      {
+        "start": 72.78,
+        "end": 78.68,
+        "text": "挤在角落里，美国人却直接生吃。我还发现，守时"
+      },
+      {
+        "start": 78.68,
+        "end": 78.98,
+        "text": "有"
+      },
+      {
+        "start": 78.98,
+        "end": 84.2,
+        "text": "不同的含义。在中国，我们通常争取准时或稍早到。"
+      },
+      {
+        "start": 84.82,
+        "end": 85.7,
+        "text": "但在美国，"
+      },
+      {
+        "start": 86.1,
+        "end": 91.8,
+        "text": "有时候晚几分钟也可以。至于与别人"
+      },
+      {
+        "start": 91.8,
+        "end": 92.22,
+        "text": "交流，"
+      },
+      {
+        "start": 92.58,
+        "end": 97.62,
+        "text": "美国人通常更直接，会马上说出想法和感受，"
+      },
+      {
+        "start": 97.62,
+        "end": 97.9,
+        "text": "直接表达。"
+      },
+      {
+        "start": 98.64,
+        "end": 103.6,
+        "text": "我们中国人更含蓄，用词会更谨慎，"
+      },
+      {
+        "start": 103.74,
+        "end": 104.62,
+        "text": "尤其是在"
+      },
+      {
+        "start": 104.62,
+        "end": 108.28,
+        "text": "与不太熟悉的人交流或正式场合。"
+      },
+      {
+        "start": 109.3,
+        "end": 111.4,
+        "text": "另一个方面是个人空间。"
+      },
+      {
+        "start": 111.86,
+        "end": 115.76,
+        "text": "美国人交谈时喜欢保持稍大的距离。"
+      },
+      {
+        "start": 116.58,
+        "end": 120.02,
+        "text": "我们中国人通常可以站得近一些。"
+      },
+      {
+        "start": 121.1,
+        "end": 123.36,
+        "text": "这些差异让我觉得很有意思。"
+      },
+      {
+        "start": 123.56,
+        "end": 127.82,
+        "text": "它们丰富了我的留学经历，也帮助我理解"
+      },
+      {
+        "start": 127.82,
+        "end": 128.96,
+        "text": "不同的人如何"
+      },
+      {
+        "start": 128.96,
+        "end": 129.74,
+        "text": "过自己的生活。"
+      }
+    ],
+    "TH": [
+      {
+        "start": 0.24,
+        "end": 4.86,
+        "text": "ตอนฉันไปเรียนที่สหรัฐฯ ครั้งแรก สังเกตเห็นความต่างมากมาย"
+      },
+      {
+        "start": 4.86,
+        "end": 9.92,
+        "text": "ในชีวิตประจำวัน เริ่มที่น้ำ มีตู้กดน้ำ"
+      },
+      {
+        "start": 9.92,
+        "end": 14.7,
+        "text": "อยู่ทั่วไป แต่น้ำเย็นเสมอ หาน้ำร้อนยาก"
+      },
+      {
+        "start": 15.46,
+        "end": 19.58,
+        "text": "คนอเมริกันดูไม่ใส่ใจ แม้ผู้หญิงช่วง"
+      },
+      {
+        "start": 19.58,
+        "end": 24.44,
+        "text": "มีประจำเดือนก็ยังดื่มน้ำเย็นตามปกติ ถ้ามี"
+      },
+      {
+        "start": 24.44,
+        "end": 27.9,
+        "text": "อาการปวดประจำเดือน ก็อาจกินยาแก้ปวด"
+      },
+      {
+        "start": 27.9,
+        "end": 30.38,
+        "text": "ต่างจากนิสัยของเราในจีนมาก"
+      },
+      {
+        "start": 31.26,
+        "end": 33.1,
+        "text": "อีกอย่างคือการรับมือกับอากาศ"
+      },
+      {
+        "start": 33.52,
+        "end": 35.9,
+        "text": "ที่ฉันเรียนหิมะตกบ่อย"
+      },
+      {
+        "start": 36.48,
+        "end": 38.92,
+        "text": "แต่เพื่อนอเมริกันไม่ได้ใส่เสื้อหลายชั้น"
+      },
+      {
+        "start": 39.48,
+        "end": 42.6,
+        "text": "ฝนตกก็ไม่ค่อยชอบพกร่ม"
+      },
+      {
+        "start": 42.9,
+        "end": 47.2,
+        "text": "พวกเรานักศึกษาจีนไม่อยากเปียก"
+      },
+      {
+        "start": 47.54,
+        "end": 49.16,
+        "text": "จึงพยายามรักษาตัวให้แห้ง"
+      },
+      {
+        "start": 49.96,
+        "end": 51.86,
+        "text": "อาหารก็แตกต่างมาก"
+      },
+      {
+        "start": 52.4,
+        "end": 54.82,
+        "text": "ในโรงอาหารมีสลัดทั่วไป"
+      },
+      {
+        "start": 55.68,
+        "end": 60.48,
+        "text": "คนอเมริกันกินประจำ แต่เราไม่ค่อยกิน จึงได้"
+      },
+      {
+        "start": 60.48,
+        "end": 60.84,
+        "text": "ขอ"
+      },
+      {
+        "start": 60.84,
+        "end": 65.38,
+        "text": "หม้อจากมหาวิทยาลัยไว้ต้มผักกาดและผักอื่น"
+      },
+      {
+        "start": 66.16,
+        "end": 67.16,
+        "text": "เรื่องนี้ค่อนข้าง"
+      },
+      {
+        "start": 67.16,
+        "end": 72.24,
+        "text": "น่าขำ เพราะมีแต่พวกเราชาวจีนและเอเชียที่ต้ม"
+      },
+      {
+        "start": 72.24,
+        "end": 72.78,
+        "text": "ผัก"
+      },
+      {
+        "start": 72.78,
+        "end": 78.68,
+        "text": "อยู่มุมหนึ่ง ขณะที่คนอเมริกันกินดิบ ฉันยังพบว่าการตรงเวลา"
+      },
+      {
+        "start": 78.68,
+        "end": 78.98,
+        "text": "มี"
+      },
+      {
+        "start": 78.98,
+        "end": 84.2,
+        "text": "ความหมายต่างกัน ในจีนเรามักไปให้ตรงหรือก่อนเวลาเล็กน้อย"
+      },
+      {
+        "start": 84.82,
+        "end": 85.7,
+        "text": "แต่ในสหรัฐฯ"
+      },
+      {
+        "start": 86.1,
+        "end": 91.8,
+        "text": "บางครั้งช้าไม่กี่นาทีก็ยอมรับได้ ส่วนการพูดกับ"
+      },
+      {
+        "start": 91.8,
+        "end": 92.22,
+        "text": "คนอื่น"
+      },
+      {
+        "start": 92.58,
+        "end": 97.62,
+        "text": "คนอเมริกันมักตรงไปตรงมา พูดความคิดและความรู้สึกออกมา"
+      },
+      {
+        "start": 97.62,
+        "end": 97.9,
+        "text": "ทันที"
+      },
+      {
+        "start": 98.64,
+        "end": 103.6,
+        "text": "พวกเราชาวจีนค่อนข้างสงวนท่าทีและระวังคำพูด"
+      },
+      {
+        "start": 103.74,
+        "end": 104.62,
+        "text": "โดยเฉพาะเมื่อ"
+      },
+      {
+        "start": 104.62,
+        "end": 108.28,
+        "text": "คุยกับคนไม่สนิทหรือในสถานการณ์ทางการ"
+      },
+      {
+        "start": 109.3,
+        "end": 111.4,
+        "text": "อีกเรื่องคือพื้นที่ส่วนบุคคล"
+      },
+      {
+        "start": 111.86,
+        "end": 115.76,
+        "text": "คนอเมริกันชอบเว้นระยะมากกว่าเวลาคุย"
+      },
+      {
+        "start": 116.58,
+        "end": 120.02,
+        "text": "ชาวจีนอย่างเรามักยืนใกล้กว่าได้"
+      },
+      {
+        "start": 121.1,
+        "end": 123.36,
+        "text": "ฉันรู้สึกว่าความต่างเหล่านี้น่าสนใจ"
+      },
+      {
+        "start": 123.56,
+        "end": 127.82,
+        "text": "มันทำให้ประสบการณ์เรียนต่างประเทศมีสีสัน และช่วยให้เข้าใจ"
+      },
+      {
+        "start": 127.82,
+        "end": 128.96,
+        "text": "วิธีที่คนต่างกัน"
+      },
+      {
+        "start": 128.96,
+        "end": 129.74,
+        "text": "ใช้ชีวิต"
+      }
+    ],
+    "FR": [
+      {
+        "start": 0.24,
+        "end": 4.86,
+        "text": "À mon arrivée aux États-Unis pour étudier, j’ai vite remarqué de nombreuses différences"
+      },
+      {
+        "start": 4.86,
+        "end": 9.92,
+        "text": "dans la vie quotidienne. D’abord l’eau. Il y a des fontaines"
+      },
+      {
+        "start": 9.92,
+        "end": 14.7,
+        "text": "partout, mais l’eau est toujours froide. L’eau chaude est difficile à trouver."
+      },
+      {
+        "start": 15.46,
+        "end": 19.58,
+        "text": "Les Américains n’y voient pas de problème. Même les femmes pendant leurs"
+      },
+      {
+        "start": 19.58,
+        "end": 24.44,
+        "text": "règles boivent froid comme d’habitude. Et si elles ont"
+      },
+      {
+        "start": 24.44,
+        "end": 27.9,
+        "text": "des douleurs, elles peuvent simplement prendre un antidouleur."
+      },
+      {
+        "start": 27.9,
+        "end": 30.38,
+        "text": "Cela diffère beaucoup de nos habitudes chinoises."
+      },
+      {
+        "start": 31.26,
+        "end": 33.1,
+        "text": "Ensuite, il y a la façon d’affronter la météo."
+      },
+      {
+        "start": 33.52,
+        "end": 35.9,
+        "text": "Là où j’étudiais, il neigeait beaucoup."
+      },
+      {
+        "start": 36.48,
+        "end": 38.92,
+        "text": "Mais les étudiants américains ne portaient pas beaucoup de couches."
+      },
+      {
+        "start": 39.48,
+        "end": 42.6,
+        "text": "Quand il pleuvait, ils n’aimaient pas prendre de parapluie."
+      },
+      {
+        "start": 42.9,
+        "end": 47.2,
+        "text": "Nous, étudiants chinois, ne voulions vraiment pas être mouillés,"
+      },
+      {
+        "start": 47.54,
+        "end": 49.16,
+        "text": "alors nous cherchions à rester au sec."
+      },
+      {
+        "start": 49.96,
+        "end": 51.86,
+        "text": "L’alimentation était une autre grande différence."
+      },
+      {
+        "start": 52.4,
+        "end": 54.82,
+        "text": "Les salades étaient courantes à la cafétéria."
+      },
+      {
+        "start": 55.68,
+        "end": 60.48,
+        "text": "Les Américains en mangeaient souvent, nous beaucoup moins. Nous avons donc"
+      },
+      {
+        "start": 60.48,
+        "end": 60.84,
+        "text": "demandé"
+      },
+      {
+        "start": 60.84,
+        "end": 65.38,
+        "text": "une casserole à l’établissement pour cuire la laitue et les autres légumes."
+      },
+      {
+        "start": 66.16,
+        "end": 67.16,
+        "text": "C’était plutôt"
+      },
+      {
+        "start": 67.16,
+        "end": 72.24,
+        "text": "amusant, car seuls les étudiants chinois et d’autres pays asiatiques cuisaient"
+      },
+      {
+        "start": 72.24,
+        "end": 72.78,
+        "text": "leurs légumes"
+      },
+      {
+        "start": 72.78,
+        "end": 78.68,
+        "text": "dans un coin, tandis que les Américains les mangeaient crus. J’ai aussi remarqué que la ponctualité"
+      },
+      {
+        "start": 78.68,
+        "end": 78.98,
+        "text": "avait"
+      },
+      {
+        "start": 78.98,
+        "end": 84.2,
+        "text": "des sens différents. En Chine, nous visons l’heure exacte ou un peu d’avance."
+      },
+      {
+        "start": 84.82,
+        "end": 85.7,
+        "text": "Mais aux États-Unis,"
+      },
+      {
+        "start": 86.1,
+        "end": 91.8,
+        "text": "quelques minutes de retard sont parfois acceptées. Pour parler aux"
+      },
+      {
+        "start": 91.8,
+        "end": 92.22,
+        "text": "autres,"
+      },
+      {
+        "start": 92.58,
+        "end": 97.62,
+        "text": "les Américains sont plus directs et expriment leurs pensées et leurs sentiments"
+      },
+      {
+        "start": 97.62,
+        "end": 97.9,
+        "text": "immédiatement."
+      },
+      {
+        "start": 98.64,
+        "end": 103.6,
+        "text": "Nous, Chinois, sommes plus réservés et prudents dans nos mots,"
+      },
+      {
+        "start": 103.74,
+        "end": 104.62,
+        "text": "notamment lorsque"
+      },
+      {
+        "start": 104.62,
+        "end": 108.28,
+        "text": "nous parlons à des personnes peu connues ou dans un cadre formel."
+      },
+      {
+        "start": 109.3,
+        "end": 111.4,
+        "text": "Il y a aussi l’espace personnel."
+      },
+      {
+        "start": 111.86,
+        "end": 115.76,
+        "text": "Les Américains préfèrent garder plus de distance en parlant."
+      },
+      {
+        "start": 116.58,
+        "end": 120.02,
+        "text": "Nous, Chinois, acceptons généralement de nous tenir plus près."
+      },
+      {
+        "start": 121.1,
+        "end": 123.36,
+        "text": "Je trouve ces différences intéressantes."
+      },
+      {
+        "start": 123.56,
+        "end": 127.82,
+        "text": "Elles enrichissent mon séjour et m’aident à comprendre"
+      },
+      {
+        "start": 127.82,
+        "end": 128.96,
+        "text": "les différentes façons dont les gens"
+      },
+      {
+        "start": 128.96,
+        "end": 129.74,
+        "text": "vivent."
+      }
+    ],
+    "ID": [
+      {
+        "start": 0.24,
+        "end": 4.86,
+        "text": "Saat pertama belajar di AS, saya segera melihat banyak perbedaan"
+      },
+      {
+        "start": 4.86,
+        "end": 9.92,
+        "text": "dalam kehidupan sehari-hari. Pertama soal air. Dispenser ada"
+      },
+      {
+        "start": 9.92,
+        "end": 14.7,
+        "text": "di mana-mana, tetapi airnya dingin. Sulit mendapat air panas."
+      },
+      {
+        "start": 15.46,
+        "end": 19.58,
+        "text": "Orang Amerika tampaknya tidak keberatan. Bahkan perempuan saat"
+      },
+      {
+        "start": 19.58,
+        "end": 24.44,
+        "text": "menstruasi tetap minum dingin. Jika mengalami"
+      },
+      {
+        "start": 24.44,
+        "end": 27.9,
+        "text": "nyeri haid, mereka mungkin langsung minum pereda nyeri."
+      },
+      {
+        "start": 27.9,
+        "end": 30.38,
+        "text": "Berbeda sekali dari kebiasaan kami di Tiongkok."
+      },
+      {
+        "start": 31.26,
+        "end": 33.1,
+        "text": "Lalu soal menghadapi cuaca."
+      },
+      {
+        "start": 33.52,
+        "end": 35.9,
+        "text": "Tempat saya kuliah sering turun salju."
+      },
+      {
+        "start": 36.48,
+        "end": 38.92,
+        "text": "Namun mahasiswa Amerika tidak memakai banyak lapisan pakaian."
+      },
+      {
+        "start": 39.48,
+        "end": 42.6,
+        "text": "Saat hujan, mereka juga tidak suka membawa payung."
+      },
+      {
+        "start": 42.9,
+        "end": 47.2,
+        "text": "Kami mahasiswa Tiongkok tidak ingin basah,"
+      },
+      {
+        "start": 47.54,
+        "end": 49.16,
+        "text": "jadi selalu berusaha tetap kering."
+      },
+      {
+        "start": 49.96,
+        "end": 51.86,
+        "text": "Makanan juga sangat berbeda."
+      },
+      {
+        "start": 52.4,
+        "end": 54.82,
+        "text": "Salad umum di kantin."
+      },
+      {
+        "start": 55.68,
+        "end": 60.48,
+        "text": "Orang Amerika sering memakannya, tetapi kami tidak terbiasa. Maka kami"
+      },
+      {
+        "start": 60.48,
+        "end": 60.84,
+        "text": "meminta"
+      },
+      {
+        "start": 60.84,
+        "end": 65.38,
+        "text": "kampus memberi panci untuk memasak selada dan sayuran lain."
+      },
+      {
+        "start": 66.16,
+        "end": 67.16,
+        "text": "Itu cukup"
+      },
+      {
+        "start": 67.16,
+        "end": 72.24,
+        "text": "lucu, karena hanya kami mahasiswa Tiongkok dan Asia lain yang memasak"
+      },
+      {
+        "start": 72.24,
+        "end": 72.78,
+        "text": "sayuran"
+      },
+      {
+        "start": 72.78,
+        "end": 78.68,
+        "text": "di sudut, sementara mahasiswa Amerika memakannya mentah. Saya juga melihat ketepatan waktu"
+      },
+      {
+        "start": 78.68,
+        "end": 78.98,
+        "text": "memiliki"
+      },
+      {
+        "start": 78.98,
+        "end": 84.2,
+        "text": "makna berbeda. Di Tiongkok, kami berusaha tepat waktu atau sedikit lebih awal."
+      },
+      {
+        "start": 84.82,
+        "end": 85.7,
+        "text": "Tetapi di AS,"
+      },
+      {
+        "start": 86.1,
+        "end": 91.8,
+        "text": "kadang terlambat beberapa menit masih diterima. Ketika berbicara dengan"
+      },
+      {
+        "start": 91.8,
+        "end": 92.22,
+        "text": "orang lain,"
+      },
+      {
+        "start": 92.58,
+        "end": 97.62,
+        "text": "orang Amerika lebih langsung dan menyampaikan pikiran serta perasaan"
+      },
+      {
+        "start": 97.62,
+        "end": 97.9,
+        "text": "segera."
+      },
+      {
+        "start": 98.64,
+        "end": 103.6,
+        "text": "Kami orang Tiongkok lebih tertutup dan berhati-hati memilih kata,"
+      },
+      {
+        "start": 103.74,
+        "end": 104.62,
+        "text": "terutama saat"
+      },
+      {
+        "start": 104.62,
+        "end": 108.28,
+        "text": "berbicara dengan orang yang belum akrab atau dalam situasi resmi."
+      },
+      {
+        "start": 109.3,
+        "end": 111.4,
+        "text": "Hal lain adalah ruang pribadi."
+      },
+      {
+        "start": 111.86,
+        "end": 115.76,
+        "text": "Orang Amerika ingin menjaga jarak lebih jauh saat berbicara."
+      },
+      {
+        "start": 116.58,
+        "end": 120.02,
+        "text": "Kami biasanya nyaman berdiri lebih dekat."
+      },
+      {
+        "start": 121.1,
+        "end": 123.36,
+        "text": "Perbedaan ini menarik bagi saya."
+      },
+      {
+        "start": 123.56,
+        "end": 127.82,
+        "text": "Pengalaman studi saya menjadi lebih kaya dan membantu memahami"
+      },
+      {
+        "start": 127.82,
+        "end": 128.96,
+        "text": "berbagai cara orang"
+      },
+      {
+        "start": 128.96,
+        "end": 129.74,
+        "text": "menjalani hidup."
+      }
+    ],
+    "LAO": [
+      {
+        "start": 0.24,
+        "end": 4.86,
+        "text": "ຕອນໄປຮຽນອາເມລິກາທຳອິດ ຂ້ອຍສັງເກດເຫັນຫຼາຍຄວາມຕ່າງ"
+      },
+      {
+        "start": 4.86,
+        "end": 9.92,
+        "text": "ໃນຊີວິດປະຈຳວັນ. ເລີ່ມຈາກນ້ຳ ມີຕູ້ກົດນ້ຳ"
+      },
+      {
+        "start": 9.92,
+        "end": 14.7,
+        "text": "ທົ່ວໄປ ແຕ່ນ້ຳເຢັນ ຫານ້ຳຮ້ອນຍາກ."
+      },
+      {
+        "start": 15.46,
+        "end": 19.58,
+        "text": "ຄົນອາເມລິກາບໍ່ຄ່ອຍໃສ່ໃຈ. ແມ່ນແຕ່ຜູ້ຍິງຕອນ"
+      },
+      {
+        "start": 19.58,
+        "end": 24.44,
+        "text": "ມີປະຈຳເດືອນກໍດື່ມນ້ຳເຢັນ ຖ້າມີ"
+      },
+      {
+        "start": 24.44,
+        "end": 27.9,
+        "text": "ອາການປວດ ກໍອາດກິນຢາແກ້ປວດ."
+      },
+      {
+        "start": 27.9,
+        "end": 30.38,
+        "text": "ຕ່າງຈາກນິໄສບ້ານເຮົາໃນຈີນ."
+      },
+      {
+        "start": 31.26,
+        "end": 33.1,
+        "text": "ອີກຢ່າງຄືວິທີຮັບມືອາກາດ."
+      },
+      {
+        "start": 33.52,
+        "end": 35.9,
+        "text": "ບ່ອນຂ້ອຍຮຽນ ຫິມະຕົກຫຼາຍ."
+      },
+      {
+        "start": 36.48,
+        "end": 38.92,
+        "text": "ແຕ່ນັກສຶກສາອາເມລິກາບໍ່ໃສ່ເສື້ອຫຼາຍຊັ້ນ."
+      },
+      {
+        "start": 39.48,
+        "end": 42.6,
+        "text": "ຝົນຕົກກໍບໍ່ມັກຖືຄັນຮົ່ມ."
+      },
+      {
+        "start": 42.9,
+        "end": 47.2,
+        "text": "ເຮົານັກສຶກສາຈີນບໍ່ຢາກປຽກ"
+      },
+      {
+        "start": 47.54,
+        "end": 49.16,
+        "text": "ຈຶ່ງພະຍາຍາມໃຫ້ແຫ້ງໄວ້."
+      },
+      {
+        "start": 49.96,
+        "end": 51.86,
+        "text": "ອາຫານກໍຕ່າງຫຼາຍ."
+      },
+      {
+        "start": 52.4,
+        "end": 54.82,
+        "text": "ສະຫຼັດພົບທົ່ວໄປໃນໂຮງອາຫານ."
+      },
+      {
+        "start": 55.68,
+        "end": 60.48,
+        "text": "ຄົນອາເມລິກາກິນເລື້ອຍ ແຕ່ເຮົາບໍ່ຄຸ້ນ. ຈຶ່ງໄດ້"
+      },
+      {
+        "start": 60.48,
+        "end": 60.84,
+        "text": "ຂໍ"
+      },
+      {
+        "start": 60.84,
+        "end": 65.38,
+        "text": "ໝໍ້ຈາກມະຫາວິທະຍາໄລ ເພື່ອຕົ້ມຜັກສະຫຼັດແລະຜັກອື່ນ."
+      },
+      {
+        "start": 66.16,
+        "end": 67.16,
+        "text": "ມັນອອກຈະ"
+      },
+      {
+        "start": 67.16,
+        "end": 72.24,
+        "text": "ຕະຫຼົກ ເພາະມີແຕ່ນັກສຶກສາຈີນແລະອາຊີອື່ນທີ່ຕົ້ມ"
+      },
+      {
+        "start": 72.24,
+        "end": 72.78,
+        "text": "ຜັກ"
+      },
+      {
+        "start": 72.78,
+        "end": 78.68,
+        "text": "ຢູ່ມຸມໜຶ່ງ ສ່ວນອາເມລິກາກິນດິບ. ຂ້ອຍຍັງເຫັນວ່າການກົງເວລາ"
+      },
+      {
+        "start": 78.68,
+        "end": 78.98,
+        "text": "ມີ"
+      },
+      {
+        "start": 78.98,
+        "end": 84.2,
+        "text": "ຄວາມໝາຍຕ່າງກັນ. ຢູ່ຈີນມັກໄປໃຫ້ທັນຫຼືກ່ອນໜ້ອຍໜຶ່ງ."
+      },
+      {
+        "start": 84.82,
+        "end": 85.7,
+        "text": "ແຕ່ໃນສະຫະລັດ"
+      },
+      {
+        "start": 86.1,
+        "end": 91.8,
+        "text": "ບາງຄັ້ງຊ້າສອງສາມນາທີກໍໄດ້. ສ່ວນເລື່ອງລົມກັບ"
+      },
+      {
+        "start": 91.8,
+        "end": 92.22,
+        "text": "ຄົນອື່ນ"
+      },
+      {
+        "start": 92.58,
+        "end": 97.62,
+        "text": "ຄົນອາເມລິກາກົງກວ່າ ເວົ້າຄວາມຄິດແລະຮູ້ສຶກ"
+      },
+      {
+        "start": 97.62,
+        "end": 97.9,
+        "text": "ທັນທີ."
+      },
+      {
+        "start": 98.64,
+        "end": 103.6,
+        "text": "ເຮົາຄົນຈີນອ້ອມຄ້ອມກວ່າ ແລະລະວັງຄຳເວົ້າ"
+      },
+      {
+        "start": 103.74,
+        "end": 104.62,
+        "text": "ໂດຍສະເພາະເມື່ອ"
+      },
+      {
+        "start": 104.62,
+        "end": 108.28,
+        "text": "ລົມກັບຄົນບໍ່ສະໜິດ ຫຼືສະຖານະການທາງການ."
+      },
+      {
+        "start": 109.3,
+        "end": 111.4,
+        "text": "ອີກຢ່າງຄືພື້ນທີ່ສ່ວນຕົວ."
+      },
+      {
+        "start": 111.86,
+        "end": 115.76,
+        "text": "ຄົນອາເມລິກາມັກຫ່າງກັນໜ້ອຍເວລາລົມ."
+      },
+      {
+        "start": 116.58,
+        "end": 120.02,
+        "text": "ເຮົາຄົນຈີນຢືນໃກ້ກວ່າກໍສະບາຍໃຈ."
+      },
+      {
+        "start": 121.1,
+        "end": 123.36,
+        "text": "ຄວາມຕ່າງເຫຼົ່ານີ້ໜ້າສົນໃຈ."
+      },
+      {
+        "start": 123.56,
+        "end": 127.82,
+        "text": "ມັນເຮັດໃຫ້ການຮຽນຕ່າງປະເທດມີສີສັນ ແລະຊ່ວຍເຂົ້າໃຈ"
+      },
+      {
+        "start": 127.82,
+        "end": 128.96,
+        "text": "ວ່າຄົນທີ່ຕ່າງກັນ"
+      },
+      {
+        "start": 128.96,
+        "end": 129.74,
+        "text": "ດຳລົງຊີວິດແນວໃດ."
+      }
+    ],
+    "UR": [
+      {
+        "start": 0.24,
+        "end": 4.86,
+        "text": "جب میں پہلی بار امریکہ پڑھنے گئی تو بہت سے فرق فوراً نظر آئے،"
+      },
+      {
+        "start": 4.86,
+        "end": 9.92,
+        "text": "روزمرہ زندگی میں۔ پہلے پانی۔ پانی کے ڈسپنسر"
+      },
+      {
+        "start": 9.92,
+        "end": 14.7,
+        "text": "ہر جگہ ہیں، مگر پانی ٹھنڈا ہے۔ گرم پانی ملنا مشکل ہے۔"
+      },
+      {
+        "start": 15.46,
+        "end": 19.58,
+        "text": "امریکیوں کو پروا نہیں لگتی۔ خواتین اپنی"
+      },
+      {
+        "start": 19.58,
+        "end": 24.44,
+        "text": "ماہواری میں بھی ٹھنڈا پانی پیتی ہیں۔ اور اگر،"
+      },
+      {
+        "start": 24.44,
+        "end": 27.9,
+        "text": "درد ہو تو شاید درد کی گولی لے لیتی ہیں۔"
+      },
+      {
+        "start": 27.9,
+        "end": 30.38,
+        "text": "یہ ہماری چینی عادتوں سے بہت مختلف ہے۔"
+      },
+      {
+        "start": 31.26,
+        "end": 33.1,
+        "text": "پھر موسم کا سامنا کرنے کا طریقہ ہے۔"
+      },
+      {
+        "start": 33.52,
+        "end": 35.9,
+        "text": "جہاں میں پڑھتی تھی، برف بہت پڑتی تھی۔"
+      },
+      {
+        "start": 36.48,
+        "end": 38.92,
+        "text": "مگر امریکی طلبہ بہت تہیں نہیں پہنتے تھے۔"
+      },
+      {
+        "start": 39.48,
+        "end": 42.6,
+        "text": "بارش میں چھتری لینا بھی پسند نہیں کرتے تھے۔"
+      },
+      {
+        "start": 42.9,
+        "end": 47.2,
+        "text": "ہم چینی طلبہ بھیگنا بالکل نہیں چاہتے،"
+      },
+      {
+        "start": 47.54,
+        "end": 49.16,
+        "text": "اس لیے خشک رہنے کی کوشش کرتے ہیں۔"
+      },
+      {
+        "start": 49.96,
+        "end": 51.86,
+        "text": "کھانا بھی بڑا فرق ہے۔"
+      },
+      {
+        "start": 52.4,
+        "end": 54.82,
+        "text": "کینٹین میں سلاد عام ہے۔"
+      },
+      {
+        "start": 55.68,
+        "end": 60.48,
+        "text": "امریکی اکثر کھاتے ہیں، مگر ہمیں عادت نہیں۔ اس لیے ہم نے،"
+      },
+      {
+        "start": 60.48,
+        "end": 60.84,
+        "text": "درخواست کی،"
+      },
+      {
+        "start": 60.84,
+        "end": 65.38,
+        "text": "کہ ادارہ ہمیں سلاد کے پتے اور سبزیاں پکانے کا برتن دے۔"
+      },
+      {
+        "start": 66.16,
+        "end": 67.16,
+        "text": "یہ کافی،"
+      },
+      {
+        "start": 67.16,
+        "end": 72.24,
+        "text": "مزے کی بات تھی کہ صرف ہم چینی اور دوسرے ایشیائی طلبہ پکا رہے تھے،"
+      },
+      {
+        "start": 72.24,
+        "end": 72.78,
+        "text": "سبزیاں،"
+      },
+      {
+        "start": 72.78,
+        "end": 78.68,
+        "text": "ایک کونے میں، جبکہ امریکی کچی کھاتے تھے۔ میں نے وقت کی پابندی کے بھی،"
+      },
+      {
+        "start": 78.68,
+        "end": 78.98,
+        "text": "دیکھے،"
+      },
+      {
+        "start": 78.98,
+        "end": 84.2,
+        "text": "مختلف مطلب۔ چین میں ہم وقت پر یا کچھ پہلے پہنچتے ہیں۔"
+      },
+      {
+        "start": 84.82,
+        "end": 85.7,
+        "text": "لیکن امریکہ میں،"
+      },
+      {
+        "start": 86.1,
+        "end": 91.8,
+        "text": "کبھی چند منٹ دیر قابلِ قبول ہے۔ اور جب بات ہو،"
+      },
+      {
+        "start": 91.8,
+        "end": 92.22,
+        "text": "دوسروں سے گفتگو کی،"
+      },
+      {
+        "start": 92.58,
+        "end": 97.62,
+        "text": "تو امریکی زیادہ براہِ راست اپنا خیال اور احساس بیان کرتے ہیں،"
+      },
+      {
+        "start": 97.62,
+        "end": 97.9,
+        "text": "فوراً۔"
+      },
+      {
+        "start": 98.64,
+        "end": 103.6,
+        "text": "ہم چینی زیادہ محتاط اور بات میں کم کھلتے ہیں،"
+      },
+      {
+        "start": 103.74,
+        "end": 104.62,
+        "text": "خصوصاً جب،"
+      },
+      {
+        "start": 104.62,
+        "end": 108.28,
+        "text": "اجنبی لوگوں سے بات ہو یا رسمی موقع ہو۔"
+      },
+      {
+        "start": 109.3,
+        "end": 111.4,
+        "text": "ایک اور بات ذاتی جگہ ہے۔"
+      },
+      {
+        "start": 111.86,
+        "end": 115.76,
+        "text": "امریکی گفتگو کے وقت زیادہ فاصلہ پسند کرتے ہیں۔"
+      },
+      {
+        "start": 116.58,
+        "end": 120.02,
+        "text": "ہم چینی کچھ قریب کھڑے ہو کر بھی مطمئن ہوتے ہیں۔"
+      },
+      {
+        "start": 121.1,
+        "end": 123.36,
+        "text": "یہ فرق مجھے دلچسپ لگتے ہیں۔"
+      },
+      {
+        "start": 123.56,
+        "end": 127.82,
+        "text": "یہ بیرون ملک تعلیم کو بھرپور بناتے اور سمجھنے میں مدد دیتے ہیں،"
+      },
+      {
+        "start": 127.82,
+        "end": 128.96,
+        "text": "کہ مختلف لوگ،"
+      },
+      {
+        "start": 128.96,
+        "end": 129.74,
+        "text": "کیسے زندگی گزارتے ہیں۔"
+      }
+    ]
+  }
+}

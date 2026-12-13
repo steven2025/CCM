@@ -1,0 +1,5253 @@
+{
+  "meta": {
+    "defaultLanguage": "NONE",
+    "languages": {
+      "EN": "English",
+      "ZH": "中文",
+      "TH": "ไทย",
+      "FR": "Français",
+      "ID": "Bahasa Indonesia",
+      "LAO": "ລາວ",
+      "UR": "اردو"
+    },
+    "sourceLanguages": [
+      "EN",
+      "ID",
+      "LAO",
+      "TH"
+    ],
+    "translationStatus": "Draft translations. Audio review pending.",
+    "reviewCues": []
+  },
+  "subtitles": {
+    "EN": [
+      {
+        "start": 5.8,
+        "end": 10.033,
+        "text": "In two thousand and four, TCL acquired the European old brand Thomson."
+      },
+      {
+        "start": 10.033,
+        "end": 11.266,
+        "text": "color TV business."
+      },
+      {
+        "start": 11.633,
+        "end": 15.1,
+        "text": "it became the world's largest color TV manufacturer."
+      },
+      {
+        "start": 15.866,
+        "end": 17.1,
+        "text": "But after the excitement,"
+      },
+      {
+        "start": 17.266,
+        "end": 21.0,
+        "text": "TCL felt like swallowing a hard bone."
+      },
+      {
+        "start": 21.7,
+        "end": 23.733,
+        "text": "The pain of internationalization"
+      },
+      {
+        "start": 23.733,
+        "end": 26.033,
+        "text": "were concentrated and strongly reflected."
+      },
+      {
+        "start": 27.8,
+        "end": 29.9,
+        "text": "One day in August two thousand and six,"
+      },
+      {
+        "start": 30.133,
+        "end": 33.1,
+        "text": "two years after TCL acquired Thomson,"
+      },
+      {
+        "start": 33.433,
+        "end": 35.666,
+        "text": "Li Dongsheng went to Paris specifically"
+      },
+      {
+        "start": 36.066,
+        "end": 38.7,
+        "text": "to solve the most thorny personnel problem,"
+      },
+      {
+        "start": 38.866,
+        "end": 40.1,
+        "text": "he even had to"
+      },
+      {
+        "start": 40.1,
+        "end": 43.4,
+        "text": "he even had to go to the French Minister of Industry's office."
+      },
+      {
+        "start": 43.933,
+        "end": 47.033,
+        "text": "Why couldn't he just transfer someone from the original team?"
+      },
+      {
+        "start": 47.3,
+        "end": 48.633,
+        "text": "transfer him?"
+      },
+      {
+        "start": 49.066,
+        "end": 50.533,
+        "text": "This is to adapt to the rules."
+      },
+      {
+        "start": 53.3,
+        "end": 55.7,
+        "text": "to build an excellent management team."
+      },
+      {
+        "start": 55.866,
+        "end": 58.466,
+        "text": "after the enterprise has experienced the baptism of M&A,"
+      },
+      {
+        "start": 58.466,
+        "end": 59.866,
+        "text": "is the primary task."
+      },
+      {
+        "start": 60.4,
+        "end": 62.433,
+        "text": "However, for enterprises,"
+      },
+      {
+        "start": 62.533,
+        "end": 64.0,
+        "text": "human resource integration"
+      },
+      {
+        "start": 64.0,
+        "end": 68.433,
+        "text": "compared to business integration, management integration,"
+      },
+      {
+        "start": 68.433,
+        "end": 69.833,
+        "text": "is much more difficult."
+      },
+      {
+        "start": 70.333,
+        "end": 70.933,
+        "text": "Because"
+      },
+      {
+        "start": 70.933,
+        "end": 75.3,
+        "text": "it involves individual psychology, values, culture,"
+      },
+      {
+        "start": 75.4,
+        "end": 79.2,
+        "text": "and laws and regulations, and other intangible factors."
+      },
+      {
+        "start": 84.2,
+        "end": 86.533,
+        "text": "What puzzled Li Dongsheng was that"
+      },
+      {
+        "start": 86.733,
+        "end": 90.333,
+        "text": "some regulations that he didn't know before the merger,"
+      },
+      {
+        "start": 90.333,
+        "end": 92.1,
+        "text": "or even unspoken rules."
+      },
+      {
+        "start": 93.3,
+        "end": 98.933,
+        "text": "Facing losses of nearly two billion yuan per year in two thousand and five,"
+      },
+      {
+        "start": 99.3,
+        "end": 102.9,
+        "text": "Tian Sheng had to restructure his European business."
+      },
+      {
+        "start": 102.9,
+        "end": 107.4,
+        "text": "One of the core contents of the plan was to lay off staff."
+      },
+      {
+        "start": 108.266,
+        "end": 110.866,
+        "text": "However, what he did not expect was that"
+      },
+      {
+        "start": 111.1,
+        "end": 115.6,
+        "text": "laying off employees in France was far from easy."
+      },
+      {
+        "start": 116.066,
+        "end": 117.033,
+        "text": "Logically speaking,"
+      },
+      {
+        "start": 117.7,
+        "end": 119.0,
+        "text": "I fire most of the employees,"
+      },
+      {
+        "start": 119.0,
+        "end": 121.033,
+        "text": "I'll give you severance pay,"
+      },
+      {
+        "start": 121.9,
+        "end": 124.1,
+        "text": "and I keep some of them."
+      },
+      {
+        "start": 124.1,
+        "end": 127.133,
+        "text": "Wouldn't it be smooth?"
+      },
+      {
+        "start": 127.2,
+        "end": 129.2,
+        "text": "But in the unspoken rules,"
+      },
+      {
+        "start": 129.2,
+        "end": 131.2,
+        "text": "he doesn't allow it."
+      },
+      {
+        "start": 132.333,
+        "end": 134.833,
+        "text": "He said if you want to hire some of them,"
+      },
+      {
+        "start": 135.3,
+        "end": 137.866,
+        "text": "you must hire them first."
+      },
+      {
+        "start": 137.866,
+        "end": 141.866,
+        "text": "those who find it difficult to find jobs."
+      },
+      {
+        "start": 142.3,
+        "end": 142.833,
+        "text": "In this case,"
+      },
+      {
+        "start": 142.833,
+        "end": 143.333,
+        "text": "it means that"
+      },
+      {
+        "start": 143.333,
+        "end": 145.733,
+        "text": "I must hire the least competitive people."
+      },
+      {
+        "start": 147.733,
+        "end": 151.4,
+        "text": "The French government requires companies to protect the weak."
+      },
+      {
+        "start": 151.8,
+        "end": 153.266,
+        "text": "Therefore, the elderly, the sick,"
+      },
+      {
+        "start": 153.266,
+        "end": 155.133,
+        "text": "cannot be laid off."
+      },
+      {
+        "start": 155.433,
+        "end": 159.333,
+        "text": "only the most valuable and capable employees can be laid off."
+      },
+      {
+        "start": 161.633,
+        "end": 165.9,
+        "text": "which were precisely the TCL in a desperate situation."
+      },
+      {
+        "start": 165.9,
+        "end": 168.1,
+        "text": "the most important bargaining chips."
+      },
+      {
+        "start": 169.1,
+        "end": 170.866,
+        "text": "Li Dongsheng's trip to France"
+      },
+      {
+        "start": 171.133,
+        "end": 172.833,
+        "text": "could he get"
+      },
+      {
+        "start": 172.833,
+        "end": 175.466,
+        "text": "get a special treatment?"
+      },
+      {
+        "start": 178.133,
+        "end": 179.8,
+        "text": "He said he understood my feelings,"
+      },
+      {
+        "start": 180.1,
+        "end": 183.3,
+        "text": "but he couldn't let me do that."
+      },
+      {
+        "start": 184.333,
+        "end": 185.533,
+        "text": "I said there was no legal prohibition."
+      },
+      {
+        "start": 185.533,
+        "end": 186.866,
+        "text": "He said there was no such law,"
+      },
+      {
+        "start": 186.866,
+        "end": 188.033,
+        "text": "But if you do so,"
+      },
+      {
+        "start": 188.066,
+        "end": 189.4,
+        "text": "you will have a lot of trouble."
+      },
+      {
+        "start": 193.033,
+        "end": 193.833,
+        "text": "Li Dongsheng"
+      },
+      {
+        "start": 193.833,
+        "end": 197.333,
+        "text": "In order to retain the employees TCL Thomson really needed,"
+      },
+      {
+        "start": 197.633,
+        "end": 199.833,
+        "text": "facing the iron wall of the system"
+      },
+      {
+        "start": 199.833,
+        "end": 201.8,
+        "text": "and the minister's inability to do so,"
+      },
+      {
+        "start": 202.0,
+        "end": 204.4,
+        "text": "He made a bold decision."
+      },
+      {
+        "start": 204.633,
+        "end": 208.433,
+        "text": "Everyone was compensated."
+      },
+      {
+        "start": 208.9,
+        "end": 209.666,
+        "text": "and then restart"
+      },
+      {
+        "start": 209.666,
+        "end": 211.333,
+        "text": "he established a new company"
+      },
+      {
+        "start": 211.433,
+        "end": 212.8,
+        "text": "and start the business from scratch."
+      },
+      {
+        "start": 214.333,
+        "end": 215.133,
+        "text": "At that time,"
+      },
+      {
+        "start": 215.2,
+        "end": 219.266,
+        "text": "TCL Thomson's European sales management system"
+      },
+      {
+        "start": 219.266,
+        "end": 221.266,
+        "text": "was managed by four hundred and fifty employees."
+      },
+      {
+        "start": 221.8,
+        "end": 223.1,
+        "text": "Li Dongsheng's decision"
+      },
+      {
+        "start": 223.133,
+        "end": 227.2,
+        "text": "meant that he had to pay the severance costs of the four hundred fifty."
+      },
+      {
+        "start": 227.333,
+        "end": 229.0,
+        "text": "and fired them all."
+      },
+      {
+        "start": 229.333,
+        "end": 231.4,
+        "text": "and then restart the business."
+      },
+      {
+        "start": 231.533,
+        "end": 234.233,
+        "text": "rehire the useful employees."
+      },
+      {
+        "start": 234.933,
+        "end": 237.9,
+        "text": "We decided to give these four hundred and fifty people"
+      },
+      {
+        "start": 238.0,
+        "end": 239.633,
+        "text": "we gave them all severance pay."
+      },
+      {
+        "start": 240.066,
+        "end": 242.933,
+        "text": "and then rehired thirty of them."
+      },
+      {
+        "start": 243.333,
+        "end": 244.2,
+        "text": "By doing this,"
+      },
+      {
+        "start": 244.2,
+        "end": 247.133,
+        "text": "it's not just about laying off people,"
+      },
+      {
+        "start": 247.4,
+        "end": 248.4,
+        "text": "but also"
+      },
+      {
+        "start": 248.433,
+        "end": 249.066,
+        "text": "using new"
+      },
+      {
+        "start": 249.066,
+        "end": 251.466,
+        "text": "this borderless and centralized management model"
+      },
+      {
+        "start": 251.666,
+        "end": 254.6,
+        "text": "to support businesses of similar scale."
+      },
+      {
+        "start": 254.866,
+        "end": 257.333,
+        "text": "We only need so many people."
+      },
+      {
+        "start": 257.866,
+        "end": 259.266,
+        "text": "which put a lot of pressure on me."
+      },
+      {
+        "start": 259.6,
+        "end": 260.833,
+        "text": "At that time,"
+      },
+      {
+        "start": 260.833,
+        "end": 266.8,
+        "text": "we took out a lot of our savings"
+      },
+      {
+        "start": 267.1,
+        "end": 270.633,
+        "text": "to supplement it."
+      },
+      {
+        "start": 272.066,
+        "end": 275.266,
+        "text": "Eventually, TCL paid up to two hundred seventy million euros"
+      },
+      {
+        "start": 275.266,
+        "end": 278.433,
+        "text": "paid up to two hundred and seventy million euros."
+      },
+      {
+        "start": 278.8,
+        "end": 282.666,
+        "text": "Most of which was for employee relocation costs."
+      },
+      {
+        "start": 283.1,
+        "end": 286.9,
+        "text": "The average cost of layoffs exceeded one hundred thousand euros."
+      },
+      {
+        "start": 289.433,
+        "end": 292.1,
+        "text": "It is not only a salary compensation,"
+      },
+      {
+        "start": 292.1,
+        "end": 294.733,
+        "text": "which means assistance to find a new job."
+      },
+      {
+        "start": 294.733,
+        "end": 295.5,
+        "text": "job."
+      },
+      {
+        "start": 295.5,
+        "end": 299.066,
+        "text": "There may also be employees who want to start their own companies."
+      },
+      {
+        "start": 299.066,
+        "end": 303.7,
+        "text": "so you need to be able to dedicate some funds to help them"
+      },
+      {
+        "start": 303.7,
+        "end": 305.333,
+        "text": "to start their own companies."
+      },
+      {
+        "start": 305.666,
+        "end": 309.7,
+        "text": "When people look for a job, you need to subsidize them."
+      },
+      {
+        "start": 309.7,
+        "end": 311.4,
+        "text": "to go for an interview."
+      },
+      {
+        "start": 311.4,
+        "end": 313.533,
+        "text": "so you need to pay for that part."
+      },
+      {
+        "start": 313.633,
+        "end": 315.666,
+        "text": "You need to take into account that"
+      },
+      {
+        "start": 315.666,
+        "end": 318.866,
+        "text": "if they find a job in another location than the city"
+      },
+      {
+        "start": 318.866,
+        "end": 319.8,
+        "text": "where they live."
+      },
+      {
+        "start": 320.066,
+        "end": 322.7,
+        "text": "you need to compensate for a part."
+      },
+      {
+        "start": 322.7,
+        "end": 325.466,
+        "text": "fact that they will stay in a hotel"
+      },
+      {
+        "start": 325.466,
+        "end": 329.066,
+        "text": "or they will need to rent a more expensive apartment."
+      },
+      {
+        "start": 330.533,
+        "end": 334.9,
+        "text": "Twenty-four years ago, Taiwan's Hon Hai Group,"
+      },
+      {
+        "start": 334.9,
+        "end": 336.066,
+        "text": "Hong Ji Group"
+      },
+      {
+        "start": 336.1,
+        "end": 338.266,
+        "text": "acquired the American Conopco."
+      },
+      {
+        "start": 341.2,
+        "end": 342.033,
+        "text": "Soon after,"
+      },
+      {
+        "start": 342.033,
+        "end": 345.033,
+        "text": "there was a serious talent crisis in ConEd."
+      },
+      {
+        "start": 345.466,
+        "end": 348.533,
+        "text": "managers and researchers were seriously lost."
+      },
+      {
+        "start": 349.033,
+        "end": 353.033,
+        "text": "while Hong Ji lacked international enterprise management talents,"
+      },
+      {
+        "start": 353.2,
+        "end": 354.866,
+        "text": "and could not fill the gap."
+      },
+      {
+        "start": 355.4,
+        "end": 359.266,
+        "text": "In the next three years, it lost five hundred million dollars."
+      },
+      {
+        "start": 360.1,
+        "end": 364.3,
+        "text": "By nineteen eighty-nine, Hong Ji had to withdraw its investment"
+      },
+      {
+        "start": 364.3,
+        "end": 367.233,
+        "text": "to declare the failure of the merger."
+      },
+      {
+        "start": 370.9,
+        "end": 372.266,
+        "text": "Coincidentally,"
+      },
+      {
+        "start": 372.433,
+        "end": 377.1,
+        "text": "In nineteen ninety-seven, BMW acquired Rolls-Royce."
+      },
+      {
+        "start": 377.533,
+        "end": 380.2,
+        "text": "But due to conflicts in management methods,"
+      },
+      {
+        "start": 380.333,
+        "end": 384.833,
+        "text": "a large number of core talents and senior management personnel left."
+      },
+      {
+        "start": 384.866,
+        "end": 386.8,
+        "text": "seeking better prospects."
+      },
+      {
+        "start": 387.033,
+        "end": 388.533,
+        "text": "The final result is that"
+      },
+      {
+        "start": 388.533,
+        "end": 392.0,
+        "text": "BMW sold Rolls-Royce at a loss of five point four billion dollars,"
+      },
+      {
+        "start": 392.0,
+        "end": 393.533,
+        "text": "sold Rolls-Royce."
+      },
+      {
+        "start": 393.666,
+        "end": 396.2,
+        "text": "and threw away this hot potato."
+      },
+      {
+        "start": 401.9,
+        "end": 403.533,
+        "text": "In September twenty eight,"
+      },
+      {
+        "start": 403.666,
+        "end": 406.033,
+        "text": "Fear engulfed Wall Street."
+      },
+      {
+        "start": 406.433,
+        "end": 409.333,
+        "text": "After the bankruptcy of the old investment bank Lehman Brothers,"
+      },
+      {
+        "start": 409.5,
+        "end": 411.3,
+        "text": "Asian and European businesses"
+      },
+      {
+        "start": 411.4,
+        "end": 414.533,
+        "text": "were acquired by Nomura Securities from Japan."
+      },
+      {
+        "start": 414.933,
+        "end": 416.6,
+        "text": "To retain talents,"
+      },
+      {
+        "start": 416.666,
+        "end": 418.9,
+        "text": "Nomura promised that within two years,"
+      },
+      {
+        "start": 419.0,
+        "end": 422.433,
+        "text": "hundreds of former Lehman employees' salaries and bonuses"
+      },
+      {
+        "start": 422.6,
+        "end": 425.933,
+        "text": "maintain at the highest level before the financial crisis."
+      },
+      {
+        "start": 426.266,
+        "end": 429.133,
+        "text": "The high bonuses were staggering."
+      },
+      {
+        "start": 429.833,
+        "end": 432.833,
+        "text": "Nomura's approach did retain talent,"
+      },
+      {
+        "start": 432.9,
+        "end": 435.6,
+        "text": "but also led to a significant increase in costs."
+      },
+      {
+        "start": 436.033,
+        "end": 437.6,
+        "text": "In fiscal year two thousand and nine,"
+      },
+      {
+        "start": 437.8,
+        "end": 442.333,
+        "text": "Nomura's compensation as a percentage of profits increased by"
+      },
+      {
+        "start": 442.466,
+        "end": 445.6,
+        "text": "which was far higher than the industry average."
+      },
+      {
+        "start": 446.733,
+        "end": 450.466,
+        "text": "How should companies attract talents"
+      },
+      {
+        "start": 450.5,
+        "end": 452.0,
+        "text": "and retain talents?"
+      }
+    ],
+    "ZH": [
+      {
+        "start": 5.8,
+        "end": 10.033,
+        "text": "2004年，TCL收购了欧洲老牌企业汤姆逊的"
+      },
+      {
+        "start": 10.033,
+        "end": 11.266,
+        "text": "彩电业务，"
+      },
+      {
+        "start": 11.633,
+        "end": 15.1,
+        "text": "成为全球最大的彩电制造商。"
+      },
+      {
+        "start": 15.866,
+        "end": 17.1,
+        "text": "然而，兴奋过后，"
+      },
+      {
+        "start": 17.266,
+        "end": 21.0,
+        "text": "TCL却发现自己啃上了一块硬骨头。"
+      },
+      {
+        "start": 21.7,
+        "end": 23.733,
+        "text": "国际化的阵痛"
+      },
+      {
+        "start": 23.733,
+        "end": 26.033,
+        "text": "集中而强烈地显现出来。"
+      },
+      {
+        "start": 27.8,
+        "end": 29.9,
+        "text": "2006年8月的一天，"
+      },
+      {
+        "start": 30.133,
+        "end": 33.1,
+        "text": "在TCL收购汤姆逊两年后，"
+      },
+      {
+        "start": 33.433,
+        "end": 35.666,
+        "text": "李东生专程赶往巴黎，"
+      },
+      {
+        "start": 36.066,
+        "end": 38.7,
+        "text": "解决最棘手的人员问题，"
+      },
+      {
+        "start": 38.866,
+        "end": 40.1,
+        "text": "为此，他甚至不得不……"
+      },
+      {
+        "start": 40.1,
+        "end": 43.4,
+        "text": "亲自去见法国工业部长。"
+      },
+      {
+        "start": 43.933,
+        "end": 47.033,
+        "text": "为什么不能调动原来团队里的人？"
+      },
+      {
+        "start": 47.3,
+        "end": 48.633,
+        "text": "调整他的岗位？"
+      },
+      {
+        "start": 49.066,
+        "end": 50.533,
+        "text": "这就得适应当地的规则。"
+      },
+      {
+        "start": 53.3,
+        "end": 55.7,
+        "text": "组建一支优秀的管理团队，"
+      },
+      {
+        "start": 55.866,
+        "end": 58.466,
+        "text": "是企业经历并购之后的"
+      },
+      {
+        "start": 58.466,
+        "end": 59.866,
+        "text": "首要任务。"
+      },
+      {
+        "start": 60.4,
+        "end": 62.433,
+        "text": "然而对企业来说，"
+      },
+      {
+        "start": 62.533,
+        "end": 64.0,
+        "text": "人力资源整合"
+      },
+      {
+        "start": 64.0,
+        "end": 68.433,
+        "text": "比业务整合、管理整合"
+      },
+      {
+        "start": 68.433,
+        "end": 69.833,
+        "text": "难得多。"
+      },
+      {
+        "start": 70.333,
+        "end": 70.933,
+        "text": "因为"
+      },
+      {
+        "start": 70.933,
+        "end": 75.3,
+        "text": "它涉及个人心理、价值观、文化，"
+      },
+      {
+        "start": 75.4,
+        "end": 79.2,
+        "text": "以及法律法规等无形因素。"
+      },
+      {
+        "start": 84.2,
+        "end": 86.533,
+        "text": "让李东生困惑的，"
+      },
+      {
+        "start": 86.733,
+        "end": 90.333,
+        "text": "是并购前不了解的一些规定，"
+      },
+      {
+        "start": 90.333,
+        "end": 92.1,
+        "text": "甚至还有一些不成文的规矩。"
+      },
+      {
+        "start": 93.3,
+        "end": 98.933,
+        "text": "2005年，面对全年近20亿元的亏损，"
+      },
+      {
+        "start": 99.3,
+        "end": 102.9,
+        "text": "公司不得不重组欧洲业务。"
+      },
+      {
+        "start": 102.9,
+        "end": 107.4,
+        "text": "计划的核心内容之一是裁员。"
+      },
+      {
+        "start": 108.266,
+        "end": 110.866,
+        "text": "然而他没想到，"
+      },
+      {
+        "start": 111.1,
+        "end": 115.6,
+        "text": "在法国，裁员并不容易。"
+      },
+      {
+        "start": 116.066,
+        "end": 117.033,
+        "text": "按说，"
+      },
+      {
+        "start": 117.7,
+        "end": 119.0,
+        "text": "我裁掉大部分员工，"
+      },
+      {
+        "start": 119.0,
+        "end": 121.033,
+        "text": "给他们支付离职补偿金，"
+      },
+      {
+        "start": 121.9,
+        "end": 124.1,
+        "text": "留下一部分人，"
+      },
+      {
+        "start": 124.1,
+        "end": 127.133,
+        "text": "不就能顺利解决了吗？"
+      },
+      {
+        "start": 127.2,
+        "end": 129.2,
+        "text": "可按当地不成文的规矩，"
+      },
+      {
+        "start": 129.2,
+        "end": 131.2,
+        "text": "这样做行不通。"
+      },
+      {
+        "start": 132.333,
+        "end": 134.833,
+        "text": "对方说，如果要留用一部分人，"
+      },
+      {
+        "start": 135.3,
+        "end": 137.866,
+        "text": "就得优先留用"
+      },
+      {
+        "start": 137.866,
+        "end": 141.866,
+        "text": "那些再就业有困难的人。"
+      },
+      {
+        "start": 142.3,
+        "end": 142.833,
+        "text": "在这种情况下，"
+      },
+      {
+        "start": 142.833,
+        "end": 143.333,
+        "text": "这意味着"
+      },
+      {
+        "start": 143.333,
+        "end": 145.733,
+        "text": "我得留用就业竞争力最弱的人。"
+      },
+      {
+        "start": 147.733,
+        "end": 151.4,
+        "text": "片中提到，法国政府要求企业保护弱势员工。"
+      },
+      {
+        "start": 151.8,
+        "end": 153.266,
+        "text": "所以，年长、生病的员工"
+      },
+      {
+        "start": 153.266,
+        "end": 155.133,
+        "text": "不能裁。"
+      },
+      {
+        "start": 155.433,
+        "end": 159.333,
+        "text": "能裁的反而是最有价值、最有能力的员工。"
+      },
+      {
+        "start": 161.633,
+        "end": 165.9,
+        "text": "而这些人恰恰是身处困境的TCL"
+      },
+      {
+        "start": 165.9,
+        "end": 168.1,
+        "text": "最重要的筹码。"
+      },
+      {
+        "start": 169.1,
+        "end": 170.866,
+        "text": "李东生此行赴法，"
+      },
+      {
+        "start": 171.133,
+        "end": 172.833,
+        "text": "能否争取到"
+      },
+      {
+        "start": 172.833,
+        "end": 175.466,
+        "text": "破例处理的机会？"
+      },
+      {
+        "start": 178.133,
+        "end": 179.8,
+        "text": "他说他理解我的感觉，"
+      },
+      {
+        "start": 180.1,
+        "end": 183.3,
+        "text": "但他不能让我这样做。"
+      },
+      {
+        "start": 184.333,
+        "end": 185.533,
+        "text": "我说没有法律禁止。"
+      },
+      {
+        "start": 185.533,
+        "end": 186.866,
+        "text": "他说没有这样的法律，"
+      },
+      {
+        "start": 186.866,
+        "end": 188.033,
+        "text": "但如果你这样做，"
+      },
+      {
+        "start": 188.066,
+        "end": 189.4,
+        "text": "你会遇到很多麻烦。"
+      },
+      {
+        "start": 193.033,
+        "end": 193.833,
+        "text": "李东生"
+      },
+      {
+        "start": 193.833,
+        "end": 197.333,
+        "text": "为了留住TCL汤姆逊真正需要的人，"
+      },
+      {
+        "start": 197.633,
+        "end": 199.833,
+        "text": "面对难以突破的制度约束，"
+      },
+      {
+        "start": 199.833,
+        "end": 201.8,
+        "text": "连部长也无能为力，"
+      },
+      {
+        "start": 202.0,
+        "end": 204.4,
+        "text": "他做出了一个大胆的决定。"
+      },
+      {
+        "start": 204.633,
+        "end": 208.433,
+        "text": "给所有人支付离职补偿金，"
+      },
+      {
+        "start": 208.9,
+        "end": 209.666,
+        "text": "然后另起炉灶。"
+      },
+      {
+        "start": 209.666,
+        "end": 211.333,
+        "text": "他成立了一家新公司，"
+      },
+      {
+        "start": 211.433,
+        "end": 212.8,
+        "text": "从头开展业务。"
+      },
+      {
+        "start": 214.333,
+        "end": 215.133,
+        "text": "当时，"
+      },
+      {
+        "start": 215.2,
+        "end": 219.266,
+        "text": "TCL汤姆逊的欧洲销售管理体系"
+      },
+      {
+        "start": 219.266,
+        "end": 221.266,
+        "text": "由450名员工负责。"
+      },
+      {
+        "start": 221.8,
+        "end": 223.1,
+        "text": "李东生的决定"
+      },
+      {
+        "start": 223.133,
+        "end": 227.2,
+        "text": "意味着他要支付450人的离职补偿金，"
+      },
+      {
+        "start": 227.333,
+        "end": 229.0,
+        "text": "与所有人解除劳动关系，"
+      },
+      {
+        "start": 229.333,
+        "end": 231.4,
+        "text": "再重新开展业务，"
+      },
+      {
+        "start": 231.533,
+        "end": 234.233,
+        "text": "重新聘用需要的员工。"
+      },
+      {
+        "start": 234.933,
+        "end": 237.9,
+        "text": "我们决定给这450人……"
+      },
+      {
+        "start": 238.0,
+        "end": 239.633,
+        "text": "给他们每个人支付离职补偿金，"
+      },
+      {
+        "start": 240.066,
+        "end": 242.933,
+        "text": "然后重新聘用了其中30人。"
+      },
+      {
+        "start": 243.333,
+        "end": 244.2,
+        "text": "我们这样做，"
+      },
+      {
+        "start": 244.2,
+        "end": 247.133,
+        "text": "不只是为了裁员，"
+      },
+      {
+        "start": 247.4,
+        "end": 248.4,
+        "text": "还要"
+      },
+      {
+        "start": 248.433,
+        "end": 249.066,
+        "text": "采用新的"
+      },
+      {
+        "start": 249.066,
+        "end": 251.466,
+        "text": "无边界、集中化管理模式，"
+      },
+      {
+        "start": 251.666,
+        "end": 254.6,
+        "text": "支撑相近规模的业务。"
+      },
+      {
+        "start": 254.866,
+        "end": 257.333,
+        "text": "我们只需要这么多人。"
+      },
+      {
+        "start": 257.866,
+        "end": 259.266,
+        "text": "这给我带来了很大的压力。"
+      },
+      {
+        "start": 259.6,
+        "end": 260.833,
+        "text": "在那个时候，"
+      },
+      {
+        "start": 260.833,
+        "end": 266.8,
+        "text": "我们动用了大量积蓄"
+      },
+      {
+        "start": 267.1,
+        "end": 270.633,
+        "text": "来填补缺口。"
+      },
+      {
+        "start": 272.066,
+        "end": 275.266,
+        "text": "最终，TCL为此付出的代价"
+      },
+      {
+        "start": 275.266,
+        "end": 278.433,
+        "text": "高达2.7亿欧元。"
+      },
+      {
+        "start": 278.8,
+        "end": 282.666,
+        "text": "其中大部分是员工安置费用。"
+      },
+      {
+        "start": 283.1,
+        "end": 286.9,
+        "text": "平均每人裁员成本超过10万欧元。"
+      },
+      {
+        "start": 289.433,
+        "end": 292.1,
+        "text": "除了工资补偿，"
+      },
+      {
+        "start": 292.1,
+        "end": 294.733,
+        "text": "还要帮助员工"
+      },
+      {
+        "start": 294.733,
+        "end": 295.5,
+        "text": "找到新工作。"
+      },
+      {
+        "start": 295.5,
+        "end": 299.066,
+        "text": "有些员工希望自己创业，"
+      },
+      {
+        "start": 299.066,
+        "end": 303.7,
+        "text": "企业就要拨出一笔资金，"
+      },
+      {
+        "start": 303.7,
+        "end": 305.333,
+        "text": "支持他们开办公司。"
+      },
+      {
+        "start": 305.666,
+        "end": 309.7,
+        "text": "员工求职时，企业要补贴他们"
+      },
+      {
+        "start": 309.7,
+        "end": 311.4,
+        "text": "参加面试的费用。"
+      },
+      {
+        "start": 311.4,
+        "end": 313.533,
+        "text": "这部分钱要由企业承担。"
+      },
+      {
+        "start": 313.633,
+        "end": 315.666,
+        "text": "还要考虑到，"
+      },
+      {
+        "start": 315.666,
+        "end": 318.866,
+        "text": "如果员工找到工作的新地点"
+      },
+      {
+        "start": 318.866,
+        "end": 319.8,
+        "text": "不在原来居住的城市，"
+      },
+      {
+        "start": 320.066,
+        "end": 322.7,
+        "text": "企业要补贴部分费用，"
+      },
+      {
+        "start": 322.7,
+        "end": 325.466,
+        "text": "因为他们可能得住酒店，"
+      },
+      {
+        "start": 325.466,
+        "end": 329.066,
+        "text": "或租金更高的公寓。"
+      },
+      {
+        "start": 330.533,
+        "end": 334.9,
+        "text": "24年前，台湾的"
+      },
+      {
+        "start": 334.9,
+        "end": 336.066,
+        "text": "宏碁集团"
+      },
+      {
+        "start": 336.1,
+        "end": 338.266,
+        "text": "收购了美国康点公司。"
+      },
+      {
+        "start": 341.2,
+        "end": 342.033,
+        "text": "不久后，"
+      },
+      {
+        "start": 342.033,
+        "end": 345.033,
+        "text": "康点陷入严重的人才危机，"
+      },
+      {
+        "start": 345.466,
+        "end": 348.533,
+        "text": "管理和研发人员大量流失。"
+      },
+      {
+        "start": 349.033,
+        "end": 353.033,
+        "text": "宏碁也缺乏国际化经营管理人才，"
+      },
+      {
+        "start": 353.2,
+        "end": 354.866,
+        "text": "无法填补缺口。"
+      },
+      {
+        "start": 355.4,
+        "end": 359.266,
+        "text": "在接下来的三年里，它损失了五亿美元。"
+      },
+      {
+        "start": 360.1,
+        "end": 364.3,
+        "text": "到1989年，宏碁不得不撤资，"
+      },
+      {
+        "start": 364.3,
+        "end": 367.233,
+        "text": "这次并购以失败告终。"
+      },
+      {
+        "start": 370.9,
+        "end": 372.266,
+        "text": "无独有偶，"
+      },
+      {
+        "start": 372.433,
+        "end": 377.1,
+        "text": "据片中叙述，1997年宝马收购了劳斯莱斯。"
+      },
+      {
+        "start": 377.533,
+        "end": 380.2,
+        "text": "但由于管理方法的冲突，"
+      },
+      {
+        "start": 380.333,
+        "end": 384.833,
+        "text": "许多核心人才和高级管理人员离开了。"
+      },
+      {
+        "start": 384.866,
+        "end": 386.8,
+        "text": "寻求更好的前景。"
+      },
+      {
+        "start": 387.033,
+        "end": 388.533,
+        "text": "最终结果是"
+      },
+      {
+        "start": 388.533,
+        "end": 392.0,
+        "text": "片中称，宝马亏损54亿美元，"
+      },
+      {
+        "start": 392.0,
+        "end": 393.533,
+        "text": "卖掉了劳斯莱斯，"
+      },
+      {
+        "start": 393.666,
+        "end": 396.2,
+        "text": "甩掉了这个烫手山芋。"
+      },
+      {
+        "start": 401.9,
+        "end": 403.533,
+        "text": "2008年9月，"
+      },
+      {
+        "start": 403.666,
+        "end": 406.033,
+        "text": "恐慌笼罩了华尔街。"
+      },
+      {
+        "start": 406.433,
+        "end": 409.333,
+        "text": "老牌投资银行雷曼兄弟破产后，"
+      },
+      {
+        "start": 409.5,
+        "end": 411.3,
+        "text": "其亚洲和欧洲业务"
+      },
+      {
+        "start": 411.4,
+        "end": 414.533,
+        "text": "被日本野村证券收购。"
+      },
+      {
+        "start": 414.933,
+        "end": 416.6,
+        "text": "为留住人才，"
+      },
+      {
+        "start": 416.666,
+        "end": 418.9,
+        "text": "野村承诺在两年内，"
+      },
+      {
+        "start": 419.0,
+        "end": 422.433,
+        "text": "将数百名前雷曼员工的薪酬和奖金"
+      },
+      {
+        "start": 422.6,
+        "end": 425.933,
+        "text": "维持在金融危机前的最高水平。"
+      },
+      {
+        "start": 426.266,
+        "end": 429.133,
+        "text": "高额奖金令人咋舌。"
+      },
+      {
+        "start": 429.833,
+        "end": 432.833,
+        "text": "野村的做法确实留住了人才，"
+      },
+      {
+        "start": 432.9,
+        "end": 435.6,
+        "text": "但也导致了成本大幅增加。"
+      },
+      {
+        "start": 436.033,
+        "end": 437.6,
+        "text": "2009财年，"
+      },
+      {
+        "start": 437.8,
+        "end": 442.333,
+        "text": "野村薪酬支出占利润的比例上升，"
+      },
+      {
+        "start": 442.466,
+        "end": 445.6,
+        "text": "远高于行业平均水平。"
+      },
+      {
+        "start": 446.733,
+        "end": 450.466,
+        "text": "企业应该如何吸引人才，"
+      },
+      {
+        "start": 450.5,
+        "end": 452.0,
+        "text": "又如何留住人才？"
+      }
+    ],
+    "TH": [
+      {
+        "start": 5.8,
+        "end": 10.033,
+        "text": "ในเวลาสองพันสี่ปี TCL ได้ซื้อ Thomson แบรนด์เก่าของยุโรป"
+      },
+      {
+        "start": 10.033,
+        "end": 11.266,
+        "text": "ธุรกิจโทรทัศน์สี"
+      },
+      {
+        "start": 11.633,
+        "end": 15.1,
+        "text": "กลายเป็นผู้ผลิตโทรทัศน์สีรายใหญ่ที่สุดของโลก"
+      },
+      {
+        "start": 15.866,
+        "end": 17.1,
+        "text": "แต่หลังจากความตื่นเต้น"
+      },
+      {
+        "start": 17.266,
+        "end": 21.0,
+        "text": "TCL รู้สึกเหมือนกลืนกระดูกแข็งเข้าไป"
+      },
+      {
+        "start": 21.7,
+        "end": 23.733,
+        "text": "ความเจ็บปวดจากความเป็นสากล"
+      },
+      {
+        "start": 23.733,
+        "end": 26.033,
+        "text": "มีสมาธิและสะท้อนอย่างแรงกล้า"
+      },
+      {
+        "start": 27.8,
+        "end": 29.9,
+        "text": "วันหนึ่งในเดือนสิงหาคมสองพันหก"
+      },
+      {
+        "start": 30.133,
+        "end": 33.1,
+        "text": "สองปีหลังจากที่ TCL เข้าซื้อกิจการ Thomson"
+      },
+      {
+        "start": 33.433,
+        "end": 35.666,
+        "text": "หลี่ตงเฉิงไปปารีสโดยเฉพาะ"
+      },
+      {
+        "start": 36.066,
+        "end": 38.7,
+        "text": "เพื่อแก้ไขปัญหาบุคลากรที่ยุ่งยากที่สุด"
+      },
+      {
+        "start": 38.866,
+        "end": 40.1,
+        "text": "เขาต้องทำด้วยซ้ำ"
+      },
+      {
+        "start": 40.1,
+        "end": 43.4,
+        "text": "เขาต้องไปที่สำนักงานรัฐมนตรีกระทรวงอุตสาหกรรมของฝรั่งเศสด้วยซ้ำ"
+      },
+      {
+        "start": 43.933,
+        "end": 47.033,
+        "text": "ทำไมเขาถึงไม่ย้ายคนจากทีมเดิมมาล่ะ?"
+      },
+      {
+        "start": 47.3,
+        "end": 48.633,
+        "text": "โอนเขาเหรอ?"
+      },
+      {
+        "start": 49.066,
+        "end": 50.533,
+        "text": "นี่คือการปรับให้เข้ากับกฎเกณฑ์"
+      },
+      {
+        "start": 53.3,
+        "end": 55.7,
+        "text": "เพื่อสร้างทีมผู้บริหารที่เป็นเลิศ"
+      },
+      {
+        "start": 55.866,
+        "end": 58.466,
+        "text": "หลังจากที่กิจการได้ประสบพิธีบัพติศมาของการควบรวมกิจการแล้ว"
+      },
+      {
+        "start": 58.466,
+        "end": 59.866,
+        "text": "เป็นงานหลัก"
+      },
+      {
+        "start": 60.4,
+        "end": 62.433,
+        "text": "อย่างไรก็ตาม สำหรับสถานประกอบการ"
+      },
+      {
+        "start": 62.533,
+        "end": 64.0,
+        "text": "การบูรณาการทรัพยากรมนุษย์"
+      },
+      {
+        "start": 64.0,
+        "end": 68.433,
+        "text": "เมื่อเทียบกับการรวมธุรกิจ บูรณาการการจัดการ"
+      },
+      {
+        "start": 68.433,
+        "end": 69.833,
+        "text": "มันยากกว่ามาก"
+      },
+      {
+        "start": 70.333,
+        "end": 70.933,
+        "text": "เพราะ"
+      },
+      {
+        "start": 70.933,
+        "end": 75.3,
+        "text": "มันเกี่ยวข้องกับจิตวิทยา ค่านิยม วัฒนธรรม"
+      },
+      {
+        "start": 75.4,
+        "end": 79.2,
+        "text": "และกฎหมายและข้อบังคับ และปัจจัยอื่น ๆ ที่จับต้องไม่ได้"
+      },
+      {
+        "start": 84.2,
+        "end": 86.533,
+        "text": "สิ่งที่ทำให้หลี่ตงเฉิงงงก็คือ"
+      },
+      {
+        "start": 86.733,
+        "end": 90.333,
+        "text": "กฎเกณฑ์บางอย่างที่เขาไม่รู้ก่อนควบรวมกิจการ"
+      },
+      {
+        "start": 90.333,
+        "end": 92.1,
+        "text": "หรือแม้แต่กฎเกณฑ์ที่ไม่ได้พูดออกไป"
+      },
+      {
+        "start": 93.3,
+        "end": 98.933,
+        "text": "เผชิญกับความสูญเสียเกือบสองพันล้านหยวนต่อปีในสองพันห้า"
+      },
+      {
+        "start": 99.3,
+        "end": 102.9,
+        "text": "Tian Sheng ต้องปรับโครงสร้างธุรกิจในยุโรปของเขาใหม่"
+      },
+      {
+        "start": 102.9,
+        "end": 107.4,
+        "text": "เนื้อหาหลักประการหนึ่งของแผนคือการเลิกจ้างพนักงาน"
+      },
+      {
+        "start": 108.266,
+        "end": 110.866,
+        "text": "อย่างไรก็ตาม สิ่งที่เขาไม่คาดคิดก็คือ"
+      },
+      {
+        "start": 111.1,
+        "end": 115.6,
+        "text": "การเลิกจ้างพนักงานในฝรั่งเศสไม่ใช่เรื่องง่าย"
+      },
+      {
+        "start": 116.066,
+        "end": 117.033,
+        "text": "พูดตามหลักตรรกะแล้ว"
+      },
+      {
+        "start": 117.7,
+        "end": 119.0,
+        "text": "ฉันไล่พนักงานส่วนใหญ่ออก"
+      },
+      {
+        "start": 119.0,
+        "end": 121.033,
+        "text": "ฉันจะให้ค่าชดเชยความรุนแรงแก่คุณ"
+      },
+      {
+        "start": 121.9,
+        "end": 124.1,
+        "text": "และฉันก็เก็บบางส่วนไว้"
+      },
+      {
+        "start": 124.1,
+        "end": 127.133,
+        "text": "มันจะไม่ราบรื่นเหรอ?"
+      },
+      {
+        "start": 127.2,
+        "end": 129.2,
+        "text": "แต่ในกฎที่ไม่ได้พูดออกไป"
+      },
+      {
+        "start": 129.2,
+        "end": 131.2,
+        "text": "เขาไม่อนุญาต"
+      },
+      {
+        "start": 132.333,
+        "end": 134.833,
+        "text": "เขาบอกว่าถ้าคุณต้องการจ้างบางส่วน"
+      },
+      {
+        "start": 135.3,
+        "end": 137.866,
+        "text": "คุณต้องจ้างพวกเขาก่อน"
+      },
+      {
+        "start": 137.866,
+        "end": 141.866,
+        "text": "ผู้ที่หางานยาก"
+      },
+      {
+        "start": 142.3,
+        "end": 142.833,
+        "text": "ในกรณีนี้"
+      },
+      {
+        "start": 142.833,
+        "end": 143.333,
+        "text": "มันหมายความว่าอย่างนั้น"
+      },
+      {
+        "start": 143.333,
+        "end": 145.733,
+        "text": "ฉันต้องจ้างคนที่มีการแข่งขันน้อยที่สุด"
+      },
+      {
+        "start": 147.733,
+        "end": 151.4,
+        "text": "รัฐบาลฝรั่งเศสกำหนดให้บริษัทต่างๆ ปกป้องผู้อ่อนแอ"
+      },
+      {
+        "start": 151.8,
+        "end": 153.266,
+        "text": "เพราะฉะนั้น คนแก่ คนป่วย"
+      },
+      {
+        "start": 153.266,
+        "end": 155.133,
+        "text": "ไม่สามารถเลิกจ้างได้"
+      },
+      {
+        "start": 155.433,
+        "end": 159.333,
+        "text": "เฉพาะพนักงานที่มีค่าและมีความสามารถมากที่สุดเท่านั้นที่สามารถถูกเลิกจ้างได้"
+      },
+      {
+        "start": 161.633,
+        "end": 165.9,
+        "text": "ซึ่งก็คือ TCL ในสถานการณ์ที่สิ้นหวัง"
+      },
+      {
+        "start": 165.9,
+        "end": 168.1,
+        "text": "ชิปต่อรองที่สำคัญที่สุด"
+      },
+      {
+        "start": 169.1,
+        "end": 170.866,
+        "text": "การเดินทางของหลี่ตงเฉิงไปฝรั่งเศส"
+      },
+      {
+        "start": 171.133,
+        "end": 172.833,
+        "text": "เขาได้ไหม"
+      },
+      {
+        "start": 172.833,
+        "end": 175.466,
+        "text": "รับการดูแลเป็นพิเศษเหรอ?"
+      },
+      {
+        "start": 178.133,
+        "end": 179.8,
+        "text": "เขาบอกว่าเขาเข้าใจความรู้สึกของฉัน"
+      },
+      {
+        "start": 180.1,
+        "end": 183.3,
+        "text": "แต่เขาไม่อนุญาตให้ฉันทำอย่างนั้น"
+      },
+      {
+        "start": 184.333,
+        "end": 185.533,
+        "text": "ฉันบอกว่าไม่มีข้อห้ามทางกฎหมาย"
+      },
+      {
+        "start": 185.533,
+        "end": 186.866,
+        "text": "เขาบอกว่าไม่มีกฎหมายดังกล่าว"
+      },
+      {
+        "start": 186.866,
+        "end": 188.033,
+        "text": "แต่ถ้าคุณทำเช่นนั้น"
+      },
+      {
+        "start": 188.066,
+        "end": 189.4,
+        "text": "คุณจะมีปัญหามากมาย"
+      },
+      {
+        "start": 193.033,
+        "end": 193.833,
+        "text": "หลี่ตงเฉิง"
+      },
+      {
+        "start": 193.833,
+        "end": 197.333,
+        "text": "เพื่อรักษาพนักงานที่ TCL Thomson ต้องการจริงๆ"
+      },
+      {
+        "start": 197.633,
+        "end": 199.833,
+        "text": "หันหน้าไปทางผนังเหล็กของระบบ"
+      },
+      {
+        "start": 199.833,
+        "end": 201.8,
+        "text": "และการที่รัฐมนตรีไม่สามารถทำเช่นนั้นได้"
+      },
+      {
+        "start": 202.0,
+        "end": 204.4,
+        "text": "เขาตัดสินใจอย่างกล้าหาญ"
+      },
+      {
+        "start": 204.633,
+        "end": 208.433,
+        "text": "ทุกคนได้รับการชดเชย"
+      },
+      {
+        "start": 208.9,
+        "end": 209.666,
+        "text": "แล้วรีสตาร์ท"
+      },
+      {
+        "start": 209.666,
+        "end": 211.333,
+        "text": "เขาก่อตั้งบริษัทใหม่"
+      },
+      {
+        "start": 211.433,
+        "end": 212.8,
+        "text": "และเริ่มต้นธุรกิจตั้งแต่เริ่มต้น"
+      },
+      {
+        "start": 214.333,
+        "end": 215.133,
+        "text": "ในขณะนั้น"
+      },
+      {
+        "start": 215.2,
+        "end": 219.266,
+        "text": "ระบบการจัดการการขายในยุโรปของ TCL Thomson"
+      },
+      {
+        "start": 219.266,
+        "end": 221.266,
+        "text": "บริหารงานโดยพนักงานสี่ร้อยห้าสิบคน"
+      },
+      {
+        "start": 221.8,
+        "end": 223.1,
+        "text": "การตัดสินใจของหลี่ตงเฉิง"
+      },
+      {
+        "start": 223.133,
+        "end": 227.2,
+        "text": "หมายความว่าเขาต้องชดใช้ค่าเสียหายส่วนสี่ร้อยห้าสิบ"
+      },
+      {
+        "start": 227.333,
+        "end": 229.0,
+        "text": "และไล่พวกเขาทั้งหมดออก"
+      },
+      {
+        "start": 229.333,
+        "end": 231.4,
+        "text": "แล้วเริ่มธุรกิจใหม่"
+      },
+      {
+        "start": 231.533,
+        "end": 234.233,
+        "text": "จ้างพนักงานที่มีประโยชน์"
+      },
+      {
+        "start": 234.933,
+        "end": 237.9,
+        "text": "เราตัดสินใจมอบคนสี่ร้อยห้าสิบคนนี้"
+      },
+      {
+        "start": 238.0,
+        "end": 239.633,
+        "text": "เราจ่ายเงินชดเชยความรุนแรงให้พวกเขาทั้งหมด"
+      },
+      {
+        "start": 240.066,
+        "end": 242.933,
+        "text": "แล้วจึงจ้างใหม่สามสิบคน"
+      },
+      {
+        "start": 243.333,
+        "end": 244.2,
+        "text": "โดยการทำเช่นนี้"
+      },
+      {
+        "start": 244.2,
+        "end": 247.133,
+        "text": "ไม่ใช่แค่การเลิกจ้างคน"
+      },
+      {
+        "start": 247.4,
+        "end": 248.4,
+        "text": "แต่ยัง"
+      },
+      {
+        "start": 248.433,
+        "end": 249.066,
+        "text": "ใช้ใหม่"
+      },
+      {
+        "start": 249.066,
+        "end": 251.466,
+        "text": "รูปแบบการจัดการที่ไร้ขอบเขตและรวมศูนย์นี้"
+      },
+      {
+        "start": 251.666,
+        "end": 254.6,
+        "text": "เพื่อรองรับธุรกิจที่มีขนาดใกล้เคียงกัน"
+      },
+      {
+        "start": 254.866,
+        "end": 257.333,
+        "text": "เราต้องการคนจำนวนมากเท่านั้น"
+      },
+      {
+        "start": 257.866,
+        "end": 259.266,
+        "text": "ซึ่งกดดันฉันมาก"
+      },
+      {
+        "start": 259.6,
+        "end": 260.833,
+        "text": "ในขณะนั้น"
+      },
+      {
+        "start": 260.833,
+        "end": 266.8,
+        "text": "เราเอาเงินออมของเราออกไปมากมาย"
+      },
+      {
+        "start": 267.1,
+        "end": 270.633,
+        "text": "เพื่อเสริมมัน"
+      },
+      {
+        "start": 272.066,
+        "end": 275.266,
+        "text": "ในที่สุด TCL ก็จ่ายเงินสูงถึงสองร้อยเจ็ดสิบล้านยูโร"
+      },
+      {
+        "start": 275.266,
+        "end": 278.433,
+        "text": "จ่ายเงินมากถึงสองร้อยเจ็ดสิบล้านยูโร"
+      },
+      {
+        "start": 278.8,
+        "end": 282.666,
+        "text": "ซึ่งส่วนใหญ่เป็นค่าใช้จ่ายในการย้ายพนักงาน"
+      },
+      {
+        "start": 283.1,
+        "end": 286.9,
+        "text": "ต้นทุนเฉลี่ยของการเลิกจ้างเกินหนึ่งแสนยูโร"
+      },
+      {
+        "start": 289.433,
+        "end": 292.1,
+        "text": "ไม่ใช่แค่ค่าตอบแทนเงินเดือนเท่านั้น"
+      },
+      {
+        "start": 292.1,
+        "end": 294.733,
+        "text": "ซึ่งหมายถึงการให้ความช่วยเหลือในการหางานใหม่"
+      },
+      {
+        "start": 294.733,
+        "end": 295.5,
+        "text": "งาน."
+      },
+      {
+        "start": 295.5,
+        "end": 299.066,
+        "text": "อาจมีพนักงานที่ต้องการเปิดบริษัทเป็นของตัวเองด้วย"
+      },
+      {
+        "start": 299.066,
+        "end": 303.7,
+        "text": "ดังนั้นคุณต้องสามารถอุทิศเงินทุนบางส่วนเพื่อช่วยเหลือพวกเขาได้"
+      },
+      {
+        "start": 303.7,
+        "end": 305.333,
+        "text": "เพื่อเริ่มต้นบริษัทของตนเอง"
+      },
+      {
+        "start": 305.666,
+        "end": 309.7,
+        "text": "เมื่อมีคนหางานคุณต้องให้เงินอุดหนุน"
+      },
+      {
+        "start": 309.7,
+        "end": 311.4,
+        "text": "เพื่อไปสัมภาษณ์"
+      },
+      {
+        "start": 311.4,
+        "end": 313.533,
+        "text": "ดังนั้นคุณต้องจ่ายค่าส่วนนั้น"
+      },
+      {
+        "start": 313.633,
+        "end": 315.666,
+        "text": "คุณต้องคำนึงถึงสิ่งนั้นด้วย"
+      },
+      {
+        "start": 315.666,
+        "end": 318.866,
+        "text": "ถ้าพวกเขาหางานทำที่อื่นที่ไม่ใช่ในเมือง"
+      },
+      {
+        "start": 318.866,
+        "end": 319.8,
+        "text": "พวกเขาอยู่ที่ไหน"
+      },
+      {
+        "start": 320.066,
+        "end": 322.7,
+        "text": "คุณต้องชดเชยบางส่วน"
+      },
+      {
+        "start": 322.7,
+        "end": 325.466,
+        "text": "ความจริงที่ว่าพวกเขาจะพักในโรงแรม"
+      },
+      {
+        "start": 325.466,
+        "end": 329.066,
+        "text": "หรือจะต้องเช่าอพาร์ทเมนต์ราคาแพงกว่า"
+      },
+      {
+        "start": 330.533,
+        "end": 334.9,
+        "text": "เมื่อยี่สิบสี่ปีที่แล้ว Hon Hai Group ของไต้หวัน"
+      },
+      {
+        "start": 334.9,
+        "end": 336.066,
+        "text": "ฮง จิ กรุ๊ป"
+      },
+      {
+        "start": 336.1,
+        "end": 338.266,
+        "text": "ได้รับ American Conopco"
+      },
+      {
+        "start": 341.2,
+        "end": 342.033,
+        "text": "หลังจากนั้นไม่นาน"
+      },
+      {
+        "start": 342.033,
+        "end": 345.033,
+        "text": "เกิดวิกฤติความสามารถร้ายแรงใน ConEd"
+      },
+      {
+        "start": 345.466,
+        "end": 348.533,
+        "text": "ผู้จัดการและนักวิจัยสูญเสียอย่างสาหัส"
+      },
+      {
+        "start": 349.033,
+        "end": 353.033,
+        "text": "ในขณะที่ฮงจีขาดความสามารถด้านการจัดการองค์กรระดับนานาชาติ"
+      },
+      {
+        "start": 353.2,
+        "end": 354.866,
+        "text": "และไม่สามารถเติมเต็มช่องว่างได้"
+      },
+      {
+        "start": 355.4,
+        "end": 359.266,
+        "text": "ในอีกสามปีข้างหน้า สูญเสียไปห้าร้อยล้านดอลลาร์"
+      },
+      {
+        "start": 360.1,
+        "end": 364.3,
+        "text": "เมื่อถึงอายุสิบเก้าแปดสิบเก้า Hong Ji ก็ต้องถอนการลงทุนออก"
+      },
+      {
+        "start": 364.3,
+        "end": 367.233,
+        "text": "เพื่อประกาศความล้มเหลวของการควบรวมกิจการ"
+      },
+      {
+        "start": 370.9,
+        "end": 372.266,
+        "text": "บังเอิญว่า"
+      },
+      {
+        "start": 372.433,
+        "end": 377.1,
+        "text": "ในปี ค.ศ. 1997 BMW ได้เข้าซื้อกิจการ Rolls-Royce"
+      },
+      {
+        "start": 377.533,
+        "end": 380.2,
+        "text": "แต่เนื่องจากความขัดแย้งในวิธีการจัดการ"
+      },
+      {
+        "start": 380.333,
+        "end": 384.833,
+        "text": "บุคลากรที่มีความสามารถหลักและผู้บริหารระดับสูงเหลืออยู่จำนวนมาก"
+      },
+      {
+        "start": 384.866,
+        "end": 386.8,
+        "text": "แสวงหาโอกาสที่ดีกว่า"
+      },
+      {
+        "start": 387.033,
+        "end": 388.533,
+        "text": "ผลลัพธ์สุดท้ายก็คือว่า"
+      },
+      {
+        "start": 388.533,
+        "end": 392.0,
+        "text": "BMW ขายโรลส์-รอยซ์โดยขาดทุน 5.4 พันล้านดอลลาร์"
+      },
+      {
+        "start": 392.0,
+        "end": 393.533,
+        "text": "ขายโรลส์-รอยซ์แล้ว"
+      },
+      {
+        "start": 393.666,
+        "end": 396.2,
+        "text": "และโยนมันฝรั่งร้อนๆ นี้ทิ้งไป"
+      },
+      {
+        "start": 401.9,
+        "end": 403.533,
+        "text": "ในเดือนกันยายนยี่สิบแปด"
+      },
+      {
+        "start": 403.666,
+        "end": 406.033,
+        "text": "ความกลัวปกคลุมวอลล์สตรีท"
+      },
+      {
+        "start": 406.433,
+        "end": 409.333,
+        "text": "หลังจากการล้มละลายของธนาคารเพื่อการลงทุนเก่า Lehman Brothers"
+      },
+      {
+        "start": 409.5,
+        "end": 411.3,
+        "text": "ธุรกิจในเอเชียและยุโรป"
+      },
+      {
+        "start": 411.4,
+        "end": 414.533,
+        "text": "ถูกซื้อกิจการโดยบริษัทหลักทรัพย์โนมูระจากประเทศญี่ปุ่น"
+      },
+      {
+        "start": 414.933,
+        "end": 416.6,
+        "text": "เพื่อรักษาความสามารถ"
+      },
+      {
+        "start": 416.666,
+        "end": 418.9,
+        "text": "โนมูระสัญญาว่าภายในสองปี"
+      },
+      {
+        "start": 419.0,
+        "end": 422.433,
+        "text": "เงินเดือนและโบนัสของอดีตพนักงานเลห์แมนหลายร้อยคน"
+      },
+      {
+        "start": 422.6,
+        "end": 425.933,
+        "text": "รักษาระดับสูงสุดก่อนเกิดวิกฤติการเงิน"
+      },
+      {
+        "start": 426.266,
+        "end": 429.133,
+        "text": "โบนัสสูงจนน่าตกใจ"
+      },
+      {
+        "start": 429.833,
+        "end": 432.833,
+        "text": "แนวทางของโนมูระรักษาความสามารถไว้ได้"
+      },
+      {
+        "start": 432.9,
+        "end": 435.6,
+        "text": "แต่ยังส่งผลให้ต้นทุนเพิ่มขึ้นอย่างมากอีกด้วย"
+      },
+      {
+        "start": 436.033,
+        "end": 437.6,
+        "text": "ในปีงบประมาณสองพันเก้า"
+      },
+      {
+        "start": 437.8,
+        "end": 442.333,
+        "text": "ค่าตอบแทนของโนมูระเป็นเปอร์เซ็นต์ของกำไรเพิ่มขึ้น"
+      },
+      {
+        "start": 442.466,
+        "end": 445.6,
+        "text": "ซึ่งสูงกว่าค่าเฉลี่ยของอุตสาหกรรมมาก"
+      },
+      {
+        "start": 446.733,
+        "end": 450.466,
+        "text": "บริษัทต่างๆ ควรดึงดูดผู้มีความสามารถอย่างไร"
+      },
+      {
+        "start": 450.5,
+        "end": 452.0,
+        "text": "และรักษาความสามารถไว้ได้?"
+      }
+    ],
+    "FR": [
+      {
+        "start": 5.8,
+        "end": 10.033,
+        "text": "En 2004, TCL rachète à Thomson, groupe européen historique,"
+      },
+      {
+        "start": 10.033,
+        "end": 11.266,
+        "text": "son activité de téléviseurs couleur."
+      },
+      {
+        "start": 11.633,
+        "end": 15.1,
+        "text": "Il est devenu le plus grand fabricant de téléviseurs couleur au monde."
+      },
+      {
+        "start": 15.866,
+        "end": 17.1,
+        "text": "Mais une fois l’euphorie passée,"
+      },
+      {
+        "start": 17.266,
+        "end": 21.0,
+        "text": "TCL mesure l’ampleur du défi."
+      },
+      {
+        "start": 21.7,
+        "end": 23.733,
+        "text": "Les difficultés de l’internationalisation"
+      },
+      {
+        "start": 23.733,
+        "end": 26.033,
+        "text": "se manifestent alors avec force."
+      },
+      {
+        "start": 27.8,
+        "end": 29.9,
+        "text": "Un jour d’août 2006,"
+      },
+      {
+        "start": 30.133,
+        "end": 33.1,
+        "text": "deux ans après l'acquisition par TCL de Thomson,"
+      },
+      {
+        "start": 33.433,
+        "end": 35.666,
+        "text": "Li Dongsheng se rend spécialement à Paris"
+      },
+      {
+        "start": 36.066,
+        "end": 38.7,
+        "text": "pour régler le dossier RH le plus épineux."
+      },
+      {
+        "start": 38.866,
+        "end": 40.1,
+        "text": "Il doit même…"
+      },
+      {
+        "start": 40.1,
+        "end": 43.4,
+        "text": "aller voir le ministre français de l’Industrie."
+      },
+      {
+        "start": 43.933,
+        "end": 47.033,
+        "text": "Pourquoi ne pouvait-il pas simplement muter un salarié"
+      },
+      {
+        "start": 47.3,
+        "end": 48.633,
+        "text": "de l’équipe d’origine ?"
+      },
+      {
+        "start": 49.066,
+        "end": 50.533,
+        "text": "Il fallait s’adapter aux règles locales."
+      },
+      {
+        "start": 53.3,
+        "end": 55.7,
+        "text": "Constituer une excellente équipe de direction"
+      },
+      {
+        "start": 55.866,
+        "end": 58.466,
+        "text": "après une fusion-acquisition,"
+      },
+      {
+        "start": 58.466,
+        "end": 59.866,
+        "text": "voilà la première priorité."
+      },
+      {
+        "start": 60.4,
+        "end": 62.433,
+        "text": "Pourtant, dans une entreprise,"
+      },
+      {
+        "start": 62.533,
+        "end": 64.0,
+        "text": "intégrer les ressources humaines"
+      },
+      {
+        "start": 64.0,
+        "end": 68.433,
+        "text": "s’avère bien plus difficile qu’harmoniser"
+      },
+      {
+        "start": 68.433,
+        "end": 69.833,
+        "text": "les activités et les pratiques de gestion."
+      },
+      {
+        "start": 70.333,
+        "end": 70.933,
+        "text": "Car il faut tenir compte"
+      },
+      {
+        "start": 70.933,
+        "end": 75.3,
+        "text": "de la psychologie, des valeurs, de la culture,"
+      },
+      {
+        "start": 75.4,
+        "end": 79.2,
+        "text": "des lois, des règlements et d’autres facteurs immatériels."
+      },
+      {
+        "start": 84.2,
+        "end": 86.533,
+        "text": "Ce qui déconcertait Li Dongsheng,"
+      },
+      {
+        "start": 86.733,
+        "end": 90.333,
+        "text": "c’étaient des règles qu’il ignorait avant le rachat,"
+      },
+      {
+        "start": 90.333,
+        "end": 92.1,
+        "text": "parfois même des règles tacites."
+      },
+      {
+        "start": 93.3,
+        "end": 98.933,
+        "text": "En 2005, face à près de deux milliards de yuans de pertes annuelles,"
+      },
+      {
+        "start": 99.3,
+        "end": 102.9,
+        "text": "il a fallu restructurer les activités européennes."
+      },
+      {
+        "start": 102.9,
+        "end": 107.4,
+        "text": "Les suppressions de postes étaient au cœur du plan."
+      },
+      {
+        "start": 108.266,
+        "end": 110.866,
+        "text": "Mais il ne s’attendait pas"
+      },
+      {
+        "start": 111.1,
+        "end": 115.6,
+        "text": "à tant de difficultés pour licencier en France."
+      },
+      {
+        "start": 116.066,
+        "end": 117.033,
+        "text": "En toute logique,"
+      },
+      {
+        "start": 117.7,
+        "end": 119.0,
+        "text": "je licencie la majorité des salariés,"
+      },
+      {
+        "start": 119.0,
+        "end": 121.033,
+        "text": "je leur verse des indemnités de licenciement"
+      },
+      {
+        "start": 121.9,
+        "end": 124.1,
+        "text": "et j’en garde une partie."
+      },
+      {
+        "start": 124.1,
+        "end": 127.133,
+        "text": "Tout devrait bien se passer, non ?"
+      },
+      {
+        "start": 127.2,
+        "end": 129.2,
+        "text": "Mais les règles tacites"
+      },
+      {
+        "start": 129.2,
+        "end": 131.2,
+        "text": "ne le permettaient pas."
+      },
+      {
+        "start": 132.333,
+        "end": 134.833,
+        "text": "On m’a dit que pour garder certains salariés,"
+      },
+      {
+        "start": 135.3,
+        "end": 137.866,
+        "text": "je devais donner la priorité"
+      },
+      {
+        "start": 137.866,
+        "end": 141.866,
+        "text": "à ceux qui auraient du mal à retrouver un emploi."
+      },
+      {
+        "start": 142.3,
+        "end": 142.833,
+        "text": "Dans ce cas,"
+      },
+      {
+        "start": 142.833,
+        "end": 143.333,
+        "text": "Cela signifie que"
+      },
+      {
+        "start": 143.333,
+        "end": 145.733,
+        "text": "je devais garder les moins compétitifs sur le marché du travail."
+      },
+      {
+        "start": 147.733,
+        "end": 151.4,
+        "text": "Selon le reportage, la France exige que les entreprises protègent les plus vulnérables."
+      },
+      {
+        "start": 151.8,
+        "end": 153.266,
+        "text": "Ainsi, les salariés âgés ou malades"
+      },
+      {
+        "start": 153.266,
+        "end": 155.133,
+        "text": "ne pouvaient pas être licenciés."
+      },
+      {
+        "start": 155.433,
+        "end": 159.333,
+        "text": "Seuls les plus précieux et compétents pouvaient l’être."
+      },
+      {
+        "start": 161.633,
+        "end": 165.9,
+        "text": "Or pour TCL, alors en difficulté,"
+      },
+      {
+        "start": 165.9,
+        "end": 168.1,
+        "text": "ils constituaient son meilleur atout."
+      },
+      {
+        "start": 169.1,
+        "end": 170.866,
+        "text": "Lors de ce voyage en France,"
+      },
+      {
+        "start": 171.133,
+        "end": 172.833,
+        "text": "Li Dongsheng allait-il obtenir"
+      },
+      {
+        "start": 172.833,
+        "end": 175.466,
+        "text": "une dérogation ?"
+      },
+      {
+        "start": 178.133,
+        "end": 179.8,
+        "text": "Il a dit qu'il comprenait mes sentiments."
+      },
+      {
+        "start": 180.1,
+        "end": 183.3,
+        "text": "Mais il ne pouvait pas me laisser faire ça."
+      },
+      {
+        "start": 184.333,
+        "end": 185.533,
+        "text": "J’ai dit que la loi ne l’interdisait pas."
+      },
+      {
+        "start": 185.533,
+        "end": 186.866,
+        "text": "Il a dit qu'il n'y avait pas de loi comme ça."
+      },
+      {
+        "start": 186.866,
+        "end": 188.033,
+        "text": "Mais si vous le faites,"
+      },
+      {
+        "start": 188.066,
+        "end": 189.4,
+        "text": "Vous allez avoir beaucoup de problèmes."
+      },
+      {
+        "start": 193.033,
+        "end": 193.833,
+        "text": "Li Dongsheng"
+      },
+      {
+        "start": 193.833,
+        "end": 197.333,
+        "text": "voulait garder le personnel indispensable à TCL Thomson."
+      },
+      {
+        "start": 197.633,
+        "end": 199.833,
+        "text": "Face aux contraintes institutionnelles"
+      },
+      {
+        "start": 199.833,
+        "end": 201.8,
+        "text": "et à l’impuissance du ministre,"
+      },
+      {
+        "start": 202.0,
+        "end": 204.4,
+        "text": "il a pris une décision audacieuse."
+      },
+      {
+        "start": 204.633,
+        "end": 208.433,
+        "text": "Indemniser tout le personnel,"
+      },
+      {
+        "start": 208.9,
+        "end": 209.666,
+        "text": "puis repartir de zéro."
+      },
+      {
+        "start": 209.666,
+        "end": 211.333,
+        "text": "Il a créé une nouvelle entreprise"
+      },
+      {
+        "start": 211.433,
+        "end": 212.8,
+        "text": "et relancé l’activité à partir de rien."
+      },
+      {
+        "start": 214.333,
+        "end": 215.133,
+        "text": "À cette époque,"
+      },
+      {
+        "start": 215.2,
+        "end": 219.266,
+        "text": "la gestion des ventes européennes de TCL Thomson"
+      },
+      {
+        "start": 219.266,
+        "end": 221.266,
+        "text": "mobilisait 450 salariés."
+      },
+      {
+        "start": 221.8,
+        "end": 223.1,
+        "text": "La décision de Li Dongsheng"
+      },
+      {
+        "start": 223.133,
+        "end": 227.2,
+        "text": "impliquait de verser des indemnités aux 450 salariés,"
+      },
+      {
+        "start": 227.333,
+        "end": 229.0,
+        "text": "de tous les licencier,"
+      },
+      {
+        "start": 229.333,
+        "end": 231.4,
+        "text": "puis de relancer l’activité"
+      },
+      {
+        "start": 231.533,
+        "end": 234.233,
+        "text": "et de réembaucher le personnel nécessaire."
+      },
+      {
+        "start": 234.933,
+        "end": 237.9,
+        "text": "Nous avons décidé, pour ces 450 personnes,"
+      },
+      {
+        "start": 238.0,
+        "end": 239.633,
+        "text": "de verser à chacune une indemnité de licenciement."
+      },
+      {
+        "start": 240.066,
+        "end": 242.933,
+        "text": "Nous en avons ensuite réembauché trente."
+      },
+      {
+        "start": 243.333,
+        "end": 244.2,
+        "text": "L’objectif"
+      },
+      {
+        "start": 244.2,
+        "end": 247.133,
+        "text": "n’était pas seulement de réduire les effectifs,"
+      },
+      {
+        "start": 247.4,
+        "end": 248.4,
+        "text": "mais aussi"
+      },
+      {
+        "start": 248.433,
+        "end": 249.066,
+        "text": "d’adopter un nouveau modèle,"
+      },
+      {
+        "start": 249.066,
+        "end": 251.466,
+        "text": "une gestion centralisée, sans frontières,"
+      },
+      {
+        "start": 251.666,
+        "end": 254.6,
+        "text": "pour un volume d’activité comparable."
+      },
+      {
+        "start": 254.866,
+        "end": 257.333,
+        "text": "Ce petit effectif nous suffit."
+      },
+      {
+        "start": 257.866,
+        "end": 259.266,
+        "text": "Cela m’a mis sous forte pression."
+      },
+      {
+        "start": 259.6,
+        "end": 260.833,
+        "text": "À cette époque,"
+      },
+      {
+        "start": 260.833,
+        "end": 266.8,
+        "text": "nous avons puisé largement dans nos économies"
+      },
+      {
+        "start": 267.1,
+        "end": 270.633,
+        "text": "pour combler le manque."
+      },
+      {
+        "start": 272.066,
+        "end": 275.266,
+        "text": "Au total, la facture pour TCL"
+      },
+      {
+        "start": 275.266,
+        "end": 278.433,
+        "text": "a atteint 270 millions d’euros."
+      },
+      {
+        "start": 278.8,
+        "end": 282.666,
+        "text": "L’essentiel a servi à accompagner les départs."
+      },
+      {
+        "start": 283.1,
+        "end": 286.9,
+        "text": "Chaque licenciement coûtait en moyenne plus de 100 000 euros."
+      },
+      {
+        "start": 289.433,
+        "end": 292.1,
+        "text": "Au-delà de la compensation salariale,"
+      },
+      {
+        "start": 292.1,
+        "end": 294.733,
+        "text": "il fallait aider les salariés à retrouver"
+      },
+      {
+        "start": 294.733,
+        "end": 295.5,
+        "text": "un emploi."
+      },
+      {
+        "start": 295.5,
+        "end": 299.066,
+        "text": "Certains voulaient créer leur entreprise."
+      },
+      {
+        "start": 299.066,
+        "end": 303.7,
+        "text": "Il fallait donc prévoir des fonds"
+      },
+      {
+        "start": 303.7,
+        "end": 305.333,
+        "text": "pour les aider à se lancer."
+      },
+      {
+        "start": 305.666,
+        "end": 309.7,
+        "text": "Il fallait aussi financer les déplacements"
+      },
+      {
+        "start": 309.7,
+        "end": 311.4,
+        "text": "pour les entretiens d’embauche."
+      },
+      {
+        "start": 311.4,
+        "end": 313.533,
+        "text": "Ces frais étaient à notre charge."
+      },
+      {
+        "start": 313.633,
+        "end": 315.666,
+        "text": "Il fallait aussi prévoir le cas"
+      },
+      {
+        "start": 315.666,
+        "end": 318.866,
+        "text": "où le nouvel emploi se trouvait ailleurs"
+      },
+      {
+        "start": 318.866,
+        "end": 319.8,
+        "text": "que dans la ville de résidence."
+      },
+      {
+        "start": 320.066,
+        "end": 322.7,
+        "text": "Il fallait couvrir une partie des frais,"
+      },
+      {
+        "start": 322.7,
+        "end": 325.466,
+        "text": "comme les nuits d’hôtel"
+      },
+      {
+        "start": 325.466,
+        "end": 329.066,
+        "text": "ou le loyer d’un appartement plus cher."
+      },
+      {
+        "start": 330.533,
+        "end": 334.9,
+        "text": "Vingt-quatre ans auparavant,"
+      },
+      {
+        "start": 334.9,
+        "end": 336.066,
+        "text": "le groupe taïwanais Acer"
+      },
+      {
+        "start": 336.1,
+        "end": 338.266,
+        "text": "avait racheté la société américaine Kangdian."
+      },
+      {
+        "start": 341.2,
+        "end": 342.033,
+        "text": "Peu après,"
+      },
+      {
+        "start": 342.033,
+        "end": 345.033,
+        "text": "la société rachetée a subi une grave pénurie de talents."
+      },
+      {
+        "start": 345.466,
+        "end": 348.533,
+        "text": "De nombreux cadres et chercheurs sont partis."
+      },
+      {
+        "start": 349.033,
+        "end": 353.033,
+        "text": "Acer manquait de dirigeants expérimentés à l’international"
+      },
+      {
+        "start": 353.2,
+        "end": 354.866,
+        "text": "et ne pouvait pas combler le vide."
+      },
+      {
+        "start": 355.4,
+        "end": 359.266,
+        "text": "Au cours des trois années suivantes, il a perdu 500 millions de dollars."
+      },
+      {
+        "start": 360.1,
+        "end": 364.3,
+        "text": "En 1989, Acer a dû se désengager,"
+      },
+      {
+        "start": 364.3,
+        "end": 367.233,
+        "text": "consacrant l’échec de l’acquisition."
+      },
+      {
+        "start": 370.9,
+        "end": 372.266,
+        "text": "Autre exemple cité dans le film,"
+      },
+      {
+        "start": 372.433,
+        "end": 377.1,
+        "text": "le rachat de Rolls-Royce par BMW en 1997."
+      },
+      {
+        "start": 377.533,
+        "end": 380.2,
+        "text": "Mais en raison de conflits dans les méthodes de gestion,"
+      },
+      {
+        "start": 380.333,
+        "end": 384.833,
+        "text": "de nombreux collaborateurs clés et hauts dirigeants sont partis"
+      },
+      {
+        "start": 384.866,
+        "end": 386.8,
+        "text": "chercher de meilleures perspectives."
+      },
+      {
+        "start": 387.033,
+        "end": 388.533,
+        "text": "Selon le reportage,"
+      },
+      {
+        "start": 388.533,
+        "end": 392.0,
+        "text": "BMW a subi une perte de 5,4 milliards de dollars"
+      },
+      {
+        "start": 392.0,
+        "end": 393.533,
+        "text": "en revendant Rolls-Royce,"
+      },
+      {
+        "start": 393.666,
+        "end": 396.2,
+        "text": "se débarrassant ainsi de ce dossier épineux."
+      },
+      {
+        "start": 401.9,
+        "end": 403.533,
+        "text": "En septembre 2008,"
+      },
+      {
+        "start": 403.666,
+        "end": 406.033,
+        "text": "La peur a englouti Wall Street."
+      },
+      {
+        "start": 406.433,
+        "end": 409.333,
+        "text": "Après la faillite de l'ancienne banque d'investissement Lehman Brothers,"
+      },
+      {
+        "start": 409.5,
+        "end": 411.3,
+        "text": "ses activités en Asie et en Europe"
+      },
+      {
+        "start": 411.4,
+        "end": 414.533,
+        "text": "sont reprises par le japonais Nomura Securities."
+      },
+      {
+        "start": 414.933,
+        "end": 416.6,
+        "text": "Pour fidéliser les talents,"
+      },
+      {
+        "start": 416.666,
+        "end": 418.9,
+        "text": "Nomura s’engage pendant deux ans"
+      },
+      {
+        "start": 419.0,
+        "end": 422.433,
+        "text": "à maintenir les salaires et primes de centaines d’anciens de Lehman"
+      },
+      {
+        "start": 422.6,
+        "end": 425.933,
+        "text": "à leur plus haut niveau d’avant-crise."
+      },
+      {
+        "start": 426.266,
+        "end": 429.133,
+        "text": "Les bonus étaient énormes."
+      },
+      {
+        "start": 429.833,
+        "end": 432.833,
+        "text": "Nomura a ainsi retenu ces collaborateurs,"
+      },
+      {
+        "start": 432.9,
+        "end": 435.6,
+        "text": "Mais cela a également entraîné une augmentation significative des coûts."
+      },
+      {
+        "start": 436.033,
+        "end": 437.6,
+        "text": "Pour l’exercice 2009,"
+      },
+      {
+        "start": 437.8,
+        "end": 442.333,
+        "text": "le ratio rémunérations sur bénéfices de Nomura a augmenté,"
+      },
+      {
+        "start": 442.466,
+        "end": 445.6,
+        "text": "Ce taux était nettement supérieur à la moyenne du secteur."
+      },
+      {
+        "start": 446.733,
+        "end": 450.466,
+        "text": "Comment les entreprises devraient-elles attirer les talents"
+      },
+      {
+        "start": 450.5,
+        "end": 452.0,
+        "text": "et les fidéliser ?"
+      }
+    ],
+    "ID": [
+      {
+        "start": 5.8,
+        "end": 10.033,
+        "text": "Pada tahun dua ribu empat, TCL mengakuisisi merek lama Eropa Thomson."
+      },
+      {
+        "start": 10.033,
+        "end": 11.266,
+        "text": "bisnis TV berwarna."
+      },
+      {
+        "start": 11.633,
+        "end": 15.1,
+        "text": "itu menjadi produsen TV berwarna terbesar di dunia."
+      },
+      {
+        "start": 15.866,
+        "end": 17.1,
+        "text": "Tapi setelah kegembiraan,"
+      },
+      {
+        "start": 17.266,
+        "end": 21.0,
+        "text": "TCL serasa menelan tulang yang keras."
+      },
+      {
+        "start": 21.7,
+        "end": 23.733,
+        "text": "Rasa sakit internasionalisasi"
+      },
+      {
+        "start": 23.733,
+        "end": 26.033,
+        "text": "terkonsentrasi dan sangat tercermin."
+      },
+      {
+        "start": 27.8,
+        "end": 29.9,
+        "text": "Pada suatu hari di bulan Agustus tahun dua ribu enam,"
+      },
+      {
+        "start": 30.133,
+        "end": 33.1,
+        "text": "dua tahun setelah TCL mengakuisisi Thomson,"
+      },
+      {
+        "start": 33.433,
+        "end": 35.666,
+        "text": "Li Dongsheng pergi ke Paris secara khusus"
+      },
+      {
+        "start": 36.066,
+        "end": 38.7,
+        "text": "untuk memecahkan masalah personel yang paling pelik,"
+      },
+      {
+        "start": 38.866,
+        "end": 40.1,
+        "text": "dia bahkan harus melakukannya"
+      },
+      {
+        "start": 40.1,
+        "end": 43.4,
+        "text": "ia bahkan harus mendatangi kantor Menteri Perindustrian Prancis."
+      },
+      {
+        "start": 43.933,
+        "end": 47.033,
+        "text": "Kenapa dia tidak bisa mentransfer seseorang dari tim asli saja?"
+      },
+      {
+        "start": 47.3,
+        "end": 48.633,
+        "text": "memindahkannya?"
+      },
+      {
+        "start": 49.066,
+        "end": 50.533,
+        "text": "Hal ini untuk menyesuaikan dengan aturan."
+      },
+      {
+        "start": 53.3,
+        "end": 55.7,
+        "text": "untuk membangun tim manajemen yang unggul."
+      },
+      {
+        "start": 55.866,
+        "end": 58.466,
+        "text": "setelah perusahaan mengalami baptisan M&A,"
+      },
+      {
+        "start": 58.466,
+        "end": 59.866,
+        "text": "adalah tugas utama."
+      },
+      {
+        "start": 60.4,
+        "end": 62.433,
+        "text": "Namun bagi perusahaan,"
+      },
+      {
+        "start": 62.533,
+        "end": 64.0,
+        "text": "integrasi sumber daya manusia"
+      },
+      {
+        "start": 64.0,
+        "end": 68.433,
+        "text": "dibandingkan dengan integrasi bisnis, integrasi manajemen,"
+      },
+      {
+        "start": 68.433,
+        "end": 69.833,
+        "text": "jauh lebih sulit."
+      },
+      {
+        "start": 70.333,
+        "end": 70.933,
+        "text": "Karena"
+      },
+      {
+        "start": 70.933,
+        "end": 75.3,
+        "text": "itu melibatkan psikologi individu, nilai-nilai, budaya,"
+      },
+      {
+        "start": 75.4,
+        "end": 79.2,
+        "text": "dan peraturan perundang-undangan, serta faktor tidak berwujud lainnya."
+      },
+      {
+        "start": 84.2,
+        "end": 86.533,
+        "text": "Yang membuat Li Dongsheng bingung adalah itu"
+      },
+      {
+        "start": 86.733,
+        "end": 90.333,
+        "text": "beberapa peraturan yang tidak dia ketahui sebelum merger,"
+      },
+      {
+        "start": 90.333,
+        "end": 92.1,
+        "text": "atau bahkan aturan yang tidak terucapkan."
+      },
+      {
+        "start": 93.3,
+        "end": 98.933,
+        "text": "Menghadapi kerugian hampir dua miliar yuan per tahun pada tahun dua ribu lima,"
+      },
+      {
+        "start": 99.3,
+        "end": 102.9,
+        "text": "Tian Sheng harus merestrukturisasi bisnisnya di Eropa."
+      },
+      {
+        "start": 102.9,
+        "end": 107.4,
+        "text": "Salah satu isi inti dari rencana tersebut adalah memberhentikan staf."
+      },
+      {
+        "start": 108.266,
+        "end": 110.866,
+        "text": "Namun, yang tidak dia duga adalah hal itu"
+      },
+      {
+        "start": 111.1,
+        "end": 115.6,
+        "text": "memberhentikan karyawan di Prancis bukanlah hal yang mudah."
+      },
+      {
+        "start": 116.066,
+        "end": 117.033,
+        "text": "Secara logika,"
+      },
+      {
+        "start": 117.7,
+        "end": 119.0,
+        "text": "Saya memecat sebagian besar karyawan,"
+      },
+      {
+        "start": 119.0,
+        "end": 121.033,
+        "text": "Aku akan memberimu upah yang berat,"
+      },
+      {
+        "start": 121.9,
+        "end": 124.1,
+        "text": "dan saya menyimpan beberapa di antaranya."
+      },
+      {
+        "start": 124.1,
+        "end": 127.133,
+        "text": "Bukankah itu akan mulus?"
+      },
+      {
+        "start": 127.2,
+        "end": 129.2,
+        "text": "Namun dalam aturan yang tidak terucapkan,"
+      },
+      {
+        "start": 129.2,
+        "end": 131.2,
+        "text": "dia tidak mengizinkannya."
+      },
+      {
+        "start": 132.333,
+        "end": 134.833,
+        "text": "Dia berkata jika Anda ingin mempekerjakan beberapa dari mereka,"
+      },
+      {
+        "start": 135.3,
+        "end": 137.866,
+        "text": "Anda harus mempekerjakan mereka terlebih dahulu."
+      },
+      {
+        "start": 137.866,
+        "end": 141.866,
+        "text": "mereka yang kesulitan mendapatkan pekerjaan."
+      },
+      {
+        "start": 142.3,
+        "end": 142.833,
+        "text": "Dalam hal ini,"
+      },
+      {
+        "start": 142.833,
+        "end": 143.333,
+        "text": "itu artinya"
+      },
+      {
+        "start": 143.333,
+        "end": 145.733,
+        "text": "Saya harus mempekerjakan orang-orang yang paling tidak kompetitif."
+      },
+      {
+        "start": 147.733,
+        "end": 151.4,
+        "text": "Pemerintah Perancis mewajibkan perusahaan untuk melindungi kelompok lemah."
+      },
+      {
+        "start": 151.8,
+        "end": 153.266,
+        "text": "Oleh karena itu, orang lanjut usia, orang sakit,"
+      },
+      {
+        "start": 153.266,
+        "end": 155.133,
+        "text": "tidak bisa diberhentikan."
+      },
+      {
+        "start": 155.433,
+        "end": 159.333,
+        "text": "hanya karyawan yang paling berharga dan cakap yang dapat diberhentikan."
+      },
+      {
+        "start": 161.633,
+        "end": 165.9,
+        "text": "yang justru TCL berada dalam situasi putus asa."
+      },
+      {
+        "start": 165.9,
+        "end": 168.1,
+        "text": "alat tawar-menawar yang paling penting."
+      },
+      {
+        "start": 169.1,
+        "end": 170.866,
+        "text": "Perjalanan Li Dongsheng ke Prancis"
+      },
+      {
+        "start": 171.133,
+        "end": 172.833,
+        "text": "bisakah dia mendapatkan"
+      },
+      {
+        "start": 172.833,
+        "end": 175.466,
+        "text": "mendapat perlakuan khusus?"
+      },
+      {
+        "start": 178.133,
+        "end": 179.8,
+        "text": "Dia bilang dia mengerti perasaanku,"
+      },
+      {
+        "start": 180.1,
+        "end": 183.3,
+        "text": "tapi dia tidak bisa membiarkanku melakukan itu."
+      },
+      {
+        "start": 184.333,
+        "end": 185.533,
+        "text": "Saya bilang tidak ada larangan hukum."
+      },
+      {
+        "start": 185.533,
+        "end": 186.866,
+        "text": "Dia mengatakan tidak ada undang-undang seperti itu,"
+      },
+      {
+        "start": 186.866,
+        "end": 188.033,
+        "text": "Namun jika Anda melakukannya,"
+      },
+      {
+        "start": 188.066,
+        "end": 189.4,
+        "text": "kamu akan mendapat banyak masalah."
+      },
+      {
+        "start": 193.033,
+        "end": 193.833,
+        "text": "Li Dongsheng"
+      },
+      {
+        "start": 193.833,
+        "end": 197.333,
+        "text": "Untuk mempertahankan karyawan yang sangat dibutuhkan TCL Thomson,"
+      },
+      {
+        "start": 197.633,
+        "end": 199.833,
+        "text": "menghadap dinding besi sistem"
+      },
+      {
+        "start": 199.833,
+        "end": 201.8,
+        "text": "dan ketidakmampuan menteri untuk melakukannya,"
+      },
+      {
+        "start": 202.0,
+        "end": 204.4,
+        "text": "Dia membuat keputusan yang berani."
+      },
+      {
+        "start": 204.633,
+        "end": 208.433,
+        "text": "Setiap orang diberi kompensasi."
+      },
+      {
+        "start": 208.9,
+        "end": 209.666,
+        "text": "lalu mulai ulang"
+      },
+      {
+        "start": 209.666,
+        "end": 211.333,
+        "text": "dia mendirikan perusahaan baru"
+      },
+      {
+        "start": 211.433,
+        "end": 212.8,
+        "text": "dan memulai bisnis dari awal."
+      },
+      {
+        "start": 214.333,
+        "end": 215.133,
+        "text": "Pada saat itu,"
+      },
+      {
+        "start": 215.2,
+        "end": 219.266,
+        "text": "Sistem manajemen penjualan Eropa TCL Thomson"
+      },
+      {
+        "start": 219.266,
+        "end": 221.266,
+        "text": "dikelola oleh empat ratus lima puluh karyawan."
+      },
+      {
+        "start": 221.8,
+        "end": 223.1,
+        "text": "Keputusan Li Dongsheng"
+      },
+      {
+        "start": 223.133,
+        "end": 227.2,
+        "text": "berarti dia harus membayar biaya berat sebesar empat ratus lima puluh itu."
+      },
+      {
+        "start": 227.333,
+        "end": 229.0,
+        "text": "dan memecat mereka semua."
+      },
+      {
+        "start": 229.333,
+        "end": 231.4,
+        "text": "dan kemudian memulai kembali bisnisnya."
+      },
+      {
+        "start": 231.533,
+        "end": 234.233,
+        "text": "Pekerjakan kembali karyawan yang berguna."
+      },
+      {
+        "start": 234.933,
+        "end": 237.9,
+        "text": "Kami memutuskan untuk memberikan empat ratus lima puluh orang ini"
+      },
+      {
+        "start": 238.0,
+        "end": 239.633,
+        "text": "kami memberi mereka semua upah yang berat."
+      },
+      {
+        "start": 240.066,
+        "end": 242.933,
+        "text": "dan kemudian mempekerjakan kembali tiga puluh dari mereka."
+      },
+      {
+        "start": 243.333,
+        "end": 244.2,
+        "text": "Dengan melakukan ini,"
+      },
+      {
+        "start": 244.2,
+        "end": 247.133,
+        "text": "ini bukan hanya tentang memecat orang,"
+      },
+      {
+        "start": 247.4,
+        "end": 248.4,
+        "text": "tapi juga"
+      },
+      {
+        "start": 248.433,
+        "end": 249.066,
+        "text": "menggunakan yang baru"
+      },
+      {
+        "start": 249.066,
+        "end": 251.466,
+        "text": "model pengelolaan tanpa batas dan terpusat ini"
+      },
+      {
+        "start": 251.666,
+        "end": 254.6,
+        "text": "untuk mendukung bisnis dengan skala serupa."
+      },
+      {
+        "start": 254.866,
+        "end": 257.333,
+        "text": "Kami hanya membutuhkan begitu banyak orang."
+      },
+      {
+        "start": 257.866,
+        "end": 259.266,
+        "text": "yang memberi banyak tekanan pada saya."
+      },
+      {
+        "start": 259.6,
+        "end": 260.833,
+        "text": "Pada saat itu,"
+      },
+      {
+        "start": 260.833,
+        "end": 266.8,
+        "text": "kami mengambil banyak tabungan kami"
+      },
+      {
+        "start": 267.1,
+        "end": 270.633,
+        "text": "untuk melengkapinya."
+      },
+      {
+        "start": 272.066,
+        "end": 275.266,
+        "text": "Akhirnya, TCL membayar hingga dua ratus tujuh puluh juta euro"
+      },
+      {
+        "start": 275.266,
+        "end": 278.433,
+        "text": "dibayar hingga dua ratus tujuh puluh juta euro."
+      },
+      {
+        "start": 278.8,
+        "end": 282.666,
+        "text": "Sebagian besar untuk biaya relokasi karyawan."
+      },
+      {
+        "start": 283.1,
+        "end": 286.9,
+        "text": "Biaya rata-rata PHK melebihi seratus ribu euro."
+      },
+      {
+        "start": 289.433,
+        "end": 292.1,
+        "text": "Bukan sekedar kompensasi gaji,"
+      },
+      {
+        "start": 292.1,
+        "end": 294.733,
+        "text": "yang berarti bantuan untuk mencari pekerjaan baru."
+      },
+      {
+        "start": 294.733,
+        "end": 295.5,
+        "text": "pekerjaan."
+      },
+      {
+        "start": 295.5,
+        "end": 299.066,
+        "text": "Mungkin juga ada karyawan yang ingin memulai perusahaannya sendiri."
+      },
+      {
+        "start": 299.066,
+        "end": 303.7,
+        "text": "jadi Anda harus bisa mendedikasikan sejumlah dana untuk membantu mereka"
+      },
+      {
+        "start": 303.7,
+        "end": 305.333,
+        "text": "untuk memulai perusahaan mereka sendiri."
+      },
+      {
+        "start": 305.666,
+        "end": 309.7,
+        "text": "Ketika orang mencari pekerjaan, Anda perlu memberikan subsidi kepada mereka."
+      },
+      {
+        "start": 309.7,
+        "end": 311.4,
+        "text": "untuk pergi wawancara."
+      },
+      {
+        "start": 311.4,
+        "end": 313.533,
+        "text": "jadi Anda perlu membayar untuk bagian itu."
+      },
+      {
+        "start": 313.633,
+        "end": 315.666,
+        "text": "Anda perlu memperhitungkannya"
+      },
+      {
+        "start": 315.666,
+        "end": 318.866,
+        "text": "jika mereka menemukan pekerjaan di lokasi lain selain kota"
+      },
+      {
+        "start": 318.866,
+        "end": 319.8,
+        "text": "di mana mereka tinggal."
+      },
+      {
+        "start": 320.066,
+        "end": 322.7,
+        "text": "Anda perlu memberi kompensasi untuk sebagian."
+      },
+      {
+        "start": 322.7,
+        "end": 325.466,
+        "text": "fakta bahwa mereka akan menginap di hotel"
+      },
+      {
+        "start": 325.466,
+        "end": 329.066,
+        "text": "atau mereka perlu menyewa apartemen yang lebih mahal."
+      },
+      {
+        "start": 330.533,
+        "end": 334.9,
+        "text": "Dua puluh empat tahun yang lalu, Grup Hon Hai Taiwan,"
+      },
+      {
+        "start": 334.9,
+        "end": 336.066,
+        "text": "Grup Hong Ji"
+      },
+      {
+        "start": 336.1,
+        "end": 338.266,
+        "text": "mengakuisisi Conopco Amerika."
+      },
+      {
+        "start": 341.2,
+        "end": 342.033,
+        "text": "Segera setelah itu,"
+      },
+      {
+        "start": 342.033,
+        "end": 345.033,
+        "text": "ada krisis bakat yang serius di ConEd."
+      },
+      {
+        "start": 345.466,
+        "end": 348.533,
+        "text": "manajer dan peneliti benar-benar tersesat."
+      },
+      {
+        "start": 349.033,
+        "end": 353.033,
+        "text": "sementara Hong Ji tidak memiliki bakat manajemen perusahaan internasional,"
+      },
+      {
+        "start": 353.2,
+        "end": 354.866,
+        "text": "dan tidak bisa mengisi kesenjangan tersebut."
+      },
+      {
+        "start": 355.4,
+        "end": 359.266,
+        "text": "Dalam tiga tahun berikutnya, ia merugi lima ratus juta dolar."
+      },
+      {
+        "start": 360.1,
+        "end": 364.3,
+        "text": "Pada tahun sembilan belas delapan puluh sembilan, Hong Ji harus menarik investasinya"
+      },
+      {
+        "start": 364.3,
+        "end": 367.233,
+        "text": "untuk menyatakan kegagalan merger."
+      },
+      {
+        "start": 370.9,
+        "end": 372.266,
+        "text": "Secara kebetulan,"
+      },
+      {
+        "start": 372.433,
+        "end": 377.1,
+        "text": "Pada tahun sembilan belas sembilan puluh tujuh, BMW mengakuisisi Rolls-Royce."
+      },
+      {
+        "start": 377.533,
+        "end": 380.2,
+        "text": "Namun karena adanya konflik dalam metode pengelolaan,"
+      },
+      {
+        "start": 380.333,
+        "end": 384.833,
+        "text": "sejumlah besar talenta inti dan personel manajemen senior tersisa."
+      },
+      {
+        "start": 384.866,
+        "end": 386.8,
+        "text": "mencari prospek yang lebih baik."
+      },
+      {
+        "start": 387.033,
+        "end": 388.533,
+        "text": "Hasil akhirnya adalah itu"
+      },
+      {
+        "start": 388.533,
+        "end": 392.0,
+        "text": "BMW menjual Rolls-Royce dengan kerugian lima koma empat miliar dolar,"
+      },
+      {
+        "start": 392.0,
+        "end": 393.533,
+        "text": "menjual Rolls-Royce."
+      },
+      {
+        "start": 393.666,
+        "end": 396.2,
+        "text": "dan membuang kentang panas ini."
+      },
+      {
+        "start": 401.9,
+        "end": 403.533,
+        "text": "Pada bulan September dua puluh delapan,"
+      },
+      {
+        "start": 403.666,
+        "end": 406.033,
+        "text": "Ketakutan melanda Wall Street."
+      },
+      {
+        "start": 406.433,
+        "end": 409.333,
+        "text": "Setelah kebangkrutan bank investasi lama Lehman Brothers,"
+      },
+      {
+        "start": 409.5,
+        "end": 411.3,
+        "text": "bisnis Asia dan Eropa"
+      },
+      {
+        "start": 411.4,
+        "end": 414.533,
+        "text": "diakuisisi oleh Nomura Securities dari Jepang."
+      },
+      {
+        "start": 414.933,
+        "end": 416.6,
+        "text": "Untuk mempertahankan bakat,"
+      },
+      {
+        "start": 416.666,
+        "end": 418.9,
+        "text": "Nomura berjanji dalam waktu dua tahun,"
+      },
+      {
+        "start": 419.0,
+        "end": 422.433,
+        "text": "ratusan gaji dan bonus mantan karyawan Lehman"
+      },
+      {
+        "start": 422.6,
+        "end": 425.933,
+        "text": "mempertahankan tingkat tertinggi sebelum krisis keuangan."
+      },
+      {
+        "start": 426.266,
+        "end": 429.133,
+        "text": "Bonus yang tinggi sangat mencengangkan."
+      },
+      {
+        "start": 429.833,
+        "end": 432.833,
+        "text": "Pendekatan Nomura memang mempertahankan bakat,"
+      },
+      {
+        "start": 432.9,
+        "end": 435.6,
+        "text": "tetapi juga menyebabkan peningkatan biaya yang signifikan."
+      },
+      {
+        "start": 436.033,
+        "end": 437.6,
+        "text": "Pada tahun anggaran dua ribu sembilan,"
+      },
+      {
+        "start": 437.8,
+        "end": 442.333,
+        "text": "Kompensasi Nomura sebagai persentase keuntungan meningkat sebesar"
+      },
+      {
+        "start": 442.466,
+        "end": 445.6,
+        "text": "yang jauh lebih tinggi dari rata-rata industri."
+      },
+      {
+        "start": 446.733,
+        "end": 450.466,
+        "text": "Bagaimana seharusnya perusahaan menarik talenta"
+      },
+      {
+        "start": 450.5,
+        "end": 452.0,
+        "text": "dan mempertahankan bakat?"
+      }
+    ],
+    "LAO": [
+      {
+        "start": 5.8,
+        "end": 10.033,
+        "text": "ໃນສອງພັນແລະສີ່, TCL ໄດ້ຊື້ຍີ່ຫໍ້ເກົ່າຂອງເອີຣົບ Thomson."
+      },
+      {
+        "start": 10.033,
+        "end": 11.266,
+        "text": "ທຸລະກິດໂທລະພາບສີ."
+      },
+      {
+        "start": 11.633,
+        "end": 15.1,
+        "text": "ມັນໄດ້ກາຍເປັນຜູ້ຜະລິດໂທລະພາບສີທີ່ໃຫຍ່ທີ່ສຸດຂອງໂລກ."
+      },
+      {
+        "start": 15.866,
+        "end": 17.1,
+        "text": "ແຕ່ຫຼັງຈາກຄວາມຕື່ນເຕັ້ນ,"
+      },
+      {
+        "start": 17.266,
+        "end": 21.0,
+        "text": "TCL ຮູ້ສຶກຄືກັບກືນກະດູກແຂງ."
+      },
+      {
+        "start": 21.7,
+        "end": 23.733,
+        "text": "ຄວາມເຈັບປວດຂອງການເປັນສາກົນ"
+      },
+      {
+        "start": 23.733,
+        "end": 26.033,
+        "text": "ມີຄວາມເຂັ້ມຂຸ້ນແລະສະທ້ອນໃຫ້ເຫັນຢ່າງແຂງແຮງ."
+      },
+      {
+        "start": 27.8,
+        "end": 29.9,
+        "text": "ມື້ຫນຶ່ງໃນເດືອນສິງຫາສອງພັນຫົກ,"
+      },
+      {
+        "start": 30.133,
+        "end": 33.1,
+        "text": "ສອງປີຫຼັງຈາກ TCL ໄດ້ມາ Thomson,"
+      },
+      {
+        "start": 33.433,
+        "end": 35.666,
+        "text": "Li Dongsheng ໄປປາຣີໂດຍສະເພາະ"
+      },
+      {
+        "start": 36.066,
+        "end": 38.7,
+        "text": "ເພື່ອ​ແກ້​ໄຂ​ບັນ​ຫາ​ບຸກ​ຄະ​ລາ​ກອນ thorny ທີ່​ສຸດ​,"
+      },
+      {
+        "start": 38.866,
+        "end": 40.1,
+        "text": "ລາວກໍ່ຕ້ອງ"
+      },
+      {
+        "start": 40.1,
+        "end": 43.4,
+        "text": "ລາວຍັງຕ້ອງໄປຫາຫ້ອງການຂອງລັດຖະມົນຕີອຸດສາຫະກໍາຝຣັ່ງ."
+      },
+      {
+        "start": 43.933,
+        "end": 47.033,
+        "text": "ເປັນຫຍັງລາວຈຶ່ງບໍ່ສາມາດໂອນຄົນຈາກທີມຕົ້ນສະບັບໄດ້?"
+      },
+      {
+        "start": 47.3,
+        "end": 48.633,
+        "text": "ໂອນໃຫ້ເຂົາ?"
+      },
+      {
+        "start": 49.066,
+        "end": 50.533,
+        "text": "ນີ້ແມ່ນການປັບຕົວເຂົ້າກັບກົດລະບຽບ."
+      },
+      {
+        "start": 53.3,
+        "end": 55.7,
+        "text": "ເພື່ອສ້າງທີມງານຄຸ້ມຄອງທີ່ດີເລີດ."
+      },
+      {
+        "start": 55.866,
+        "end": 58.466,
+        "text": "ຫຼັງຈາກວິສາຫະກິດໄດ້ປະສົບກັບບັບຕິສະມາຂອງ M&A,"
+      },
+      {
+        "start": 58.466,
+        "end": 59.866,
+        "text": "ເປັນວຽກຕົ້ນຕໍ."
+      },
+      {
+        "start": 60.4,
+        "end": 62.433,
+        "text": "ຢ່າງໃດກໍຕາມ, ສໍາລັບວິສາຫະກິດ,"
+      },
+      {
+        "start": 62.533,
+        "end": 64.0,
+        "text": "ການເຊື່ອມໂຍງຊັບພະຍາກອນມະນຸດ"
+      },
+      {
+        "start": 64.0,
+        "end": 68.433,
+        "text": "ເມື່ອ​ທຽບ​ໃສ່​ການ​ເຊື່ອມ​ໂຍງ​ທຸ​ລະ​ກິດ​, ການ​ເຊື່ອມ​ໂຍງ​ການ​ຄຸ້ມ​ຄອງ​,"
+      },
+      {
+        "start": 68.433,
+        "end": 69.833,
+        "text": "ແມ່ນມີຄວາມຫຍຸ້ງຍາກຫຼາຍ."
+      },
+      {
+        "start": 70.333,
+        "end": 70.933,
+        "text": "ເນື່ອງຈາກວ່າ"
+      },
+      {
+        "start": 70.933,
+        "end": 75.3,
+        "text": "ມັນກ່ຽວຂ້ອງກັບຈິດຕະວິທະຍາຂອງບຸກຄົນ, ຄຸນຄ່າ, ວັດທະນະທໍາ,"
+      },
+      {
+        "start": 75.4,
+        "end": 79.2,
+        "text": "ແລະກົດໝາຍ ແລະ ລະບຽບການ, ແລະປັດໃຈທີ່ບໍ່ມີຕົວຕົນອື່ນໆ."
+      },
+      {
+        "start": 84.2,
+        "end": 86.533,
+        "text": "ສິ່ງ​ທີ່​ເຮັດ​ໃຫ້ Li Dongsheng ງຶດ​ງໍ້​ນັ້ນ​ແມ່ນ"
+      },
+      {
+        "start": 86.733,
+        "end": 90.333,
+        "text": "ກົດລະບຽບບາງຢ່າງທີ່ລາວບໍ່ຮູ້ກ່ອນການລວມຕົວ,"
+      },
+      {
+        "start": 90.333,
+        "end": 92.1,
+        "text": "ຫຼືແມ່ນແຕ່ກົດລະບຽບທີ່ບໍ່ໄດ້ເວົ້າ."
+      },
+      {
+        "start": 93.3,
+        "end": 98.933,
+        "text": "ປະ​ເຊີນ​ກັບ​ການ​ສູນ​ເສຍ​ເກືອບ​ສອງ​ຕື້​ຢວນ​ຕໍ່​ປີ​ໃນ​ສອງ​ພັນ​ຫ້າ​,"
+      },
+      {
+        "start": 99.3,
+        "end": 102.9,
+        "text": "Tian Sheng ຕ້ອງໄດ້ປັບໂຄງສ້າງທຸລະກິດເອີຣົບຂອງລາວ."
+      },
+      {
+        "start": 102.9,
+        "end": 107.4,
+        "text": "ໜຶ່ງ​ໃນ​ເນື້ອ​ໃນ​ຫຼັກ​ຂອງ​ແຜນການ​ແມ່ນ​ການ​ປົດ​ພະນັກງານ."
+      },
+      {
+        "start": 108.266,
+        "end": 110.866,
+        "text": "ຢ່າງໃດກໍຕາມ, ສິ່ງທີ່ລາວບໍ່ໄດ້ຄາດຫວັງແມ່ນສິ່ງນັ້ນ"
+      },
+      {
+        "start": 111.1,
+        "end": 115.6,
+        "text": "ການປົດພະນັກງານຢູ່ໃນປະເທດຝຣັ່ງແມ່ນເປັນເລື່ອງງ່າຍ."
+      },
+      {
+        "start": 116.066,
+        "end": 117.033,
+        "text": "ເວົ້າຢ່າງມີເຫດຜົນ,"
+      },
+      {
+        "start": 117.7,
+        "end": 119.0,
+        "text": "ຂ້ອຍໄລ່ພະນັກງານສ່ວນໃຫຍ່,"
+      },
+      {
+        "start": 119.0,
+        "end": 121.033,
+        "text": "ຂ້າ​ພະ​ເຈົ້າ​ຈະ​ໃຫ້​ທ່ານ​ຈ່າຍ​ຄ່າ​ຄວາມ​ຮຸນ​ແຮງ​,"
+      },
+      {
+        "start": 121.9,
+        "end": 124.1,
+        "text": "ແລະຂ້າພະເຈົ້າຮັກສາບາງສ່ວນຂອງພວກເຂົາ."
+      },
+      {
+        "start": 124.1,
+        "end": 127.133,
+        "text": "ມັນຈະບໍ່ກ້ຽງບໍ?"
+      },
+      {
+        "start": 127.2,
+        "end": 129.2,
+        "text": "ແຕ່ໃນກົດລະບຽບທີ່ບໍ່ໄດ້ເວົ້າ,"
+      },
+      {
+        "start": 129.2,
+        "end": 131.2,
+        "text": "ລາວບໍ່ອະນຸຍາດໃຫ້ມັນ."
+      },
+      {
+        "start": 132.333,
+        "end": 134.833,
+        "text": "ລາວເວົ້າວ່າຖ້າທ່ານຕ້ອງການຈ້າງພວກເຂົາບາງຄົນ,"
+      },
+      {
+        "start": 135.3,
+        "end": 137.866,
+        "text": "ທ່ານຕ້ອງຈ້າງພວກເຂົາກ່ອນ."
+      },
+      {
+        "start": 137.866,
+        "end": 141.866,
+        "text": "ຜູ້ທີ່ມີຄວາມຫຍຸ້ງຍາກໃນການຊອກຫາວຽກ."
+      },
+      {
+        "start": 142.3,
+        "end": 142.833,
+        "text": "ໃນກໍລະນີນີ້,"
+      },
+      {
+        "start": 142.833,
+        "end": 143.333,
+        "text": "ມັນຫມາຍຄວາມວ່າ"
+      },
+      {
+        "start": 143.333,
+        "end": 145.733,
+        "text": "ຂ້ອຍຕ້ອງຈ້າງຄົນທີ່ມີການແຂ່ງຂັນຫນ້ອຍທີ່ສຸດ."
+      },
+      {
+        "start": 147.733,
+        "end": 151.4,
+        "text": "ລັດຖະບານຝຣັ່ງຮຽກຮ້ອງໃຫ້ບໍລິສັດປົກປ້ອງຜູ້ອ່ອນແອ."
+      },
+      {
+        "start": 151.8,
+        "end": 153.266,
+        "text": "ເພາະສະນັ້ນ, ຜູ້ສູງອາຍຸ, ຜູ້ເຈັບປ່ວຍ,"
+      },
+      {
+        "start": 153.266,
+        "end": 155.133,
+        "text": "ບໍ່ສາມາດຖືກປົດອອກໄດ້."
+      },
+      {
+        "start": 155.433,
+        "end": 159.333,
+        "text": "ພຽງແຕ່ພະນັກງານທີ່ມີຄຸນຄ່າແລະມີຄວາມສາມາດທີ່ສຸດສາມາດຖືກປົດອອກ."
+      },
+      {
+        "start": 161.633,
+        "end": 165.9,
+        "text": "ເຊິ່ງແມ່ນ TCL ທີ່ຊັດເຈນຢູ່ໃນສະຖານະການ desperate."
+      },
+      {
+        "start": 165.9,
+        "end": 168.1,
+        "text": "ຊິບຕໍ່ລອງທີ່ສໍາຄັນທີ່ສຸດ."
+      },
+      {
+        "start": 169.1,
+        "end": 170.866,
+        "text": "ທ່ານ Li Dongsheng ເດີນທາງ​ໄປ​ຝຣັ່ງ"
+      },
+      {
+        "start": 171.133,
+        "end": 172.833,
+        "text": "ລາວສາມາດໄດ້ຮັບ"
+      },
+      {
+        "start": 172.833,
+        "end": 175.466,
+        "text": "ໄດ້ຮັບການປິ່ນປົວພິເສດບໍ?"
+      },
+      {
+        "start": 178.133,
+        "end": 179.8,
+        "text": "ລາວເວົ້າວ່າລາວເຂົ້າໃຈຄວາມຮູ້ສຶກຂອງຂ້ອຍ,"
+      },
+      {
+        "start": 180.1,
+        "end": 183.3,
+        "text": "ແຕ່ລາວບໍ່ສາມາດໃຫ້ຂ້ອຍເຮັດແນວນັ້ນໄດ້."
+      },
+      {
+        "start": 184.333,
+        "end": 185.533,
+        "text": "ຂ້ອຍເວົ້າວ່າບໍ່ມີຂໍ້ຫ້າມທາງກົດໝາຍ."
+      },
+      {
+        "start": 185.533,
+        "end": 186.866,
+        "text": "ລາວ​ເວົ້າ​ວ່າ​ບໍ່​ມີ​ກົດ​ຫມາຍ​ດັ່ງ​ກ່າວ​,"
+      },
+      {
+        "start": 186.866,
+        "end": 188.033,
+        "text": "ແຕ່ຖ້າທ່ານເຮັດແນວນັ້ນ,"
+      },
+      {
+        "start": 188.066,
+        "end": 189.4,
+        "text": "ເຈົ້າຈະມີບັນຫາຫຼາຍ."
+      },
+      {
+        "start": 193.033,
+        "end": 193.833,
+        "text": "Li Dongsheng"
+      },
+      {
+        "start": 193.833,
+        "end": 197.333,
+        "text": "ເພື່ອຮັກສາພະນັກງານທີ່ TCL Thomson ຕ້ອງການແທ້ໆ,"
+      },
+      {
+        "start": 197.633,
+        "end": 199.833,
+        "text": "ປະເຊີນຫນ້າກັບກໍາແພງຫີນຂອງລະບົບ"
+      },
+      {
+        "start": 199.833,
+        "end": 201.8,
+        "text": "ແລະຄວາມບໍ່ສາມາດຂອງລັດຖະມົນຕີທີ່ຈະເຮັດແນວນັ້ນ,"
+      },
+      {
+        "start": 202.0,
+        "end": 204.4,
+        "text": "ລາວໄດ້ຕັດສິນໃຈຢ່າງກ້າຫານ."
+      },
+      {
+        "start": 204.633,
+        "end": 208.433,
+        "text": "ທຸກຄົນໄດ້ຮັບການຊົດເຊີຍ."
+      },
+      {
+        "start": 208.9,
+        "end": 209.666,
+        "text": "ແລະຫຼັງຈາກນັ້ນ restart"
+      },
+      {
+        "start": 209.666,
+        "end": 211.333,
+        "text": "ລາວສ້າງຕັ້ງບໍລິສັດໃຫມ່"
+      },
+      {
+        "start": 211.433,
+        "end": 212.8,
+        "text": "ແລະເລີ່ມທຸລະກິດຕັ້ງແຕ່ເລີ່ມຕົ້ນ."
+      },
+      {
+        "start": 214.333,
+        "end": 215.133,
+        "text": "ໃນເວລານັ້ນ,"
+      },
+      {
+        "start": 215.2,
+        "end": 219.266,
+        "text": "ລະບົບການຄຸ້ມຄອງການຂາຍເອີຣົບຂອງ TCL Thomson"
+      },
+      {
+        "start": 219.266,
+        "end": 221.266,
+        "text": "ໄດ້ຖືກຄຸ້ມຄອງໂດຍພະນັກງານສີ່ຮ້ອຍຫ້າສິບ."
+      },
+      {
+        "start": 221.8,
+        "end": 223.1,
+        "text": "ການຕັດສິນໃຈຂອງ Li Dongsheng"
+      },
+      {
+        "start": 223.133,
+        "end": 227.2,
+        "text": "ຫມາຍຄວາມວ່າລາວຕ້ອງຈ່າຍຄ່າຄວາມຮຸນແຮງຂອງສີ່ຮ້ອຍຫ້າສິບ."
+      },
+      {
+        "start": 227.333,
+        "end": 229.0,
+        "text": "ແລະ​ໄດ້​ຍິງ​ພວກ​ເຂົາ​ທັງ​ຫມົດ."
+      },
+      {
+        "start": 229.333,
+        "end": 231.4,
+        "text": "ແລະຫຼັງຈາກນັ້ນ restart ທຸລະກິດ."
+      },
+      {
+        "start": 231.533,
+        "end": 234.233,
+        "text": "ຈ້າງພະນັກງານທີ່ເປັນປະໂຫຍດ."
+      },
+      {
+        "start": 234.933,
+        "end": 237.9,
+        "text": "ພວກເຮົາຕັດສິນໃຈໃຫ້ສີ່ຮ້ອຍຫ້າສິບຄົນເຫຼົ່ານີ້"
+      },
+      {
+        "start": 238.0,
+        "end": 239.633,
+        "text": "ພວກ​ເຮົາ​ໄດ້​ໃຫ້​ເຂົາ​ເຈົ້າ​ຈ່າຍ​ຄ່າ​ຄວາມ​ຮຸນ​ແຮງ​ທັງ​ຫມົດ."
+      },
+      {
+        "start": 240.066,
+        "end": 242.933,
+        "text": "ແລະຫຼັງຈາກນັ້ນຈ້າງສາມສິບຂອງພວກເຂົາ."
+      },
+      {
+        "start": 243.333,
+        "end": 244.2,
+        "text": "ໂດຍການດໍາເນີນການນີ້,"
+      },
+      {
+        "start": 244.2,
+        "end": 247.133,
+        "text": "ມັນບໍ່ແມ່ນພຽງແຕ່ການປະຖິ້ມຄົນ,"
+      },
+      {
+        "start": 247.4,
+        "end": 248.4,
+        "text": "ແຕ່ຍັງ"
+      },
+      {
+        "start": 248.433,
+        "end": 249.066,
+        "text": "ການ​ນໍາ​ໃຊ້​ໃຫມ່​"
+      },
+      {
+        "start": 249.066,
+        "end": 251.466,
+        "text": "ຮູບ​ແບບ​ການ​ຄຸ້ມ​ຄອງ​ແບບ​ບໍ່​ມີ​ຂອບ​ເຂດ​ແລະ​ສູນ​ກາງ​ນີ້"
+      },
+      {
+        "start": 251.666,
+        "end": 254.6,
+        "text": "ເພື່ອສະຫນັບສະຫນູນທຸລະກິດຂະຫນາດທີ່ຄ້າຍຄືກັນ."
+      },
+      {
+        "start": 254.866,
+        "end": 257.333,
+        "text": "ພວກເຮົາຕ້ອງການຄົນຈໍານວນຫຼາຍເທົ່ານັ້ນ."
+      },
+      {
+        "start": 257.866,
+        "end": 259.266,
+        "text": "ເຊິ່ງເຮັດໃຫ້ຄວາມກົດດັນຫຼາຍຕໍ່ຂ້ອຍ."
+      },
+      {
+        "start": 259.6,
+        "end": 260.833,
+        "text": "ໃນເວລານັ້ນ,"
+      },
+      {
+        "start": 260.833,
+        "end": 266.8,
+        "text": "ພວກເຮົາໄດ້ເອົາເງິນຝາກປະຢັດຂອງພວກເຮົາຫຼາຍ"
+      },
+      {
+        "start": 267.1,
+        "end": 270.633,
+        "text": "ເພື່ອເສີມມັນ."
+      },
+      {
+        "start": 272.066,
+        "end": 275.266,
+        "text": "ໃນທີ່ສຸດ, TCL ຈ່າຍເຖິງສອງຮ້ອຍເຈັດສິບລ້ານເອີໂຣ"
+      },
+      {
+        "start": 275.266,
+        "end": 278.433,
+        "text": "ຈ່າຍເຖິງສອງຮ້ອຍເຈັດສິບລ້ານເອີໂຣ."
+      },
+      {
+        "start": 278.8,
+        "end": 282.666,
+        "text": "ສ່ວນຫຼາຍແມ່ນຄ່າໃຊ້ຈ່າຍໃນການຍົກຍ້າຍພະນັກງານ."
+      },
+      {
+        "start": 283.1,
+        "end": 286.9,
+        "text": "ຄ່າ​ໃຊ້​ຈ່າຍ​ສະ​ເລ່ຍ​ຂອງ​ການ​ປົດ​ຕໍາ​ແຫນ່ງ​ເກີນ​ຫນຶ່ງ​ຮ້ອຍ​ພັນ​ເອີ​ໂຣ​."
+      },
+      {
+        "start": 289.433,
+        "end": 292.1,
+        "text": "ມັນບໍ່ພຽງແຕ່ຄ່າຊົດເຊີຍເງິນເດືອນເທົ່ານັ້ນ,"
+      },
+      {
+        "start": 292.1,
+        "end": 294.733,
+        "text": "ຊຶ່ງຫມາຍຄວາມວ່າການຊ່ວຍເຫຼືອເພື່ອຊອກຫາວຽກເຮັດງານທໍາໃຫມ່."
+      },
+      {
+        "start": 294.733,
+        "end": 295.5,
+        "text": "ວຽກ."
+      },
+      {
+        "start": 295.5,
+        "end": 299.066,
+        "text": "ອາດຈະມີພະນັກງານທີ່ຕ້ອງການເລີ່ມຕົ້ນບໍລິສັດຂອງຕົນເອງ."
+      },
+      {
+        "start": 299.066,
+        "end": 303.7,
+        "text": "ດັ່ງນັ້ນ, ເຈົ້າຈໍາເປັນຕ້ອງສາມາດອຸທິດເງິນຈໍານວນຫນຶ່ງເພື່ອຊ່ວຍເຂົາເຈົ້າ"
+      },
+      {
+        "start": 303.7,
+        "end": 305.333,
+        "text": "ເພື່ອເລີ່ມຕົ້ນບໍລິສັດຂອງຕົນເອງ."
+      },
+      {
+        "start": 305.666,
+        "end": 309.7,
+        "text": "ເມື່ອຄົນຊອກຫາວຽກເຮັດ, ເຈົ້າຕ້ອງອຸດໜູນເຂົາເຈົ້າ."
+      },
+      {
+        "start": 309.7,
+        "end": 311.4,
+        "text": "ໄປສໍາພາດ."
+      },
+      {
+        "start": 311.4,
+        "end": 313.533,
+        "text": "ດັ່ງນັ້ນທ່ານຈໍາເປັນຕ້ອງຈ່າຍສໍາລັບສ່ວນນັ້ນ."
+      },
+      {
+        "start": 313.633,
+        "end": 315.666,
+        "text": "ທ່ານຈໍາເປັນຕ້ອງຄໍານຶງເຖິງວ່າ"
+      },
+      {
+        "start": 315.666,
+        "end": 318.866,
+        "text": "ຖ້າພວກເຂົາຊອກຫາວຽກເຮັດຢູ່ບ່ອນອື່ນນອກເມືອງ"
+      },
+      {
+        "start": 318.866,
+        "end": 319.8,
+        "text": "ບ່ອນທີ່ພວກເຂົາອາໄສຢູ່."
+      },
+      {
+        "start": 320.066,
+        "end": 322.7,
+        "text": "ທ່ານຈໍາເປັນຕ້ອງຊົດເຊີຍສ່ວນຫນຶ່ງ."
+      },
+      {
+        "start": 322.7,
+        "end": 325.466,
+        "text": "ຄວາມຈິງທີ່ວ່າພວກເຂົາຈະຢູ່ໃນໂຮງແຮມ"
+      },
+      {
+        "start": 325.466,
+        "end": 329.066,
+        "text": "ຫຼືເຂົາເຈົ້າຈະຕ້ອງເຊົ່າອາພາດເມັນທີ່ມີລາຄາແພງກວ່າ."
+      },
+      {
+        "start": 330.533,
+        "end": 334.9,
+        "text": "ເມື່ອ 24 ປີ​ກ່ອນ, ກຸ່ມ​ບໍລິສັດ​ຮອນ​ໄຮ​ຂອງ​ໄຕ້​ຫວັນ,"
+      },
+      {
+        "start": 334.9,
+        "end": 336.066,
+        "text": "ກຸ່ມ Hong Ji"
+      },
+      {
+        "start": 336.1,
+        "end": 338.266,
+        "text": "ໄດ້ຊື້ Conopco ອາເມລິກາ."
+      },
+      {
+        "start": 341.2,
+        "end": 342.033,
+        "text": "ຫຼັງຈາກນັ້ນບໍ່ດົນ,"
+      },
+      {
+        "start": 342.033,
+        "end": 345.033,
+        "text": "ມີວິກິດການພອນສະຫວັນທີ່ຮ້າຍແຮງຢູ່ໃນ ConEd."
+      },
+      {
+        "start": 345.466,
+        "end": 348.533,
+        "text": "ຜູ້ຈັດການແລະນັກຄົ້ນຄວ້າໄດ້ສູນເສຍຢ່າງຈິງຈັງ."
+      },
+      {
+        "start": 349.033,
+        "end": 353.033,
+        "text": "ໃນ​ຂະ​ນະ​ທີ່ Hong Ji ຍັງ​ຂາດ​ພອນ​ສະ​ຫວັນ​ການ​ຄຸ້ມ​ຄອງ​ວິ​ສາ​ຫະ​ກິດ​ສາ​ກົນ​,"
+      },
+      {
+        "start": 353.2,
+        "end": 354.866,
+        "text": "ແລະບໍ່ສາມາດຕື່ມຊ່ອງຫວ່າງໄດ້."
+      },
+      {
+        "start": 355.4,
+        "end": 359.266,
+        "text": "ໃນສາມປີຂ້າງຫນ້າ, ມັນສູນເສຍຫ້າຮ້ອຍລ້ານໂດລາ."
+      },
+      {
+        "start": 360.1,
+        "end": 364.3,
+        "text": "ຮອດ​ສິບ​ເກົ້າ​ແປດ​ສິບ​ເກົ້າ, Hong Ji ຕ້ອງ​ຖອນ​ການ​ລົງ​ທຶນ"
+      },
+      {
+        "start": 364.3,
+        "end": 367.233,
+        "text": "ເພື່ອປະກາດຄວາມລົ້ມເຫຼວຂອງການລວມຕົວ."
+      },
+      {
+        "start": 370.9,
+        "end": 372.266,
+        "text": "ບັງເອີນ,"
+      },
+      {
+        "start": 372.433,
+        "end": 377.1,
+        "text": "ໃນສິບເກົ້າເກົ້າສິບເຈັດ, BMW ໄດ້ຊື້ Rolls-Royce."
+      },
+      {
+        "start": 377.533,
+        "end": 380.2,
+        "text": "​ແຕ່​ຍ້ອນ​ຄວາມ​ຂັດ​ແຍ່ງ​ກັນ​ໃນ​ວິທີ​ການ​ຄຸ້ມ​ຄອງ,"
+      },
+      {
+        "start": 380.333,
+        "end": 384.833,
+        "text": "ຈໍານວນຄົນທີ່ມີພອນສະຫວັນຫຼັກໆ ແລະບຸກຄະລາກອນບໍລິຫານລະດັບສູງປະໄວ້."
+      },
+      {
+        "start": 384.866,
+        "end": 386.8,
+        "text": "ຊອກຫາຄວາມສົດໃສດ້ານທີ່ດີກວ່າ."
+      },
+      {
+        "start": 387.033,
+        "end": 388.533,
+        "text": "ຜົນໄດ້ຮັບສຸດທ້າຍແມ່ນວ່າ"
+      },
+      {
+        "start": 388.533,
+        "end": 392.0,
+        "text": "BMW ຂາຍ Rolls-Royce ດ້ວຍການສູນເສຍ 5 ຈຸດ 4 ຕື້ໂດລາ,"
+      },
+      {
+        "start": 392.0,
+        "end": 393.533,
+        "text": "ຂາຍ Rolls-Royce."
+      },
+      {
+        "start": 393.666,
+        "end": 396.2,
+        "text": "ແລະຖິ້ມມັນຕົ້ນຮ້ອນນີ້."
+      },
+      {
+        "start": 401.9,
+        "end": 403.533,
+        "text": "ໃນເດືອນກັນຍາຊາວແປດ,"
+      },
+      {
+        "start": 403.666,
+        "end": 406.033,
+        "text": "ຄວາມຢ້ານກົວໄດ້ຄອບຄອງ Wall Street."
+      },
+      {
+        "start": 406.433,
+        "end": 409.333,
+        "text": "ຫລັງຈາກການລົ້ມລະລາຍຂອງທະນາຄານການລົງທຶນເກົ່າ Lehman Brothers."
+      },
+      {
+        "start": 409.5,
+        "end": 411.3,
+        "text": "ທຸລະກິດອາຊີ ແລະເອີຣົບ"
+      },
+      {
+        "start": 411.4,
+        "end": 414.533,
+        "text": "ໄດ້ມາໂດຍ Nomura Securities ຈາກຍີ່ປຸ່ນ."
+      },
+      {
+        "start": 414.933,
+        "end": 416.6,
+        "text": "ເພື່ອຮັກສາພອນສະຫວັນ,"
+      },
+      {
+        "start": 416.666,
+        "end": 418.9,
+        "text": "Nomura ສັນຍາວ່າພາຍໃນສອງປີ,"
+      },
+      {
+        "start": 419.0,
+        "end": 422.433,
+        "text": "ຫຼາຍຮ້ອຍຄົນຂອງອະດີດພະນັກງານ Lehman ເງິນເດືອນແລະໂບນັດ"
+      },
+      {
+        "start": 422.6,
+        "end": 425.933,
+        "text": "ຮັກສາຢູ່ໃນລະດັບສູງສຸດກ່ອນວິກິດການທາງດ້ານການເງິນ."
+      },
+      {
+        "start": 426.266,
+        "end": 429.133,
+        "text": "ເງິນໂບນັດສູງໄດ້ຢ່າງໜ້າຕື່ນຕາຕື່ນໃຈ."
+      },
+      {
+        "start": 429.833,
+        "end": 432.833,
+        "text": "ວິທີການຂອງ Nomura ໄດ້ຮັກສາຄວາມສາມາດ,"
+      },
+      {
+        "start": 432.9,
+        "end": 435.6,
+        "text": "ແຕ່ຍັງເຮັດໃຫ້ຄ່າໃຊ້ຈ່າຍເພີ່ມຂຶ້ນຢ່າງຫຼວງຫຼາຍ."
+      },
+      {
+        "start": 436.033,
+        "end": 437.6,
+        "text": "ໃນປີງົບປະມານສອງພັນເກົ້າ,"
+      },
+      {
+        "start": 437.8,
+        "end": 442.333,
+        "text": "ການຊົດເຊີຍຂອງ Nomura ເປັນສ່ວນຮ້ອຍຂອງກໍາໄລເພີ່ມຂຶ້ນໂດຍ"
+      },
+      {
+        "start": 442.466,
+        "end": 445.6,
+        "text": "ເຊິ່ງສູງກວ່າຄ່າສະເລ່ຍຂອງອຸດສາຫະກໍາ."
+      },
+      {
+        "start": 446.733,
+        "end": 450.466,
+        "text": "ບໍລິສັດຄວນດຶງດູດພອນສະຫວັນແນວໃດ"
+      },
+      {
+        "start": 450.5,
+        "end": 452.0,
+        "text": "ແລະຮັກສາພອນສະຫວັນ?"
+      }
+    ],
+    "UR": [
+      {
+        "start": 5.8,
+        "end": 10.033,
+        "text": "2004 میں ٹی سی ایل نے یورپ کے معروف پرانے برانڈ تھامسن کا"
+      },
+      {
+        "start": 10.033,
+        "end": 11.266,
+        "text": "رنگین ٹی وی کا کاروبار خرید لیا۔"
+      },
+      {
+        "start": 11.633,
+        "end": 15.1,
+        "text": "یہ دنیا کی سب سے بڑی رنگین ٹی وی بنانے والی کمپنی بن گئی۔"
+      },
+      {
+        "start": 15.866,
+        "end": 17.1,
+        "text": "لیکن جوش و خروش کے بعد،"
+      },
+      {
+        "start": 17.266,
+        "end": 21.0,
+        "text": "ٹی سی ایل کو اندازہ ہوا کہ یہ کتنا مشکل کام ہے۔"
+      },
+      {
+        "start": 21.7,
+        "end": 23.733,
+        "text": "عالمی منڈی میں قدم رکھنے کی مشکلات"
+      },
+      {
+        "start": 23.733,
+        "end": 26.033,
+        "text": "ایک ساتھ پوری شدت سے سامنے آئیں۔"
+      },
+      {
+        "start": 27.8,
+        "end": 29.9,
+        "text": "اگست 2006 میں ایک دن،"
+      },
+      {
+        "start": 30.133,
+        "end": 33.1,
+        "text": "ٹی سی ایل نے تھامسن کو حاصل کرنے کے دو سال بعد،"
+      },
+      {
+        "start": 33.433,
+        "end": 35.666,
+        "text": "لی ڈونگ شینگ خاص طور پر پیرس گئے"
+      },
+      {
+        "start": 36.066,
+        "end": 38.7,
+        "text": "تاکہ عملے کا سب سے پیچیدہ مسئلہ حل کریں۔"
+      },
+      {
+        "start": 38.866,
+        "end": 40.1,
+        "text": "انہیں تو یہاں تک کہ…"
+      },
+      {
+        "start": 40.1,
+        "end": 43.4,
+        "text": "فرانسیسی وزیر صنعت کے دفتر بھی جانا پڑا۔"
+      },
+      {
+        "start": 43.933,
+        "end": 47.033,
+        "text": "وہ پرانی ٹیم کے کسی رکن کو"
+      },
+      {
+        "start": 47.3,
+        "end": 48.633,
+        "text": "دوسری جگہ کیوں نہیں بھیج سکتے تھے؟"
+      },
+      {
+        "start": 49.066,
+        "end": 50.533,
+        "text": "مقامی ضابطوں کے مطابق چلنا ضروری تھا۔"
+      },
+      {
+        "start": 53.3,
+        "end": 55.7,
+        "text": "ایک عمدہ انتظامی ٹیم تشکیل دینا"
+      },
+      {
+        "start": 55.866,
+        "end": 58.466,
+        "text": "انضمام یا خریداری کے بعد"
+      },
+      {
+        "start": 58.466,
+        "end": 59.866,
+        "text": "سب سے پہلا کام ہے۔"
+      },
+      {
+        "start": 60.4,
+        "end": 62.433,
+        "text": "لیکن کمپنیوں کے لیے"
+      },
+      {
+        "start": 62.533,
+        "end": 64.0,
+        "text": "انسانی وسائل کو یکجا کرنا"
+      },
+      {
+        "start": 64.0,
+        "end": 68.433,
+        "text": "کاروبار اور انتظام کو یکجا کرنے سے"
+      },
+      {
+        "start": 68.433,
+        "end": 69.833,
+        "text": "کہیں زیادہ مشکل ہے۔"
+      },
+      {
+        "start": 70.333,
+        "end": 70.933,
+        "text": "کیونکہ"
+      },
+      {
+        "start": 70.933,
+        "end": 75.3,
+        "text": "اس میں انفرادی نفسیات، اقدار، ثقافت،"
+      },
+      {
+        "start": 75.4,
+        "end": 79.2,
+        "text": "قوانین، ضوابط اور دیگر غیر محسوس عوامل شامل ہیں۔"
+      },
+      {
+        "start": 84.2,
+        "end": 86.533,
+        "text": "لی ڈونگ شینگ کو حیرت ان ضابطوں پر تھی"
+      },
+      {
+        "start": 86.733,
+        "end": 90.333,
+        "text": "جن کا انہیں خریداری سے پہلے علم نہیں تھا،"
+      },
+      {
+        "start": 90.333,
+        "end": 92.1,
+        "text": "بلکہ کچھ تو غیر تحریری اصول تھے۔"
+      },
+      {
+        "start": 93.3,
+        "end": 98.933,
+        "text": "2005 میں تقریباً دو ارب یوآن کے سالانہ خسارے کی وجہ سے"
+      },
+      {
+        "start": 99.3,
+        "end": 102.9,
+        "text": "یورپی کاروبار کی تنظیم نو ضروری ہو گئی۔"
+      },
+      {
+        "start": 102.9,
+        "end": 107.4,
+        "text": "عملے میں کمی منصوبے کا اہم حصہ تھی۔"
+      },
+      {
+        "start": 108.266,
+        "end": 110.866,
+        "text": "مگر ان کے وہم و گمان میں بھی نہ تھا کہ"
+      },
+      {
+        "start": 111.1,
+        "end": 115.6,
+        "text": "فرانس میں ملازمین کو برطرف کرنا آسان نہیں تھا۔"
+      },
+      {
+        "start": 116.066,
+        "end": 117.033,
+        "text": "اصولاً تو"
+      },
+      {
+        "start": 117.7,
+        "end": 119.0,
+        "text": "میں بیشتر ملازمین کو فارغ کر دوں،"
+      },
+      {
+        "start": 119.0,
+        "end": 121.033,
+        "text": "انہیں ملازمت ختم ہونے کا معاوضہ دوں"
+      },
+      {
+        "start": 121.9,
+        "end": 124.1,
+        "text": "اور کچھ کو رکھ لوں،"
+      },
+      {
+        "start": 124.1,
+        "end": 127.133,
+        "text": "تو معاملہ آسانی سے حل ہو جانا چاہیے تھا۔"
+      },
+      {
+        "start": 127.2,
+        "end": 129.2,
+        "text": "مگر غیر تحریری اصولوں کے مطابق"
+      },
+      {
+        "start": 129.2,
+        "end": 131.2,
+        "text": "ایسا کرنے کی اجازت نہیں تھی۔"
+      },
+      {
+        "start": 132.333,
+        "end": 134.833,
+        "text": "انہوں نے کہا کہ اگر کچھ لوگوں کو رکھنا ہے"
+      },
+      {
+        "start": 135.3,
+        "end": 137.866,
+        "text": "تو پہلے انہیں ترجیح دیں"
+      },
+      {
+        "start": 137.866,
+        "end": 141.866,
+        "text": "جنہیں دوسری ملازمت ملنا مشکل ہوگا۔"
+      },
+      {
+        "start": 142.3,
+        "end": 142.833,
+        "text": "اس معاملے میں،"
+      },
+      {
+        "start": 142.833,
+        "end": 143.333,
+        "text": "اس کا مطلب ہے کہ"
+      },
+      {
+        "start": 143.333,
+        "end": 145.733,
+        "text": "مجھے وہی لوگ رکھنے ہوں گے جن کی ملازمت کے بازار میں مانگ سب سے کم ہے۔"
+      },
+      {
+        "start": 147.733,
+        "end": 151.4,
+        "text": "رپورٹ کے مطابق فرانسیسی حکومت کمزور ملازمین کا تحفظ چاہتی تھی۔"
+      },
+      {
+        "start": 151.8,
+        "end": 153.266,
+        "text": "چنانچہ عمر رسیدہ اور بیمار کارکنوں کو"
+      },
+      {
+        "start": 153.266,
+        "end": 155.133,
+        "text": "فارغ نہیں کیا جا سکتا تھا۔"
+      },
+      {
+        "start": 155.433,
+        "end": 159.333,
+        "text": "صرف سب سے قیمتی اور قابل ملازمین ہی نکالے جا سکتے تھے۔"
+      },
+      {
+        "start": 161.633,
+        "end": 165.9,
+        "text": "حالانکہ مشکل میں گھری ٹی سی ایل کا"
+      },
+      {
+        "start": 165.9,
+        "end": 168.1,
+        "text": "سب سے بڑا سہارا یہی لوگ تھے۔"
+      },
+      {
+        "start": 169.1,
+        "end": 170.866,
+        "text": "فرانس کے اس دورے میں"
+      },
+      {
+        "start": 171.133,
+        "end": 172.833,
+        "text": "کیا لی ڈونگ شینگ کو"
+      },
+      {
+        "start": 172.833,
+        "end": 175.466,
+        "text": "خصوصی رعایت مل سکے گی؟"
+      },
+      {
+        "start": 178.133,
+        "end": 179.8,
+        "text": "انہوں نے کہا کہ وہ میرے احساسات کو سمجھا،"
+      },
+      {
+        "start": 180.1,
+        "end": 183.3,
+        "text": "لیکن وہ مجھے ایسا کرنے نہیں دے سکتا تھا."
+      },
+      {
+        "start": 184.333,
+        "end": 185.533,
+        "text": "میں نے کہا کہ کوئی قانونی پابندی نہیں ہے."
+      },
+      {
+        "start": 185.533,
+        "end": 186.866,
+        "text": "انہوں نے کہا کہ اس طرح کا کوئی قانون نہیں تھا،"
+      },
+      {
+        "start": 186.866,
+        "end": 188.033,
+        "text": "لیکن اگر آپ ایسا کرتے ہیں،"
+      },
+      {
+        "start": 188.066,
+        "end": 189.4,
+        "text": "آپ کو بہت پریشانی ہوگی."
+      },
+      {
+        "start": 193.033,
+        "end": 193.833,
+        "text": "لی ڈونگ شینگ"
+      },
+      {
+        "start": 193.833,
+        "end": 197.333,
+        "text": "ٹی سی ایل تھامسن کے ضروری ملازمین کو برقرار رکھنا چاہتے تھے۔"
+      },
+      {
+        "start": 197.633,
+        "end": 199.833,
+        "text": "سخت ضابطوں کی وجہ سے"
+      },
+      {
+        "start": 199.833,
+        "end": 201.8,
+        "text": "وزیر بھی مدد نہ کر سکے،"
+      },
+      {
+        "start": 202.0,
+        "end": 204.4,
+        "text": "تو انہوں نے ایک جرات مندانہ فیصلہ کیا۔"
+      },
+      {
+        "start": 204.633,
+        "end": 208.433,
+        "text": "سب کو علیحدگی کا معاوضہ دیا"
+      },
+      {
+        "start": 208.9,
+        "end": 209.666,
+        "text": "اور نئے سرے سے آغاز کیا۔"
+      },
+      {
+        "start": 209.666,
+        "end": 211.333,
+        "text": "انہوں نے نئی کمپنی قائم کی"
+      },
+      {
+        "start": 211.433,
+        "end": 212.8,
+        "text": "اور کاروبار ازسرنو شروع کیا۔"
+      },
+      {
+        "start": 214.333,
+        "end": 215.133,
+        "text": "اس وقت،"
+      },
+      {
+        "start": 215.2,
+        "end": 219.266,
+        "text": "ٹی سی ایل تھامسن کا یورپی سیلز مینجمنٹ سسٹم"
+      },
+      {
+        "start": 219.266,
+        "end": 221.266,
+        "text": "چار سو پچاس ملازمین کی طرف سے منظم کیا گیا تھا."
+      },
+      {
+        "start": 221.8,
+        "end": 223.1,
+        "text": "لی ڈونگ شینگ کا فیصلہ"
+      },
+      {
+        "start": 223.133,
+        "end": 227.2,
+        "text": "کے تحت تمام 450 ملازمین کو علیحدگی کا معاوضہ دے کر"
+      },
+      {
+        "start": 227.333,
+        "end": 229.0,
+        "text": "سب کی ملازمت ختم کرنا تھی،"
+      },
+      {
+        "start": 229.333,
+        "end": 231.4,
+        "text": "پھر کاروبار دوبارہ شروع کر کے"
+      },
+      {
+        "start": 231.533,
+        "end": 234.233,
+        "text": "ضروری عملہ دوبارہ بھرتی کرنا تھا۔"
+      },
+      {
+        "start": 234.933,
+        "end": 237.9,
+        "text": "ہم نے ان 450 افراد کے بارے میں طے کیا"
+      },
+      {
+        "start": 238.0,
+        "end": 239.633,
+        "text": "کہ سب کو علیحدگی کا معاوضہ دیں گے۔"
+      },
+      {
+        "start": 240.066,
+        "end": 242.933,
+        "text": "پھر ان میں سے 30 کو دوبارہ رکھا۔"
+      },
+      {
+        "start": 243.333,
+        "end": 244.2,
+        "text": "اس اقدام کا مقصد"
+      },
+      {
+        "start": 244.2,
+        "end": 247.133,
+        "text": "صرف عملہ کم کرنا نہیں تھا،"
+      },
+      {
+        "start": 247.4,
+        "end": 248.4,
+        "text": "بلکہ"
+      },
+      {
+        "start": 248.433,
+        "end": 249.066,
+        "text": "نئے طریقے سے،"
+      },
+      {
+        "start": 249.066,
+        "end": 251.466,
+        "text": "سرحدوں سے بالاتر مرکزی انتظام کے ذریعے"
+      },
+      {
+        "start": 251.666,
+        "end": 254.6,
+        "text": "اسی حجم کا کاروبار چلانا بھی تھا۔"
+      },
+      {
+        "start": 254.866,
+        "end": 257.333,
+        "text": "ہمیں اتنے ہی لوگ درکار تھے۔"
+      },
+      {
+        "start": 257.866,
+        "end": 259.266,
+        "text": "جس نے مجھ پر بہت دباؤ ڈالا۔"
+      },
+      {
+        "start": 259.6,
+        "end": 260.833,
+        "text": "اس وقت،"
+      },
+      {
+        "start": 260.833,
+        "end": 266.8,
+        "text": "ہم نے اپنی بچت کا بڑا حصہ"
+      },
+      {
+        "start": 267.1,
+        "end": 270.633,
+        "text": "اس کمی کو پورا کرنے میں لگا دیا۔"
+      },
+      {
+        "start": 272.066,
+        "end": 275.266,
+        "text": "آخرکار ٹی سی ایل کا کل خرچ"
+      },
+      {
+        "start": 275.266,
+        "end": 278.433,
+        "text": "27 کروڑ یورو تک پہنچ گیا۔"
+      },
+      {
+        "start": 278.8,
+        "end": 282.666,
+        "text": "زیادہ تر رقم ملازمین کی بحالی پر خرچ ہوئی۔"
+      },
+      {
+        "start": 283.1,
+        "end": 286.9,
+        "text": "فی ملازم اوسط خرچ ایک لاکھ یورو سے زیادہ تھا۔"
+      },
+      {
+        "start": 289.433,
+        "end": 292.1,
+        "text": "صرف تنخواہ کا معاوضہ کافی نہیں تھا،"
+      },
+      {
+        "start": 292.1,
+        "end": 294.733,
+        "text": "نئی ملازمت ڈھونڈنے میں بھی"
+      },
+      {
+        "start": 294.733,
+        "end": 295.5,
+        "text": "مدد کرنا تھی۔"
+      },
+      {
+        "start": 295.5,
+        "end": 299.066,
+        "text": "اس کے علاوہ ایسے ملازمین بھی ہوسکتے ہیں جو اپنی کمپنیاں شروع کرنا چاہتے ہیں۔"
+      },
+      {
+        "start": 299.066,
+        "end": 303.7,
+        "text": "تو آپ کو ان کی مدد کرنے کے لئے کچھ فنڈز وقف کرنے کے قابل ہونا ضروری ہے"
+      },
+      {
+        "start": 303.7,
+        "end": 305.333,
+        "text": "اپنی کمپنیاں شروع کرنے کے لئے."
+      },
+      {
+        "start": 305.666,
+        "end": 309.7,
+        "text": "ملازمت تلاش کرنے والوں کو"
+      },
+      {
+        "start": 309.7,
+        "end": 311.4,
+        "text": "انٹرویو کے لیے سفر کا خرچ بھی دینا تھا۔"
+      },
+      {
+        "start": 311.4,
+        "end": 313.533,
+        "text": "یہ خرچ کمپنی کے ذمے تھا۔"
+      },
+      {
+        "start": 313.633,
+        "end": 315.666,
+        "text": "یہ بھی دیکھنا تھا کہ"
+      },
+      {
+        "start": 315.666,
+        "end": 318.866,
+        "text": "اگر نئی ملازمت کسی اور شہر میں ہو،"
+      },
+      {
+        "start": 318.866,
+        "end": 319.8,
+        "text": "جہاں وہ پہلے نہیں رہتے تھے،"
+      },
+      {
+        "start": 320.066,
+        "end": 322.7,
+        "text": "تو کچھ اخراجات کمپنی اٹھائے گی،"
+      },
+      {
+        "start": 322.7,
+        "end": 325.466,
+        "text": "مثلاً ہوٹل کا قیام"
+      },
+      {
+        "start": 325.466,
+        "end": 329.066,
+        "text": "یا زیادہ کرایے کا فلیٹ۔"
+      },
+      {
+        "start": 330.533,
+        "end": 334.9,
+        "text": "24 سال پہلے تائیوان کے"
+      },
+      {
+        "start": 334.9,
+        "end": 336.066,
+        "text": "ایسر گروپ نے"
+      },
+      {
+        "start": 336.1,
+        "end": 338.266,
+        "text": "امریکی کمپنی کانگ ڈیان خریدی۔"
+      },
+      {
+        "start": 341.2,
+        "end": 342.033,
+        "text": "کچھ ہی عرصے بعد"
+      },
+      {
+        "start": 342.033,
+        "end": 345.033,
+        "text": "اس کمپنی کو ماہر عملے کی شدید کمی کا سامنا ہوا۔"
+      },
+      {
+        "start": 345.466,
+        "end": 348.533,
+        "text": "بہت سے مینیجر اور محقق ملازمت چھوڑ گئے۔"
+      },
+      {
+        "start": 349.033,
+        "end": 353.033,
+        "text": "ایسر کے پاس بین الاقوامی انتظام کا تجربہ رکھنے والے لوگ کم تھے،"
+      },
+      {
+        "start": 353.2,
+        "end": 354.866,
+        "text": "اور وہ خلا نہیں پُر کر سکا"
+      },
+      {
+        "start": 355.4,
+        "end": 359.266,
+        "text": "اگلے تین سالوں میں اس نے 500 ملین ڈالر کھوئے۔"
+      },
+      {
+        "start": 360.1,
+        "end": 364.3,
+        "text": "1989 میں ایسر کو سرمایہ واپس نکالنا پڑا۔"
+      },
+      {
+        "start": 364.3,
+        "end": 367.233,
+        "text": "یوں یہ سودا ناکام رہا۔"
+      },
+      {
+        "start": 370.9,
+        "end": 372.266,
+        "text": "فلم میں ایک اور مثال دی گئی ہے۔"
+      },
+      {
+        "start": 372.433,
+        "end": 377.1,
+        "text": "1997 میں بی ایم ڈبلیو نے رولز رائس خریدی۔"
+      },
+      {
+        "start": 377.533,
+        "end": 380.2,
+        "text": "لیکن انتظامیہ کے طریقوں میں تنازعات کی وجہ سے،"
+      },
+      {
+        "start": 380.333,
+        "end": 384.833,
+        "text": "کئی اہم ماہرین اور اعلیٰ افسران کمپنی چھوڑ گئے،"
+      },
+      {
+        "start": 384.866,
+        "end": 386.8,
+        "text": "بہتر امکانات کی تلاش میں۔"
+      },
+      {
+        "start": 387.033,
+        "end": 388.533,
+        "text": "رپورٹ کے مطابق آخرکار"
+      },
+      {
+        "start": 388.533,
+        "end": 392.0,
+        "text": "بی ایم ڈبلیو نے 5 ارب 40 کروڑ ڈالر کے نقصان پر"
+      },
+      {
+        "start": 392.0,
+        "end": 393.533,
+        "text": "رولز رائس فروخت کی"
+      },
+      {
+        "start": 393.666,
+        "end": 396.2,
+        "text": "اور اس مشکل سے جان چھڑائی۔"
+      },
+      {
+        "start": 401.9,
+        "end": 403.533,
+        "text": "ستمبر 2008 میں"
+      },
+      {
+        "start": 403.666,
+        "end": 406.033,
+        "text": "خوف نے وال اسٹریٹ کو گھیر لیا۔"
+      },
+      {
+        "start": 406.433,
+        "end": 409.333,
+        "text": "پرانے سرمایہ کاری بینک لیمن برڈرز کے دیوالیہ ہونے کے بعد،"
+      },
+      {
+        "start": 409.5,
+        "end": 411.3,
+        "text": "اس کا ایشیائی اور یورپی کاروبار"
+      },
+      {
+        "start": 411.4,
+        "end": 414.533,
+        "text": "جاپان کی نومورا سیکیورٹیز نے خرید لیا۔"
+      },
+      {
+        "start": 414.933,
+        "end": 416.6,
+        "text": "ماہر عملے کو برقرار رکھنے کے لیے"
+      },
+      {
+        "start": 416.666,
+        "end": 418.9,
+        "text": "نومورا نے دو سال تک"
+      },
+      {
+        "start": 419.0,
+        "end": 422.433,
+        "text": "لیمن کے سیکڑوں سابق ملازمین کی تنخواہیں اور بونس"
+      },
+      {
+        "start": 422.6,
+        "end": 425.933,
+        "text": "بحران سے پہلے کی بلند ترین سطح پر رکھنے کا وعدہ کیا۔"
+      },
+      {
+        "start": 426.266,
+        "end": 429.133,
+        "text": "ان کے اعلی بونس حیرت انگیز تھے."
+      },
+      {
+        "start": 429.833,
+        "end": 432.833,
+        "text": "یوں نومورا اپنے ماہر ملازمین کو روکنے میں کامیاب ہوئی،"
+      },
+      {
+        "start": 432.9,
+        "end": 435.6,
+        "text": "لیکن اس سے اخراجات میں بھی نمایاں اضافہ ہوا۔"
+      },
+      {
+        "start": 436.033,
+        "end": 437.6,
+        "text": "مالی سال 2009 میں"
+      },
+      {
+        "start": 437.8,
+        "end": 442.333,
+        "text": "نومورا کے منافع کے مقابلے میں معاوضوں کا تناسب بڑھ گیا،"
+      },
+      {
+        "start": 442.466,
+        "end": 445.6,
+        "text": "جو صنعت کی اوسط سے بہت زیادہ تھی۔"
+      },
+      {
+        "start": 446.733,
+        "end": 450.466,
+        "text": "کمپنیاں باصلاحیت افراد کو کیسے راغب کریں"
+      },
+      {
+        "start": 450.5,
+        "end": 452.0,
+        "text": "اور انہیں اپنے ساتھ کیسے برقرار رکھیں؟"
+      }
+    ]
+  }
+}

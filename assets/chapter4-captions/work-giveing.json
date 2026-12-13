@@ -1,0 +1,4477 @@
+{
+  "meta": {
+    "defaultLanguage": "NONE",
+    "languages": {
+      "EN": "English",
+      "ZH": "中文",
+      "TH": "ไทย",
+      "FR": "Français",
+      "ID": "Bahasa Indonesia",
+      "LAO": "ລາວ",
+      "UR": "اردو"
+    },
+    "sourceFile": "18-布置工作五步法-CN.srt",
+    "translationStatus": "Draft translations aligned to EN cue times. Audio and language review pending."
+  },
+  "subtitles": {
+    "EN": [
+      {
+        "start": 0.133,
+        "end": 1.533,
+        "text": "Get the task right the first time."
+      },
+      {
+        "start": 1.7,
+        "end": 2.866,
+        "text": "Hello, everyone. I’m Dongdong."
+      },
+      {
+        "start": 2.866,
+        "end": 5.266,
+        "text": "Here’s the 37th key we’ve learned together."
+      },
+      {
+        "start": 5.566,
+        "end": 7.166,
+        "text": "Assigning a task in five steps."
+      },
+      {
+        "start": 7.333,
+        "end": 9.533,
+        "text": "This idea comes from Professor Bao Zheng’s course."
+      },
+      {
+        "start": 9.8,
+        "end": 11.7,
+        "text": "This model helps ensure employees"
+      },
+      {
+        "start": 11.7,
+        "end": 13.4,
+        "text": "complete their work as required,"
+      },
+      {
+        "start": 13.6,
+        "end": 16.066,
+        "text": "while also encouraging creativity and responsibility."
+      },
+      {
+        "start": 16.333,
+        "end": 18.733,
+        "text": "If you often have to redo work,"
+      },
+      {
+        "start": 18.9,
+        "end": 20.166,
+        "text": "whether you’re a manager or an employee,"
+      },
+      {
+        "start": 20.333,
+        "end": 21.766,
+        "text": "you can try this method."
+      },
+      {
+        "start": 22.066,
+        "end": 23.466,
+        "text": "First: explain the task."
+      },
+      {
+        "start": 23.466,
+        "end": 25.5,
+        "text": "Many Chinese managers stop right here."
+      },
+      {
+        "start": 25.5,
+        "end": 26.366,
+        "text": "They talk and talk,"
+      },
+      {
+        "start": 26.366,
+        "end": 27.166,
+        "text": "then ask,"
+      },
+      {
+        "start": 27.2,
+        "end": 28.066,
+        "text": "“Got it?”"
+      },
+      {
+        "start": 28.533,
+        "end": 29.733,
+        "text": "To assert their authority,"
+      },
+      {
+        "start": 29.733,
+        "end": 30.7,
+        "text": "they may add,"
+      },
+      {
+        "start": 30.7,
+        "end": 32.1,
+        "text": "“Don’t make me say it twice.”"
+      },
+      {
+        "start": 32.1,
+        "end": 32.733,
+        "text": "My goodness!"
+      },
+      {
+        "start": 32.733,
+        "end": 33.866,
+        "text": "That’s quite a display of authority!"
+      },
+      {
+        "start": 34.133,
+        "end": 36.5,
+        "text": "Second, ask the employee to explain the task back to you."
+      },
+      {
+        "start": 36.666,
+        "end": 38.466,
+        "text": "This ensures the information they received"
+      },
+      {
+        "start": 38.466,
+        "end": 40.333,
+        "text": "matches what you communicated."
+      },
+      {
+        "start": 40.533,
+        "end": 41.5,
+        "text": "Often,"
+      },
+      {
+        "start": 41.533,
+        "end": 43.366,
+        "text": "the manager gives a long formal brief,"
+      },
+      {
+        "start": 43.6,
+        "end": 45.266,
+        "text": "the employee remembers something quite different,"
+      },
+      {
+        "start": 45.366,
+        "end": 47.266,
+        "text": "and the final submission is something else entirely."
+      },
+      {
+        "start": 47.566,
+        "end": 49.133,
+        "text": "All the manager’s requirements have been cut away."
+      },
+      {
+        "start": 49.666,
+        "end": 51.166,
+        "text": "Third: ask about the purpose."
+      },
+      {
+        "start": 51.3,
+        "end": 53.8,
+        "text": "Tell the employee why the task needs to be done."
+      },
+      {
+        "start": 53.9,
+        "end": 55.766,
+        "text": "This helps them understand the purpose of their work."
+      },
+      {
+        "start": 56.1,
+        "end": 57.366,
+        "text": "It ensures the delivered result"
+      },
+      {
+        "start": 57.366,
+        "end": 58.933,
+        "text": "does not stray too far from the goal."
+      },
+      {
+        "start": 59.133,
+        "end": 62.1,
+        "text": "Say your manager asks you to summarize the June 18 sales campaign"
+      },
+      {
+        "start": 62.1,
+        "end": 63.666,
+        "text": "that just ended in five slides."
+      },
+      {
+        "start": 63.933,
+        "end": 66.4,
+        "text": "But suppose your manager will take those slides to a committee meeting"
+      },
+      {
+        "start": 66.4,
+        "end": 68.966,
+        "text": "to brief the general manager."
+      },
+      {
+        "start": 68.966,
+        "end": 70.066,
+        "text": "your attitude toward the task"
+      },
+      {
+        "start": 70.066,
+        "end": 70.866,
+        "text": "will definitely be different."
+      },
+      {
+        "start": 70.866,
+        "end": 72.5,
+        "text": "So will the quality."
+      },
+      {
+        "start": 72.766,
+        "end": 74.133,
+        "text": "Think that’s the end? There’s more."
+      },
+      {
+        "start": 74.133,
+        "end": 74.966,
+        "text": "The fourth point is"
+      },
+      {
+        "start": 75.333,
+        "end": 76.333,
+        "text": "to agree on boundaries."
+      },
+      {
+        "start": 76.766,
+        "end": 78.566,
+        "text": "During the process, which decisions"
+      },
+      {
+        "start": 78.566,
+        "end": 79.9,
+        "text": "can the employee make independently?"
+      },
+      {
+        "start": 79.9,
+        "end": 82.4,
+        "text": "Which ones must be approved by a manager?"
+      },
+      {
+        "start": 82.566,
+        "end": 84.0,
+        "text": "Who can they ask for help?"
+      },
+      {
+        "start": 84.2,
+        "end": 85.6,
+        "text": "When should they report"
+      },
+      {
+        "start": 85.6,
+        "end": 87.2,
+        "text": "progress to their manager?"
+      },
+      {
+        "start": 87.4,
+        "end": 88.866,
+        "text": "What standards must the work meet?"
+      },
+      {
+        "start": 88.866,
+        "end": 90.166,
+        "text": "What are the deadlines for each stage?"
+      },
+      {
+        "start": 90.166,
+        "end": 92.466,
+        "text": "These help manage the process more effectively."
+      },
+      {
+        "start": 92.933,
+        "end": 93.933,
+        "text": "And the final point:"
+      },
+      {
+        "start": 94.066,
+        "end": 95.266,
+        "text": "encourage initiative."
+      },
+      {
+        "start": 95.5,
+        "end": 96.9,
+        "text": "This is really important."
+      },
+      {
+        "start": 96.966,
+        "end": 100.7,
+        "text": "Try giving the employee decision-making authority and ask:"
+      },
+      {
+        "start": 101.0,
+        "end": 103.666,
+        "text": "If this task were entirely up to you,"
+      },
+      {
+        "start": 103.666,
+        "end": 104.6,
+        "text": "how would you handle it?"
+      },
+      {
+        "start": 104.933,
+        "end": 106.733,
+        "text": "Can you think of a better way?"
+      },
+      {
+        "start": 106.9,
+        "end": 107.466,
+        "text": "This approach"
+      },
+      {
+        "start": 107.466,
+        "end": 109.666,
+        "text": "helps develop employees’ creativity and autonomy."
+      },
+      {
+        "start": 110.2,
+        "end": 111.4,
+        "text": "Once you’ve worked through all five steps,"
+      },
+      {
+        "start": 111.5,
+        "end": 113.366,
+        "text": "everyone shares a clear understanding."
+      },
+      {
+        "start": 113.4,
+        "end": 114.5,
+        "text": "The final result"
+      },
+      {
+        "start": 114.5,
+        "end": 116.133,
+        "text": "should be what the manager wants,"
+      },
+      {
+        "start": 116.133,
+        "end": 117.6,
+        "text": "with little deviation."
+      },
+      {
+        "start": 117.8,
+        "end": 119.133,
+        "text": "Yet often,"
+      },
+      {
+        "start": 119.2,
+        "end": 121.9,
+        "text": "some managers only scold employees for lacking execution,"
+      },
+      {
+        "start": 121.9,
+        "end": 123.966,
+        "text": "without reflecting on their own communication."
+      },
+      {
+        "start": 124.266,
+        "end": 125.2,
+        "text": "Clarify the task,"
+      },
+      {
+        "start": 125.266,
+        "end": 126.166,
+        "text": "and avoid rework."
+      },
+      {
+        "start": 126.533,
+        "end": 127.1,
+        "text": "The team’s ability to carry out the work"
+      },
+      {
+        "start": 127.1,
+        "end": 128.133,
+        "text": "will naturally improve."
+      },
+      {
+        "start": 128.2,
+        "end": 129.266,
+        "text": "Some Chinese managers"
+      },
+      {
+        "start": 129.266,
+        "end": 131.4,
+        "text": "like to act mysterious,"
+      },
+      {
+        "start": 131.466,
+        "end": 132.9,
+        "text": "leaving their subordinates to guess what they mean."
+      },
+      {
+        "start": 133.333,
+        "end": 134.133,
+        "text": "That can do real harm."
+      },
+      {
+        "start": 134.866,
+        "end": 136.1,
+        "text": "Assigning a task in five steps."
+      },
+      {
+        "start": 136.1,
+        "end": 137.4,
+        "text": "This method isn’t just for managers;"
+      },
+      {
+        "start": 137.4,
+        "end": 139.1,
+        "text": "subordinates can use it in reverse, too."
+      },
+      {
+        "start": 139.1,
+        "end": 141.366,
+        "text": "If your manager hasn’t mastered this tool,"
+      },
+      {
+        "start": 141.5,
+        "end": 143.866,
+        "text": "you can ask clarifying questions in return."
+      },
+      {
+        "start": 143.933,
+        "end": 145.0,
+        "text": "As the saying goes,"
+      },
+      {
+        "start": 145.3,
+        "end": 147.0,
+        "text": "better to ask until your manager is annoyed"
+      },
+      {
+        "start": 147.0,
+        "end": 148.533,
+        "text": "than to redo the work and stay late."
+      },
+      {
+        "start": 148.6,
+        "end": 149.533,
+        "text": "Ask your manager:"
+      },
+      {
+        "start": 149.7,
+        "end": 150.966,
+        "text": "There are three things to confirm, right?"
+      },
+      {
+        "start": 151.066,
+        "end": 152.566,
+        "text": "When is the deadline?"
+      },
+      {
+        "start": 152.933,
+        "end": 154.8,
+        "text": "Let’s clarify the delivery standards."
+      },
+      {
+        "start": 154.933,
+        "end": 156.366,
+        "text": "What is the purpose of this task?"
+      },
+      {
+        "start": 156.5,
+        "end": 158.333,
+        "text": "Who can I ask for help?"
+      },
+      {
+        "start": 158.5,
+        "end": 160.966,
+        "text": "When should I update you on progress?"
+      },
+      {
+        "start": 161.266,
+        "end": 162.9,
+        "text": "Are there any matters"
+      },
+      {
+        "start": 162.9,
+        "end": 164.333,
+        "text": "I must report to you during the process?"
+      },
+      {
+        "start": 164.533,
+        "end": 165.533,
+        "text": "Once you’ve asked these questions,"
+      },
+      {
+        "start": 165.533,
+        "end": 166.866,
+        "text": "you should have the basics covered."
+      },
+      {
+        "start": 166.866,
+        "end": 168.366,
+        "text": "You’ll know where you stand."
+      },
+      {
+        "start": 168.866,
+        "end": 169.866,
+        "text": "Ask a few more times,"
+      },
+      {
+        "start": 169.866,
+        "end": 171.133,
+        "text": "and write the answers down."
+      },
+      {
+        "start": 171.266,
+        "end": 172.933,
+        "text": "Whatever your manager’s personality,"
+      },
+      {
+        "start": 173.066,
+        "end": 174.266,
+        "text": "whether or not they’re easy to approach,"
+      },
+      {
+        "start": 174.266,
+        "end": 175.8,
+        "text": "it never hurts to clarify."
+      },
+      {
+        "start": 176.133,
+        "end": 176.866,
+        "text": "Sometimes,"
+      },
+      {
+        "start": 176.866,
+        "end": 178.1,
+        "text": "it also protects you from blame."
+      },
+      {
+        "start": 178.333,
+        "end": 181.0,
+        "text": "Afterward, send a message summarizing the instructions,"
+      },
+      {
+        "start": 181.0,
+        "end": 181.866,
+        "text": "and keep a record."
+      },
+      {
+        "start": 182.133,
+        "end": 183.666,
+        "text": "That protects you, too."
+      },
+      {
+        "start": 184.166,
+        "end": 185.366,
+        "text": "I recommend that managers and employees"
+      },
+      {
+        "start": 185.366,
+        "end": 187.1,
+        "text": "both make good use of this simple model."
+      },
+      {
+        "start": 187.333,
+        "end": 188.733,
+        "text": "Ask more questions when something comes up."
+      },
+      {
+        "start": 188.866,
+        "end": 190.266,
+        "text": "Make sure you understand before you act."
+      },
+      {
+        "start": 190.7,
+        "end": 192.2,
+        "text": "Assigning a task in five steps."
+      },
+      {
+        "start": 192.2,
+        "end": 193.6,
+        "text": "to avoid rework."
+      },
+      {
+        "start": 194.0,
+        "end": 195.3,
+        "text": "Better to ask until your manager is annoyed"
+      },
+      {
+        "start": 195.3,
+        "end": 196.8,
+        "text": "than to redo work and stay late."
+      },
+      {
+        "start": 197.0,
+        "end": 197.7,
+        "text": "Learn one model,"
+      },
+      {
+        "start": 197.7,
+        "end": 198.533,
+        "text": "gain one more key."
+      },
+      {
+        "start": 198.866,
+        "end": 199.9,
+        "text": "Assigning a task in five steps."
+      },
+      {
+        "start": 199.9,
+        "end": 200.5,
+        "text": "This key"
+      },
+      {
+        "start": 200.5,
+        "end": 201.333,
+        "text": "is now yours to use."
+      },
+      {
+        "start": 201.333,
+        "end": 201.933,
+        "text": "Next, another model."
+      },
+      {
+        "start": 201.933,
+        "end": 203.966,
+        "text": "We’ll study the Five Whys method,"
+      },
+      {
+        "start": 204.266,
+        "end": 205.133,
+        "text": "asking why again and again"
+      },
+      {
+        "start": 205.2,
+        "end": 206.533,
+        "text": "to get to the root of a problem."
+      },
+      {
+        "start": 206.666,
+        "end": 208.7,
+        "text": "Follow us so you don’t miss the next one. See you!"
+      },
+      {
+        "start": 209.133,
+        "end": 210.9,
+        "text": "When Japanese managers assign a task…"
+      }
+    ],
+    "ZH": [
+      {
+        "start": 0.133,
+        "end": 1.533,
+        "text": "确保工作不返工"
+      },
+      {
+        "start": 1.7,
+        "end": 2.866,
+        "text": "大家好我是东东"
+      },
+      {
+        "start": 2.866,
+        "end": 5.266,
+        "text": "这是我们一起收获的第37把钥匙"
+      },
+      {
+        "start": 5.566,
+        "end": 7.166,
+        "text": "交代任务说5遍"
+      },
+      {
+        "start": 7.333,
+        "end": 9.533,
+        "text": "出自包政老师的课程分享"
+      },
+      {
+        "start": 9.8,
+        "end": 11.7,
+        "text": "这个模型确保员工按照"
+      },
+      {
+        "start": 11.7,
+        "end": 13.4,
+        "text": "要求完成工作的同时"
+      },
+      {
+        "start": 13.6,
+        "end": 16.066,
+        "text": "还能激发员工的创造性和责任感"
+      },
+      {
+        "start": 16.333,
+        "end": 18.733,
+        "text": "如果你经常遇到工作返工的情况"
+      },
+      {
+        "start": 18.9,
+        "end": 20.166,
+        "text": "不管是领导还是下属"
+      },
+      {
+        "start": 20.333,
+        "end": 21.766,
+        "text": "都可以试试这个方法"
+      },
+      {
+        "start": 22.066,
+        "end": 23.466,
+        "text": "第一遍交代任务"
+      },
+      {
+        "start": 23.466,
+        "end": 25.5,
+        "text": "很多中国的管理者到这就结束了"
+      },
+      {
+        "start": 25.5,
+        "end": 26.366,
+        "text": "叭叭叭说完"
+      },
+      {
+        "start": 26.366,
+        "end": 27.166,
+        "text": "问了一句"
+      },
+      {
+        "start": 27.2,
+        "end": 28.066,
+        "text": "记住了吗"
+      },
+      {
+        "start": 28.533,
+        "end": 29.733,
+        "text": "为了凸显自己的权威"
+      },
+      {
+        "start": 29.733,
+        "end": 30.7,
+        "text": "还会再加一句"
+      },
+      {
+        "start": 30.7,
+        "end": 32.1,
+        "text": "不要让我说第二遍"
+      },
+      {
+        "start": 32.1,
+        "end": 32.733,
+        "text": "我的天呐"
+      },
+      {
+        "start": 32.733,
+        "end": 33.866,
+        "text": "好大的官威啊"
+      },
+      {
+        "start": 34.133,
+        "end": 36.5,
+        "text": "第二遍让下属复述任务"
+      },
+      {
+        "start": 36.666,
+        "end": 38.466,
+        "text": "确保下属接收到的信息"
+      },
+      {
+        "start": 38.466,
+        "end": 40.333,
+        "text": "和你传达的是一致的"
+      },
+      {
+        "start": 40.533,
+        "end": 41.5,
+        "text": "很多时候啊"
+      },
+      {
+        "start": 41.533,
+        "end": 43.366,
+        "text": "领导传达的是出师表"
+      },
+      {
+        "start": 43.6,
+        "end": 45.266,
+        "text": "下属记住的是念奴娇"
+      },
+      {
+        "start": 45.366,
+        "end": 47.266,
+        "text": "最后交上来的是一剪梅"
+      },
+      {
+        "start": 47.566,
+        "end": 49.133,
+        "text": "领导的要求全剪没了"
+      },
+      {
+        "start": 49.666,
+        "end": 51.166,
+        "text": "第三遍询问目的"
+      },
+      {
+        "start": 51.3,
+        "end": 53.8,
+        "text": "告知下属做这件事情的目的是什么"
+      },
+      {
+        "start": 53.9,
+        "end": 55.766,
+        "text": "培养下属的这个工作目的性"
+      },
+      {
+        "start": 56.1,
+        "end": 57.366,
+        "text": "确保交付的结果呢"
+      },
+      {
+        "start": 57.366,
+        "end": 58.933,
+        "text": "不会偏离目标太多"
+      },
+      {
+        "start": 59.133,
+        "end": 62.1,
+        "text": "比如领导要你把刚刚结束的618项目啊"
+      },
+      {
+        "start": 62.1,
+        "end": 63.666,
+        "text": "写个5页的PPT总结"
+      },
+      {
+        "start": 63.933,
+        "end": 66.4,
+        "text": "但是如果你知道他是要去金管会"
+      },
+      {
+        "start": 66.4,
+        "end": 68.966,
+        "text": "拿着这一份报告去跟总经理汇报的"
+      },
+      {
+        "start": 68.966,
+        "end": 70.066,
+        "text": "那你做事的态度呢"
+      },
+      {
+        "start": 70.066,
+        "end": 70.866,
+        "text": "肯定不一样"
+      },
+      {
+        "start": 70.866,
+        "end": 72.5,
+        "text": "质量呢也自然不一样"
+      },
+      {
+        "start": 72.766,
+        "end": 74.133,
+        "text": "你以为到这就结束了吗"
+      },
+      {
+        "start": 74.133,
+        "end": 74.966,
+        "text": "还有第四点"
+      },
+      {
+        "start": 75.333,
+        "end": 76.333,
+        "text": "商定边界"
+      },
+      {
+        "start": 76.766,
+        "end": 78.566,
+        "text": "过程中有哪些事情是"
+      },
+      {
+        "start": 78.566,
+        "end": 79.9,
+        "text": "下属可以自己决定的"
+      },
+      {
+        "start": 79.9,
+        "end": 82.4,
+        "text": "有哪些事情必须是上级领导拍板的"
+      },
+      {
+        "start": 82.566,
+        "end": 84.0,
+        "text": "可以寻求谁的帮助"
+      },
+      {
+        "start": 84.2,
+        "end": 85.6,
+        "text": "过程中什么时候需要跟"
+      },
+      {
+        "start": 85.6,
+        "end": 87.2,
+        "text": "领导汇报一下任务的进度"
+      },
+      {
+        "start": 87.4,
+        "end": 88.866,
+        "text": "任务的交付标准和"
+      },
+      {
+        "start": 88.866,
+        "end": 90.166,
+        "text": "节点的边界等等等等"
+      },
+      {
+        "start": 90.166,
+        "end": 92.466,
+        "text": "这些都是为了更好的控制过程"
+      },
+      {
+        "start": 92.933,
+        "end": 93.933,
+        "text": "还有最后一点"
+      },
+      {
+        "start": 94.066,
+        "end": 95.266,
+        "text": "开拓思路"
+      },
+      {
+        "start": 95.5,
+        "end": 96.9,
+        "text": "这个真的很重要啊"
+      },
+      {
+        "start": 96.966,
+        "end": 100.7,
+        "text": "就是把决策权尝试着交给下属问他"
+      },
+      {
+        "start": 101.0,
+        "end": 103.666,
+        "text": "如果说这个事情完全由你自己去干"
+      },
+      {
+        "start": 103.666,
+        "end": 104.6,
+        "text": "你会怎么做"
+      },
+      {
+        "start": 104.933,
+        "end": 106.733,
+        "text": "还有没有什么更好的方法"
+      },
+      {
+        "start": 106.9,
+        "end": 107.466,
+        "text": "那这个呢"
+      },
+      {
+        "start": 107.466,
+        "end": 109.666,
+        "text": "可以培养下属的创新性和自主性"
+      },
+      {
+        "start": 110.2,
+        "end": 111.4,
+        "text": "5遍问完了"
+      },
+      {
+        "start": 111.5,
+        "end": 113.366,
+        "text": "信息就完全拉平了"
+      },
+      {
+        "start": 113.4,
+        "end": 114.5,
+        "text": "最终的结果呢"
+      },
+      {
+        "start": 114.5,
+        "end": 116.133,
+        "text": "肯定也是领导想要的"
+      },
+      {
+        "start": 116.133,
+        "end": 117.6,
+        "text": "基本上不会有差太多"
+      },
+      {
+        "start": 117.8,
+        "end": 119.133,
+        "text": "所以很多时候"
+      },
+      {
+        "start": 119.2,
+        "end": 121.9,
+        "text": "有些领导就知道骂下属没有执行力"
+      },
+      {
+        "start": 121.9,
+        "end": 123.966,
+        "text": "不反思自己的沟通能力"
+      },
+      {
+        "start": 124.266,
+        "end": 125.2,
+        "text": "任务说清楚"
+      },
+      {
+        "start": 125.266,
+        "end": 126.166,
+        "text": "工作不返工"
+      },
+      {
+        "start": 126.533,
+        "end": 127.1,
+        "text": "执行力呢"
+      },
+      {
+        "start": 127.1,
+        "end": 128.133,
+        "text": "自然就上来了"
+      },
+      {
+        "start": 128.2,
+        "end": 129.266,
+        "text": "中国的一些领导啊"
+      },
+      {
+        "start": 129.266,
+        "end": 131.4,
+        "text": "就很喜欢玩一些所谓的高深莫测"
+      },
+      {
+        "start": 131.466,
+        "end": 132.9,
+        "text": "让自己的下属去悟"
+      },
+      {
+        "start": 133.333,
+        "end": 134.133,
+        "text": "害人不浅"
+      },
+      {
+        "start": 134.866,
+        "end": 136.1,
+        "text": "交代任务说5遍"
+      },
+      {
+        "start": 136.1,
+        "end": 137.4,
+        "text": "不仅仅领导可以用"
+      },
+      {
+        "start": 137.4,
+        "end": 139.1,
+        "text": "下属也可以反向利用"
+      },
+      {
+        "start": 139.1,
+        "end": 141.366,
+        "text": "如果说你的领导不会掌握这个工具"
+      },
+      {
+        "start": 141.5,
+        "end": 143.866,
+        "text": "你作为下属可以反向多问几遍"
+      },
+      {
+        "start": 143.933,
+        "end": 145.0,
+        "text": "还是那句话啊"
+      },
+      {
+        "start": 145.3,
+        "end": 147.0,
+        "text": "宁愿问到领导烦"
+      },
+      {
+        "start": 147.0,
+        "end": 148.533,
+        "text": "不愿返工晚下班"
+      },
+      {
+        "start": 148.6,
+        "end": 149.533,
+        "text": "你就问领导"
+      },
+      {
+        "start": 149.7,
+        "end": 150.966,
+        "text": "一共3件事对吧"
+      },
+      {
+        "start": 151.066,
+        "end": 152.566,
+        "text": "要求节点是什么时候"
+      },
+      {
+        "start": 152.933,
+        "end": 154.8,
+        "text": "再明确一下交付标准是什么"
+      },
+      {
+        "start": 154.933,
+        "end": 156.366,
+        "text": "这件事的目的是什么"
+      },
+      {
+        "start": 156.5,
+        "end": 158.333,
+        "text": "这件事我能找谁帮忙吗"
+      },
+      {
+        "start": 158.5,
+        "end": 160.966,
+        "text": "大概什么时候需要跟您汇报一下进展"
+      },
+      {
+        "start": 161.266,
+        "end": 162.9,
+        "text": "过程中有什么事情是"
+      },
+      {
+        "start": 162.9,
+        "end": 164.333,
+        "text": "必须要向您报备的吗"
+      },
+      {
+        "start": 164.533,
+        "end": 165.533,
+        "text": "这样问完了"
+      },
+      {
+        "start": 165.533,
+        "end": 166.866,
+        "text": "基本上就差不多了"
+      },
+      {
+        "start": 166.866,
+        "end": 168.366,
+        "text": "你心中也有数了"
+      },
+      {
+        "start": 168.866,
+        "end": 169.866,
+        "text": "多问几遍"
+      },
+      {
+        "start": 169.866,
+        "end": 171.133,
+        "text": "拿小本本记下"
+      },
+      {
+        "start": 171.266,
+        "end": 172.933,
+        "text": "不管你的领导是什么性格"
+      },
+      {
+        "start": 173.066,
+        "end": 174.266,
+        "text": "爱不爱搭理人"
+      },
+      {
+        "start": 174.266,
+        "end": 175.8,
+        "text": "问清楚总没错的"
+      },
+      {
+        "start": 176.133,
+        "end": 176.866,
+        "text": "有些时候呢"
+      },
+      {
+        "start": 176.866,
+        "end": 178.1,
+        "text": "也是给自己免责"
+      },
+      {
+        "start": 178.333,
+        "end": 181.0,
+        "text": "问完了之后再发条消息备忘一下"
+      },
+      {
+        "start": 181.0,
+        "end": 181.866,
+        "text": "留个证据"
+      },
+      {
+        "start": 182.133,
+        "end": 183.666,
+        "text": "也是对自己的保护"
+      },
+      {
+        "start": 184.166,
+        "end": 185.366,
+        "text": "建议管理者和下属呢"
+      },
+      {
+        "start": 185.366,
+        "end": 187.1,
+        "text": "都用好这个简单的模型"
+      },
+      {
+        "start": 187.333,
+        "end": 188.733,
+        "text": "遇事多问几遍"
+      },
+      {
+        "start": 188.866,
+        "end": 190.266,
+        "text": "问清楚了再干"
+      },
+      {
+        "start": 190.7,
+        "end": 192.2,
+        "text": "交代事情说5遍"
+      },
+      {
+        "start": 192.2,
+        "end": 193.6,
+        "text": "确保工作不返工"
+      },
+      {
+        "start": 194.0,
+        "end": 195.3,
+        "text": "宁愿问到领导烦"
+      },
+      {
+        "start": 195.3,
+        "end": 196.8,
+        "text": "不愿返工晚下班"
+      },
+      {
+        "start": 197.0,
+        "end": 197.7,
+        "text": "学一个模型"
+      },
+      {
+        "start": 197.7,
+        "end": 198.533,
+        "text": "多一把钥匙"
+      },
+      {
+        "start": 198.866,
+        "end": 199.9,
+        "text": "交代事情说5遍"
+      },
+      {
+        "start": 199.9,
+        "end": 200.5,
+        "text": "这把钥匙呢"
+      },
+      {
+        "start": 200.5,
+        "end": 201.333,
+        "text": "就交付给你了"
+      },
+      {
+        "start": 201.333,
+        "end": 201.933,
+        "text": "下一个模型"
+      },
+      {
+        "start": 201.933,
+        "end": 203.966,
+        "text": "我们研究5why追问法"
+      },
+      {
+        "start": 204.266,
+        "end": 205.133,
+        "text": "刨根问底"
+      },
+      {
+        "start": 205.2,
+        "end": 206.533,
+        "text": "找到问题的本质"
+      },
+      {
+        "start": 206.666,
+        "end": 208.7,
+        "text": "点个关注不迷路再见"
+      },
+      {
+        "start": 209.133,
+        "end": 210.9,
+        "text": "日本领导交代任务说"
+      }
+    ],
+    "TH": [
+      {
+        "start": 0.133,
+        "end": 1.533,
+        "text": "ทำงานให้ถูกตั้งแต่ครั้งแรก"
+      },
+      {
+        "start": 1.7,
+        "end": 2.866,
+        "text": "สวัสดีครับ ผมตงตง"
+      },
+      {
+        "start": 2.866,
+        "end": 5.266,
+        "text": "นี่คือกุญแจที่ 37 ที่เราได้เรียนรู้ด้วยกัน"
+      },
+      {
+        "start": 5.566,
+        "end": 7.166,
+        "text": "การมอบหมายงานห้าขั้นตอน"
+      },
+      {
+        "start": 7.333,
+        "end": 9.533,
+        "text": "แนวคิดนี้มาจากวิชาของศาสตราจารย์เปาเจิ้ง"
+      },
+      {
+        "start": 9.8,
+        "end": 11.7,
+        "text": "วิธีนี้ช่วยให้พนักงาน"
+      },
+      {
+        "start": 11.7,
+        "end": 13.4,
+        "text": "ทำงานได้ตรงตามที่มอบหมาย"
+      },
+      {
+        "start": 13.6,
+        "end": 16.066,
+        "text": "ทั้งยังส่งเสริมความคิดสร้างสรรค์และความรับผิดชอบ"
+      },
+      {
+        "start": 16.333,
+        "end": 18.733,
+        "text": "ถ้าคุณต้องกลับมาแก้งานบ่อย ๆ"
+      },
+      {
+        "start": 18.9,
+        "end": 20.166,
+        "text": "ไม่ว่าคุณจะเป็นผู้บริหารหรือพนักงาน"
+      },
+      {
+        "start": 20.333,
+        "end": 21.766,
+        "text": "คุณสามารถทดลองวิธีนี้ได้"
+      },
+      {
+        "start": 22.066,
+        "end": 23.466,
+        "text": "ขั้นแรก อธิบายงานที่มอบหมาย"
+      },
+      {
+        "start": 23.466,
+        "end": 25.5,
+        "text": "หัวหน้าชาวจีนหลายคนหยุดอยู่แค่นี้"
+      },
+      {
+        "start": 25.5,
+        "end": 26.366,
+        "text": "พอสั่งงานเสร็จ"
+      },
+      {
+        "start": 26.366,
+        "end": 27.166,
+        "text": "แล้วถามว่า"
+      },
+      {
+        "start": 27.2,
+        "end": 28.066,
+        "text": "เข้าใจไหม?"
+      },
+      {
+        "start": 28.533,
+        "end": 29.733,
+        "text": "เพื่อยืนยันอํานาจของพวกเขา"
+      },
+      {
+        "start": 29.733,
+        "end": 30.7,
+        "text": "พวกเขาอาจเพิ่มอีกว่า"
+      },
+      {
+        "start": 30.7,
+        "end": 32.1,
+        "text": "อย่าให้ต้องพูดซ้ำอีกนะ"
+      },
+      {
+        "start": 32.1,
+        "end": 32.733,
+        "text": "โอ้โฮ!"
+      },
+      {
+        "start": 32.733,
+        "end": 33.866,
+        "text": "ช่างวางอำนาจเสียจริง!"
+      },
+      {
+        "start": 34.133,
+        "end": 36.5,
+        "text": "ขั้นที่สอง ให้ลูกน้องทวนสิ่งที่ได้รับมอบหมาย"
+      },
+      {
+        "start": 36.666,
+        "end": 38.466,
+        "text": "เพื่อตรวจสอบว่าสิ่งที่ลูกน้องเข้าใจ"
+      },
+      {
+        "start": 38.466,
+        "end": 40.333,
+        "text": "ตรงกับสิ่งที่คุณบอก"
+      },
+      {
+        "start": 40.533,
+        "end": 41.5,
+        "text": "หลายครั้ง"
+      },
+      {
+        "start": 41.533,
+        "end": 43.366,
+        "text": "หัวหน้าสั่งงานเสียยืดยาว"
+      },
+      {
+        "start": 43.6,
+        "end": 45.266,
+        "text": "ลูกน้องจำไปอีกอย่าง"
+      },
+      {
+        "start": 45.366,
+        "end": 47.266,
+        "text": "งานที่ส่งมาก็กลายเป็นอีกเรื่อง"
+      },
+      {
+        "start": 47.566,
+        "end": 49.133,
+        "text": "สิ่งที่หัวหน้าขอไว้หายไปหมดเลย"
+      },
+      {
+        "start": 49.666,
+        "end": 51.166,
+        "text": "ขั้นที่สาม ถามถึงจุดประสงค์"
+      },
+      {
+        "start": 51.3,
+        "end": 53.8,
+        "text": "อธิบายว่าทำไมต้องทำงานนี้"
+      },
+      {
+        "start": 53.9,
+        "end": 55.766,
+        "text": "เพื่อให้ลูกน้องเข้าใจเป้าหมายของงาน"
+      },
+      {
+        "start": 56.1,
+        "end": 57.366,
+        "text": "ผลงานที่ส่งมาจะได้"
+      },
+      {
+        "start": 57.366,
+        "end": 58.933,
+        "text": "ไม่เบี่ยงเบนจากเป้าหมายมากนัก"
+      },
+      {
+        "start": 59.133,
+        "end": 62.1,
+        "text": "เช่น หัวหน้าให้สรุปแคมเปญลดราคา 18 มิถุนายน"
+      },
+      {
+        "start": 62.1,
+        "end": 63.666,
+        "text": "ที่เพิ่งจบไปเป็นสไลด์ห้าหน้า"
+      },
+      {
+        "start": 63.933,
+        "end": 66.4,
+        "text": "แต่ถ้ารู้ว่าหัวหน้าจะนำรายงานนี้ไปที่ประชุม"
+      },
+      {
+        "start": 66.4,
+        "end": 68.966,
+        "text": "เพื่อรายงานต่อผู้จัดการใหญ่"
+      },
+      {
+        "start": 68.966,
+        "end": 70.066,
+        "text": "ท่าทีที่คุณมีต่องานนี้"
+      },
+      {
+        "start": 70.066,
+        "end": 70.866,
+        "text": "ย่อมต่างออกไป"
+      },
+      {
+        "start": 70.866,
+        "end": 72.5,
+        "text": "คุณภาพงานก็ย่อมต่างกันด้วย"
+      },
+      {
+        "start": 72.766,
+        "end": 74.133,
+        "text": "คิดว่าจบแค่นี้หรือ"
+      },
+      {
+        "start": 74.133,
+        "end": 74.966,
+        "text": "ข้อที่ 4 คือ"
+      },
+      {
+        "start": 75.333,
+        "end": 76.333,
+        "text": "ตกลงขอบเขตอำนาจตัดสินใจ"
+      },
+      {
+        "start": 76.766,
+        "end": 78.566,
+        "text": "ระหว่างทำงาน มีเรื่องใดบ้าง"
+      },
+      {
+        "start": 78.566,
+        "end": 79.9,
+        "text": "ที่ลูกน้องตัดสินใจเองได้"
+      },
+      {
+        "start": 79.9,
+        "end": 82.4,
+        "text": "เรื่องใดต้องให้หัวหน้าอนุมัติ"
+      },
+      {
+        "start": 82.566,
+        "end": 84.0,
+        "text": "ขอความช่วยเหลือจากใครได้บ้าง"
+      },
+      {
+        "start": 84.2,
+        "end": 85.6,
+        "text": "ควรรายงานความคืบหน้า"
+      },
+      {
+        "start": 85.6,
+        "end": 87.2,
+        "text": "ให้หัวหน้าทราบเมื่อใด"
+      },
+      {
+        "start": 87.4,
+        "end": 88.866,
+        "text": "ผลงานต้องผ่านเกณฑ์อะไรบ้าง"
+      },
+      {
+        "start": 88.866,
+        "end": 90.166,
+        "text": "แต่ละขั้นต้องเสร็จเมื่อไร"
+      },
+      {
+        "start": 90.166,
+        "end": 92.466,
+        "text": "ทั้งหมดนี้ช่วยให้ติดตามงานได้ดีขึ้น"
+      },
+      {
+        "start": 92.933,
+        "end": 93.933,
+        "text": "และขั้นสุดท้าย"
+      },
+      {
+        "start": 94.066,
+        "end": 95.266,
+        "text": "เปิดโอกาสให้คิดหาวิธีใหม่ ๆ"
+      },
+      {
+        "start": 95.5,
+        "end": 96.9,
+        "text": "นี่สําคัญมาก"
+      },
+      {
+        "start": 96.966,
+        "end": 100.7,
+        "text": "ลองให้อำนาจลูกน้องตัดสินใจ แล้วถามว่า"
+      },
+      {
+        "start": 101.0,
+        "end": 103.666,
+        "text": "ถ้าคุณตัดสินใจได้เองทั้งหมด"
+      },
+      {
+        "start": 103.666,
+        "end": 104.6,
+        "text": "คุณจะทําอย่างไร?"
+      },
+      {
+        "start": 104.933,
+        "end": 106.733,
+        "text": "คุณคิดวิธีที่ดีกว่านี้ได้มั้ย?"
+      },
+      {
+        "start": 106.9,
+        "end": 107.466,
+        "text": "แนวทางนี้"
+      },
+      {
+        "start": 107.466,
+        "end": 109.666,
+        "text": "ช่วยพัฒนาความคิดสร้างสรรค์และอิสระของพนักงาน"
+      },
+      {
+        "start": 110.2,
+        "end": 111.4,
+        "text": "เมื่อคุยกันครบห้าขั้น"
+      },
+      {
+        "start": 111.5,
+        "end": 113.366,
+        "text": "ทุกคนก็เข้าใจตรงกัน"
+      },
+      {
+        "start": 113.4,
+        "end": 114.5,
+        "text": "ผลงานที่ได้"
+      },
+      {
+        "start": 114.5,
+        "end": 116.133,
+        "text": "จะตรงกับที่หัวหน้าต้องการ"
+      },
+      {
+        "start": 116.133,
+        "end": 117.6,
+        "text": "หรือคลาดเคลื่อนเพียงเล็กน้อย"
+      },
+      {
+        "start": 117.8,
+        "end": 119.133,
+        "text": "แต่บางครั้ง"
+      },
+      {
+        "start": 119.2,
+        "end": 121.9,
+        "text": "หัวหน้าบางคนเอาแต่ตำหนิลูกน้องว่าทำงานไม่สำเร็จ"
+      },
+      {
+        "start": 121.9,
+        "end": 123.966,
+        "text": "โดยไม่ทบทวนว่าตัวเองสื่อสารชัดเจนหรือยัง"
+      },
+      {
+        "start": 124.266,
+        "end": 125.2,
+        "text": "เมื่อสั่งงานชัดเจน"
+      },
+      {
+        "start": 125.266,
+        "end": 126.166,
+        "text": "ก็ไม่ต้องกลับมาแก้งาน"
+      },
+      {
+        "start": 126.533,
+        "end": 127.1,
+        "text": "ความสามารถในการทำงานให้สำเร็จ"
+      },
+      {
+        "start": 127.1,
+        "end": 128.133,
+        "text": "ก็จะดีขึ้นเอง"
+      },
+      {
+        "start": 128.2,
+        "end": 129.266,
+        "text": "ผู้บริหารชาวจีนบางคน"
+      },
+      {
+        "start": 129.266,
+        "end": 131.4,
+        "text": "ชอบทำตัวลึกลับ"
+      },
+      {
+        "start": 131.466,
+        "end": 132.9,
+        "text": "ให้ลูกน้องเดาเอาเองว่าต้องการอะไร"
+      },
+      {
+        "start": 133.333,
+        "end": 134.133,
+        "text": "แบบนี้สร้างปัญหาได้มาก"
+      },
+      {
+        "start": 134.866,
+        "end": 136.1,
+        "text": "การมอบหมายงานห้าขั้นตอน"
+      },
+      {
+        "start": 136.1,
+        "end": 137.4,
+        "text": "หัวหน้าใช้วิธีนี้ได้"
+      },
+      {
+        "start": 137.4,
+        "end": 139.1,
+        "text": "ลูกน้องก็ใช้ได้โดยสลับบทบาทกัน"
+      },
+      {
+        "start": 139.1,
+        "end": 141.366,
+        "text": "ถ้าหัวหน้ายังใช้วิธีนี้ไม่คล่อง"
+      },
+      {
+        "start": 141.5,
+        "end": 143.866,
+        "text": "คุณก็ถามกลับให้ชัดเจนได้"
+      },
+      {
+        "start": 143.933,
+        "end": 145.0,
+        "text": "เหมือนที่พูดกันว่า"
+      },
+      {
+        "start": 145.3,
+        "end": 147.0,
+        "text": "ถามจนหัวหน้ารำคาญยังดีกว่า"
+      },
+      {
+        "start": 147.0,
+        "end": 148.533,
+        "text": "ต้องอยู่ดึกเพื่อแก้งาน"
+      },
+      {
+        "start": 148.6,
+        "end": 149.533,
+        "text": "ถามผู้จัดการของคุณว่า"
+      },
+      {
+        "start": 149.7,
+        "end": 150.966,
+        "text": "มีสามอย่างที่ต้องยืนยัน ใช่ไหม"
+      },
+      {
+        "start": 151.066,
+        "end": 152.566,
+        "text": "ต้องส่งงานเมื่อไร"
+      },
+      {
+        "start": 152.933,
+        "end": 154.8,
+        "text": "ขอทวนอีกครั้งว่าผลงานต้องผ่านเกณฑ์อะไรบ้าง"
+      },
+      {
+        "start": 154.933,
+        "end": 156.366,
+        "text": "เป้าหมายของงานนี้คืออะไร?"
+      },
+      {
+        "start": 156.5,
+        "end": 158.333,
+        "text": "ผมขอความช่วยเหลือจากใครได้บ้าง"
+      },
+      {
+        "start": 158.5,
+        "end": 160.966,
+        "text": "ผมควรรายงานความคืบหน้าเมื่อไร"
+      },
+      {
+        "start": 161.266,
+        "end": 162.9,
+        "text": "ระหว่างทำงานมีเรื่องใดบ้าง"
+      },
+      {
+        "start": 162.9,
+        "end": 164.333,
+        "text": "ที่ผมต้องแจ้งให้คุณทราบ"
+      },
+      {
+        "start": 164.533,
+        "end": 165.533,
+        "text": "เมื่อถามครบแล้ว"
+      },
+      {
+        "start": 165.533,
+        "end": 166.866,
+        "text": "ก็ครอบคลุมประเด็นสำคัญเกือบหมด"
+      },
+      {
+        "start": 166.866,
+        "end": 168.366,
+        "text": "คุณจะรู้ว่าต้องทำอะไร"
+      },
+      {
+        "start": 168.866,
+        "end": 169.866,
+        "text": "ถามอีกไม่กี่ครั้ง"
+      },
+      {
+        "start": 169.866,
+        "end": 171.133,
+        "text": "และเขียนคําตอบลง"
+      },
+      {
+        "start": 171.266,
+        "end": 172.933,
+        "text": "ไม่ว่าหัวหน้าจะมีนิสัยอย่างไร"
+      },
+      {
+        "start": 173.066,
+        "end": 174.266,
+        "text": "จะเข้าหาง่ายหรือยาก"
+      },
+      {
+        "start": 174.266,
+        "end": 175.8,
+        "text": "ถามให้ชัดเจนไว้ก่อนย่อมดีกว่า"
+      },
+      {
+        "start": 176.133,
+        "end": 176.866,
+        "text": "บางครั้ง"
+      },
+      {
+        "start": 176.866,
+        "end": 178.1,
+        "text": "ยังช่วยป้องกันไม่ให้คุณถูกตำหนิโดยไม่เป็นธรรม"
+      },
+      {
+        "start": 178.333,
+        "end": 181.0,
+        "text": "หลังจากนั้น ส่งข้อความสรุปคําแนะนํา"
+      },
+      {
+        "start": 181.0,
+        "end": 181.866,
+        "text": "และเก็บบันทึกไว้"
+      },
+      {
+        "start": 182.133,
+        "end": 183.666,
+        "text": "มันปกป้องคุณด้วย"
+      },
+      {
+        "start": 184.166,
+        "end": 185.366,
+        "text": "ผมแนะนําให้ผู้บริหารและพนักงาน"
+      },
+      {
+        "start": 185.366,
+        "end": 187.1,
+        "text": "ใช้วิธีง่าย ๆ นี้ให้เกิดประโยชน์"
+      },
+      {
+        "start": 187.333,
+        "end": 188.733,
+        "text": "มีข้อสงสัยก็ถามให้ละเอียด"
+      },
+      {
+        "start": 188.866,
+        "end": 190.266,
+        "text": "เข้าใจให้ชัดก่อนลงมือทำ"
+      },
+      {
+        "start": 190.7,
+        "end": 192.2,
+        "text": "การมอบหมายงานห้าขั้นตอน"
+      },
+      {
+        "start": 192.2,
+        "end": 193.6,
+        "text": "เพื่อหลีกเลี่ยงการทํางานใหม่"
+      },
+      {
+        "start": 194.0,
+        "end": 195.3,
+        "text": "ถามจนหัวหน้ารำคาญยังดีกว่า"
+      },
+      {
+        "start": 195.3,
+        "end": 196.8,
+        "text": "ต้องอยู่ดึกเพื่อแก้งาน"
+      },
+      {
+        "start": 197.0,
+        "end": 197.7,
+        "text": "เรียนรู้หนึ่งวิธี"
+      },
+      {
+        "start": 197.7,
+        "end": 198.533,
+        "text": "ก็ได้กุญแจเพิ่มอีกหนึ่งดอก"
+      },
+      {
+        "start": 198.866,
+        "end": 199.9,
+        "text": "การมอบหมายงานห้าขั้นตอน"
+      },
+      {
+        "start": 199.9,
+        "end": 200.5,
+        "text": "กุญแจนี้"
+      },
+      {
+        "start": 200.5,
+        "end": 201.333,
+        "text": "ผมขอมอบให้คุณนำไปใช้"
+      },
+      {
+        "start": 201.333,
+        "end": 201.933,
+        "text": "วิธีต่อไป"
+      },
+      {
+        "start": 201.933,
+        "end": 203.966,
+        "text": "เราจะเรียนรู้เทคนิค «ทำไม 5 ครั้ง»"
+      },
+      {
+        "start": 204.266,
+        "end": 205.133,
+        "text": "ถามว่า “ทำไม” ซ้ำ ๆ"
+      },
+      {
+        "start": 205.2,
+        "end": 206.533,
+        "text": "เพื่อค้นหาต้นเหตุของปัญหา"
+      },
+      {
+        "start": 206.666,
+        "end": 208.7,
+        "text": "กดติดตามไว้ แล้วพบกันใหม่ครับ"
+      },
+      {
+        "start": 209.133,
+        "end": 210.9,
+        "text": "เมื่อผู้บริหารญี่ปุ่นมอบหน้าที่..."
+      }
+    ],
+    "FR": [
+      {
+        "start": 0.133,
+        "end": 1.533,
+        "text": "Réussir la tâche du premier coup."
+      },
+      {
+        "start": 1.7,
+        "end": 2.866,
+        "text": "Bonjour, c’est Dongdong."
+      },
+      {
+        "start": 2.866,
+        "end": 5.266,
+        "text": "Voici la 37e clé de notre série."
+      },
+      {
+        "start": 5.566,
+        "end": 7.166,
+        "text": "Confier une tâche en cinq étapes."
+      },
+      {
+        "start": 7.333,
+        "end": 9.533,
+        "text": "Cette idée vient du cours du professeur Bao Zheng."
+      },
+      {
+        "start": 9.8,
+        "end": 11.7,
+        "text": "Ce modèle aide les salariés à"
+      },
+      {
+        "start": 11.7,
+        "end": 13.4,
+        "text": "respecter les consignes"
+      },
+      {
+        "start": 13.6,
+        "end": 16.066,
+        "text": "tout en stimulant leur créativité et leur sens des responsabilités."
+      },
+      {
+        "start": 16.333,
+        "end": 18.733,
+        "text": "Si vous devez souvent refaire un travail,"
+      },
+      {
+        "start": 18.9,
+        "end": 20.166,
+        "text": "que vous soyez responsable ou salarié,"
+      },
+      {
+        "start": 20.333,
+        "end": 21.766,
+        "text": "essayez cette méthode."
+      },
+      {
+        "start": 22.066,
+        "end": 23.466,
+        "text": "Tout d'abord: expliquer la tâche."
+      },
+      {
+        "start": 23.466,
+        "end": 25.5,
+        "text": "Beaucoup de dirigeants chinois s'arrêtent ici."
+      },
+      {
+        "start": 25.5,
+        "end": 26.366,
+        "text": "Ils parlent et parlent,"
+      },
+      {
+        "start": 26.366,
+        "end": 27.166,
+        "text": "puis demandent simplement :"
+      },
+      {
+        "start": 27.2,
+        "end": 28.066,
+        "text": "Vous avez compris ?"
+      },
+      {
+        "start": 28.533,
+        "end": 29.733,
+        "text": "Pour affirmer leur autorité,"
+      },
+      {
+        "start": 29.733,
+        "end": 30.7,
+        "text": "ils ajoutent parfois :"
+      },
+      {
+        "start": 30.7,
+        "end": 32.1,
+        "text": "Ne m’obligez pas à le répéter."
+      },
+      {
+        "start": 32.1,
+        "end": 32.733,
+        "text": "Mon Dieu !"
+      },
+      {
+        "start": 32.733,
+        "end": 33.866,
+        "text": "Quelle démonstration d’autorité !"
+      },
+      {
+        "start": 34.133,
+        "end": 36.5,
+        "text": "Deuxième étape, faites reformuler la mission."
+      },
+      {
+        "start": 36.666,
+        "end": 38.466,
+        "text": "Vous vérifiez ainsi que votre collaborateur"
+      },
+      {
+        "start": 38.466,
+        "end": 40.333,
+        "text": "a bien compris ce que vous lui avez demandé."
+      },
+      {
+        "start": 40.533,
+        "end": 41.5,
+        "text": "Souvent,"
+      },
+      {
+        "start": 41.533,
+        "end": 43.366,
+        "text": "le responsable donne des consignes détaillées,"
+      },
+      {
+        "start": 43.6,
+        "end": 45.266,
+        "text": "le salarié retient tout autre chose"
+      },
+      {
+        "start": 45.366,
+        "end": 47.266,
+        "text": "et rend encore autre chose."
+      },
+      {
+        "start": 47.566,
+        "end": 49.133,
+        "text": "Les consignes ont toutes disparu au passage !"
+      },
+      {
+        "start": 49.666,
+        "end": 51.166,
+        "text": "Troisième étape, précisez le but."
+      },
+      {
+        "start": 51.3,
+        "end": 53.8,
+        "text": "Expliquez à votre collaborateur pourquoi il faut le faire."
+      },
+      {
+        "start": 53.9,
+        "end": 55.766,
+        "text": "Il saura ainsi ce qu’il doit accomplir."
+      },
+      {
+        "start": 56.1,
+        "end": 57.366,
+        "text": "Le résultat aura alors moins de chances"
+      },
+      {
+        "start": 57.366,
+        "end": 58.933,
+        "text": "de s’écarter de l’objectif."
+      },
+      {
+        "start": 59.133,
+        "end": 62.1,
+        "text": "On vous demande de résumer la campagne du 18 juin"
+      },
+      {
+        "start": 62.1,
+        "end": 63.666,
+        "text": "qui vient de finir, en cinq diapositives."
+      },
+      {
+        "start": 63.933,
+        "end": 66.4,
+        "text": "Mais si votre responsable présente ce bilan en comité"
+      },
+      {
+        "start": 66.4,
+        "end": 68.966,
+        "text": "pour informer le directeur général,"
+      },
+      {
+        "start": 68.966,
+        "end": 70.066,
+        "text": "vous n’aborderez sûrement pas le travail"
+      },
+      {
+        "start": 70.066,
+        "end": 70.866,
+        "text": "de la même façon."
+      },
+      {
+        "start": 70.866,
+        "end": 72.5,
+        "text": "La qualité s’en ressentira."
+      },
+      {
+        "start": 72.766,
+        "end": 74.133,
+        "text": "Vous pensiez avoir terminé ?"
+      },
+      {
+        "start": 74.133,
+        "end": 74.966,
+        "text": "Le quatrième point est"
+      },
+      {
+        "start": 75.333,
+        "end": 76.333,
+        "text": "de convenir des limites de l’autonomie."
+      },
+      {
+        "start": 76.766,
+        "end": 78.566,
+        "text": "Quelles décisions votre collaborateur"
+      },
+      {
+        "start": 78.566,
+        "end": 79.9,
+        "text": "peut-il prendre seul ?"
+      },
+      {
+        "start": 79.9,
+        "end": 82.4,
+        "text": "Lesquelles exigent votre accord ?"
+      },
+      {
+        "start": 82.566,
+        "end": 84.0,
+        "text": "À qui peut-il demander de l’aide ?"
+      },
+      {
+        "start": 84.2,
+        "end": 85.6,
+        "text": "Quand doit-il vous informer"
+      },
+      {
+        "start": 85.6,
+        "end": 87.2,
+        "text": "de l’avancement du travail ?"
+      },
+      {
+        "start": 87.4,
+        "end": 88.866,
+        "text": "Quels critères doit respecter le résultat ?"
+      },
+      {
+        "start": 88.866,
+        "end": 90.166,
+        "text": "Quelles échéances faut-il tenir ?"
+      },
+      {
+        "start": 90.166,
+        "end": 92.466,
+        "text": "Ils aident à gérer le processus plus efficacement."
+      },
+      {
+        "start": 92.933,
+        "end": 93.933,
+        "text": "Et le dernier point:"
+      },
+      {
+        "start": 94.066,
+        "end": 95.266,
+        "text": "Invitez votre collaborateur à proposer des idées."
+      },
+      {
+        "start": 95.5,
+        "end": 96.9,
+        "text": "C'est très important."
+      },
+      {
+        "start": 96.966,
+        "end": 100.7,
+        "text": "Laissez-le décider et demandez-lui :"
+      },
+      {
+        "start": 101.0,
+        "end": 103.666,
+        "text": "« Si vous aviez carte blanche,"
+      },
+      {
+        "start": 103.666,
+        "end": 104.6,
+        "text": "comment vous y prendriez-vous ?"
+      },
+      {
+        "start": 104.933,
+        "end": 106.733,
+        "text": "Voyez-vous une meilleure solution ? »"
+      },
+      {
+        "start": 106.9,
+        "end": 107.466,
+        "text": "Cette approche"
+      },
+      {
+        "start": 107.466,
+        "end": 109.666,
+        "text": "développe la créativité et l’autonomie."
+      },
+      {
+        "start": 110.2,
+        "end": 111.4,
+        "text": "Au terme des cinq étapes,"
+      },
+      {
+        "start": 111.5,
+        "end": 113.366,
+        "text": "tout le monde comprend la mission de la même façon."
+      },
+      {
+        "start": 113.4,
+        "end": 114.5,
+        "text": "Le résultat final"
+      },
+      {
+        "start": 114.5,
+        "end": 116.133,
+        "text": "devrait correspondre aux attentes du responsable,"
+      },
+      {
+        "start": 116.133,
+        "end": 117.6,
+        "text": "à peu de chose près."
+      },
+      {
+        "start": 117.8,
+        "end": 119.133,
+        "text": "Pourtant, souvent,"
+      },
+      {
+        "start": 119.2,
+        "end": 121.9,
+        "text": "certains responsables reprochent à leur équipe de mal exécuter les tâches"
+      },
+      {
+        "start": 121.9,
+        "end": 123.966,
+        "text": "sans s’interroger sur la clarté de leurs consignes."
+      },
+      {
+        "start": 124.266,
+        "end": 125.2,
+        "text": "Donnez des consignes claires"
+      },
+      {
+        "start": 125.266,
+        "end": 126.166,
+        "text": "pour éviter de refaire le travail."
+      },
+      {
+        "start": 126.533,
+        "end": 127.1,
+        "text": "La qualité d’exécution"
+      },
+      {
+        "start": 127.1,
+        "end": 128.133,
+        "text": "s’améliorera naturellement."
+      },
+      {
+        "start": 128.2,
+        "end": 129.266,
+        "text": "Certains responsables chinois"
+      },
+      {
+        "start": 129.266,
+        "end": 131.4,
+        "text": "aiment entretenir le mystère"
+      },
+      {
+        "start": 131.466,
+        "end": 132.9,
+        "text": "et laissent leur équipe deviner leurs intentions."
+      },
+      {
+        "start": 133.333,
+        "end": 134.133,
+        "text": "Cela peut faire beaucoup de tort."
+      },
+      {
+        "start": 134.866,
+        "end": 136.1,
+        "text": "Confier une tâche en cinq étapes."
+      },
+      {
+        "start": 136.1,
+        "end": 137.4,
+        "text": "Les responsables peuvent l’utiliser,"
+      },
+      {
+        "start": 137.4,
+        "end": 139.1,
+        "text": "mais les salariés aussi, en inversant les rôles."
+      },
+      {
+        "start": 139.1,
+        "end": 141.366,
+        "text": "Si votre manager ne maîtrise pas cet outil,"
+      },
+      {
+        "start": 141.5,
+        "end": 143.866,
+        "text": "Vous pouvez poser des questions précises en retour."
+      },
+      {
+        "start": 143.933,
+        "end": 145.0,
+        "text": "Comme le dit le proverbe,"
+      },
+      {
+        "start": 145.3,
+        "end": 147.0,
+        "text": "Mieux vaut insister, quitte à agacer son responsable,"
+      },
+      {
+        "start": 147.0,
+        "end": 148.533,
+        "text": "que rester tard pour refaire le travail."
+      },
+      {
+        "start": 148.6,
+        "end": 149.533,
+        "text": "Demandez à votre manager:"
+      },
+      {
+        "start": 149.7,
+        "end": 150.966,
+        "text": "Il y a trois choses à confirmer, non ?"
+      },
+      {
+        "start": 151.066,
+        "end": 152.566,
+        "text": "Quelle est l’échéance ?"
+      },
+      {
+        "start": 152.933,
+        "end": 154.8,
+        "text": "À quels critères le résultat doit-il répondre ?"
+      },
+      {
+        "start": 154.933,
+        "end": 156.366,
+        "text": "Quel est le but de cette tâche?"
+      },
+      {
+        "start": 156.5,
+        "end": 158.333,
+        "text": "À qui puis-je demander de l'aide ?"
+      },
+      {
+        "start": 158.5,
+        "end": 160.966,
+        "text": "Quand souhaitez-vous un point d’étape ?"
+      },
+      {
+        "start": 161.266,
+        "end": 162.9,
+        "text": "Y a-t-il des sujets"
+      },
+      {
+        "start": 162.9,
+        "end": 164.333,
+        "text": "que je dois absolument vous signaler ?"
+      },
+      {
+        "start": 164.533,
+        "end": 165.533,
+        "text": "Une fois que vous avez posé ces questions,"
+      },
+      {
+        "start": 165.533,
+        "end": 166.866,
+        "text": "vous aurez fait le tour de l’essentiel."
+      },
+      {
+        "start": 166.866,
+        "end": 168.366,
+        "text": "Vous saurez à quoi vous en tenir."
+      },
+      {
+        "start": 168.866,
+        "end": 169.866,
+        "text": "Au besoin, redemandez des précisions"
+      },
+      {
+        "start": 169.866,
+        "end": 171.133,
+        "text": "et notez les réponses."
+      },
+      {
+        "start": 171.266,
+        "end": 172.933,
+        "text": "Quelle que soit la personnalité de votre manager,"
+      },
+      {
+        "start": 173.066,
+        "end": 174.266,
+        "text": "qu’il soit facile à aborder ou non,"
+      },
+      {
+        "start": 174.266,
+        "end": 175.8,
+        "text": "mieux vaut lever tout doute."
+      },
+      {
+        "start": 176.133,
+        "end": 176.866,
+        "text": "Parfois,"
+      },
+      {
+        "start": 176.866,
+        "end": 178.1,
+        "text": "cela vous évite aussi des reproches injustifiés."
+      },
+      {
+        "start": 178.333,
+        "end": 181.0,
+        "text": "Ensuite, envoyez un message résumant les instructions,"
+      },
+      {
+        "start": 181.0,
+        "end": 181.866,
+        "text": "et gardez-en une trace."
+      },
+      {
+        "start": 182.133,
+        "end": 183.666,
+        "text": "Ça vous protège aussi."
+      },
+      {
+        "start": 184.166,
+        "end": 185.366,
+        "text": "Je conseille aux responsables comme aux salariés"
+      },
+      {
+        "start": 185.366,
+        "end": 187.1,
+        "text": "de tirer parti de ce modèle simple."
+      },
+      {
+        "start": 187.333,
+        "end": 188.733,
+        "text": "En cas de doute, posez des questions."
+      },
+      {
+        "start": 188.866,
+        "end": 190.266,
+        "text": "Assurez-vous de comprendre avant d'agir."
+      },
+      {
+        "start": 190.7,
+        "end": 192.2,
+        "text": "Expliquez la mission en cinq étapes"
+      },
+      {
+        "start": 192.2,
+        "end": 193.6,
+        "text": "pour éviter de refaire le travail."
+      },
+      {
+        "start": 194.0,
+        "end": 195.3,
+        "text": "Mieux vaut insister, quitte à agacer son responsable,"
+      },
+      {
+        "start": 195.3,
+        "end": 196.8,
+        "text": "que rester tard pour refaire le travail."
+      },
+      {
+        "start": 197.0,
+        "end": 197.7,
+        "text": "Chaque modèle appris"
+      },
+      {
+        "start": 197.7,
+        "end": 198.533,
+        "text": "vous donne une clé de plus."
+      },
+      {
+        "start": 198.866,
+        "end": 199.9,
+        "text": "Confier une tâche en cinq étapes."
+      },
+      {
+        "start": 199.9,
+        "end": 200.5,
+        "text": "Cette clé"
+      },
+      {
+        "start": 200.5,
+        "end": 201.333,
+        "text": "est désormais entre vos mains."
+      },
+      {
+        "start": 201.333,
+        "end": 201.933,
+        "text": "Ensuite, un autre modèle."
+      },
+      {
+        "start": 201.933,
+        "end": 203.966,
+        "text": "Nous verrons la méthode des cinq pourquoi,"
+      },
+      {
+        "start": 204.266,
+        "end": 205.133,
+        "text": "qui consiste à demander plusieurs fois « pourquoi »"
+      },
+      {
+        "start": 205.2,
+        "end": 206.533,
+        "text": "pour remonter à la cause du problème."
+      },
+      {
+        "start": 206.666,
+        "end": 208.7,
+        "text": "Abonnez-vous pour la suite. À bientôt !"
+      },
+      {
+        "start": 209.133,
+        "end": 210.9,
+        "text": "Quand les gestionnaires japonais confient une tâche..."
+      }
+    ],
+    "ID": [
+      {
+        "start": 0.133,
+        "end": 1.533,
+        "text": "Kerjakan tugas dengan benar sejak awal."
+      },
+      {
+        "start": 1.7,
+        "end": 2.866,
+        "text": "Halo semuanya, saya Dongdong."
+      },
+      {
+        "start": 2.866,
+        "end": 5.266,
+        "text": "Berikut adalah kunci ke-37 yang kita pelajari bersama."
+      },
+      {
+        "start": 5.566,
+        "end": 7.166,
+        "text": "Mendelegasikan tugas dalam lima langkah."
+      },
+      {
+        "start": 7.333,
+        "end": 9.533,
+        "text": "Gagasan ini berasal dari kuliah Profesor Bao Zheng."
+      },
+      {
+        "start": 9.8,
+        "end": 11.7,
+        "text": "Model ini membantu memastikan karyawan"
+      },
+      {
+        "start": 11.7,
+        "end": 13.4,
+        "text": "menyelesaikan pekerjaan sesuai arahan,"
+      },
+      {
+        "start": 13.6,
+        "end": 16.066,
+        "text": "sekaligus menumbuhkan kreativitas dan rasa tanggung jawab."
+      },
+      {
+        "start": 16.333,
+        "end": 18.733,
+        "text": "Jika Anda sering harus mengulang pekerjaan,"
+      },
+      {
+        "start": 18.9,
+        "end": 20.166,
+        "text": "baik sebagai atasan maupun bawahan,"
+      },
+      {
+        "start": 20.333,
+        "end": 21.766,
+        "text": "cobalah cara ini."
+      },
+      {
+        "start": 22.066,
+        "end": 23.466,
+        "text": "Pertama, jelaskan tugasnya."
+      },
+      {
+        "start": 23.466,
+        "end": 25.5,
+        "text": "Banyak manajer Cina berhenti di sini."
+      },
+      {
+        "start": 25.5,
+        "end": 26.366,
+        "text": "Mereka berbicara dan berbicara,"
+      },
+      {
+        "start": 26.366,
+        "end": 27.166,
+        "text": "lalu bertanya,"
+      },
+      {
+        "start": 27.2,
+        "end": 28.066,
+        "text": "Sudah paham?"
+      },
+      {
+        "start": 28.533,
+        "end": 29.733,
+        "text": "Untuk menegaskan otoritas mereka,"
+      },
+      {
+        "start": 29.733,
+        "end": 30.7,
+        "text": "Mereka mungkin menambahkan,"
+      },
+      {
+        "start": 30.7,
+        "end": 32.1,
+        "text": "Jangan sampai saya harus mengulanginya."
+      },
+      {
+        "start": 32.1,
+        "end": 32.733,
+        "text": "Oh, Tuhanku!"
+      },
+      {
+        "start": 32.733,
+        "end": 33.866,
+        "text": "Wah, ingin sekali terlihat berkuasa!"
+      },
+      {
+        "start": 34.133,
+        "end": 36.5,
+        "text": "Kedua, minta bawahan menjelaskan kembali tugasnya."
+      },
+      {
+        "start": 36.666,
+        "end": 38.466,
+        "text": "Hal ini memastikan informasi yang mereka terima"
+      },
+      {
+        "start": 38.466,
+        "end": 40.333,
+        "text": "sesuai dengan yang Anda sampaikan."
+      },
+      {
+        "start": 40.533,
+        "end": 41.5,
+        "text": "Seringkali,"
+      },
+      {
+        "start": 41.533,
+        "end": 43.366,
+        "text": "atasan memberi arahan panjang lebar,"
+      },
+      {
+        "start": 43.6,
+        "end": 45.266,
+        "text": "bawahan mengingat hal yang berbeda,"
+      },
+      {
+        "start": 45.366,
+        "end": 47.266,
+        "text": "dan hasilnya malah lain lagi."
+      },
+      {
+        "start": 47.566,
+        "end": 49.133,
+        "text": "Semua permintaan atasan hilang begitu saja."
+      },
+      {
+        "start": 49.666,
+        "end": 51.166,
+        "text": "Ketiga, tanyakan tentang tujuan."
+      },
+      {
+        "start": 51.3,
+        "end": 53.8,
+        "text": "Katakan kepada karyawan mengapa tugasnya harus dilakukan."
+      },
+      {
+        "start": 53.9,
+        "end": 55.766,
+        "text": "Hal ini membantu mereka memahami tujuan pekerjaan mereka."
+      },
+      {
+        "start": 56.1,
+        "end": 57.366,
+        "text": "Dengan begitu, hasil pekerjaan"
+      },
+      {
+        "start": 57.366,
+        "end": 58.933,
+        "text": "tidak melenceng jauh dari tujuan."
+      },
+      {
+        "start": 59.133,
+        "end": 62.1,
+        "text": "Misalnya, atasan meminta Anda merangkum kampanye 18 Juni"
+      },
+      {
+        "start": 62.1,
+        "end": 63.666,
+        "text": "yang baru selesai dalam lima slide."
+      },
+      {
+        "start": 63.933,
+        "end": 66.4,
+        "text": "Namun, jika atasan akan membawa laporan itu ke rapat komite"
+      },
+      {
+        "start": 66.4,
+        "end": 68.966,
+        "text": "untuk melapor kepada direktur utama,"
+      },
+      {
+        "start": 68.966,
+        "end": 70.066,
+        "text": "cara Anda mengerjakannya"
+      },
+      {
+        "start": 70.066,
+        "end": 70.866,
+        "text": "pasti berbeda."
+      },
+      {
+        "start": 70.866,
+        "end": 72.5,
+        "text": "Begitu juga kualitasnya."
+      },
+      {
+        "start": 72.766,
+        "end": 74.133,
+        "text": "Anda kira sudah selesai?"
+      },
+      {
+        "start": 74.133,
+        "end": 74.966,
+        "text": "Poin keempat adalah"
+      },
+      {
+        "start": 75.333,
+        "end": 76.333,
+        "text": "menyepakati batas kewenangan."
+      },
+      {
+        "start": 76.766,
+        "end": 78.566,
+        "text": "Keputusan apa yang boleh diambil"
+      },
+      {
+        "start": 78.566,
+        "end": 79.9,
+        "text": "sendiri oleh bawahan?"
+      },
+      {
+        "start": 79.9,
+        "end": 82.4,
+        "text": "Mana yang memerlukan persetujuan atasan?"
+      },
+      {
+        "start": 82.566,
+        "end": 84.0,
+        "text": "Kepada siapa mereka bisa meminta bantuan?"
+      },
+      {
+        "start": 84.2,
+        "end": 85.6,
+        "text": "Kapan mereka perlu melaporkan"
+      },
+      {
+        "start": 85.6,
+        "end": 87.2,
+        "text": "kemajuan pekerjaan kepada atasan?"
+      },
+      {
+        "start": 87.4,
+        "end": 88.866,
+        "text": "Apa kriteria hasil yang harus dipenuhi?"
+      },
+      {
+        "start": 88.866,
+        "end": 90.166,
+        "text": "Kapan tenggat tiap tahapnya?"
+      },
+      {
+        "start": 90.166,
+        "end": 92.466,
+        "text": "Ini membantu mengelola proses dengan lebih efektif."
+      },
+      {
+        "start": 92.933,
+        "end": 93.933,
+        "text": "Dan poin terakhir:"
+      },
+      {
+        "start": 94.066,
+        "end": 95.266,
+        "text": "Ajak bawahan mencari cara baru."
+      },
+      {
+        "start": 95.5,
+        "end": 96.9,
+        "text": "Ini sangat penting."
+      },
+      {
+        "start": 96.966,
+        "end": 100.7,
+        "text": "Beri bawahan wewenang dan tanyakan,"
+      },
+      {
+        "start": 101.0,
+        "end": 103.666,
+        "text": "“Jika Anda bebas menentukan caranya,"
+      },
+      {
+        "start": 103.666,
+        "end": 104.6,
+        "text": "apa yang akan Anda lakukan?"
+      },
+      {
+        "start": 104.933,
+        "end": 106.733,
+        "text": "Adakah cara yang lebih baik?”"
+      },
+      {
+        "start": 106.9,
+        "end": 107.466,
+        "text": "Pendekatan ini"
+      },
+      {
+        "start": 107.466,
+        "end": 109.666,
+        "text": "mendorong kreativitas dan kemandirian bawahan."
+      },
+      {
+        "start": 110.2,
+        "end": 111.4,
+        "text": "Setelah kelima tahap ini,"
+      },
+      {
+        "start": 111.5,
+        "end": 113.366,
+        "text": "semua pihak memahami tugas dengan cara yang sama."
+      },
+      {
+        "start": 113.4,
+        "end": 114.5,
+        "text": "Hasil akhir"
+      },
+      {
+        "start": 114.5,
+        "end": 116.133,
+        "text": "akan mendekati harapan atasan,"
+      },
+      {
+        "start": 116.133,
+        "end": 117.6,
+        "text": "dengan sedikit saja perbedaan."
+      },
+      {
+        "start": 117.8,
+        "end": 119.133,
+        "text": "Namun seringkali,"
+      },
+      {
+        "start": 119.2,
+        "end": 121.9,
+        "text": "sebagian atasan hanya menyalahkan bawahan karena gagal menjalankan tugas"
+      },
+      {
+        "start": 121.9,
+        "end": 123.966,
+        "text": "tanpa menilai cara mereka sendiri berkomunikasi."
+      },
+      {
+        "start": 124.266,
+        "end": 125.2,
+        "text": "Jelaskan tugasnya,"
+      },
+      {
+        "start": 125.266,
+        "end": 126.166,
+        "text": "agar pekerjaan tak perlu diulang."
+      },
+      {
+        "start": 126.533,
+        "end": 127.1,
+        "text": "Kemampuan menjalankan tugas"
+      },
+      {
+        "start": 127.1,
+        "end": 128.133,
+        "text": "pun akan meningkat."
+      },
+      {
+        "start": 128.2,
+        "end": 129.266,
+        "text": "Beberapa manajer Cina"
+      },
+      {
+        "start": 129.266,
+        "end": 131.4,
+        "text": "suka bersikap penuh teka-teki"
+      },
+      {
+        "start": 131.466,
+        "end": 132.9,
+        "text": "dan membiarkan bawahan menebak maksud mereka."
+      },
+      {
+        "start": 133.333,
+        "end": 134.133,
+        "text": "Itu bisa membahayakan."
+      },
+      {
+        "start": 134.866,
+        "end": 136.1,
+        "text": "Mendelegasikan tugas dalam lima langkah."
+      },
+      {
+        "start": 136.1,
+        "end": 137.4,
+        "text": "Atasan bisa menggunakan metode ini."
+      },
+      {
+        "start": 137.4,
+        "end": 139.1,
+        "text": "Bawahan juga bisa membalik perannya."
+      },
+      {
+        "start": 139.1,
+        "end": 141.366,
+        "text": "Jika atasan belum menguasainya,"
+      },
+      {
+        "start": 141.5,
+        "end": 143.866,
+        "text": "Anda bisa meminta penjelasan lebih lanjut."
+      },
+      {
+        "start": 143.933,
+        "end": 145.0,
+        "text": "Seperti pepatah,"
+      },
+      {
+        "start": 145.3,
+        "end": 147.0,
+        "text": "Lebih baik terus bertanya meski atasan kesal"
+      },
+      {
+        "start": 147.0,
+        "end": 148.533,
+        "text": "daripada lembur untuk mengulang pekerjaan."
+      },
+      {
+        "start": 148.6,
+        "end": 149.533,
+        "text": "Tanyakan kepada atasan,"
+      },
+      {
+        "start": 149.7,
+        "end": 150.966,
+        "text": "Ada tiga hal untuk dikonfirmasi, kan?"
+      },
+      {
+        "start": 151.066,
+        "end": 152.566,
+        "text": "Kapan tenggat waktu?"
+      },
+      {
+        "start": 152.933,
+        "end": 154.8,
+        "text": "Apa kriteria hasil yang diharapkan?"
+      },
+      {
+        "start": 154.933,
+        "end": 156.366,
+        "text": "Apa tujuan tugas ini?"
+      },
+      {
+        "start": 156.5,
+        "end": 158.333,
+        "text": "Siapa yang bisa saya minta bantuan?"
+      },
+      {
+        "start": 158.5,
+        "end": 160.966,
+        "text": "Kapan saya perlu melaporkan perkembangan pekerjaan?"
+      },
+      {
+        "start": 161.266,
+        "end": 162.9,
+        "text": "Hal apa saja yang wajib"
+      },
+      {
+        "start": 162.9,
+        "end": 164.333,
+        "text": "saya laporkan selama proses ini?"
+      },
+      {
+        "start": 164.533,
+        "end": 165.533,
+        "text": "Setelah menanyakan semua itu,"
+      },
+      {
+        "start": 165.533,
+        "end": 166.866,
+        "text": "Anda sudah mencakup hal-hal utama."
+      },
+      {
+        "start": 166.866,
+        "end": 168.366,
+        "text": "Anda pun tahu apa yang harus dilakukan."
+      },
+      {
+        "start": 168.866,
+        "end": 169.866,
+        "text": "Tanyakan beberapa kali lagi,"
+      },
+      {
+        "start": 169.866,
+        "end": 171.133,
+        "text": "dan catat jawabannya."
+      },
+      {
+        "start": 171.266,
+        "end": 172.933,
+        "text": "Apa pun kepribadian atasan Anda,"
+      },
+      {
+        "start": 173.066,
+        "end": 174.266,
+        "text": "mudah diajak bicara atau tidak,"
+      },
+      {
+        "start": 174.266,
+        "end": 175.8,
+        "text": "tak ada salahnya meminta kejelasan."
+      },
+      {
+        "start": 176.133,
+        "end": 176.866,
+        "text": "Kadang-kadang,"
+      },
+      {
+        "start": 176.866,
+        "end": 178.1,
+        "text": "ini mencegah Anda disalahkan secara tidak adil."
+      },
+      {
+        "start": 178.333,
+        "end": 181.0,
+        "text": "Setelah itu, kirimkan pesan yang meringkas instruksi,"
+      },
+      {
+        "start": 181.0,
+        "end": 181.866,
+        "text": "dan simpan sebagai bukti."
+      },
+      {
+        "start": 182.133,
+        "end": 183.666,
+        "text": "Itu melindungi Anda juga."
+      },
+      {
+        "start": 184.166,
+        "end": 185.366,
+        "text": "Saya menyarankan agar atasan dan bawahan"
+      },
+      {
+        "start": 185.366,
+        "end": 187.1,
+        "text": "memanfaatkan metode sederhana ini."
+      },
+      {
+        "start": 187.333,
+        "end": 188.733,
+        "text": "Jika ragu, ajukan pertanyaan."
+      },
+      {
+        "start": 188.866,
+        "end": 190.266,
+        "text": "Pastikan Anda mengerti sebelum Anda bertindak."
+      },
+      {
+        "start": 190.7,
+        "end": 192.2,
+        "text": "Mendelegasikan tugas dalam lima langkah."
+      },
+      {
+        "start": 192.2,
+        "end": 193.6,
+        "text": "Untuk menghindari pekerjaan ulang."
+      },
+      {
+        "start": 194.0,
+        "end": 195.3,
+        "text": "Lebih baik terus bertanya meski atasan kesal"
+      },
+      {
+        "start": 195.3,
+        "end": 196.8,
+        "text": "daripada lembur untuk mengulang pekerjaan."
+      },
+      {
+        "start": 197.0,
+        "end": 197.7,
+        "text": "Pelajari satu model,"
+      },
+      {
+        "start": 197.7,
+        "end": 198.533,
+        "text": "Dapatkan satu kunci lagi."
+      },
+      {
+        "start": 198.866,
+        "end": 199.9,
+        "text": "Mendelegasikan tugas dalam lima langkah."
+      },
+      {
+        "start": 199.9,
+        "end": 200.5,
+        "text": "Kunci ini"
+      },
+      {
+        "start": 200.5,
+        "end": 201.333,
+        "text": "kini ada di tangan Anda."
+      },
+      {
+        "start": 201.333,
+        "end": 201.933,
+        "text": "Selanjutnya, model lain."
+      },
+      {
+        "start": 201.933,
+        "end": 203.966,
+        "text": "Kita akan mempelajari metode Lima Mengapa,"
+      },
+      {
+        "start": 204.266,
+        "end": 205.133,
+        "text": "dengan berulang kali bertanya “mengapa”"
+      },
+      {
+        "start": 205.2,
+        "end": 206.533,
+        "text": "untuk menemukan akar masalah."
+      },
+      {
+        "start": 206.666,
+        "end": 208.7,
+        "text": "Ikuti kami agar tidak ketinggalan. Sampai jumpa!"
+      },
+      {
+        "start": 209.133,
+        "end": 210.9,
+        "text": "Ketika manajer Jepang memberikan tugas..."
+      }
+    ],
+    "LAO": [
+      {
+        "start": 0.133,
+        "end": 1.533,
+        "text": "ເຮັດວຽກໃຫ້ຖືກແຕ່ຄັ້ງທຳອິດ"
+      },
+      {
+        "start": 1.7,
+        "end": 2.866,
+        "text": "ສະບາຍດີທຸກຄົນ ຂ້ອຍຊື່ຕົງຕົງ"
+      },
+      {
+        "start": 2.866,
+        "end": 5.266,
+        "text": "ນີ້ແມ່ນກະແຈດອກທີ 37 ທີ່ເຮົາຮຽນຮູ້ຮ່ວມກັນ"
+      },
+      {
+        "start": 5.566,
+        "end": 7.166,
+        "text": "ການມອບໝາຍວຽກໃນຫ້າຂັ້ນຕອນ"
+      },
+      {
+        "start": 7.333,
+        "end": 9.533,
+        "text": "ແນວຄິດນີ້ມາຈາກບົດຮຽນຂອງສາດສະດາຈານ ເປົາເຈິ້ງ"
+      },
+      {
+        "start": 9.8,
+        "end": 11.7,
+        "text": "ວິທີນີ້ຊ່ວຍໃຫ້ພະນັກງານ"
+      },
+      {
+        "start": 11.7,
+        "end": 13.4,
+        "text": "ເຮັດວຽກສຳເລັດຕາມທີ່ກຳນົດ"
+      },
+      {
+        "start": 13.6,
+        "end": 16.066,
+        "text": "ທັງຍັງສົ່ງເສີມຄວາມຄິດສ້າງສັນແລະຄວາມຮັບຜິດຊອບ"
+      },
+      {
+        "start": 16.333,
+        "end": 18.733,
+        "text": "ຖ້າທ່ານຕ້ອງເຮັດວຽກຄືນໃໝ່ເລື້ອຍໆ"
+      },
+      {
+        "start": 18.9,
+        "end": 20.166,
+        "text": "ບໍ່ວ່າຈະເປັນຫົວໜ້າຫຼືລູກນ້ອງ"
+      },
+      {
+        "start": 20.333,
+        "end": 21.766,
+        "text": "ລອງໃຊ້ວິທີນີ້ເບິ່ງ"
+      },
+      {
+        "start": 22.066,
+        "end": 23.466,
+        "text": "ຂັ້ນທຳອິດ ອະທິບາຍວຽກທີ່ມອບໝາຍ"
+      },
+      {
+        "start": 23.466,
+        "end": 25.5,
+        "text": "ຫົວໜ້າຊາວຈີນຫຼາຍຄົນຢຸດຢູ່ພຽງເທົ່ານີ້"
+      },
+      {
+        "start": 25.5,
+        "end": 26.366,
+        "text": "ຫຼັງຈາກເວົ້າມາຍາວຢຽດ"
+      },
+      {
+        "start": 26.366,
+        "end": 27.166,
+        "text": "ກໍຖາມວ່າ"
+      },
+      {
+        "start": 27.2,
+        "end": 28.066,
+        "text": "ເຂົ້າໃຈບໍ?"
+      },
+      {
+        "start": 28.533,
+        "end": 29.733,
+        "text": "ເພື່ອສະແດງອຳນາດ"
+      },
+      {
+        "start": 29.733,
+        "end": 30.7,
+        "text": "ບາງຄົນຍັງເວົ້າຕື່ມວ່າ"
+      },
+      {
+        "start": 30.7,
+        "end": 32.1,
+        "text": "ຢ່າໃຫ້ຂ້ອຍຕ້ອງເວົ້າຊ້ຳອີກ"
+      },
+      {
+        "start": 32.1,
+        "end": 32.733,
+        "text": "ໂອ້ໂຮ!"
+      },
+      {
+        "start": 32.733,
+        "end": 33.866,
+        "text": "ວາງອຳນາດແທ້ໆ!"
+      },
+      {
+        "start": 34.133,
+        "end": 36.5,
+        "text": "ຂັ້ນທີສອງ ໃຫ້ລູກນ້ອງເວົ້າທວນວຽກທີ່ໄດ້ຮັບ"
+      },
+      {
+        "start": 36.666,
+        "end": 38.466,
+        "text": "ເພື່ອເບິ່ງວ່າເຂົາເຂົ້າໃຈ"
+      },
+      {
+        "start": 38.466,
+        "end": 40.333,
+        "text": "ກົງກັບທີ່ທ່ານບອກຫຼືບໍ່"
+      },
+      {
+        "start": 40.533,
+        "end": 41.5,
+        "text": "ຫຼາຍຄັ້ງ"
+      },
+      {
+        "start": 41.533,
+        "end": 43.366,
+        "text": "ຫົວໜ້າອະທິບາຍໄວ້ຢ່າງໜຶ່ງ"
+      },
+      {
+        "start": 43.6,
+        "end": 45.266,
+        "text": "ລູກນ້ອງຈື່ໄດ້ອີກຢ່າງໜຶ່ງ"
+      },
+      {
+        "start": 45.366,
+        "end": 47.266,
+        "text": "ແຕ່ວຽກທີ່ສົ່ງມາກັບເປັນອີກເລື່ອງ"
+      },
+      {
+        "start": 47.566,
+        "end": 49.133,
+        "text": "ສິ່ງທີ່ຫົວໜ້າຂໍໄວ້ຫາຍໄປໝົດ"
+      },
+      {
+        "start": 49.666,
+        "end": 51.166,
+        "text": "ຂັ້ນທີສາມ ຖາມເຖິງຈຸດປະສົງ"
+      },
+      {
+        "start": 51.3,
+        "end": 53.8,
+        "text": "ບອກລູກນ້ອງວ່າເປັນຫຍັງຈຶ່ງຕ້ອງເຮັດວຽກນີ້"
+      },
+      {
+        "start": 53.9,
+        "end": 55.766,
+        "text": "ເພື່ອໃຫ້ເຂົາເຂົ້າໃຈເປົ້າໝາຍ"
+      },
+      {
+        "start": 56.1,
+        "end": 57.366,
+        "text": "ຜົນງານທີ່ສົ່ງມາ"
+      },
+      {
+        "start": 57.366,
+        "end": 58.933,
+        "text": "ຈະໄດ້ບໍ່ຫ່າງຈາກເປົ້າໝາຍເກີນໄປ"
+      },
+      {
+        "start": 59.133,
+        "end": 62.1,
+        "text": "ເຊັ່ນ ຫົວໜ້າໃຫ້ສະຫຼຸບກິດຈະກຳຂາຍວັນທີ 18 ມິຖຸນາ"
+      },
+      {
+        "start": 62.1,
+        "end": 63.666,
+        "text": "ທີ່ຫາກໍຈົບລົງ ເປັນສະໄລຫ້າໜ້າ"
+      },
+      {
+        "start": 63.933,
+        "end": 66.4,
+        "text": "ແຕ່ຖ້າຮູ້ວ່າຫົວໜ້າຈະນຳໄປປະຊຸມ"
+      },
+      {
+        "start": 66.4,
+        "end": 68.966,
+        "text": "ເພື່ອລາຍງານຕໍ່ຜູ້ຈັດການໃຫຍ່"
+      },
+      {
+        "start": 68.966,
+        "end": 70.066,
+        "text": "ທ່າທີຂອງທ່ານຕໍ່ວຽກນີ້"
+      },
+      {
+        "start": 70.066,
+        "end": 70.866,
+        "text": "ຍ່ອມຕ່າງອອກໄປ"
+      },
+      {
+        "start": 70.866,
+        "end": 72.5,
+        "text": "ຄຸນນະພາບວຽກກໍຕ່າງກັນ"
+      },
+      {
+        "start": 72.766,
+        "end": 74.133,
+        "text": "ຄິດວ່າຈົບແລ້ວບໍ?"
+      },
+      {
+        "start": 74.133,
+        "end": 74.966,
+        "text": "ຂັ້ນທີສີ່ແມ່ນ"
+      },
+      {
+        "start": 75.333,
+        "end": 76.333,
+        "text": "ຕົກລົງຂອບເຂດອຳນາດຕັດສິນໃຈ"
+      },
+      {
+        "start": 76.766,
+        "end": 78.566,
+        "text": "ໃນລະຫວ່າງເຮັດວຽກ ມີເລື່ອງໃດແດ່"
+      },
+      {
+        "start": 78.566,
+        "end": 79.9,
+        "text": "ທີ່ລູກນ້ອງຕັດສິນໃຈເອງໄດ້?"
+      },
+      {
+        "start": 79.9,
+        "end": 82.4,
+        "text": "ເລື່ອງໃດຕ້ອງໃຫ້ຫົວໜ້າອະນຸມັດ?"
+      },
+      {
+        "start": 82.566,
+        "end": 84.0,
+        "text": "ຂໍຄວາມຊ່ວຍເຫຼືອຈາກໃຜໄດ້ແດ່?"
+      },
+      {
+        "start": 84.2,
+        "end": 85.6,
+        "text": "ຄວນລາຍງານຄວາມຄືບໜ້າ"
+      },
+      {
+        "start": 85.6,
+        "end": 87.2,
+        "text": "ໃຫ້ຫົວໜ້າຮູ້ເມື່ອໃດ?"
+      },
+      {
+        "start": 87.4,
+        "end": 88.866,
+        "text": "ຜົນງານຕ້ອງຜ່ານເກນໃດແດ່?"
+      },
+      {
+        "start": 88.866,
+        "end": 90.166,
+        "text": "ແຕ່ລະຂັ້ນຕ້ອງສຳເລັດເມື່ອໃດ?"
+      },
+      {
+        "start": 90.166,
+        "end": 92.466,
+        "text": "ຂໍ້ຕົກລົງເຫຼົ່ານີ້ຊ່ວຍໃຫ້ຕິດຕາມວຽກໄດ້ດີຂຶ້ນ"
+      },
+      {
+        "start": 92.933,
+        "end": 93.933,
+        "text": "ຂັ້ນສຸດທ້າຍ"
+      },
+      {
+        "start": 94.066,
+        "end": 95.266,
+        "text": "ເປີດໂອກາດໃຫ້ຄິດຫາວິທີໃໝ່"
+      },
+      {
+        "start": 95.5,
+        "end": 96.9,
+        "text": "ຂໍ້ນີ້ສຳຄັນຫຼາຍ"
+      },
+      {
+        "start": 96.966,
+        "end": 100.7,
+        "text": "ລອງມອບສິດຕັດສິນໃຈໃຫ້ລູກນ້ອງ ແລ້ວຖາມວ່າ"
+      },
+      {
+        "start": 101.0,
+        "end": 103.666,
+        "text": "ຖ້າເຈົ້າມີສິດຕັດສິນໃຈເອງທັງໝົດ"
+      },
+      {
+        "start": 103.666,
+        "end": 104.6,
+        "text": "ເຈົ້າຈະເຮັດແນວໃດ?"
+      },
+      {
+        "start": 104.933,
+        "end": 106.733,
+        "text": "ມີວິທີທີ່ດີກວ່ານີ້ອີກບໍ?"
+      },
+      {
+        "start": 106.9,
+        "end": 107.466,
+        "text": "ວິທີນີ້"
+      },
+      {
+        "start": 107.466,
+        "end": 109.666,
+        "text": "ຊ່ວຍໃຫ້ລູກນ້ອງຄິດສ້າງສັນແລະຕັດສິນໃຈເອງ"
+      },
+      {
+        "start": 110.2,
+        "end": 111.4,
+        "text": "ເມື່ອຄຸຍກັນຄົບຫ້າຂັ້ນ"
+      },
+      {
+        "start": 111.5,
+        "end": 113.366,
+        "text": "ທຸກຄົນກໍເຂົ້າໃຈກົງກັນ"
+      },
+      {
+        "start": 113.4,
+        "end": 114.5,
+        "text": "ຜົນງານສຸດທ້າຍ"
+      },
+      {
+        "start": 114.5,
+        "end": 116.133,
+        "text": "ຈະກົງກັບທີ່ຫົວໜ້າຕ້ອງການ"
+      },
+      {
+        "start": 116.133,
+        "end": 117.6,
+        "text": "ຫຼືຕ່າງກັນພຽງເລັກນ້ອຍ"
+      },
+      {
+        "start": 117.8,
+        "end": 119.133,
+        "text": "ແຕ່ຫຼາຍຄັ້ງ"
+      },
+      {
+        "start": 119.2,
+        "end": 121.9,
+        "text": "ຫົວໜ້າບາງຄົນເອົາແຕ່ຕຳໜິລູກນ້ອງວ່າເຮັດວຽກບໍ່ສຳເລັດ"
+      },
+      {
+        "start": 121.9,
+        "end": 123.966,
+        "text": "ໂດຍບໍ່ທົບທວນວ່າຕົນເອງສື່ສານຊັດເຈນຫຼືບໍ່"
+      },
+      {
+        "start": 124.266,
+        "end": 125.2,
+        "text": "ອະທິບາຍວຽກໃຫ້ຊັດເຈນ"
+      },
+      {
+        "start": 125.266,
+        "end": 126.166,
+        "text": "ຈະໄດ້ບໍ່ຕ້ອງເຮັດຄືນໃໝ່"
+      },
+      {
+        "start": 126.533,
+        "end": 127.1,
+        "text": "ຄວາມສາມາດໃນການເຮັດວຽກໃຫ້ສຳເລັດ"
+      },
+      {
+        "start": 127.1,
+        "end": 128.133,
+        "text": "ກໍຈະດີຂຶ້ນເອງ"
+      },
+      {
+        "start": 128.2,
+        "end": 129.266,
+        "text": "ຫົວໜ້າຊາວຈີນບາງຄົນ"
+      },
+      {
+        "start": 129.266,
+        "end": 131.4,
+        "text": "ມັກເວົ້າແບບຄຸມເຄືອ"
+      },
+      {
+        "start": 131.466,
+        "end": 132.9,
+        "text": "ໃຫ້ລູກນ້ອງເດົາເອົາເອງວ່າຕ້ອງການຫຍັງ"
+      },
+      {
+        "start": 133.333,
+        "end": 134.133,
+        "text": "ແບບນີ້ສ້າງບັນຫາໄດ້ຫຼາຍ"
+      },
+      {
+        "start": 134.866,
+        "end": 136.1,
+        "text": "ການມອບໝາຍວຽກໃນຫ້າຂັ້ນຕອນ"
+      },
+      {
+        "start": 136.1,
+        "end": 137.4,
+        "text": "ຫົວໜ້າໃຊ້ວິທີນີ້ໄດ້"
+      },
+      {
+        "start": 137.4,
+        "end": 139.1,
+        "text": "ລູກນ້ອງກໍໃຊ້ໄດ້ໂດຍສະຫຼັບບົດບາດກັນ"
+      },
+      {
+        "start": 139.1,
+        "end": 141.366,
+        "text": "ຖ້າຫົວໜ້າຍັງໃຊ້ວິທີນີ້ບໍ່ຄ່ອງ"
+      },
+      {
+        "start": 141.5,
+        "end": 143.866,
+        "text": "ທ່ານກໍຖາມກັບໃຫ້ຊັດເຈນໄດ້"
+      },
+      {
+        "start": 143.933,
+        "end": 145.0,
+        "text": "ດັ່ງທີ່ເຄີຍເວົ້າໄວ້"
+      },
+      {
+        "start": 145.3,
+        "end": 147.0,
+        "text": "ຖາມຈົນຫົວໜ້າລຳຄານຍັງດີກວ່າ"
+      },
+      {
+        "start": 147.0,
+        "end": 148.533,
+        "text": "ຕ້ອງຢູ່ເດິກເພື່ອເຮັດວຽກຄືນໃໝ່"
+      },
+      {
+        "start": 148.6,
+        "end": 149.533,
+        "text": "ຖາມຜູ້ຈັດການຂອງທ່ານ:"
+      },
+      {
+        "start": 149.7,
+        "end": 150.966,
+        "text": "ມີ 3 ເລື່ອງທີ່ຕ້ອງຢືນຢັນ, ແມ່ນບໍ່?"
+      },
+      {
+        "start": 151.066,
+        "end": 152.566,
+        "text": "ຕ້ອງສົ່ງວຽກເມື່ອໃດ?"
+      },
+      {
+        "start": 152.933,
+        "end": 154.8,
+        "text": "ຜົນງານຕ້ອງຜ່ານເກນໃດແດ່?"
+      },
+      {
+        "start": 154.933,
+        "end": 156.366,
+        "text": "ຈຸດປະສົງຂອງວຽກງານນີ້ແມ່ນຫຍັງ?"
+      },
+      {
+        "start": 156.5,
+        "end": 158.333,
+        "text": "ຂ້ອຍສາມາດຂໍຄວາມຊ່ວຍເຫຼືອຈາກໃຜໄດ້?"
+      },
+      {
+        "start": 158.5,
+        "end": 160.966,
+        "text": "ຂ້ອຍຄວນລາຍງານຄວາມຄືບໜ້າເມື່ອໃດ?"
+      },
+      {
+        "start": 161.266,
+        "end": 162.9,
+        "text": "ໃນລະຫວ່າງເຮັດວຽກ ມີເລື່ອງໃດແດ່"
+      },
+      {
+        "start": 162.9,
+        "end": 164.333,
+        "text": "ທີ່ຂ້ອຍຕ້ອງລາຍງານໃຫ້ທ່ານຮູ້?"
+      },
+      {
+        "start": 164.533,
+        "end": 165.533,
+        "text": "ເມື່ອທ່ານໄດ້ຖາມຄໍາຖາມເຫຼົ່ານີ້,"
+      },
+      {
+        "start": 165.533,
+        "end": 166.866,
+        "text": "ເລື່ອງສຳຄັນກໍເກືອບຈະຄົບແລ້ວ"
+      },
+      {
+        "start": 166.866,
+        "end": 168.366,
+        "text": "ທ່ານກໍຈະຮູ້ວ່າຕ້ອງເຮັດຫຍັງ"
+      },
+      {
+        "start": 168.866,
+        "end": 169.866,
+        "text": "ຖ້າຍັງສົງໄສກໍຖາມຕື່ມ"
+      },
+      {
+        "start": 169.866,
+        "end": 171.133,
+        "text": "ແລ້ວຈົດຄຳຕອບໄວ້"
+      },
+      {
+        "start": 171.266,
+        "end": 172.933,
+        "text": "ບໍ່ວ່າຫົວໜ້າຈະມີນິໄສແນວໃດ"
+      },
+      {
+        "start": 173.066,
+        "end": 174.266,
+        "text": "ຈະເຂົ້າຫາງ່າຍຫຼືຍາກ"
+      },
+      {
+        "start": 174.266,
+        "end": 175.8,
+        "text": "ຖາມໃຫ້ຊັດເຈນໄວ້ກ່ອນຍ່ອມດີກວ່າ"
+      },
+      {
+        "start": 176.133,
+        "end": 176.866,
+        "text": "ບາງຄັ້ງ"
+      },
+      {
+        "start": 176.866,
+        "end": 178.1,
+        "text": "ຍັງຊ່ວຍບໍ່ໃຫ້ທ່ານຖືກຕຳໜິໂດຍບໍ່ເປັນທຳ"
+      },
+      {
+        "start": 178.333,
+        "end": 181.0,
+        "text": "ຫຼັງຈາກຖາມແລ້ວ ສົ່ງຂໍ້ຄວາມສະຫຼຸບຄຳສັ່ງ"
+      },
+      {
+        "start": 181.0,
+        "end": 181.866,
+        "text": "ເກັບໄວ້ເປັນຫຼັກຖານ"
+      },
+      {
+        "start": 182.133,
+        "end": 183.666,
+        "text": "ກໍເປັນການປົກປ້ອງຕົນເອງອີກທາງໜຶ່ງ"
+      },
+      {
+        "start": 184.166,
+        "end": 185.366,
+        "text": "ຂ້ອຍແນະນຳໃຫ້ທັງຫົວໜ້າແລະລູກນ້ອງ"
+      },
+      {
+        "start": 185.366,
+        "end": 187.1,
+        "text": "ນຳວິທີງ່າຍໆນີ້ໄປໃຊ້"
+      },
+      {
+        "start": 187.333,
+        "end": 188.733,
+        "text": "ຖ້າສົງໄສກໍຖາມຕື່ມ"
+      },
+      {
+        "start": 188.866,
+        "end": 190.266,
+        "text": "ເຂົ້າໃຈຊັດເຈນແລ້ວຈຶ່ງລົງມືເຮັດ"
+      },
+      {
+        "start": 190.7,
+        "end": 192.2,
+        "text": "ການມອບໝາຍວຽກໃນຫ້າຂັ້ນຕອນ"
+      },
+      {
+        "start": 192.2,
+        "end": 193.6,
+        "text": "ເພື່ອບໍ່ຕ້ອງເຮັດວຽກຄືນໃໝ່"
+      },
+      {
+        "start": 194.0,
+        "end": 195.3,
+        "text": "ຖາມຈົນຫົວໜ້າລຳຄານຍັງດີກວ່າ"
+      },
+      {
+        "start": 195.3,
+        "end": 196.8,
+        "text": "ຕ້ອງຢູ່ເດິກເພື່ອເຮັດວຽກຄືນໃໝ່"
+      },
+      {
+        "start": 197.0,
+        "end": 197.7,
+        "text": "ຮຽນຮູ້ອີກໜຶ່ງວິທີ"
+      },
+      {
+        "start": 197.7,
+        "end": 198.533,
+        "text": "ກໍໄດ້ກະແຈເພີ່ມອີກໜຶ່ງດອກ"
+      },
+      {
+        "start": 198.866,
+        "end": 199.9,
+        "text": "ການມອບໝາຍວຽກໃນຫ້າຂັ້ນຕອນ"
+      },
+      {
+        "start": 199.9,
+        "end": 200.5,
+        "text": "ກະແຈດອກນີ້"
+      },
+      {
+        "start": 200.5,
+        "end": 201.333,
+        "text": "ຂ້ອຍຂໍມອບໃຫ້ທ່ານນຳໄປໃຊ້"
+      },
+      {
+        "start": 201.333,
+        "end": 201.933,
+        "text": "ສຳລັບວິທີຕໍ່ໄປ"
+      },
+      {
+        "start": 201.933,
+        "end": 203.966,
+        "text": "ເຮົາຈະຮຽນວິທີຖາມ «ເປັນຫຍັງ» ຫ້າຄັ້ງ"
+      },
+      {
+        "start": 204.266,
+        "end": 205.133,
+        "text": "ຖາມວ່າ “ເປັນຫຍັງ” ຊ້ຳໆ"
+      },
+      {
+        "start": 205.2,
+        "end": 206.533,
+        "text": "ເພື່ອຊອກຫາສາເຫດຕົ້ນຕໍຂອງບັນຫາ"
+      },
+      {
+        "start": 206.666,
+        "end": 208.7,
+        "text": "ຕິດຕາມພວກເຮົາ ເພື່ອບໍ່ໃຫ້ພາດຄັ້ງຕໍ່ໄປ."
+      },
+      {
+        "start": 209.133,
+        "end": 210.9,
+        "text": "ເມື່ອຜູ້ບໍລິຫານຍີ່ປຸ່ນມອບຫນ້າທີ່..."
+      }
+    ],
+    "UR": [
+      {
+        "start": 0.133,
+        "end": 1.533,
+        "text": "پہلی ہی بار کام درست کریں۔"
+      },
+      {
+        "start": 1.7,
+        "end": 2.866,
+        "text": "سب کو سلام، میں ڈونگ ڈونگ ہوں۔"
+      },
+      {
+        "start": 2.866,
+        "end": 5.266,
+        "text": "یہ ہماری سیریز کی سینتیسویں کنجی ہے۔"
+      },
+      {
+        "start": 5.566,
+        "end": 7.166,
+        "text": "کام سونپنے کے پانچ مراحل"
+      },
+      {
+        "start": 7.333,
+        "end": 9.533,
+        "text": "یہ خیال پروفیسر باؤ ژینگ کے کورس سے لیا گیا ہے۔"
+      },
+      {
+        "start": 9.8,
+        "end": 11.7,
+        "text": "اس طریقے سے ملازمین"
+      },
+      {
+        "start": 11.7,
+        "end": 13.4,
+        "text": "ہدایات کے مطابق کام مکمل کرتے ہیں"
+      },
+      {
+        "start": 13.6,
+        "end": 16.066,
+        "text": "اور ان میں تخلیقی سوچ اور ذمہ داری کا احساس بڑھتا ہے۔"
+      },
+      {
+        "start": 16.333,
+        "end": 18.733,
+        "text": "اگر آپ کو اکثر دوبارہ کام کرنا پڑتا ہے،"
+      },
+      {
+        "start": 18.9,
+        "end": 20.166,
+        "text": "چاہے آپ مینیجر ہوں یا ملازم،"
+      },
+      {
+        "start": 20.333,
+        "end": 21.766,
+        "text": "آپ یہ طریقہ آزما سکتے ہیں۔"
+      },
+      {
+        "start": 22.066,
+        "end": 23.466,
+        "text": "پہلا: کام کی وضاحت کریں۔"
+      },
+      {
+        "start": 23.466,
+        "end": 25.5,
+        "text": "بہت سے چینی مینیجر یہاں رک جاتے ہیں."
+      },
+      {
+        "start": 25.5,
+        "end": 26.366,
+        "text": "وہ لمبی چوڑی ہدایات دیتے ہیں،"
+      },
+      {
+        "start": 26.366,
+        "end": 27.166,
+        "text": "پھر پوچھتے ہیں،"
+      },
+      {
+        "start": 27.2,
+        "end": 28.066,
+        "text": "سمجھ گئے؟"
+      },
+      {
+        "start": 28.533,
+        "end": 29.733,
+        "text": "اپنا رعب جمانے کے لیے"
+      },
+      {
+        "start": 29.733,
+        "end": 30.7,
+        "text": "کبھی یہ بھی کہہ دیتے ہیں،"
+      },
+      {
+        "start": 30.7,
+        "end": 32.1,
+        "text": "مجھے دوبارہ کہنے کی نوبت نہ آئے۔"
+      },
+      {
+        "start": 32.1,
+        "end": 32.733,
+        "text": "میرے خدا!"
+      },
+      {
+        "start": 32.733,
+        "end": 33.866,
+        "text": "واہ، کیا رعب ہے!"
+      },
+      {
+        "start": 34.133,
+        "end": 36.5,
+        "text": "دوسرا قدم، ملازم سے ہدایات اپنے الفاظ میں دہرانے کو کہیں۔"
+      },
+      {
+        "start": 36.666,
+        "end": 38.466,
+        "text": "یوں پتا چلے گا کہ اس نے وہی سمجھا ہے"
+      },
+      {
+        "start": 38.466,
+        "end": 40.333,
+        "text": "جو آپ نے کہا تھا۔"
+      },
+      {
+        "start": 40.533,
+        "end": 41.5,
+        "text": "اکثر،"
+      },
+      {
+        "start": 41.533,
+        "end": 43.366,
+        "text": "افسر لمبی چوڑی ہدایات دیتا ہے،"
+      },
+      {
+        "start": 43.6,
+        "end": 45.266,
+        "text": "ملازم کو کچھ اور یاد رہتا ہے،"
+      },
+      {
+        "start": 45.366,
+        "end": 47.266,
+        "text": "اور کام کچھ اور ہی پیش ہوتا ہے۔"
+      },
+      {
+        "start": 47.566,
+        "end": 49.133,
+        "text": "ساری ہدایات گویا غائب ہو جاتی ہیں۔"
+      },
+      {
+        "start": 49.666,
+        "end": 51.166,
+        "text": "تیسرا: مقصد کے بارے میں پوچھیں۔"
+      },
+      {
+        "start": 51.3,
+        "end": 53.8,
+        "text": "ملازم کو بتائیں کہ اس کام کو کیوں کیا جانا چاہیے۔"
+      },
+      {
+        "start": 53.9,
+        "end": 55.766,
+        "text": "اِس سے اُن کو اپنے کام کا مقصد سمجھنے میں مدد ملتی ہے۔"
+      },
+      {
+        "start": 56.1,
+        "end": 57.366,
+        "text": "یوں کام کا نتیجہ"
+      },
+      {
+        "start": 57.366,
+        "end": 58.933,
+        "text": "اصل مقصد سے زیادہ دور نہیں جاتا۔"
+      },
+      {
+        "start": 59.133,
+        "end": 62.1,
+        "text": "مثلاً افسر کہتا ہے کہ اٹھارہ جون کی حالیہ فروخت مہم کا"
+      },
+      {
+        "start": 62.1,
+        "end": 63.666,
+        "text": "خلاصہ پانچ سلائیڈوں میں پیش کریں۔"
+      },
+      {
+        "start": 63.933,
+        "end": 66.4,
+        "text": "اگر آپ کو معلوم ہو کہ افسر کمیٹی کے اجلاس میں"
+      },
+      {
+        "start": 66.4,
+        "end": 68.966,
+        "text": "اس رپورٹ سے جنرل مینیجر کو آگاہ کرے گا،"
+      },
+      {
+        "start": 68.966,
+        "end": 70.066,
+        "text": "تو کام کے بارے میں آپ کا رویہ"
+      },
+      {
+        "start": 70.066,
+        "end": 70.866,
+        "text": "یقیناً بدل جائے گا۔"
+      },
+      {
+        "start": 70.866,
+        "end": 72.5,
+        "text": "اور معیار بھی۔"
+      },
+      {
+        "start": 72.766,
+        "end": 74.133,
+        "text": "کیا آپ کو لگتا ہے کہ یہ ختم ہو گیا ہے؟"
+      },
+      {
+        "start": 74.133,
+        "end": 74.966,
+        "text": "چوتھا نقطہ یہ ہے"
+      },
+      {
+        "start": 75.333,
+        "end": 76.333,
+        "text": "اختیارات کی حدود طے کرنا۔"
+      },
+      {
+        "start": 76.766,
+        "end": 78.566,
+        "text": "اس عمل کے دوران، کون سے فیصلے"
+      },
+      {
+        "start": 78.566,
+        "end": 79.9,
+        "text": "ملازم خود کر سکتا ہے؟"
+      },
+      {
+        "start": 79.9,
+        "end": 82.4,
+        "text": "کن فیصلوں کے لیے افسر کی منظوری ضروری ہے؟"
+      },
+      {
+        "start": 82.566,
+        "end": 84.0,
+        "text": "وہ کس سے مدد مانگ سکتے ہیں؟"
+      },
+      {
+        "start": 84.2,
+        "end": 85.6,
+        "text": "کام کی پیش رفت سے"
+      },
+      {
+        "start": 85.6,
+        "end": 87.2,
+        "text": "افسر کو کب آگاہ کرنا ہے؟"
+      },
+      {
+        "start": 87.4,
+        "end": 88.866,
+        "text": "کام کس معیار کا ہونا چاہیے؟"
+      },
+      {
+        "start": 88.866,
+        "end": 90.166,
+        "text": "ہر مرحلے کی آخری تاریخ کیا ہے؟"
+      },
+      {
+        "start": 90.166,
+        "end": 92.466,
+        "text": "یہ عمل کو زیادہ مؤثر طریقے سے سنبھالنے میں مدد کرتا ہے۔"
+      },
+      {
+        "start": 92.933,
+        "end": 93.933,
+        "text": "اور آخری بات:"
+      },
+      {
+        "start": 94.066,
+        "end": 95.266,
+        "text": "نئے طریقے سوچنے کی ترغیب دیں۔"
+      },
+      {
+        "start": 95.5,
+        "end": 96.9,
+        "text": "یہ واقعی اہم ہے."
+      },
+      {
+        "start": 96.966,
+        "end": 100.7,
+        "text": "ملازم کو فیصلہ سازی کا اختیار دینے کی کوشش کریں اور پوچھیں:"
+      },
+      {
+        "start": 101.0,
+        "end": 103.666,
+        "text": "اگر آپ کو مکمل اختیار دیا جائے تو"
+      },
+      {
+        "start": 103.666,
+        "end": 104.6,
+        "text": "آپ اسے کیسے سنبھالیں گے؟"
+      },
+      {
+        "start": 104.933,
+        "end": 106.733,
+        "text": "کیا آپ اس سے بہتر کوئی طریقہ سوچ سکتے ہیں؟"
+      },
+      {
+        "start": 106.9,
+        "end": 107.466,
+        "text": "اس طریقے سے"
+      },
+      {
+        "start": 107.466,
+        "end": 109.666,
+        "text": "ملازمین میں تخلیقی سوچ اور خود مختاری بڑھتی ہے۔"
+      },
+      {
+        "start": 110.2,
+        "end": 111.4,
+        "text": "پانچوں مراحل کے بعد"
+      },
+      {
+        "start": 111.5,
+        "end": 113.366,
+        "text": "سب کو کام کی یکساں سمجھ ہوتی ہے۔"
+      },
+      {
+        "start": 113.4,
+        "end": 114.5,
+        "text": "حتمی نتیجہ بھی"
+      },
+      {
+        "start": 114.5,
+        "end": 116.133,
+        "text": "افسر کی توقعات کے مطابق ہوتا ہے"
+      },
+      {
+        "start": 116.133,
+        "end": 117.6,
+        "text": "یا بہت معمولی فرق رہتا ہے۔"
+      },
+      {
+        "start": 117.8,
+        "end": 119.133,
+        "text": "پھر بھی اکثر،"
+      },
+      {
+        "start": 119.2,
+        "end": 121.9,
+        "text": "بعض افسر کام پورا نہ ہونے پر ملازمین کو ڈانٹتے ہیں"
+      },
+      {
+        "start": 121.9,
+        "end": 123.966,
+        "text": "مگر اپنی بات سمجھانے کے انداز پر غور نہیں کرتے۔"
+      },
+      {
+        "start": 124.266,
+        "end": 125.2,
+        "text": "کام صاف صاف سمجھائیں"
+      },
+      {
+        "start": 125.266,
+        "end": 126.166,
+        "text": "تاکہ دوبارہ نہ کرنا پڑے۔"
+      },
+      {
+        "start": 126.533,
+        "end": 127.1,
+        "text": "کام کو عملی جامہ پہنانے کی صلاحیت"
+      },
+      {
+        "start": 127.1,
+        "end": 128.133,
+        "text": "خود بخود بہتر ہو جائے گی۔"
+      },
+      {
+        "start": 128.2,
+        "end": 129.266,
+        "text": "کچھ چینی مینیجرز"
+      },
+      {
+        "start": 129.266,
+        "end": 131.4,
+        "text": "جان بوجھ کر مبہم بات کرتے ہیں"
+      },
+      {
+        "start": 131.466,
+        "end": 132.9,
+        "text": "اور ماتحتوں کو ان کا مطلب خود سمجھنا پڑتا ہے۔"
+      },
+      {
+        "start": 133.333,
+        "end": 134.133,
+        "text": "اس سے بڑا نقصان ہو سکتا ہے۔"
+      },
+      {
+        "start": 134.866,
+        "end": 136.1,
+        "text": "کام سونپنے کے پانچ مراحل"
+      },
+      {
+        "start": 136.1,
+        "end": 137.4,
+        "text": "یہ طریقہ صرف مینیجرز کے لیے نہیں ہے۔"
+      },
+      {
+        "start": 137.4,
+        "end": 139.1,
+        "text": "ماتحت بھی سوال پوچھ کر اسے اپنا سکتے ہیں۔"
+      },
+      {
+        "start": 139.1,
+        "end": 141.366,
+        "text": "اگر آپ کے افسر کو یہ طریقہ نہیں آتا،"
+      },
+      {
+        "start": 141.5,
+        "end": 143.866,
+        "text": "تو خود سوال کر کے بات واضح کر لیں۔"
+      },
+      {
+        "start": 143.933,
+        "end": 145.0,
+        "text": "جیسا کہ ایک کہاوت ہے،"
+      },
+      {
+        "start": 145.3,
+        "end": 147.0,
+        "text": "بہتر ہے بار بار پوچھ لیں، چاہے افسر تنگ آ جائے،"
+      },
+      {
+        "start": 147.0,
+        "end": 148.533,
+        "text": "بجائے اس کے کہ دیر تک رک کر کام دوبارہ کریں۔"
+      },
+      {
+        "start": 148.6,
+        "end": 149.533,
+        "text": "اپنے افسر سے پوچھیں،"
+      },
+      {
+        "start": 149.7,
+        "end": 150.966,
+        "text": "کل تین کام ہیں، ٹھیک ہے؟"
+      },
+      {
+        "start": 151.066,
+        "end": 152.566,
+        "text": "آخری تاریخ کب ہے؟"
+      },
+      {
+        "start": 152.933,
+        "end": 154.8,
+        "text": "مطلوبہ کام کا معیار ایک بار پھر واضح کر دیں۔"
+      },
+      {
+        "start": 154.933,
+        "end": 156.366,
+        "text": "اس کام کا مقصد کیا ہے؟"
+      },
+      {
+        "start": 156.5,
+        "end": 158.333,
+        "text": "میں کس سے مدد مانگ سکتا ہوں؟"
+      },
+      {
+        "start": 158.5,
+        "end": 160.966,
+        "text": "میں آپ کو پیش رفت سے کب آگاہ کروں؟"
+      },
+      {
+        "start": 161.266,
+        "end": 162.9,
+        "text": "دورانِ کام کن باتوں کی اطلاع"
+      },
+      {
+        "start": 162.9,
+        "end": 164.333,
+        "text": "آپ کو دینا ضروری ہے؟"
+      },
+      {
+        "start": 164.533,
+        "end": 165.533,
+        "text": "یہ سوال پوچھنے کے بعد"
+      },
+      {
+        "start": 165.533,
+        "end": 166.866,
+        "text": "تقریباً تمام ضروری باتیں واضح ہو جائیں گی۔"
+      },
+      {
+        "start": 166.866,
+        "end": 168.366,
+        "text": "آپ کو معلوم ہو گا کہ کیا کرنا ہے۔"
+      },
+      {
+        "start": 168.866,
+        "end": 169.866,
+        "text": "ضرورت ہو تو دوبارہ پوچھیں"
+      },
+      {
+        "start": 169.866,
+        "end": 171.133,
+        "text": "اور جواب لکھ لیں۔"
+      },
+      {
+        "start": 171.266,
+        "end": 172.933,
+        "text": "آپ کے افسر کا مزاج کیسا بھی ہو،"
+      },
+      {
+        "start": 173.066,
+        "end": 174.266,
+        "text": "ان سے بات کرنا آسان ہو یا مشکل،"
+      },
+      {
+        "start": 174.266,
+        "end": 175.8,
+        "text": "بات واضح کر لینا ہمیشہ بہتر ہے۔"
+      },
+      {
+        "start": 176.133,
+        "end": 176.866,
+        "text": "کبھی کبھی،"
+      },
+      {
+        "start": 176.866,
+        "end": 178.1,
+        "text": "یہ آپ کو الزام سے بھی بچاتا ہے۔"
+      },
+      {
+        "start": 178.333,
+        "end": 181.0,
+        "text": "اس کے بعد، ہدایات کا خلاصہ کرتے ہوئے ایک پیغام بھیجیں،"
+      },
+      {
+        "start": 181.0,
+        "end": 181.866,
+        "text": "اور اسے محفوظ رکھیں۔"
+      },
+      {
+        "start": 182.133,
+        "end": 183.666,
+        "text": "یہ آپ کے تحفظ کے لیے بھی ہے۔"
+      },
+      {
+        "start": 184.166,
+        "end": 185.366,
+        "text": "میرا مشورہ ہے کہ افسر اور ملازم دونوں"
+      },
+      {
+        "start": 185.366,
+        "end": 187.1,
+        "text": "اس آسان طریقے سے فائدہ اٹھائیں۔"
+      },
+      {
+        "start": 187.333,
+        "end": 188.733,
+        "text": "کوئی الجھن ہو تو مزید سوال کریں۔"
+      },
+      {
+        "start": 188.866,
+        "end": 190.266,
+        "text": "بات سمجھ کر ہی کام شروع کریں۔"
+      },
+      {
+        "start": 190.7,
+        "end": 192.2,
+        "text": "کام سونپنے کے پانچ مراحل"
+      },
+      {
+        "start": 192.2,
+        "end": 193.6,
+        "text": "دوبارہ کام کرنے سے بچنے کے لیے۔"
+      },
+      {
+        "start": 194.0,
+        "end": 195.3,
+        "text": "بہتر ہے بار بار پوچھ لیں، چاہے افسر تنگ آ جائے،"
+      },
+      {
+        "start": 195.3,
+        "end": 196.8,
+        "text": "بجائے اس کے کہ دیر تک رک کر کام دوبارہ کریں۔"
+      },
+      {
+        "start": 197.0,
+        "end": 197.7,
+        "text": "ایک ماڈل سیکھیں،"
+      },
+      {
+        "start": 197.7,
+        "end": 198.533,
+        "text": "ایک اور کلید حاصل کریں."
+      },
+      {
+        "start": 198.866,
+        "end": 199.9,
+        "text": "کام سونپنے کے پانچ مراحل"
+      },
+      {
+        "start": 199.9,
+        "end": 200.5,
+        "text": "یہ چابی"
+      },
+      {
+        "start": 200.5,
+        "end": 201.333,
+        "text": "اب آپ کے ہاتھ میں ہے۔"
+      },
+      {
+        "start": 201.333,
+        "end": 201.933,
+        "text": "اگلی بار ایک اور طریقہ دیکھیں گے۔"
+      },
+      {
+        "start": 201.933,
+        "end": 203.966,
+        "text": "ہم پانچ بار «کیوں» پوچھنے کا طریقہ سیکھیں گے،"
+      },
+      {
+        "start": 204.266,
+        "end": 205.133,
+        "text": "جس میں بار بار وجہ پوچھی جاتی ہے"
+      },
+      {
+        "start": 205.2,
+        "end": 206.533,
+        "text": "تاکہ مسئلے کی جڑ تک پہنچ سکیں۔"
+      },
+      {
+        "start": 206.666,
+        "end": 208.7,
+        "text": "اگلی قسط کے لیے ہمیں فالو کریں۔ خدا حافظ!"
+      },
+      {
+        "start": 209.133,
+        "end": 210.9,
+        "text": "جب جاپانی افسر کام سونپتے ہیں تو…"
+      }
+    ]
+  }
+}

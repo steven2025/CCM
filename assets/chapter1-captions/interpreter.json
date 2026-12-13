@@ -1,0 +1,2441 @@
+{
+  "meta": {
+    "defaultLanguage": "EN",
+    "languages": {
+      "ID": "Bahasa Indonesia",
+      "LAO": "ລາວ",
+      "TH": "ไทย",
+      "EN": "English",
+      "ZH": "中文",
+      "FR": "Français",
+      "UR": "اردو"
+    },
+    "provenance": {
+      "ID": "existing COS SRT",
+      "LAO": "existing COS SRT",
+      "TH": "existing COS SRT",
+      "EN": "translation draft from ID",
+      "ZH": "translation draft from ID",
+      "FR": "translation draft from ID",
+      "UR": "translation draft from ID"
+    },
+    "llmReview": {
+      "EN": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "ZH": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "FR": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "UR": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      }
+    }
+  },
+  "subtitles": {
+    "ID": [
+      {
+        "start": 0.1,
+        "end": 2.333,
+        "text": "Saya sebenarnya memikirkan dunia"
+      },
+      {
+        "start": 2.333,
+        "end": 3.733,
+        "text": "Kecuali peran penerjemah bahasa"
+      },
+      {
+        "start": 5.1,
+        "end": 5.466,
+        "text": "Menurut saya"
+      },
+      {
+        "start": 5.466,
+        "end": 8.433,
+        "text": "kami sangat membutuhkan penerjemah budaya."
+      },
+      {
+        "start": 8.433,
+        "end": 10.666,
+        "text": "Di perusahaan dan pemerintahan,"
+      },
+      {
+        "start": 10.666,
+        "end": 12.266,
+        "text": "baik di pemerintahan China"
+      },
+      {
+        "start": 12.266,
+        "end": 13.3,
+        "text": "atau pemerintah AS,"
+      },
+      {
+        "start": 13.3,
+        "end": 13.9,
+        "text": "Apa yang telah saya lihat"
+      },
+      {
+        "start": 13.9,
+        "end": 14.933,
+        "text": "Izinkan saya memberikan contoh spesifik."
+      },
+      {
+        "start": 14.933,
+        "end": 16.4,
+        "text": "Baru-baru ini, Tiongkok telah memperkenalkan"
+      },
+      {
+        "start": 16.4,
+        "end": 17.633,
+        "text": "banyak kebijakan bebas visa,"
+      },
+      {
+        "start": 17.633,
+        "end": 17.9,
+        "text": "Kanan?"
+      },
+      {
+        "start": 17.9,
+        "end": 20.133,
+        "text": "menyambut orang-orang dari seluruh dunia untuk bepergian ke Tiongkok"
+      },
+      {
+        "start": 20.133,
+        "end": 21.066,
+        "text": "Atau dalam perjalanan bisnis"
+      },
+      {
+        "start": 21.066,
+        "end": 23.0,
+        "text": "Tapi menurut saya ini adalah sinyal"
+      },
+      {
+        "start": 23.0,
+        "end": 24.933,
+        "text": "adalah cabang zaitun yang sangat penting"
+      },
+      {
+        "start": 24.933,
+        "end": 26.033,
+        "text": "ke Barat,"
+      },
+      {
+        "start": 26.033,
+        "end": 27.333,
+        "text": "bahwa kami terbuka."
+      },
+      {
+        "start": 27.333,
+        "end": 29.0,
+        "text": "Ketika Anda memberi saya publisitas negatif"
+      },
+      {
+        "start": 29.0,
+        "end": 29.933,
+        "text": "kami masih terbuka."
+      },
+      {
+        "start": 29.933,
+        "end": 30.733,
+        "text": "Kami menyambut Anda."
+      },
+      {
+        "start": 30.733,
+        "end": 32.3,
+        "text": "Kita memerlukan seorang ahli,"
+      },
+      {
+        "start": 32.3,
+        "end": 33.466,
+        "text": "seorang pakar lintas budaya"
+      },
+      {
+        "start": 33.466,
+        "end": 35.8,
+        "text": "Bantu orang Amerika memahami pesannya"
+      },
+      {
+        "start": 35.966,
+        "end": 36.6,
+        "text": "Mereka tidak bisa melihat."
+      },
+      {
+        "start": 36.6,
+        "end": 37.6,
+        "text": "Mungkin untuk pemerintah Tiongkok"
+      },
+      {
+        "start": 37.6,
+        "end": 38.666,
+        "text": "kita mungkin berpikir seperti itu"
+      },
+      {
+        "start": 38.666,
+        "end": 40.233,
+        "text": "Sinyal kami cukup jelas."
+      },
+      {
+        "start": 40.233,
+        "end": 41.233,
+        "text": "Pemerintah AS seharusnya bisa memahaminya"
+      },
+      {
+        "start": 41.233,
+        "end": 42.133,
+        "text": "Kami terbuka."
+      },
+      {
+        "start": 42.133,
+        "end": 43.066,
+        "text": "Haha, ya."
+      },
+      {
+        "start": 43.066,
+        "end": 44.633,
+        "text": "Tapi orang Amerika bahkan tidak mengetahuinya."
+      },
+      {
+        "start": 44.633,
+        "end": 46.733,
+        "text": "pentingnya pemberlakuan kebijakan ini."
+      },
+      {
+        "start": 46.733,
+        "end": 47.866,
+        "text": "Saya telah berada di Tiongkok selama dua puluh tahun."
+      },
+      {
+        "start": 47.866,
+        "end": 49.633,
+        "text": "Saya telah melihat dua puluh tahun reformasi dan keterbukaan."
+      },
+      {
+        "start": 49.633,
+        "end": 51.333,
+        "text": "secara bertahap menjadi semakin terbuka."
+      },
+      {
+        "start": 51.333,
+        "end": 52.466,
+        "text": "Sinyal kebijakan spesifik ini"
+      },
+      {
+        "start": 52.466,
+        "end": 53.133,
+        "text": "Kadang-kadang"
+      },
+      {
+        "start": 53.133,
+        "end": 54.533,
+        "text": "sebuah langkah kecil dari sang pemimpin"
+      },
+      {
+        "start": 54.533,
+        "end": 55.533,
+        "text": "itu menyampaikan banyak informasi."
+      },
+      {
+        "start": 55.533,
+        "end": 57.033,
+        "text": "Ini menunjukkan bahwa kami menghormati Anda"
+      },
+      {
+        "start": 57.033,
+        "end": 58.066,
+        "text": "dan menyambut Anda di Tiongkok."
+      },
+      {
+        "start": 58.066,
+        "end": 60.233,
+        "text": "Saya kira terjemahan bahasa CHATGPT bisa dilakukan"
+      },
+      {
+        "start": 61.6,
+        "end": 63.1,
+        "text": "Kita sekarang perlu mengubah semua ini"
+      },
+      {
+        "start": 63.1,
+        "end": 64.5,
+        "text": "yang biasa melakukan penerjemahan bahasa"
+      },
+      {
+        "start": 64.5,
+        "end": 65.433,
+        "text": "dan pemrosesan bahasa"
+      },
+      {
+        "start": 65.433,
+        "end": 67.066,
+        "text": "untuk terjemahan budaya."
+      },
+      {
+        "start": 67.066,
+        "end": 68.833,
+        "text": "Hari ini, Trump mengatakan hal itu"
+      },
+      {
+        "start": 68.833,
+        "end": 70.7,
+        "text": "jika Tiongkok dan AS bersatu,"
+      },
+      {
+        "start": 70.7,
+        "end": 72.266,
+        "text": "dapat menyelesaikan semua permasalahan yang ada di dunia."
+      },
+      {
+        "start": 72.266,
+        "end": 73.466,
+        "text": "Dia tidak bermaksud seperti itu"
+      },
+      {
+        "start": 73.466,
+        "end": 75.3,
+        "text": "Aku tidak akan merepotkanmu lagi."
+      },
+      {
+        "start": 75.3,
+        "end": 76.0,
+        "text": "Bukan itu maksudnya."
+      },
+      {
+        "start": 76.0,
+        "end": 76.733,
+        "text": "Yang dia maksud adalah itu"
+      },
+      {
+        "start": 76.733,
+        "end": 77.9,
+        "text": "kita harus membicarakannya."
+      },
+      {
+        "start": 77.9,
+        "end": 79.066,
+        "text": "dan kita bisa mengatasi masalah ini."
+      },
+      {
+        "start": 79.066,
+        "end": 80.5,
+        "text": "Bagaimana cara berbicaranya dan bagaimana menyelesaikannya."
+      },
+      {
+        "start": 80.5,
+        "end": 82.033,
+        "text": "Pasti akan ada proses yang panjang."
+      },
+      {
+        "start": 82.033,
+        "end": 83.1,
+        "text": "Kami masih akan bertengkar."
+      },
+      {
+        "start": 83.1,
+        "end": 84.7,
+        "text": "tapi tujuannya ada di sana."
+      },
+      {
+        "start": 84.7,
+        "end": 85.466,
+        "text": "Selama proses tersebut,"
+      },
+      {
+        "start": 85.466,
+        "end": 87.033,
+        "text": "Saya masih akan memberi Anda segala macam tantangan."
+      },
+      {
+        "start": 87.033,
+        "end": 88.8,
+        "text": "Kami akan mempersulit Anda."
+      },
+      {
+        "start": 88.8,
+        "end": 89.8,
+        "text": "Kita akan berdiskusi bersama."
+      },
+      {
+        "start": 89.8,
+        "end": 90.333,
+        "text": "Jadi,"
+      },
+      {
+        "start": 90.333,
+        "end": 92.133,
+        "text": "Ini bukan soal terjemahan langsung,"
+      },
+      {
+        "start": 92.133,
+        "end": 94.633,
+        "text": "namun merupakan tantangan komunikasi lintas budaya."
+      },
+      {
+        "start": 94.633,
+        "end": 95.3,
+        "text": "Sekarang."
+      }
+    ],
+    "LAO": [
+      {
+        "start": 0.1,
+        "end": 2.333,
+        "text": "ຂ້າ​ພະ​ເຈົ້າ​ຄິດ​ວ່າ​ໂລກ​"
+      },
+      {
+        "start": 2.333,
+        "end": 3.733,
+        "text": "ຍົກເວັ້ນບົດບາດຂອງຜູ້ແປພາສາ"
+      },
+      {
+        "start": 5.1,
+        "end": 5.466,
+        "text": "ຂ້າພະເຈົ້າຄິດວ່າ"
+      },
+      {
+        "start": 5.466,
+        "end": 8.433,
+        "text": "ພວກເຮົາຕ້ອງການນັກແປວັດທະນະທໍາດ່ວນ."
+      },
+      {
+        "start": 8.433,
+        "end": 10.666,
+        "text": "ໃນ​ບໍ​ລິ​ສັດ​ແລະ​ລັດ​ຖະ​ບານ​,"
+      },
+      {
+        "start": 10.666,
+        "end": 12.266,
+        "text": "ບໍ່​ວ່າ​ຈະ​ຢູ່​ໃນ​ລັດ​ຖະ​ບານ​ຈີນ​"
+      },
+      {
+        "start": 12.266,
+        "end": 13.3,
+        "text": "ຫຼືລັດຖະບານສະຫະລັດ,"
+      },
+      {
+        "start": 13.3,
+        "end": 13.9,
+        "text": "ສິ່ງທີ່ຂ້ອຍໄດ້ເຫັນ"
+      },
+      {
+        "start": 13.9,
+        "end": 14.933,
+        "text": "ໃຫ້ຂ້ອຍຍົກຕົວຢ່າງສະເພາະ."
+      },
+      {
+        "start": 14.933,
+        "end": 16.4,
+        "text": "ຫວ່າງ​ມໍ່ໆ​ນີ້, ຈີນ​ໄດ້​ນຳ​ສະ​ເໜີ"
+      },
+      {
+        "start": 16.4,
+        "end": 17.633,
+        "text": "ນະ​ໂຍ​ບາຍ​ການ​ຟຣີ​ວີ​ຊາ​ຈໍາ​ນວນ​ຫຼາຍ​,"
+      },
+      {
+        "start": 17.633,
+        "end": 17.9,
+        "text": "ສິດ?"
+      },
+      {
+        "start": 17.9,
+        "end": 20.133,
+        "text": "ຍິນ​ດີ​ຕ້ອນ​ຮັບ​ປະ​ຊາ​ຊົນ​ທົ່ວ​ໂລກ​ທີ່​ມາ​ຢ້ຽມ​ຢາມ​ຈີນ"
+      },
+      {
+        "start": 20.133,
+        "end": 21.066,
+        "text": "ຫຼືໃນການເດີນທາງທຸລະກິດ"
+      },
+      {
+        "start": 21.066,
+        "end": 23.0,
+        "text": "ແຕ່ສັນຍານນີ້ເບິ່ງຄືວ່າຂ້ອຍ"
+      },
+      {
+        "start": 23.0,
+        "end": 24.933,
+        "text": "ເປັນສາຂາໝາກກອກເທດທີ່ສຳຄັນຫຼາຍ"
+      },
+      {
+        "start": 24.933,
+        "end": 26.033,
+        "text": "ໄປ​ຕາ​ເວັນ​ຕົກ​,"
+      },
+      {
+        "start": 26.033,
+        "end": 27.333,
+        "text": "ວ່າພວກເຮົາເປີດ."
+      },
+      {
+        "start": 27.333,
+        "end": 29.0,
+        "text": "ໃນເວລາທີ່ທ່ານໃຫ້ຂ້າພະເຈົ້າສາທາລະນະທີ່ບໍ່ດີດັ່ງກ່າວ"
+      },
+      {
+        "start": 29.0,
+        "end": 29.933,
+        "text": "ພວກເຮົາຍັງເປີດຢູ່."
+      },
+      {
+        "start": 29.933,
+        "end": 30.733,
+        "text": "ພວກເຮົາຍິນດີຕ້ອນຮັບທ່ານ."
+      },
+      {
+        "start": 30.733,
+        "end": 32.3,
+        "text": "ພວກເຮົາຕ້ອງການຜູ້ຊ່ຽວຊານ,"
+      },
+      {
+        "start": 32.3,
+        "end": 33.466,
+        "text": "ຜູ້ຊ່ຽວຊານຂ້າມວັດທະນະທໍາ"
+      },
+      {
+        "start": 33.466,
+        "end": 35.8,
+        "text": "ຊ່ວຍຊາວອາເມຣິກັນເຂົ້າໃຈຂໍ້ຄວາມ"
+      },
+      {
+        "start": 35.966,
+        "end": 36.6,
+        "text": "ເຂົາເຈົ້າເບິ່ງບໍ່ເຫັນ."
+      },
+      {
+        "start": 36.6,
+        "end": 37.6,
+        "text": "ບາງທີລັດຖະບານຈີນ"
+      },
+      {
+        "start": 37.6,
+        "end": 38.666,
+        "text": "ພວກເຮົາອາດຈະຄິດວ່າ"
+      },
+      {
+        "start": 38.666,
+        "end": 40.233,
+        "text": "ສັນຍານຂອງພວກເຮົາແມ່ນຈະແຈ້ງພຽງພໍ."
+      },
+      {
+        "start": 40.233,
+        "end": 41.233,
+        "text": "ລັດຖະບານສະຫະລັດຄວນຈະສາມາດເຂົ້າໃຈໄດ້"
+      },
+      {
+        "start": 41.233,
+        "end": 42.133,
+        "text": "ພວກເຮົາເປີດ."
+      },
+      {
+        "start": 42.133,
+        "end": 43.066,
+        "text": "ຮາຮາ, ແມ່ນແລ້ວ."
+      },
+      {
+        "start": 43.066,
+        "end": 44.633,
+        "text": "​ແຕ່​ຊາວ​ອາ​ເມ​ລິ​ກາ​ຍັງ​ບໍ່​ຮູ້​ວ່າ."
+      },
+      {
+        "start": 44.633,
+        "end": 46.733,
+        "text": "ຄວາມສໍາຄັນຂອງການນໍານະໂຍບາຍນີ້."
+      },
+      {
+        "start": 46.733,
+        "end": 47.866,
+        "text": "ຂ້າພະເຈົ້າໄດ້ຢູ່ໃນປະເທດຈີນເປັນເວລາຊາວປີ."
+      },
+      {
+        "start": 47.866,
+        "end": 49.633,
+        "text": "ຂ້າພະເຈົ້າໄດ້ເຫັນຊາວປີຂອງການປະຕິຮູບແລະເປີດຂຶ້ນ."
+      },
+      {
+        "start": 49.633,
+        "end": 51.333,
+        "text": "ຄ່ອຍໆເປີດຂຶ້ນເລື້ອຍໆ."
+      },
+      {
+        "start": 51.333,
+        "end": 52.466,
+        "text": "ສັນຍານນະໂຍບາຍສະເພາະເຫຼົ່ານີ້"
+      },
+      {
+        "start": 52.466,
+        "end": 53.133,
+        "text": "ບາງຄັ້ງ"
+      },
+      {
+        "start": 53.133,
+        "end": 54.533,
+        "text": "ການເຄື່ອນໄຫວເລັກນ້ອຍໂດຍຜູ້ນໍາ"
+      },
+      {
+        "start": 54.533,
+        "end": 55.533,
+        "text": "ມັນບົ່ງບອກຂໍ້ມູນຫຼາຍຢ່າງ."
+      },
+      {
+        "start": 55.533,
+        "end": 57.033,
+        "text": "ມັນບົ່ງບອກວ່າພວກເຮົາເຄົາລົບທ່ານ"
+      },
+      {
+        "start": 57.033,
+        "end": 58.066,
+        "text": "ແລະຍິນດີຕ້ອນຮັບທ່ານມາປະເທດຈີນ."
+      },
+      {
+        "start": 58.066,
+        "end": 60.233,
+        "text": "ຂ້າພະເຈົ້າຄິດວ່າການແປພາສາ CHATGPT ສາມາດເຮັດໄດ້"
+      },
+      {
+        "start": 61.6,
+        "end": 63.1,
+        "text": "ໃນປັດຈຸບັນພວກເຮົາຈໍາເປັນຕ້ອງຫັນທັງຫມົດເຫຼົ່ານີ້"
+      },
+      {
+        "start": 63.1,
+        "end": 64.5,
+        "text": "ຜູ້ທີ່ເຄີຍເຮັດການແປພາສາ"
+      },
+      {
+        "start": 64.5,
+        "end": 65.433,
+        "text": "ແລະການປະມວນຜົນພາສາ"
+      },
+      {
+        "start": 65.433,
+        "end": 67.066,
+        "text": "ການ​ແປ​ພາ​ສາ​ວັດ​ທະ​ນະ​ທໍາ​."
+      },
+      {
+        "start": 67.066,
+        "end": 68.833,
+        "text": "ມື້ນີ້, ທ່ານ Trump ກ່າວ"
+      },
+      {
+        "start": 68.833,
+        "end": 70.7,
+        "text": "ຖ້າ​ຫາກ​ຈີນ​ແລະ​ອາ​ເມ​ລິ​ກາ​ສາມັກຄີ​ກັນ,"
+      },
+      {
+        "start": 70.7,
+        "end": 72.266,
+        "text": "ສາມາດແກ້ໄຂທຸກບັນຫາໃນໂລກ."
+      },
+      {
+        "start": 72.266,
+        "end": 73.466,
+        "text": "ລາວບໍ່ໄດ້ຫມາຍຄວາມວ່າ"
+      },
+      {
+        "start": 73.466,
+        "end": 75.3,
+        "text": "ຂ້ອຍຈະບໍ່ມີບັນຫາເຈົ້າອີກຕໍ່ໄປ."
+      },
+      {
+        "start": 75.3,
+        "end": 76.0,
+        "text": "ນັ້ນບໍ່ແມ່ນສິ່ງທີ່ລາວຫມາຍເຖິງ."
+      },
+      {
+        "start": 76.0,
+        "end": 76.733,
+        "text": "ລາວຫມາຍຄວາມວ່າແນວໃດ"
+      },
+      {
+        "start": 76.733,
+        "end": 77.9,
+        "text": "ພວກເຮົາຄວນຈະສົນທະນາກ່ຽວກັບມັນ."
+      },
+      {
+        "start": 77.9,
+        "end": 79.066,
+        "text": "ແລະພວກເຮົາສາມາດແກ້ໄຂບັນຫານີ້ໄດ້."
+      },
+      {
+        "start": 79.066,
+        "end": 80.5,
+        "text": "ວິທີການສົນທະນາແລະວິທີການແກ້ໄຂມັນ."
+      },
+      {
+        "start": 80.5,
+        "end": 82.033,
+        "text": "ແນ່ນອນຈະມີຂະບວນການຍາວ."
+      },
+      {
+        "start": 82.033,
+        "end": 83.1,
+        "text": "ພວກ​ເຮົາ​ຍັງ​ຈະ​ໂຕ້​ຖຽງ​ກັນ."
+      },
+      {
+        "start": 83.1,
+        "end": 84.7,
+        "text": "ແຕ່ເປົ້າຫມາຍແມ່ນຢູ່ທີ່ນັ້ນ."
+      },
+      {
+        "start": 84.7,
+        "end": 85.466,
+        "text": "ໃນລະຫວ່າງຂະບວນການ,"
+      },
+      {
+        "start": 85.466,
+        "end": 87.033,
+        "text": "ຂ້າ​ພະ​ເຈົ້າ​ຍັງ​ຈະ​ໃຫ້​ທ່ານ​ທຸກ​ປະ​ເພດ​ຂອງ​ການ​ທ້າ​ທາຍ​."
+      },
+      {
+        "start": 87.033,
+        "end": 88.8,
+        "text": "ພວກເຮົາຈະສ້າງຄວາມຫຍຸ້ງຍາກໃຫ້ກັບເຈົ້າ."
+      },
+      {
+        "start": 88.8,
+        "end": 89.8,
+        "text": "ພວກເຮົາຈະປຶກສາຫາລືຮ່ວມກັນ."
+      },
+      {
+        "start": 89.8,
+        "end": 90.333,
+        "text": "ດັ່ງນັ້ນ,"
+      },
+      {
+        "start": 90.333,
+        "end": 92.133,
+        "text": "ມັນບໍ່ແມ່ນເລື່ອງຂອງການແປພາສາໂດຍກົງ,"
+      },
+      {
+        "start": 92.133,
+        "end": 94.633,
+        "text": "ແຕ່ເປັນສິ່ງທ້າທາຍຂອງການສື່ສານຂ້າມວັດທະນະທໍາ."
+      },
+      {
+        "start": 94.633,
+        "end": 95.3,
+        "text": "ດຽວນີ້."
+      }
+    ],
+    "TH": [
+      {
+        "start": 0.1,
+        "end": 2.333,
+        "text": "จริงๆแล้วฉันคิดว่าโลก"
+      },
+      {
+        "start": 2.333,
+        "end": 3.733,
+        "text": "ยกเว้นหน้าที่นักแปลภาษา"
+      },
+      {
+        "start": 5.1,
+        "end": 5.466,
+        "text": "ฉันคิดว่า"
+      },
+      {
+        "start": 5.466,
+        "end": 8.433,
+        "text": "เราต้องการนักแปลวัฒนธรรมอย่างเร่งด่วน"
+      },
+      {
+        "start": 8.433,
+        "end": 10.666,
+        "text": "ในบริษัทและในหน่วยงานภาครัฐ"
+      },
+      {
+        "start": 10.666,
+        "end": 12.266,
+        "text": "ไม่ว่าจะเป็นในรัฐบาลจีน"
+      },
+      {
+        "start": 12.266,
+        "end": 13.3,
+        "text": "หรือรัฐบาลสหรัฐฯ"
+      },
+      {
+        "start": 13.3,
+        "end": 13.9,
+        "text": "สิ่งที่ฉันได้เห็น"
+      },
+      {
+        "start": 13.9,
+        "end": 14.933,
+        "text": "ผมขอยกตัวอย่างที่เฉพาะเจาะจง"
+      },
+      {
+        "start": 14.933,
+        "end": 16.4,
+        "text": "ล่าสุดทางจีนได้แนะนำ"
+      },
+      {
+        "start": 16.4,
+        "end": 17.633,
+        "text": "นโยบายปลอดวีซ่ามากมาย"
+      },
+      {
+        "start": 17.633,
+        "end": 17.9,
+        "text": "ขวา?"
+      },
+      {
+        "start": 17.9,
+        "end": 20.133,
+        "text": "ต้อนรับผู้คนจากทั่วทุกมุมโลกที่จะเดินทางไปประเทศจีน"
+      },
+      {
+        "start": 20.133,
+        "end": 21.066,
+        "text": "หรือในการเดินทางเพื่อธุรกิจ"
+      },
+      {
+        "start": 21.066,
+        "end": 23.0,
+        "text": "แต่ดูเหมือนว่าสัญญาณนี้สำหรับฉัน"
+      },
+      {
+        "start": 23.0,
+        "end": 24.933,
+        "text": "เป็นกิ่งมะกอกที่สำคัญมาก"
+      },
+      {
+        "start": 24.933,
+        "end": 26.033,
+        "text": "ไปทางทิศตะวันตก"
+      },
+      {
+        "start": 26.033,
+        "end": 27.333,
+        "text": "ว่าเราเปิดกว้าง"
+      },
+      {
+        "start": 27.333,
+        "end": 29.0,
+        "text": "เมื่อคุณให้ฉันประชาสัมพันธ์เชิงลบดังกล่าว"
+      },
+      {
+        "start": 29.0,
+        "end": 29.933,
+        "text": "เรายังเปิดอยู่"
+      },
+      {
+        "start": 29.933,
+        "end": 30.733,
+        "text": "เรายินดีต้อนรับคุณ"
+      },
+      {
+        "start": 30.733,
+        "end": 32.3,
+        "text": "เราต้องการผู้เชี่ยวชาญ"
+      },
+      {
+        "start": 32.3,
+        "end": 33.466,
+        "text": "ผู้เชี่ยวชาญข้ามวัฒนธรรม"
+      },
+      {
+        "start": 33.466,
+        "end": 35.8,
+        "text": "ช่วยให้ชาวอเมริกันเข้าใจข้อความนี้"
+      },
+      {
+        "start": 35.966,
+        "end": 36.6,
+        "text": "พวกเขาไม่สามารถมองเห็นได้"
+      },
+      {
+        "start": 36.6,
+        "end": 37.6,
+        "text": "บางทีสำหรับรัฐบาลจีน"
+      },
+      {
+        "start": 37.6,
+        "end": 38.666,
+        "text": "เราอาจคิดอย่างนั้น"
+      },
+      {
+        "start": 38.666,
+        "end": 40.233,
+        "text": "สัญญาณของเราชัดเจนเพียงพอ"
+      },
+      {
+        "start": 40.233,
+        "end": 41.233,
+        "text": "รัฐบาลสหรัฐฯควรจะสามารถเข้าใจได้"
+      },
+      {
+        "start": 41.233,
+        "end": 42.133,
+        "text": "เราเปิดอยู่"
+      },
+      {
+        "start": 42.133,
+        "end": 43.066,
+        "text": "ฮ่าฮ่าใช่"
+      },
+      {
+        "start": 43.066,
+        "end": 44.633,
+        "text": "แต่คนอเมริกันไม่รู้ด้วยซ้ำว่า"
+      },
+      {
+        "start": 44.633,
+        "end": 46.733,
+        "text": "ความสำคัญของการแนะนำนโยบายนี้"
+      },
+      {
+        "start": 46.733,
+        "end": 47.866,
+        "text": "ฉันอยู่ประเทศจีนมายี่สิบปีแล้ว"
+      },
+      {
+        "start": 47.866,
+        "end": 49.633,
+        "text": "ฉันได้เห็นการปฏิรูปและการเปิดประเทศมายี่สิบปีแล้ว"
+      },
+      {
+        "start": 49.633,
+        "end": 51.333,
+        "text": "ค่อยๆเปิดกว้างมากขึ้นเรื่อยๆ"
+      },
+      {
+        "start": 51.333,
+        "end": 52.466,
+        "text": "สัญญาณนโยบายเฉพาะเหล่านี้"
+      },
+      {
+        "start": 52.466,
+        "end": 53.133,
+        "text": "บางครั้ง"
+      },
+      {
+        "start": 53.133,
+        "end": 54.533,
+        "text": "การเคลื่อนไหวเล็กๆ น้อยๆ ของผู้นำ"
+      },
+      {
+        "start": 54.533,
+        "end": 55.533,
+        "text": "มันสื่อถึงข้อมูลมากมาย"
+      },
+      {
+        "start": 55.533,
+        "end": 57.033,
+        "text": "มันบ่งบอกว่าเราเคารพคุณ"
+      },
+      {
+        "start": 57.033,
+        "end": 58.066,
+        "text": "และยินดีต้อนรับคุณสู่ประเทศจีน"
+      },
+      {
+        "start": 58.066,
+        "end": 60.233,
+        "text": "ฉันคิดว่าการแปลภาษา CHATGPT สามารถทำได้"
+      },
+      {
+        "start": 61.6,
+        "end": 63.1,
+        "text": "ตอนนี้เราต้องเปลี่ยนสิ่งเหล่านี้ทั้งหมด"
+      },
+      {
+        "start": 63.1,
+        "end": 64.5,
+        "text": "ที่เคยทำการแปลภาษา"
+      },
+      {
+        "start": 64.5,
+        "end": 65.433,
+        "text": "และการประมวลผลภาษา"
+      },
+      {
+        "start": 65.433,
+        "end": 67.066,
+        "text": "ไปจนถึงการแปลวัฒนธรรม"
+      },
+      {
+        "start": 67.066,
+        "end": 68.833,
+        "text": "วันนี้ทรัมป์กล่าวเช่นนั้น"
+      },
+      {
+        "start": 68.833,
+        "end": 70.7,
+        "text": "ถ้าจีนและอเมริการวมกัน"
+      },
+      {
+        "start": 70.7,
+        "end": 72.266,
+        "text": "สามารถแก้ปัญหาทั้งหมดในโลกได้"
+      },
+      {
+        "start": 72.266,
+        "end": 73.466,
+        "text": "เขาไม่ได้หมายความว่าอย่างนั้น"
+      },
+      {
+        "start": 73.466,
+        "end": 75.3,
+        "text": "ฉันจะไม่รบกวนคุณอีกต่อไป"
+      },
+      {
+        "start": 75.3,
+        "end": 76.0,
+        "text": "นั่นไม่ใช่สิ่งที่เขาหมายถึง"
+      },
+      {
+        "start": 76.0,
+        "end": 76.733,
+        "text": "สิ่งที่เขาหมายถึงก็คือว่า"
+      },
+      {
+        "start": 76.733,
+        "end": 77.9,
+        "text": "เราควรพูดถึงมัน"
+      },
+      {
+        "start": 77.9,
+        "end": 79.066,
+        "text": "และเราสามารถแก้ไขปัญหานี้ได้"
+      },
+      {
+        "start": 79.066,
+        "end": 80.5,
+        "text": "วิธีการพูดคุยและวิธีแก้ไข"
+      },
+      {
+        "start": 80.5,
+        "end": 82.033,
+        "text": "จะต้องมีกระบวนการที่ยาวนานอย่างแน่นอน"
+      },
+      {
+        "start": 82.033,
+        "end": 83.1,
+        "text": "เราจะยังทะเลาะกัน"
+      },
+      {
+        "start": 83.1,
+        "end": 84.7,
+        "text": "แต่เป้าหมายอยู่ที่นั่น"
+      },
+      {
+        "start": 84.7,
+        "end": 85.466,
+        "text": "ในระหว่างกระบวนการ"
+      },
+      {
+        "start": 85.466,
+        "end": 87.033,
+        "text": "ฉันยังคงให้ความท้าทายทุกประเภทแก่คุณ"
+      },
+      {
+        "start": 87.033,
+        "end": 88.8,
+        "text": "เราจะทำให้สิ่งที่ยากสำหรับคุณ"
+      },
+      {
+        "start": 88.8,
+        "end": 89.8,
+        "text": "เราจะหารือร่วมกัน"
+      },
+      {
+        "start": 89.8,
+        "end": 90.333,
+        "text": "ดังนั้น,"
+      },
+      {
+        "start": 90.333,
+        "end": 92.133,
+        "text": "ไม่ใช่เรื่องของการแปลโดยตรง"
+      },
+      {
+        "start": 92.133,
+        "end": 94.633,
+        "text": "แต่เป็นความท้าทายของการสื่อสารข้ามวัฒนธรรม"
+      },
+      {
+        "start": 94.633,
+        "end": 95.3,
+        "text": "ตอนนี้."
+      }
+    ],
+    "EN": [
+      {
+        "start": 0.1,
+        "end": 2.333,
+        "text": "I’ve been thinking about this in a global context."
+      },
+      {
+        "start": 2.333,
+        "end": 3.733,
+        "text": "Alongside language translators,"
+      },
+      {
+        "start": 5.1,
+        "end": 5.466,
+        "text": "I think"
+      },
+      {
+        "start": 5.466,
+        "end": 8.433,
+        "text": "we really need cultural interpreters."
+      },
+      {
+        "start": 8.433,
+        "end": 10.666,
+        "text": "In companies and governments,"
+      },
+      {
+        "start": 10.666,
+        "end": 12.266,
+        "text": "whether the Chinese government"
+      },
+      {
+        "start": 12.266,
+        "end": 13.3,
+        "text": "or the U.S. government,"
+      },
+      {
+        "start": 13.3,
+        "end": 13.9,
+        "text": "from what I’ve seen…"
+      },
+      {
+        "start": 13.9,
+        "end": 14.933,
+        "text": "Let me give a specific example."
+      },
+      {
+        "start": 14.933,
+        "end": 16.4,
+        "text": "Recently, China introduced"
+      },
+      {
+        "start": 16.4,
+        "end": 17.633,
+        "text": "many visa-free policies,"
+      },
+      {
+        "start": 17.633,
+        "end": 17.9,
+        "text": "right?"
+      },
+      {
+        "start": 17.9,
+        "end": 20.133,
+        "text": "Welcoming people from around the world to visit China"
+      },
+      {
+        "start": 20.133,
+        "end": 21.066,
+        "text": "for travel or business."
+      },
+      {
+        "start": 21.066,
+        "end": 23.0,
+        "text": "I think this sends a signal."
+      },
+      {
+        "start": 23.0,
+        "end": 24.933,
+        "text": "It is an important olive branch"
+      },
+      {
+        "start": 24.933,
+        "end": 26.033,
+        "text": "extended to the West,"
+      },
+      {
+        "start": 26.033,
+        "end": 27.333,
+        "text": "saying that we are open."
+      },
+      {
+        "start": 27.333,
+        "end": 29.0,
+        "text": "Even when you portray us negatively,"
+      },
+      {
+        "start": 29.0,
+        "end": 29.933,
+        "text": "we remain open."
+      },
+      {
+        "start": 29.933,
+        "end": 30.733,
+        "text": "You are welcome here."
+      },
+      {
+        "start": 30.733,
+        "end": 32.3,
+        "text": "We need experts,"
+      },
+      {
+        "start": 32.3,
+        "end": 33.466,
+        "text": "cross-cultural experts,"
+      },
+      {
+        "start": 33.466,
+        "end": 35.8,
+        "text": "to help Americans understand that message."
+      },
+      {
+        "start": 35.966,
+        "end": 36.6,
+        "text": "They may not recognize it."
+      },
+      {
+        "start": 36.6,
+        "end": 37.6,
+        "text": "Perhaps from the Chinese government’s perspective,"
+      },
+      {
+        "start": 37.6,
+        "end": 38.666,
+        "text": "we might think,"
+      },
+      {
+        "start": 38.666,
+        "end": 40.233,
+        "text": "our signal is very clear."
+      },
+      {
+        "start": 40.233,
+        "end": 41.233,
+        "text": "The U.S. government should understand it."
+      },
+      {
+        "start": 41.233,
+        "end": 42.133,
+        "text": "We are open."
+      },
+      {
+        "start": 42.133,
+        "end": 43.066,
+        "text": "Ha ha, yes."
+      },
+      {
+        "start": 43.066,
+        "end": 44.633,
+        "text": "But Americans may not even realize"
+      },
+      {
+        "start": 44.633,
+        "end": 46.733,
+        "text": "the significance of introducing this policy."
+      },
+      {
+        "start": 46.733,
+        "end": 47.866,
+        "text": "I have been in China for twenty years."
+      },
+      {
+        "start": 47.866,
+        "end": 49.633,
+        "text": "I have witnessed twenty years of reform and opening up,"
+      },
+      {
+        "start": 49.633,
+        "end": 51.333,
+        "text": "with the country gradually becoming more open."
+      },
+      {
+        "start": 51.333,
+        "end": 52.466,
+        "text": "The signal in this particular policy…"
+      },
+      {
+        "start": 52.466,
+        "end": 53.133,
+        "text": "Sometimes"
+      },
+      {
+        "start": 53.133,
+        "end": 54.533,
+        "text": "a small step by a leader"
+      },
+      {
+        "start": 54.533,
+        "end": 55.533,
+        "text": "can convey a great deal."
+      },
+      {
+        "start": 55.533,
+        "end": 57.033,
+        "text": "It shows that we respect you"
+      },
+      {
+        "start": 57.033,
+        "end": 58.066,
+        "text": "and welcome you to China."
+      },
+      {
+        "start": 58.066,
+        "end": 60.233,
+        "text": "I think ChatGPT can handle language translation."
+      },
+      {
+        "start": 61.6,
+        "end": 63.1,
+        "text": "What we now need is to redirect those"
+      },
+      {
+        "start": 63.1,
+        "end": 64.5,
+        "text": "who used to translate languages"
+      },
+      {
+        "start": 64.5,
+        "end": 65.433,
+        "text": "and process language"
+      },
+      {
+        "start": 65.433,
+        "end": 67.066,
+        "text": "toward cultural interpretation."
+      },
+      {
+        "start": 67.066,
+        "end": 68.833,
+        "text": "Today, Trump said"
+      },
+      {
+        "start": 68.833,
+        "end": 70.7,
+        "text": "that if China and the U.S. work together,"
+      },
+      {
+        "start": 70.7,
+        "end": 72.266,
+        "text": "they can solve all the world’s problems."
+      },
+      {
+        "start": 72.266,
+        "end": 73.466,
+        "text": "He did not mean,"
+      },
+      {
+        "start": 73.466,
+        "end": 75.3,
+        "text": "I will never cause you trouble again."
+      },
+      {
+        "start": 75.3,
+        "end": 76.0,
+        "text": "That was not the meaning."
+      },
+      {
+        "start": 76.0,
+        "end": 76.733,
+        "text": "He meant"
+      },
+      {
+        "start": 76.733,
+        "end": 77.9,
+        "text": "that we need to talk"
+      },
+      {
+        "start": 77.9,
+        "end": 79.066,
+        "text": "and can resolve this problem."
+      },
+      {
+        "start": 79.066,
+        "end": 80.5,
+        "text": "How we talk and how we resolve it"
+      },
+      {
+        "start": 80.5,
+        "end": 82.033,
+        "text": "will involve a long process."
+      },
+      {
+        "start": 82.033,
+        "end": 83.1,
+        "text": "We will still have disagreements,"
+      },
+      {
+        "start": 83.1,
+        "end": 84.7,
+        "text": "but the goal is there."
+      },
+      {
+        "start": 84.7,
+        "end": 85.466,
+        "text": "During that process,"
+      },
+      {
+        "start": 85.466,
+        "end": 87.033,
+        "text": "I may still challenge you in various ways"
+      },
+      {
+        "start": 87.033,
+        "end": 88.8,
+        "text": "and make things difficult."
+      },
+      {
+        "start": 88.8,
+        "end": 89.8,
+        "text": "We can discuss things together."
+      },
+      {
+        "start": 89.8,
+        "end": 90.333,
+        "text": "So,"
+      },
+      {
+        "start": 90.333,
+        "end": 92.133,
+        "text": "this goes beyond literal translation."
+      },
+      {
+        "start": 92.133,
+        "end": 94.633,
+        "text": "It is a challenge of cross-cultural communication"
+      },
+      {
+        "start": 94.633,
+        "end": 95.3,
+        "text": "that we face today."
+      }
+    ],
+    "ZH": [
+      {
+        "start": 0.1,
+        "end": 2.333,
+        "text": "我其实在从全球的角度思考这个问题。"
+      },
+      {
+        "start": 2.333,
+        "end": 3.733,
+        "text": "除了语言翻译，"
+      },
+      {
+        "start": 5.1,
+        "end": 5.466,
+        "text": "我觉得，"
+      },
+      {
+        "start": 5.466,
+        "end": 8.433,
+        "text": "我们真的需要文化翻译者。"
+      },
+      {
+        "start": 8.433,
+        "end": 10.666,
+        "text": "在企业和政府中，"
+      },
+      {
+        "start": 10.666,
+        "end": 12.266,
+        "text": "无论是中国政府，"
+      },
+      {
+        "start": 12.266,
+        "end": 13.3,
+        "text": "还是美国政府，"
+      },
+      {
+        "start": 13.3,
+        "end": 13.9,
+        "text": "根据我的观察……"
+      },
+      {
+        "start": 13.9,
+        "end": 14.933,
+        "text": "我举一个具体例子。"
+      },
+      {
+        "start": 14.933,
+        "end": 16.4,
+        "text": "最近中国推出了"
+      },
+      {
+        "start": 16.4,
+        "end": 17.633,
+        "text": "很多免签政策，"
+      },
+      {
+        "start": 17.633,
+        "end": 17.9,
+        "text": "对吧？"
+      },
+      {
+        "start": 17.9,
+        "end": 20.133,
+        "text": "欢迎世界各地的人来中国旅游，"
+      },
+      {
+        "start": 20.133,
+        "end": 21.066,
+        "text": "或者出差。"
+      },
+      {
+        "start": 21.066,
+        "end": 23.0,
+        "text": "我认为这释放了一个信号。"
+      },
+      {
+        "start": 23.0,
+        "end": 24.933,
+        "text": "这是一根非常重要的橄榄枝，"
+      },
+      {
+        "start": 24.933,
+        "end": 26.033,
+        "text": "向西方伸出，"
+      },
+      {
+        "start": 26.033,
+        "end": 27.333,
+        "text": "表示我们是开放的。"
+      },
+      {
+        "start": 27.333,
+        "end": 29.0,
+        "text": "即使你对我们作负面宣传，"
+      },
+      {
+        "start": 29.0,
+        "end": 29.933,
+        "text": "我们仍然开放，"
+      },
+      {
+        "start": 29.933,
+        "end": 30.733,
+        "text": "仍然欢迎你。"
+      },
+      {
+        "start": 30.733,
+        "end": 32.3,
+        "text": "我们需要专家，"
+      },
+      {
+        "start": 32.3,
+        "end": 33.466,
+        "text": "跨文化专家，"
+      },
+      {
+        "start": 33.466,
+        "end": 35.8,
+        "text": "帮助美国人理解这个信息。"
+      },
+      {
+        "start": 35.966,
+        "end": 36.6,
+        "text": "他们可能没有意识到。"
+      },
+      {
+        "start": 36.6,
+        "end": 37.6,
+        "text": "也许站在中国政府的角度，"
+      },
+      {
+        "start": 37.6,
+        "end": 38.666,
+        "text": "我们会觉得，"
+      },
+      {
+        "start": 38.666,
+        "end": 40.233,
+        "text": "信号已经很明确了，"
+      },
+      {
+        "start": 40.233,
+        "end": 41.233,
+        "text": "美国政府应该能够理解。"
+      },
+      {
+        "start": 41.233,
+        "end": 42.133,
+        "text": "我们是开放的。"
+      },
+      {
+        "start": 42.133,
+        "end": 43.066,
+        "text": "哈哈，是的。"
+      },
+      {
+        "start": 43.066,
+        "end": 44.633,
+        "text": "但美国人甚至可能没有意识到"
+      },
+      {
+        "start": 44.633,
+        "end": 46.733,
+        "text": "推出这项政策的重要意义。"
+      },
+      {
+        "start": 46.733,
+        "end": 47.866,
+        "text": "我已经在中国待了二十年。"
+      },
+      {
+        "start": 47.866,
+        "end": 49.633,
+        "text": "见证了二十年的改革开放，"
+      },
+      {
+        "start": 49.633,
+        "end": 51.333,
+        "text": "中国在逐渐变得更加开放。"
+      },
+      {
+        "start": 51.333,
+        "end": 52.466,
+        "text": "这项具体政策释放的信号……"
+      },
+      {
+        "start": 52.466,
+        "end": 53.133,
+        "text": "有时候，"
+      },
+      {
+        "start": 53.133,
+        "end": 54.533,
+        "text": "领导人的一小步，"
+      },
+      {
+        "start": 54.533,
+        "end": 55.533,
+        "text": "可以传递很多信息。"
+      },
+      {
+        "start": 55.533,
+        "end": 57.033,
+        "text": "表示我们尊重你，"
+      },
+      {
+        "start": 57.033,
+        "end": 58.066,
+        "text": "欢迎你来中国。"
+      },
+      {
+        "start": 58.066,
+        "end": 60.233,
+        "text": "我认为语言翻译可以交给ChatGPT。"
+      },
+      {
+        "start": 61.6,
+        "end": 63.1,
+        "text": "我们现在需要让这些"
+      },
+      {
+        "start": 63.1,
+        "end": 64.5,
+        "text": "原来做语言翻译，"
+      },
+      {
+        "start": 64.5,
+        "end": 65.433,
+        "text": "做语言处理的人，"
+      },
+      {
+        "start": 65.433,
+        "end": 67.066,
+        "text": "转向文化翻译。"
+      },
+      {
+        "start": 67.066,
+        "end": 68.833,
+        "text": "今天特朗普说，"
+      },
+      {
+        "start": 68.833,
+        "end": 70.7,
+        "text": "如果中美携手，"
+      },
+      {
+        "start": 70.7,
+        "end": 72.266,
+        "text": "可以解决世界上所有的问题。"
+      },
+      {
+        "start": 72.266,
+        "end": 73.466,
+        "text": "他的意思不是，"
+      },
+      {
+        "start": 73.466,
+        "end": 75.3,
+        "text": "我以后再也不找你麻烦了。"
+      },
+      {
+        "start": 75.3,
+        "end": 76.0,
+        "text": "不是这个意思。"
+      },
+      {
+        "start": 76.0,
+        "end": 76.733,
+        "text": "他的意思是，"
+      },
+      {
+        "start": 76.733,
+        "end": 77.9,
+        "text": "我们需要谈，"
+      },
+      {
+        "start": 77.9,
+        "end": 79.066,
+        "text": "我们可以解决这个问题。"
+      },
+      {
+        "start": 79.066,
+        "end": 80.5,
+        "text": "怎么谈、怎么解决，"
+      },
+      {
+        "start": 80.5,
+        "end": 82.033,
+        "text": "还会有一个很长的过程。"
+      },
+      {
+        "start": 82.033,
+        "end": 83.1,
+        "text": "我们仍然可能有争执，"
+      },
+      {
+        "start": 83.1,
+        "end": 84.7,
+        "text": "但目标在那里。"
+      },
+      {
+        "start": 84.7,
+        "end": 85.466,
+        "text": "在这个过程中，"
+      },
+      {
+        "start": 85.466,
+        "end": 87.033,
+        "text": "我仍可能给你各种挑战，"
+      },
+      {
+        "start": 87.033,
+        "end": 88.8,
+        "text": "让你遇到困难。"
+      },
+      {
+        "start": 88.8,
+        "end": 89.8,
+        "text": "我们可以一起讨论。"
+      },
+      {
+        "start": 89.8,
+        "end": 90.333,
+        "text": "所以，"
+      },
+      {
+        "start": 90.333,
+        "end": 92.133,
+        "text": "这不只是字面的翻译，"
+      },
+      {
+        "start": 92.133,
+        "end": 94.633,
+        "text": "而是跨文化沟通的挑战，"
+      },
+      {
+        "start": 94.633,
+        "end": 95.3,
+        "text": "是我们现在面对的问题。"
+      }
+    ],
+    "FR": [
+      {
+        "start": 0.1,
+        "end": 2.333,
+        "text": "Je réfléchis à cette question dans un contexte mondial."
+      },
+      {
+        "start": 2.333,
+        "end": 3.733,
+        "text": "Outre les traducteurs de langues,"
+      },
+      {
+        "start": 5.1,
+        "end": 5.466,
+        "text": "je pense"
+      },
+      {
+        "start": 5.466,
+        "end": 8.433,
+        "text": "que nous avons vraiment besoin d’interprètes culturels."
+      },
+      {
+        "start": 8.433,
+        "end": 10.666,
+        "text": "Dans les entreprises et les gouvernements,"
+      },
+      {
+        "start": 10.666,
+        "end": 12.266,
+        "text": "qu’il s’agisse du gouvernement chinois"
+      },
+      {
+        "start": 12.266,
+        "end": 13.3,
+        "text": "ou américain,"
+      },
+      {
+        "start": 13.3,
+        "end": 13.9,
+        "text": "d’après ce que j’observe…"
+      },
+      {
+        "start": 13.9,
+        "end": 14.933,
+        "text": "Prenons un exemple concret."
+      },
+      {
+        "start": 14.933,
+        "end": 16.4,
+        "text": "Récemment, la Chine a mis en place"
+      },
+      {
+        "start": 16.4,
+        "end": 17.633,
+        "text": "de nombreuses mesures d’exemption de visa,"
+      },
+      {
+        "start": 17.633,
+        "end": 17.9,
+        "text": "n’est-ce pas ?"
+      },
+      {
+        "start": 17.9,
+        "end": 20.133,
+        "text": "Pour accueillir des visiteurs du monde entier en Chine,"
+      },
+      {
+        "start": 20.133,
+        "end": 21.066,
+        "text": "pour le tourisme ou les affaires."
+      },
+      {
+        "start": 21.066,
+        "end": 23.0,
+        "text": "Cela envoie, selon moi, un signal."
+      },
+      {
+        "start": 23.0,
+        "end": 24.933,
+        "text": "C’est un important rameau d’olivier"
+      },
+      {
+        "start": 24.933,
+        "end": 26.033,
+        "text": "tendu à l’Occident,"
+      },
+      {
+        "start": 26.033,
+        "end": 27.333,
+        "text": "pour dire que nous sommes ouverts."
+      },
+      {
+        "start": 27.333,
+        "end": 29.0,
+        "text": "Même lorsque vous nous présentez négativement,"
+      },
+      {
+        "start": 29.0,
+        "end": 29.933,
+        "text": "nous restons ouverts."
+      },
+      {
+        "start": 29.933,
+        "end": 30.733,
+        "text": "Vous êtes les bienvenus."
+      },
+      {
+        "start": 30.733,
+        "end": 32.3,
+        "text": "Il nous faut des spécialistes,"
+      },
+      {
+        "start": 32.3,
+        "end": 33.466,
+        "text": "des spécialistes interculturels,"
+      },
+      {
+        "start": 33.466,
+        "end": 35.8,
+        "text": "pour aider les Américains à comprendre ce message."
+      },
+      {
+        "start": 35.966,
+        "end": 36.6,
+        "text": "Ils ne le perçoivent peut-être pas."
+      },
+      {
+        "start": 36.6,
+        "end": 37.6,
+        "text": "Du point de vue du gouvernement chinois,"
+      },
+      {
+        "start": 37.6,
+        "end": 38.666,
+        "text": "on pourrait penser"
+      },
+      {
+        "start": 38.666,
+        "end": 40.233,
+        "text": "que le signal est très clair."
+      },
+      {
+        "start": 40.233,
+        "end": 41.233,
+        "text": "Le gouvernement américain devrait le comprendre."
+      },
+      {
+        "start": 41.233,
+        "end": 42.133,
+        "text": "Nous sommes ouverts."
+      },
+      {
+        "start": 42.133,
+        "end": 43.066,
+        "text": "Oui, ha ha."
+      },
+      {
+        "start": 43.066,
+        "end": 44.633,
+        "text": "Mais les Américains ne réalisent peut-être même pas"
+      },
+      {
+        "start": 44.633,
+        "end": 46.733,
+        "text": "l’importance de cette politique."
+      },
+      {
+        "start": 46.733,
+        "end": 47.866,
+        "text": "Je suis en Chine depuis vingt ans."
+      },
+      {
+        "start": 47.866,
+        "end": 49.633,
+        "text": "J’ai observé vingt ans de réformes et d’ouverture,"
+      },
+      {
+        "start": 49.633,
+        "end": 51.333,
+        "text": "avec une ouverture progressive du pays."
+      },
+      {
+        "start": 51.333,
+        "end": 52.466,
+        "text": "Le signal de cette politique particulière…"
+      },
+      {
+        "start": 52.466,
+        "end": 53.133,
+        "text": "Parfois,"
+      },
+      {
+        "start": 53.133,
+        "end": 54.533,
+        "text": "un petit pas d’un dirigeant"
+      },
+      {
+        "start": 54.533,
+        "end": 55.533,
+        "text": "transmet beaucoup d’informations."
+      },
+      {
+        "start": 55.533,
+        "end": 57.033,
+        "text": "Cela montre que nous vous respectons"
+      },
+      {
+        "start": 57.033,
+        "end": 58.066,
+        "text": "et vous accueillons en Chine."
+      },
+      {
+        "start": 58.066,
+        "end": 60.233,
+        "text": "Je pense que ChatGPT peut assurer la traduction linguistique."
+      },
+      {
+        "start": 61.6,
+        "end": 63.1,
+        "text": "Il faut désormais réorienter les personnes"
+      },
+      {
+        "start": 63.1,
+        "end": 64.5,
+        "text": "qui traduisaient les langues"
+      },
+      {
+        "start": 64.5,
+        "end": 65.433,
+        "text": "et traitaient les contenus linguistiques"
+      },
+      {
+        "start": 65.433,
+        "end": 67.066,
+        "text": "vers l’interprétation culturelle."
+      },
+      {
+        "start": 67.066,
+        "end": 68.833,
+        "text": "Aujourd’hui, Trump a déclaré"
+      },
+      {
+        "start": 68.833,
+        "end": 70.7,
+        "text": "que si la Chine et les États-Unis coopéraient,"
+      },
+      {
+        "start": 70.7,
+        "end": 72.266,
+        "text": "ils pourraient résoudre tous les problèmes du monde."
+      },
+      {
+        "start": 72.266,
+        "end": 73.466,
+        "text": "Cela ne signifiait pas"
+      },
+      {
+        "start": 73.466,
+        "end": 75.3,
+        "text": "qu’il ne vous causerait plus jamais de difficultés."
+      },
+      {
+        "start": 75.3,
+        "end": 76.0,
+        "text": "Ce n’était pas le sens."
+      },
+      {
+        "start": 76.0,
+        "end": 76.733,
+        "text": "Il voulait dire"
+      },
+      {
+        "start": 76.733,
+        "end": 77.9,
+        "text": "qu’il fallait discuter"
+      },
+      {
+        "start": 77.9,
+        "end": 79.066,
+        "text": "et qu’une solution était possible."
+      },
+      {
+        "start": 79.066,
+        "end": 80.5,
+        "text": "La manière de discuter et de résoudre le problème"
+      },
+      {
+        "start": 80.5,
+        "end": 82.033,
+        "text": "suppose un long processus."
+      },
+      {
+        "start": 82.033,
+        "end": 83.1,
+        "text": "Il y aura encore des désaccords,"
+      },
+      {
+        "start": 83.1,
+        "end": 84.7,
+        "text": "mais l’objectif existe."
+      },
+      {
+        "start": 84.7,
+        "end": 85.466,
+        "text": "Pendant ce processus,"
+      },
+      {
+        "start": 85.466,
+        "end": 87.033,
+        "text": "je peux encore vous lancer toutes sortes de défis"
+      },
+      {
+        "start": 87.033,
+        "end": 88.8,
+        "text": "et vous compliquer les choses."
+      },
+      {
+        "start": 88.8,
+        "end": 89.8,
+        "text": "Nous pouvons en discuter ensemble."
+      },
+      {
+        "start": 89.8,
+        "end": 90.333,
+        "text": "Donc,"
+      },
+      {
+        "start": 90.333,
+        "end": 92.133,
+        "text": "cela dépasse la traduction littérale."
+      },
+      {
+        "start": 92.133,
+        "end": 94.633,
+        "text": "C’est un défi de communication interculturelle"
+      },
+      {
+        "start": 94.633,
+        "end": 95.3,
+        "text": "auquel nous faisons face aujourd’hui."
+      }
+    ],
+    "UR": [
+      {
+        "start": 0.1,
+        "end": 2.333,
+        "text": "میں اس مسئلے کو عالمی تناظر میں سوچ رہا ہوں۔"
+      },
+      {
+        "start": 2.333,
+        "end": 3.733,
+        "text": "زبان کے مترجموں کے ساتھ،"
+      },
+      {
+        "start": 5.1,
+        "end": 5.466,
+        "text": "میرے خیال میں،"
+      },
+      {
+        "start": 5.466,
+        "end": 8.433,
+        "text": "ہمیں ثقافت کی ترجمانی کرنے والے واقعی درکار ہیں۔"
+      },
+      {
+        "start": 8.433,
+        "end": 10.666,
+        "text": "کمپنیوں اور حکومتوں میں،"
+      },
+      {
+        "start": 10.666,
+        "end": 12.266,
+        "text": "چاہے چینی حکومت ہو،"
+      },
+      {
+        "start": 12.266,
+        "end": 13.3,
+        "text": "یا امریکی حکومت،"
+      },
+      {
+        "start": 13.3,
+        "end": 13.9,
+        "text": "میرے مشاہدے کے مطابق…"
+      },
+      {
+        "start": 13.9,
+        "end": 14.933,
+        "text": "ایک واضح مثال دیتا ہوں۔"
+      },
+      {
+        "start": 14.933,
+        "end": 16.4,
+        "text": "حال ہی میں چین نے،"
+      },
+      {
+        "start": 16.4,
+        "end": 17.633,
+        "text": "کئی ویزا سے استثنا کی پالیسیاں متعارف کرائیں،"
+      },
+      {
+        "start": 17.633,
+        "end": 17.9,
+        "text": "ہے نا؟"
+      },
+      {
+        "start": 17.9,
+        "end": 20.133,
+        "text": "دنیا بھر کے لوگوں کو چین آنے کی دعوت دی،"
+      },
+      {
+        "start": 20.133,
+        "end": 21.066,
+        "text": "سیاحت یا کاروبار کے لیے۔"
+      },
+      {
+        "start": 21.066,
+        "end": 23.0,
+        "text": "میرے خیال میں یہ ایک پیغام ہے۔"
+      },
+      {
+        "start": 23.0,
+        "end": 24.933,
+        "text": "یہ زیتون کی ایک اہم شاخ ہے،"
+      },
+      {
+        "start": 24.933,
+        "end": 26.033,
+        "text": "مغرب کی طرف بڑھائی گئی،"
+      },
+      {
+        "start": 26.033,
+        "end": 27.333,
+        "text": "کہ ہم کھلے ہیں۔"
+      },
+      {
+        "start": 27.333,
+        "end": 29.0,
+        "text": "آپ ہماری منفی تصویر پیش کریں تب بھی،"
+      },
+      {
+        "start": 29.0,
+        "end": 29.933,
+        "text": "ہم کھلے رہیں گے۔"
+      },
+      {
+        "start": 29.933,
+        "end": 30.733,
+        "text": "آپ کو خوش آمدید کہتے ہیں۔"
+      },
+      {
+        "start": 30.733,
+        "end": 32.3,
+        "text": "ہمیں ماہرین چاہییں،"
+      },
+      {
+        "start": 32.3,
+        "end": 33.466,
+        "text": "بین الثقافتی ماہرین،"
+      },
+      {
+        "start": 33.466,
+        "end": 35.8,
+        "text": "جو امریکیوں کو یہ پیغام سمجھائیں۔"
+      },
+      {
+        "start": 35.966,
+        "end": 36.6,
+        "text": "شاید وہ اسے پہچان نہ سکیں۔"
+      },
+      {
+        "start": 36.6,
+        "end": 37.6,
+        "text": "ممکن ہے چینی حکومت کے نقطۂ نظر سے،"
+      },
+      {
+        "start": 37.6,
+        "end": 38.666,
+        "text": "ہم سوچیں،"
+      },
+      {
+        "start": 38.666,
+        "end": 40.233,
+        "text": "کہ ہمارا پیغام بہت واضح ہے۔"
+      },
+      {
+        "start": 40.233,
+        "end": 41.233,
+        "text": "امریکی حکومت کو سمجھنا چاہیے۔"
+      },
+      {
+        "start": 41.233,
+        "end": 42.133,
+        "text": "ہم کھلے ہیں۔"
+      },
+      {
+        "start": 42.133,
+        "end": 43.066,
+        "text": "ہاہا، جی ہاں۔"
+      },
+      {
+        "start": 43.066,
+        "end": 44.633,
+        "text": "مگر امریکی شاید یہ بھی نہ سمجھیں،"
+      },
+      {
+        "start": 44.633,
+        "end": 46.733,
+        "text": "کہ اس پالیسی کی کیا اہمیت ہے۔"
+      },
+      {
+        "start": 46.733,
+        "end": 47.866,
+        "text": "میں چین میں بیس سال گزار چکا ہوں۔"
+      },
+      {
+        "start": 47.866,
+        "end": 49.633,
+        "text": "بیس سال کی اصلاحات اور کھلے پن کو دیکھا ہے،"
+      },
+      {
+        "start": 49.633,
+        "end": 51.333,
+        "text": "اور ملک کو رفتہ رفتہ مزید کھلتے دیکھا۔"
+      },
+      {
+        "start": 51.333,
+        "end": 52.466,
+        "text": "اس مخصوص پالیسی کا پیغام…"
+      },
+      {
+        "start": 52.466,
+        "end": 53.133,
+        "text": "کبھی کبھی،"
+      },
+      {
+        "start": 53.133,
+        "end": 54.533,
+        "text": "کسی رہنما کا چھوٹا قدم،"
+      },
+      {
+        "start": 54.533,
+        "end": 55.533,
+        "text": "بہت کچھ کہہ جاتا ہے۔"
+      },
+      {
+        "start": 55.533,
+        "end": 57.033,
+        "text": "یہ دکھاتا ہے کہ ہم آپ کا احترام کرتے ہیں،"
+      },
+      {
+        "start": 57.033,
+        "end": 58.066,
+        "text": "اور چین آنے کا خیر مقدم کرتے ہیں۔"
+      },
+      {
+        "start": 58.066,
+        "end": 60.233,
+        "text": "میرے خیال میں چیٹ جی پی ٹی زبان کا ترجمہ کر سکتا ہے۔"
+      },
+      {
+        "start": 61.6,
+        "end": 63.1,
+        "text": "اب ہمیں ان لوگوں کا رخ بدلنا ہے،"
+      },
+      {
+        "start": 63.1,
+        "end": 64.5,
+        "text": "جو زبانوں کا ترجمہ کرتے،"
+      },
+      {
+        "start": 64.5,
+        "end": 65.433,
+        "text": "اور زبان پر کام کرتے تھے،"
+      },
+      {
+        "start": 65.433,
+        "end": 67.066,
+        "text": "ثقافتی ترجمانی کی طرف۔"
+      },
+      {
+        "start": 67.066,
+        "end": 68.833,
+        "text": "آج ٹرمپ نے کہا،"
+      },
+      {
+        "start": 68.833,
+        "end": 70.7,
+        "text": "کہ چین اور امریکہ مل جائیں،"
+      },
+      {
+        "start": 70.7,
+        "end": 72.266,
+        "text": "تو دنیا کے تمام مسائل حل کر سکتے ہیں۔"
+      },
+      {
+        "start": 72.266,
+        "end": 73.466,
+        "text": "ان کا مطلب یہ نہیں تھا،"
+      },
+      {
+        "start": 73.466,
+        "end": 75.3,
+        "text": "کہ اب آپ کے لیے کبھی مشکل پیدا نہیں کروں گا۔"
+      },
+      {
+        "start": 75.3,
+        "end": 76.0,
+        "text": "یہ مراد نہیں تھی۔"
+      },
+      {
+        "start": 76.0,
+        "end": 76.733,
+        "text": "وہ کہنا چاہتے تھے،"
+      },
+      {
+        "start": 76.733,
+        "end": 77.9,
+        "text": "کہ ہمیں بات کرنی ہے،"
+      },
+      {
+        "start": 77.9,
+        "end": 79.066,
+        "text": "اور یہ مسئلہ حل ہو سکتا ہے۔"
+      },
+      {
+        "start": 79.066,
+        "end": 80.5,
+        "text": "بات کیسے ہوگی اور حل کیسے ہوگا،"
+      },
+      {
+        "start": 80.5,
+        "end": 82.033,
+        "text": "اس کا طویل عمل ہوگا۔"
+      },
+      {
+        "start": 82.033,
+        "end": 83.1,
+        "text": "اختلافات اب بھی ہوں گے،"
+      },
+      {
+        "start": 83.1,
+        "end": 84.7,
+        "text": "مگر منزل موجود ہے۔"
+      },
+      {
+        "start": 84.7,
+        "end": 85.466,
+        "text": "اس عمل میں،"
+      },
+      {
+        "start": 85.466,
+        "end": 87.033,
+        "text": "میں پھر بھی آپ کو مختلف چیلنج دے سکتا ہوں،"
+      },
+      {
+        "start": 87.033,
+        "end": 88.8,
+        "text": "اور مشکلات کھڑی کر سکتا ہوں۔"
+      },
+      {
+        "start": 88.8,
+        "end": 89.8,
+        "text": "ہم مل کر بات کر سکتے ہیں۔"
+      },
+      {
+        "start": 89.8,
+        "end": 90.333,
+        "text": "تو،"
+      },
+      {
+        "start": 90.333,
+        "end": 92.133,
+        "text": "یہ محض لفظی ترجمہ نہیں،"
+      },
+      {
+        "start": 92.133,
+        "end": 94.633,
+        "text": "بلکہ بین الثقافتی گفتگو کا چیلنج ہے،"
+      },
+      {
+        "start": 94.633,
+        "end": 95.3,
+        "text": "جو آج ہمارے سامنے ہے۔"
+      }
+    ]
+  }
+}

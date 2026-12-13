@@ -1,0 +1,6 @@
+.slide .ch4-english,#dlgOverlay .ch4-english{display:block;color:inherit;font-size:inherit;line-height:1.25;font-weight:600;overflow-wrap:anywhere;margin-block-end:.15em}
+.slide [data-ch4-english]::before,#dlgOverlay [data-ch4-english]::before{content:attr(data-ch4-english);display:block;line-height:1.25;font-weight:600;overflow-wrap:anywhere}
+#navLabel .ch4-english{display:inline;margin-inline-end:.45em}
+.slide .section-label .ch4-english{display:inline;margin-inline-end:.45em}
+.slide .slide-title :is(.en,.zh){overflow-wrap:anywhere}
+

@@ -1,0 +1,4841 @@
+{
+  "meta": {
+    "defaultLanguage": "EN",
+    "languages": {
+      "ZH": "中文",
+      "EN": "English",
+      "TH": "ไทย",
+      "FR": "Français",
+      "ID": "Bahasa Indonesia",
+      "LAO": "ລາວ",
+      "UR": "اردو"
+    },
+    "provenance": {
+      "ZH": "speech recognition draft",
+      "EN": "edited against the Chinese transcript",
+      "TH": "translation draft from edited English",
+      "FR": "translation draft from edited English",
+      "ID": "translation draft from edited English",
+      "LAO": "translation draft from edited English",
+      "UR": "translation draft from edited English"
+    },
+    "llmReview": {
+      "TH": {
+        "reviewedRows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118
+        ],
+        "date": "2026-12-13",
+        "audioListening": false,
+        "status": "text-reviewed"
+      },
+      "FR": {
+        "reviewedRows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118
+        ],
+        "date": "2026-12-13",
+        "audioListening": false,
+        "status": "text-reviewed"
+      },
+      "ID": {
+        "reviewedRows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118
+        ],
+        "date": "2026-12-13",
+        "audioListening": false,
+        "status": "text-reviewed"
+      },
+      "LAO": {
+        "reviewedRows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118
+        ],
+        "date": "2026-12-13",
+        "audioListening": false,
+        "status": "text-reviewed"
+      },
+      "UR": {
+        "reviewedRows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118
+        ],
+        "date": "2026-12-13",
+        "audioListening": false,
+        "status": "text-reviewed"
+      },
+      "EN": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      }
+    }
+  },
+  "subtitles": {
+    "ZH": [
+      {
+        "start": 0.0,
+        "end": 1.96,
+        "text": "大家好,今天讲一个真实的故事。"
+      },
+      {
+        "start": 2.26,
+        "end": 7.38,
+        "text": "福建漳州有一家盈塑工业,做精密塑胶件,客户主要在东南亚。"
+      },
+      {
+        "start": 8.26,
+        "end": 13.44,
+        "text": "2021年，他们在马来西亚建了工厂，设备比总部还新，"
+      },
+      {
+        "start": 13.44,
+        "end": 16.42,
+        "text": "离新加坡客户又近。张总觉得稳了。"
+      },
+      {
+        "start": 16.42,
+        "end": 19.42,
+        "text": "投产那一天他站在展新的车间里"
+      },
+      {
+        "start": 19.42,
+        "end": 22.9,
+        "text": "心里盘算着：设备先进，成本更低，客户更近。"
+      },
+      {
+        "start": 22.9,
+        "end": 24.44,
+        "text": "怎么算都是赢。"
+      },
+      {
+        "start": 24.44,
+        "end": 29.3,
+        "text": "但他没想到真正的考验才刚刚开始"
+      },
+      {
+        "start": 29.78,
+        "end": 32.48,
+        "text": "工厂招到180多个本地员工"
+      },
+      {
+        "start": 32.48,
+        "end": 34.78,
+        "text": "可到岗率只有80%"
+      },
+      {
+        "start": 34.78,
+        "end": 36.54,
+        "text": "每天将近40个人不来"
+      },
+      {
+        "start": 36.54,
+        "end": 38.3,
+        "text": "生产线跑不满。新加坡客户"
+      },
+      {
+        "start": 38.3,
+        "end": 41.4,
+        "text": "天天催，说再延误就终止合作。"
+      },
+      {
+        "start": 41.4,
+        "end": 44.5,
+        "text": "张总急了，用了在中国最管用的办法"
+      },
+      {
+        "start": 44.5,
+        "end": 47.5,
+        "text": "给按时到岗的人加薪20%"
+      },
+      {
+        "start": 47.5,
+        "end": 49.1,
+        "text": "没用，该请假还是请假"
+      },
+      {
+        "start": 49.1,
+        "end": 50.8,
+        "text": "他又推出双倍加班费"
+      },
+      {
+        "start": 50.8,
+        "end": 52.4,
+        "text": "还是没几个人愿意加班"
+      },
+      {
+        "start": 52.4,
+        "end": 54.44,
+        "text": "接着，他花大力气推了一套 UMS 标准化管理系统，"
+      },
+      {
+        "start": 54.44,
+        "end": 57.5,
+        "text": "这套系统在中国总部"
+      },
+      {
+        "start": 57.5,
+        "end": 58.38,
+        "text": "用得特别好。"
+      },
+      {
+        "start": 58.38,
+        "end": 60.7,
+        "text": "结果马来西亚员工直接说"
+      },
+      {
+        "start": 60.7,
+        "end": 62.62,
+        "text": "这个系统让我们感觉被监控"
+      },
+      {
+        "start": 62.62,
+        "end": 65.08,
+        "text": "我们习惯了更自由的工作方式"
+      },
+      {
+        "start": 65.08,
+        "end": 66.66,
+        "text": "张总当时就懵了"
+      },
+      {
+        "start": 66.66,
+        "end": 67.78,
+        "text": "加薪不行，加班也不行"
+      },
+      {
+        "start": 67.78,
+        "end": 68.7,
+        "text": "上系统也不行"
+      },
+      {
+        "start": 68.7,
+        "end": 69.92,
+        "text": "到底怎么回事"
+      },
+      {
+        "start": 69.92,
+        "end": 71.0,
+        "text": "直到一个晚上"
+      },
+      {
+        "start": 71.0,
+        "end": 72.62,
+        "text": "他和副总在外面散步"
+      },
+      {
+        "start": 72.62,
+        "end": 73.74,
+        "text": "副总突然拍脑袋说"
+      },
+      {
+        "start": 73.74,
+        "end": 75.92,
+        "text": "咱们来马来西亚两个月了"
+      },
+      {
+        "start": 75.92,
+        "end": 79.54,
+        "text": "除了工作，从来没跟当地员工好好聊过天。"
+      },
+      {
+        "start": 79.54,
+        "end": 81.42,
+        "text": "也没体验过他们的生活"
+      },
+      {
+        "start": 81.42,
+        "end": 83.46,
+        "text": "明明知道两地文化不一样，"
+      },
+      {
+        "start": 83.46,
+        "end": 83.96,
+        "text": "怎么来了，"
+      },
+      {
+        "start": 83.96,
+        "end": 85.16,
+        "text": "反而忘了"
+      },
+      {
+        "start": 85.16,
+        "end": 87.38,
+        "text": "这句话点醒了张总"
+      },
+      {
+        "start": 87.38,
+        "end": 91.24,
+        "text": "他意识到自己一直在用中国工厂的逻辑"
+      },
+      {
+        "start": 91.24,
+        "end": 94.22,
+        "text": "管理马来西亚的员工。中间隔着一堵墙，"
+      },
+      {
+        "start": 94.22,
+        "end": 95.26,
+        "text": "叫文化"
+      },
+      {
+        "start": 95.26,
+        "end": 99.1,
+        "text": "张总请了马来西亚文化专家来培训"
+      },
+      {
+        "start": 99.78,
+        "end": 100.96,
+        "text": "专家一讲"
+      },
+      {
+        "start": 100.96,
+        "end": 103.0,
+        "text": "他心里的疙瘩才解开"
+      },
+      {
+        "start": 103.0,
+        "end": 108.44,
+        "text": "专家说,中国和马来西亚在两个维度上,差得特别远"
+      },
+      {
+        "start": 108.44,
+        "end": 114.54,
+        "text": "第一，中国人偏向长期取向，愿意为未来牺牲当下。"
+      },
+      {
+        "start": 114.54,
+        "end": 119.48,
+        "text": "马来西亚人偏向短期取向,更看重眼前的生活"
+      },
+      {
+        "start": 120.3,
+        "end": 124.22,
+        "text": "第二,中国人偏向克制,能吃苦,讲自律"
+      },
+      {
+        "start": 124.22,
+        "end": 129.72,
+        "text": "马来西亚人偏向放纵,更追求生活乐趣和个人满足"
+      },
+      {
+        "start": 129.72,
+        "end": 133.8,
+        "text": "所以你给他加钱,他觉得不如在家陪家人"
+      },
+      {
+        "start": 133.8,
+        "end": 140.14,
+        "text": "你让他加班，他觉得你侵犯了他的生活。这不是懒，是价值观不一样。"
+      },
+      {
+        "start": 140.74,
+        "end": 146.32,
+        "text": "当时情况已经很危急了,到岗率低,导致产能不足,"
+      },
+      {
+        "start": 146.74,
+        "end": 147.46,
+        "text": "客户要跑"
+      },
+      {
+        "start": 147.46,
+        "end": 150.36,
+        "text": "推系统受阻导致管理混乱"
+      },
+      {
+        "start": 150.36,
+        "end": 154.34,
+        "text": "后来，张总想从尼泊尔招临时工补缺。"
+      },
+      {
+        "start": 154.34,
+        "end": 158.16,
+        "text": "本地员工直接投诉维权,说抢了他们饭碗"
+      },
+      {
+        "start": 158.16,
+        "end": 160.84,
+        "text": "劳资关系一下子绷到了极点。"
+      },
+      {
+        "start": 160.84,
+        "end": 162.84,
+        "text": "张总这才明白"
+      },
+      {
+        "start": 162.84,
+        "end": 165.56,
+        "text": "文化差异不是抽象概念"
+      },
+      {
+        "start": 165.56,
+        "end": 170.14,
+        "text": "它会在实际工作中的每一个环节给你制造麻烦。"
+      },
+      {
+        "start": 171.24,
+        "end": 173.66,
+        "text": "想明白了张总开始动手"
+      },
+      {
+        "start": 173.66,
+        "end": 177.48,
+        "text": "第一步让中国管理者住进马来西亚员工家里"
+      },
+      {
+        "start": 177.48,
+        "end": 178.9,
+        "text": "跟他们一起吃饭"
+      },
+      {
+        "start": 178.9,
+        "end": 179.84,
+        "text": "一起过节"
+      },
+      {
+        "start": 179.84,
+        "end": 182.56,
+        "text": "真正了解当地人怎么生活。"
+      },
+      {
+        "start": 183.08,
+        "end": 184.64,
+        "text": "然后，他出了四招。"
+      },
+      {
+        "start": 184.64,
+        "end": 185.76,
+        "text": "第一招"
+      },
+      {
+        "start": 185.76,
+        "end": 191.5,
+        "text": "月度之星。不搞年终奖了，当月完成目标，当月就奖。"
+      },
+      {
+        "start": 191.5,
+        "end": 197.18,
+        "text": "奖品不光是钱，还有晚餐券、额外休假，甚至带家人去"
+      },
+      {
+        "start": 197.18,
+        "end": 197.74,
+        "text": "中国。"
+      },
+      {
+        "start": 198.4,
+        "end": 204.36,
+        "text": "第一个获奖的是个叫哈林姆的本地小伙子,他的故事一传开,大家"
+      },
+      {
+        "start": 204.36,
+        "end": 206.24,
+        "text": "的干劲一下子就上来了。"
+      },
+      {
+        "start": 207.24,
+        "end": 213.2,
+        "text": "第二招，快乐星期五。每周五提前两小时下班，全"
+      },
+      {
+        "start": 213.2,
+        "end": 215.8,
+        "text": "厂烧烤、看乐队、搞运动会。"
+      },
+      {
+        "start": 215.8,
+        "end": 218.94,
+        "text": "张总一开始觉得，这不是不务正业吗？"
+      },
+      {
+        "start": 219.4,
+        "end": 225.26,
+        "text": "但他慢慢理解了，你尊重人家的生活，人家才会在上班时"
+      },
+      {
+        "start": 225.26,
+        "end": 225.84,
+        "text": "好好干。"
+      },
+      {
+        "start": 225.84,
+        "end": 231.5,
+        "text": "第三招，小组自治请假。员工提建议，"
+      },
+      {
+        "start": 231.9,
+        "end": 237.64,
+        "text": "三十人一组，每天允许一个人请假，组长自己协调，"
+      },
+      {
+        "start": 237.84,
+        "end": 243.5,
+        "text": "不用公司批准。张总采纳了，到岗率直接从"
+      },
+      {
+        "start": 243.5,
+        "end": 246.84,
+        "text": "80%跳到93%。"
+      },
+      {
+        "start": 246.84,
+        "end": 250.12,
+        "text": "第四招，文化融合。"
+      },
+      {
+        "start": 250.98,
+        "end": 254.94,
+        "text": "中秋节，张总组织全厂一起过。"
+      },
+      {
+        "start": 254.94,
+        "end": 257.8,
+        "text": "舞狮、博饼、发月饼。"
+      },
+      {
+        "start": 257.8,
+        "end": 261.06,
+        "text": "他自己还上台跳了一段马来舞"
+      },
+      {
+        "start": 261.48,
+        "end": 267.46,
+        "text": "当地员工第一次觉得，中国老板是真心想和他们一起"
+      },
+      {
+        "start": 267.46,
+        "end": 269.82,
+        "text": "把工厂办好。"
+      },
+      {
+        "start": 270.56,
+        "end": 276.5,
+        "text": "最后，张总做了最关键的一件事。他没有把总部的价值观"
+      },
+      {
+        "start": 276.5,
+        "end": 280.6,
+        "text": "直接搬过来，而是让全厂员工一起讨论。"
+      },
+      {
+        "start": 280.6,
+        "end": 282.36,
+        "text": "你一言，我一语，"
+      },
+      {
+        "start": 282.36,
+        "end": 284.92,
+        "text": "最后共同定了八个字："
+      },
+      {
+        "start": 284.92,
+        "end": 286.52,
+        "text": "敏捷团队"
+      },
+      {
+        "start": 286.52,
+        "end": 288.42,
+        "text": "繁荣家园"
+      },
+      {
+        "start": 288.42,
+        "end": 290.74,
+        "text": "这里面既有中国文化"
+      },
+      {
+        "start": 290.74,
+        "end": 292.24,
+        "text": "对集体和效率的重视，"
+      },
+      {
+        "start": 292.24,
+        "end": 293.58,
+        "text": "也有马来西亚文化"
+      },
+      {
+        "start": 293.58,
+        "end": 296.26,
+        "text": "对生活和社群的重视。"
+      },
+      {
+        "start": 296.86,
+        "end": 299.06,
+        "text": "这不是谁迁就谁，"
+      },
+      {
+        "start": 299.06,
+        "end": 300.54,
+        "text": "是两种文化"
+      },
+      {
+        "start": 300.54,
+        "end": 303.32,
+        "text": "碰撞后长出的新东西。"
+      },
+      {
+        "start": 303.32,
+        "end": 304.7,
+        "text": "后来呢"
+      },
+      {
+        "start": 304.7,
+        "end": 308.3,
+        "text": "到岗率稳定在95%以上。"
+      },
+      {
+        "start": 308.3,
+        "end": 311.44,
+        "text": "UMS系统也被接受了。"
+      },
+      {
+        "start": 311.44,
+        "end": 314.68,
+        "text": "第一个获得「月度之星」的哈利姆，"
+      },
+      {
+        "start": 314.68,
+        "end": 317.8,
+        "text": "一路被提拔成了制造部主任。"
+      },
+      {
+        "start": 318.48,
+        "end": 321.06,
+        "text": "在总部年会上，张总说："
+      },
+      {
+        "start": 321.06,
+        "end": 324.78,
+        "text": "文化差异一开始确实让人头疼，"
+      },
+      {
+        "start": 324.78,
+        "end": 327.78,
+        "text": "但只要我们愿意学习、适应、"
+      },
+      {
+        "start": 327.78,
+        "end": 331.52,
+        "text": "融合，就能把障碍变成助力。"
+      },
+      {
+        "start": 331.52,
+        "end": 333.82,
+        "text": "这不是终点，是起点。"
+      },
+      {
+        "start": 333.82,
+        "end": 337.26,
+        "text": "你看，跨文化管理最难的，"
+      },
+      {
+        "start": 337.26,
+        "end": 339.02,
+        "text": "不是学多少理论，"
+      },
+      {
+        "start": 339.02,
+        "end": 341.82,
+        "text": "而是先承认一件事："
+      },
+      {
+        "start": 341.82,
+        "end": 345.62,
+        "text": "我原来那套在这儿可能不好使。"
+      },
+      {
+        "start": 345.62,
+        "end": 348.2,
+        "text": "放下「我是对的」，"
+      },
+      {
+        "start": 348.2,
+        "end": 349.98,
+        "text": "真正去了解对方"
+      },
+      {
+        "start": 349.98,
+        "end": 351.5,
+        "text": "为什么跟你不一样。"
+      },
+      {
+        "start": 351.5,
+        "end": 355.6,
+        "text": "这就是盈塑工业走过的路。"
+      },
+      {
+        "start": 355.6,
+        "end": 359.02,
+        "text": "好，今天就讲到这儿，下次见。"
+      }
+    ],
+    "EN": [
+      {
+        "start": 0.0,
+        "end": 1.96,
+        "text": "Hello. Today I'd like to tell you a true story."
+      },
+      {
+        "start": 2.26,
+        "end": 7.38,
+        "text": "Yingsu Industry, in Zhangzhou, Fujian, makes precision plastic parts, mainly for customers in Southeast Asia."
+      },
+      {
+        "start": 8.26,
+        "end": 13.44,
+        "text": "In 2021, the company built a factory in Malaysia. Its equipment was newer than at headquarters,"
+      },
+      {
+        "start": 13.44,
+        "end": 16.42,
+        "text": "and it was closer to customers in Singapore. General Manager Zhang thought the plan was bound to work."
+      },
+      {
+        "start": 16.42,
+        "end": 19.42,
+        "text": "On the day production began, he stood in the brand-new workshop."
+      },
+      {
+        "start": 19.42,
+        "end": 22.9,
+        "text": "He thought about the advanced equipment, lower costs, and proximity to customers."
+      },
+      {
+        "start": 22.9,
+        "end": 24.44,
+        "text": "It looked like a win from every angle."
+      },
+      {
+        "start": 24.44,
+        "end": 29.3,
+        "text": "But the real test was only beginning."
+      },
+      {
+        "start": 29.78,
+        "end": 32.48,
+        "text": "The factory recruited more than 180 local employees."
+      },
+      {
+        "start": 32.48,
+        "end": 34.78,
+        "text": "Yet attendance was only 80%."
+      },
+      {
+        "start": 34.78,
+        "end": 36.54,
+        "text": "Almost 40 people were absent each day."
+      },
+      {
+        "start": 36.54,
+        "end": 38.3,
+        "text": "The production lines ran below capacity. The Singaporean client"
+      },
+      {
+        "start": 38.3,
+        "end": 41.4,
+        "text": "kept pressing for delivery and threatened to end the partnership if delays continued."
+      },
+      {
+        "start": 41.4,
+        "end": 44.5,
+        "text": "Mr. Zhang tried a method that usually worked well in China."
+      },
+      {
+        "start": 44.5,
+        "end": 47.5,
+        "text": "He offered a 20% pay increase to employees who arrived on time."
+      },
+      {
+        "start": 47.5,
+        "end": 49.1,
+        "text": "It made little difference. Employees still took leave when they needed it."
+      },
+      {
+        "start": 49.1,
+        "end": 50.8,
+        "text": "He then offered double pay for overtime."
+      },
+      {
+        "start": 50.8,
+        "end": 52.4,
+        "text": "Few employees were willing to work overtime."
+      },
+      {
+        "start": 52.4,
+        "end": 54.44,
+        "text": "Next, he put considerable effort into introducing the UMS standardized management system."
+      },
+      {
+        "start": 54.44,
+        "end": 57.5,
+        "text": "The system had worked"
+      },
+      {
+        "start": 57.5,
+        "end": 58.38,
+        "text": "particularly well at headquarters in China."
+      },
+      {
+        "start": 58.38,
+        "end": 60.7,
+        "text": "But the Malaysian employees told him plainly:"
+      },
+      {
+        "start": 60.7,
+        "end": 62.62,
+        "text": "“This system makes us feel like we’re being monitored.”"
+      },
+      {
+        "start": 62.62,
+        "end": 65.08,
+        "text": "“We’re used to having more freedom in how we work.”"
+      },
+      {
+        "start": 65.08,
+        "end": 66.66,
+        "text": "Mr. Zhang was baffled."
+      },
+      {
+        "start": 66.66,
+        "end": 67.78,
+        "text": "Higher pay hadn't worked, and neither had overtime incentives."
+      },
+      {
+        "start": 67.78,
+        "end": 68.7,
+        "text": "The new system hadn't worked either."
+      },
+      {
+        "start": 68.7,
+        "end": 69.92,
+        "text": "What was going on?"
+      },
+      {
+        "start": 69.92,
+        "end": 71.0,
+        "text": "Then one evening,"
+      },
+      {
+        "start": 71.0,
+        "end": 72.62,
+        "text": "he and his deputy were out walking."
+      },
+      {
+        "start": 72.62,
+        "end": 73.74,
+        "text": "His deputy suddenly realized something and said:"
+      },
+      {
+        "start": 73.74,
+        "end": 75.92,
+        "text": "“We’ve been in Malaysia for two months.”"
+      },
+      {
+        "start": 75.92,
+        "end": 79.54,
+        "text": "“Outside of work, we’ve never really talked with the local employees.”"
+      },
+      {
+        "start": 79.54,
+        "end": 81.42,
+        "text": "“We haven’t experienced how they live, either.”"
+      },
+      {
+        "start": 81.42,
+        "end": 83.46,
+        "text": "“We knew the two cultures were different.”"
+      },
+      {
+        "start": 83.46,
+        "end": 83.96,
+        "text": "“How did we come all this way"
+      },
+      {
+        "start": 83.96,
+        "end": 85.16,
+        "text": "and still forget that?”"
+      },
+      {
+        "start": 85.16,
+        "end": 87.38,
+        "text": "Those words brought Mr. Zhang to his senses."
+      },
+      {
+        "start": 87.38,
+        "end": 91.24,
+        "text": "He realized he had been applying the logic of a Chinese factory"
+      },
+      {
+        "start": 91.24,
+        "end": 94.22,
+        "text": "to managing employees in Malaysia. There was a wall between them."
+      },
+      {
+        "start": 94.22,
+        "end": 95.26,
+        "text": "That wall was culture."
+      },
+      {
+        "start": 95.26,
+        "end": 99.1,
+        "text": "Mr. Zhang invited a Malaysian cultural specialist to train the team."
+      },
+      {
+        "start": 99.78,
+        "end": 100.96,
+        "text": "As the specialist explained,"
+      },
+      {
+        "start": 100.96,
+        "end": 103.0,
+        "text": "things finally began to make sense to him."
+      },
+      {
+        "start": 103.0,
+        "end": 108.44,
+        "text": "The specialist said China and Malaysia differed sharply on two dimensions."
+      },
+      {
+        "start": 108.44,
+        "end": 114.54,
+        "text": "First, China tends toward long-term orientation, with a willingness to sacrifice the present for the future."
+      },
+      {
+        "start": 114.54,
+        "end": 119.48,
+        "text": "Malaysia tends toward short-term orientation, placing greater value on life in the present."
+      },
+      {
+        "start": 120.3,
+        "end": 124.22,
+        "text": "Second, China tends toward restraint, perseverance, and self-discipline."
+      },
+      {
+        "start": 124.22,
+        "end": 129.72,
+        "text": "Malaysia tends toward indulgence, placing more value on enjoyment and personal fulfillment."
+      },
+      {
+        "start": 129.72,
+        "end": 133.8,
+        "text": "So you offer someone more money, and they'd rather be home with their family."
+      },
+      {
+        "start": 133.8,
+        "end": 140.14,
+        "text": "You ask them to work overtime, and they feel you're intruding on their lives. This isn't laziness; their values are different."
+      },
+      {
+        "start": 140.74,
+        "end": 146.32,
+        "text": "By then, the situation was urgent. Low attendance reduced production capacity,"
+      },
+      {
+        "start": 146.74,
+        "end": 147.46,
+        "text": "and the client was threatening to leave."
+      },
+      {
+        "start": 147.46,
+        "end": 150.36,
+        "text": "Resistance to the management system was disrupting operations."
+      },
+      {
+        "start": 150.36,
+        "end": 154.34,
+        "text": "Mr. Zhang considered bringing in temporary workers from Nepal."
+      },
+      {
+        "start": 154.34,
+        "end": 158.16,
+        "text": "Local employees lodged complaints, saying their jobs were being taken away."
+      },
+      {
+        "start": 158.16,
+        "end": 160.84,
+        "text": "Labor relations became extremely strained."
+      },
+      {
+        "start": 160.84,
+        "end": 162.84,
+        "text": "Mr. Zhang finally understood."
+      },
+      {
+        "start": 162.84,
+        "end": 165.56,
+        "text": "Cultural differences are more than abstract concepts."
+      },
+      {
+        "start": 165.56,
+        "end": 170.14,
+        "text": "They can create real problems at every stage of the work."
+      },
+      {
+        "start": 171.24,
+        "end": 173.66,
+        "text": "So he began taking action."
+      },
+      {
+        "start": 173.66,
+        "end": 177.48,
+        "text": "First, Chinese managers stayed with Malaysian employees and their families."
+      },
+      {
+        "start": 177.48,
+        "end": 178.9,
+        "text": "They shared meals"
+      },
+      {
+        "start": 178.9,
+        "end": 179.84,
+        "text": "and celebrated festivals together."
+      },
+      {
+        "start": 179.84,
+        "end": 182.56,
+        "text": "They saw how local people actually lived."
+      },
+      {
+        "start": 183.08,
+        "end": 184.64,
+        "text": "Then he tried four approaches."
+      },
+      {
+        "start": 184.64,
+        "end": 185.76,
+        "text": "The first approach:"
+      },
+      {
+        "start": 185.76,
+        "end": 191.5,
+        "text": "Star of the Month. Instead of year-end bonuses, targets achieved in a month were rewarded that same month."
+      },
+      {
+        "start": 191.5,
+        "end": 197.18,
+        "text": "Rewards included cash, dinner vouchers, extra leave, and even a trip with their family"
+      },
+      {
+        "start": 197.18,
+        "end": 197.74,
+        "text": "to China."
+      },
+      {
+        "start": 198.4,
+        "end": 204.36,
+        "text": "The first winner was a local employee named Halim. As people heard his story,"
+      },
+      {
+        "start": 204.36,
+        "end": 206.24,
+        "text": "their motivation rose."
+      },
+      {
+        "start": 207.24,
+        "end": 213.2,
+        "text": "The second approach was Happy Friday. Every Friday, employees finished two hours early."
+      },
+      {
+        "start": 213.2,
+        "end": 215.8,
+        "text": "The factory held barbecues, invited bands, and organized sports events."
+      },
+      {
+        "start": 215.8,
+        "end": 218.94,
+        "text": "At first, Mr. Zhang wondered whether this was a distraction."
+      },
+      {
+        "start": 219.4,
+        "end": 225.26,
+        "text": "But he came to see that when you respect people's lives outside work,"
+      },
+      {
+        "start": 225.26,
+        "end": 225.84,
+        "text": "they're more willing to give their best at work."
+      },
+      {
+        "start": 225.84,
+        "end": 231.5,
+        "text": "The third approach gave teams control over leave. Employees proposed a system:"
+      },
+      {
+        "start": 231.9,
+        "end": 237.64,
+        "text": "each group of 30 could have one person on leave per day, with the team leader coordinating."
+      },
+      {
+        "start": 237.84,
+        "end": 243.5,
+        "text": "No central approval was needed. Mr. Zhang adopted the proposal, and attendance rose"
+      },
+      {
+        "start": 243.5,
+        "end": 246.84,
+        "text": "from 80% to 93%."
+      },
+      {
+        "start": 246.84,
+        "end": 250.12,
+        "text": "The fourth approach was to bring the cultures together."
+      },
+      {
+        "start": 250.98,
+        "end": 254.94,
+        "text": "At the Mid-Autumn Festival, Mr. Zhang organized a celebration for the whole factory."
+      },
+      {
+        "start": 254.94,
+        "end": 257.8,
+        "text": "There were lion dances, a mooncake dice game, and mooncakes for everyone."
+      },
+      {
+        "start": 257.8,
+        "end": 261.06,
+        "text": "He even went onstage and performed a Malay dance."
+      },
+      {
+        "start": 261.48,
+        "end": 267.46,
+        "text": "For the first time, local employees felt the Chinese manager genuinely wanted to work with them"
+      },
+      {
+        "start": 267.46,
+        "end": 269.82,
+        "text": "to make the factory a success."
+      },
+      {
+        "start": 270.56,
+        "end": 276.5,
+        "text": "Finally, Mr. Zhang took the most important step. He did not simply bring over the values from headquarters."
+      },
+      {
+        "start": 276.5,
+        "end": 280.6,
+        "text": "He asked everyone in the factory to discuss them together."
+      },
+      {
+        "start": 280.6,
+        "end": 282.36,
+        "text": "Everyone had a chance to speak."
+      },
+      {
+        "start": 282.36,
+        "end": 284.92,
+        "text": "Together they settled on a motto of eight Chinese characters:"
+      },
+      {
+        "start": 284.92,
+        "end": 286.52,
+        "text": "“Agile Team”"
+      },
+      {
+        "start": 286.52,
+        "end": 288.42,
+        "text": "and “Thriving Home.”"
+      },
+      {
+        "start": 288.42,
+        "end": 290.74,
+        "text": "They reflected Chinese culture's emphasis"
+      },
+      {
+        "start": 290.74,
+        "end": 292.24,
+        "text": "on collective effort and efficiency,"
+      },
+      {
+        "start": 292.24,
+        "end": 293.58,
+        "text": "as well as Malaysian culture's emphasis"
+      },
+      {
+        "start": 293.58,
+        "end": 296.26,
+        "text": "on life and community."
+      },
+      {
+        "start": 296.86,
+        "end": 299.06,
+        "text": "There was no need for one side to give way to the other."
+      },
+      {
+        "start": 299.06,
+        "end": 300.54,
+        "text": "The two cultures had met"
+      },
+      {
+        "start": 300.54,
+        "end": 303.32,
+        "text": "and created something new together."
+      },
+      {
+        "start": 303.32,
+        "end": 304.7,
+        "text": "What happened next?"
+      },
+      {
+        "start": 304.7,
+        "end": 308.3,
+        "text": "Attendance stabilized above 95%."
+      },
+      {
+        "start": 308.3,
+        "end": 311.44,
+        "text": "Employees also accepted the UMS system."
+      },
+      {
+        "start": 311.44,
+        "end": 314.68,
+        "text": "Halim, the first Star of the Month,"
+      },
+      {
+        "start": 314.68,
+        "end": 317.8,
+        "text": "eventually became head of manufacturing."
+      },
+      {
+        "start": 318.48,
+        "end": 321.06,
+        "text": "At the annual meeting at headquarters, Mr. Zhang said:"
+      },
+      {
+        "start": 321.06,
+        "end": 324.78,
+        "text": "“Cultural differences were certainly a headache at first.”"
+      },
+      {
+        "start": 324.78,
+        "end": 327.78,
+        "text": "“But if we are willing to learn and adapt,"
+      },
+      {
+        "start": 327.78,
+        "end": 331.52,
+        "text": "we can work across those differences and turn obstacles into strengths.”"
+      },
+      {
+        "start": 331.52,
+        "end": 333.82,
+        "text": "This is not the end, but a starting point."
+      },
+      {
+        "start": 333.82,
+        "end": 337.26,
+        "text": "The hardest part of cross-cultural management"
+      },
+      {
+        "start": 337.26,
+        "end": 339.02,
+        "text": "is more than learning theories."
+      },
+      {
+        "start": 339.02,
+        "end": 341.82,
+        "text": "It starts with acknowledging one thing:"
+      },
+      {
+        "start": 341.82,
+        "end": 345.62,
+        "text": "what worked for me before might not work here."
+      },
+      {
+        "start": 345.62,
+        "end": 348.2,
+        "text": "Let go of the assumption that you're right."
+      },
+      {
+        "start": 348.2,
+        "end": 349.98,
+        "text": "Get to know the other person,"
+      },
+      {
+        "start": 349.98,
+        "end": 351.5,
+        "text": "and understand why their perspective differs from yours."
+      },
+      {
+        "start": 351.5,
+        "end": 355.6,
+        "text": "That's the path Yingsu Industry took."
+      },
+      {
+        "start": 355.6,
+        "end": 359.02,
+        "text": "That's all for today. See you next time."
+      }
+    ],
+    "TH": [
+      {
+        "start": 0.0,
+        "end": 1.96,
+        "text": "สวัสดีครับ วันนี้จะเล่าเรื่องจริงเรื่องหนึ่ง"
+      },
+      {
+        "start": 2.26,
+        "end": 7.38,
+        "text": "Yingsu Industry ที่จางโจว ฝูเจี้ยน ผลิตชิ้นส่วนพลาสติกความเที่ยงตรงสูง ลูกค้าหลักอยู่เอเชียตะวันออกเฉียงใต้"
+      },
+      {
+        "start": 8.26,
+        "end": 13.44,
+        "text": "ปี 2021 บริษัทสร้างโรงงานในมาเลเซีย อุปกรณ์ใหม่กว่าสำนักงานใหญ่"
+      },
+      {
+        "start": 13.44,
+        "end": 16.42,
+        "text": "และใกล้ลูกค้าสิงคโปร์ คุณจางคิดว่าสำเร็จแน่"
+      },
+      {
+        "start": 16.42,
+        "end": 19.42,
+        "text": "วันเปิดผลิต เขายืนในโรงงานใหม่"
+      },
+      {
+        "start": 19.42,
+        "end": 22.9,
+        "text": "คิดว่าเครื่องจักรทันสมัย ต้นทุนต่ำ ใกล้ลูกค้า"
+      },
+      {
+        "start": 22.9,
+        "end": 24.44,
+        "text": "มองมุมไหนก็คุ้ม"
+      },
+      {
+        "start": 24.44,
+        "end": 29.3,
+        "text": "แต่บททดสอบจริงเพิ่งเริ่ม"
+      },
+      {
+        "start": 29.78,
+        "end": 32.48,
+        "text": "โรงงานรับคนท้องถิ่นกว่าหนึ่งร้อยแปดสิบคน"
+      },
+      {
+        "start": 32.48,
+        "end": 34.78,
+        "text": "แต่มีคนมาทำงานเพียงแปดสิบเปอร์เซ็นต์"
+      },
+      {
+        "start": 34.78,
+        "end": 36.54,
+        "text": "เกือบสี่สิบคนไม่มาทุกวัน"
+      },
+      {
+        "start": 36.54,
+        "end": 38.3,
+        "text": "สายการผลิตเดินไม่เต็มกำลัง ลูกค้าสิงคโปร์"
+      },
+      {
+        "start": 38.3,
+        "end": 41.4,
+        "text": "เร่งทุกวัน บอกว่าถ้าช้าอีกจะยุติความร่วมมือ"
+      },
+      {
+        "start": 41.4,
+        "end": 44.5,
+        "text": "คุณจางร้อนใจ ใช้วิธีที่ได้ผลมากในจีน"
+      },
+      {
+        "start": 44.5,
+        "end": 47.5,
+        "text": "เพิ่มเงินเดือนยี่สิบเปอร์เซ็นต์ให้คนมาตรงเวลา"
+      },
+      {
+        "start": 47.5,
+        "end": 49.1,
+        "text": "ไม่ได้ผล คนที่ลายังลาเหมือนเดิม"
+      },
+      {
+        "start": 49.1,
+        "end": 50.8,
+        "text": "เขาเสนอค่าล่วงเวลาสองเท่าอีก"
+      },
+      {
+        "start": 50.8,
+        "end": 52.4,
+        "text": "ก็ยังมีคนยอมทำล่วงเวลาน้อย"
+      },
+      {
+        "start": 52.4,
+        "end": 54.44,
+        "text": "จากนั้นทุ่มเทนำระบบบริหารมาตรฐาน UMS มาใช้"
+      },
+      {
+        "start": 54.44,
+        "end": 57.5,
+        "text": "ระบบนี้ที่สำนักงานใหญ่จีน"
+      },
+      {
+        "start": 57.5,
+        "end": 58.38,
+        "text": "ได้ผลดีมาก"
+      },
+      {
+        "start": 58.38,
+        "end": 60.7,
+        "text": "แต่พนักงานมาเลเซียบอกตรง ๆ ว่า"
+      },
+      {
+        "start": 60.7,
+        "end": 62.62,
+        "text": "ระบบทำให้เรารู้สึกถูกเฝ้าจับตา"
+      },
+      {
+        "start": 62.62,
+        "end": 65.08,
+        "text": "เราคุ้นกับวิธีทำงานที่มีอิสระกว่า"
+      },
+      {
+        "start": 65.08,
+        "end": 66.66,
+        "text": "คุณจางงงมาก"
+      },
+      {
+        "start": 66.66,
+        "end": 67.78,
+        "text": "เพิ่มเงินก็ไม่ได้ ล่วงเวลาก็ไม่ได้"
+      },
+      {
+        "start": 67.78,
+        "end": 68.7,
+        "text": "นำระบบมาใช้ก็ไม่ได้"
+      },
+      {
+        "start": 68.7,
+        "end": 69.92,
+        "text": "เกิดอะไรขึ้นกันแน่"
+      },
+      {
+        "start": 69.92,
+        "end": 71.0,
+        "text": "จนคืนหนึ่ง"
+      },
+      {
+        "start": 71.0,
+        "end": 72.62,
+        "text": "เขาเดินเล่นกับรองผู้จัดการ"
+      },
+      {
+        "start": 72.62,
+        "end": 73.74,
+        "text": "รองผู้จัดการนึกขึ้นได้ว่า"
+      },
+      {
+        "start": 73.74,
+        "end": 75.92,
+        "text": "เรามามาเลเซียสองเดือนแล้ว"
+      },
+      {
+        "start": 75.92,
+        "end": 79.54,
+        "text": "นอกจากงาน ไม่เคยคุยกับพนักงานท้องถิ่นจริงจัง"
+      },
+      {
+        "start": 79.54,
+        "end": 81.42,
+        "text": "ไม่เคยสัมผัสชีวิตพวกเขาด้วย"
+      },
+      {
+        "start": 81.42,
+        "end": 83.46,
+        "text": "ทั้งที่รู้ว่าสองที่มีวัฒนธรรมต่างกัน"
+      },
+      {
+        "start": 83.46,
+        "end": 83.96,
+        "text": "ทำไมพอมาถึง"
+      },
+      {
+        "start": 83.96,
+        "end": 85.16,
+        "text": "กลับลืมเสียได้"
+      },
+      {
+        "start": 85.16,
+        "end": 87.38,
+        "text": "คำนี้ทำให้คุณจางตาสว่าง"
+      },
+      {
+        "start": 87.38,
+        "end": 91.24,
+        "text": "เขารู้ว่าตนใช้แนวคิดโรงงานจีนมาตลอด"
+      },
+      {
+        "start": 91.24,
+        "end": 94.22,
+        "text": "เพื่อบริหารพนักงานมาเลเซีย มีกำแพงขวางอยู่"
+      },
+      {
+        "start": 94.22,
+        "end": 95.26,
+        "text": "ที่เรียกว่า วัฒนธรรม"
+      },
+      {
+        "start": 95.26,
+        "end": 99.1,
+        "text": "คุณจางจึงเชิญผู้เชี่ยวชาญด้านวัฒนธรรมมาเลเซียมาฝึกอบรมทีมงาน"
+      },
+      {
+        "start": 99.78,
+        "end": 100.96,
+        "text": "เมื่อผู้เชี่ยวชาญอธิบาย"
+      },
+      {
+        "start": 100.96,
+        "end": 103.0,
+        "text": "เขาก็เข้าใจปมปัญหาในที่สุด"
+      },
+      {
+        "start": 103.0,
+        "end": 108.44,
+        "text": "ผู้เชี่ยวชาญกล่าวว่า จีนกับมาเลเซียแตกต่างกันมากในสองมิติ"
+      },
+      {
+        "start": 108.44,
+        "end": 114.54,
+        "text": "ประการแรก คนจีนมีแนวโน้มมุ่งระยะยาว ยอมเสียสละความสุขปัจจุบันเพื่ออนาคต"
+      },
+      {
+        "start": 114.54,
+        "end": 119.48,
+        "text": "คนมาเลเซียมีแนวโน้มมุ่งระยะสั้น ให้ความสำคัญกับชีวิตในปัจจุบันมากกว่า"
+      },
+      {
+        "start": 120.3,
+        "end": 124.22,
+        "text": "ประการที่สอง คนจีนมีแนวโน้มยับยั้งชั่งใจ เน้นความอดทนและวินัยในตนเอง"
+      },
+      {
+        "start": 124.22,
+        "end": 129.72,
+        "text": "คนมาเลเซียมีแนวโน้มผ่อนปรนต่อความต้องการ ให้ความสำคัญกับความสุขในชีวิตและความพึงพอใจส่วนบุคคล"
+      },
+      {
+        "start": 129.72,
+        "end": 133.8,
+        "text": "ดังนั้น แม้เพิ่มเงินให้ พวกเขาอาจเห็นว่าเวลาอยู่กับครอบครัวมีค่ากว่า"
+      },
+      {
+        "start": 133.8,
+        "end": 140.14,
+        "text": "เมื่อขอให้ทำงานล่วงเวลา พวกเขาอาจรู้สึกว่าชีวิตส่วนตัวถูกรุกล้ำ นี่ไม่ใช่ความเกียจคร้าน แต่เป็นความต่างด้านค่านิยม"
+      },
+      {
+        "start": 140.74,
+        "end": 146.32,
+        "text": "ตอนนั้นสถานการณ์วิกฤตแล้ว อัตราการมาทำงานต่ำทำให้กำลังการผลิตไม่พอ"
+      },
+      {
+        "start": 146.74,
+        "end": 147.46,
+        "text": "และลูกค้ากำลังจะจากไป"
+      },
+      {
+        "start": 147.46,
+        "end": 150.36,
+        "text": "การต่อต้านระบบยังทำให้การบริหารติดขัด"
+      },
+      {
+        "start": 150.36,
+        "end": 154.34,
+        "text": "ต่อมาคุณจางคิดจะจ้างแรงงานชั่วคราวจากเนปาลเพื่อเติมกำลังคน"
+      },
+      {
+        "start": 154.34,
+        "end": 158.16,
+        "text": "พนักงานท้องถิ่นร้องเรียนเพื่อปกป้องสิทธิ โดยมองว่าถูกแย่งงาน"
+      },
+      {
+        "start": 158.16,
+        "end": 160.84,
+        "text": "ความสัมพันธ์ระหว่างนายจ้างกับลูกจ้างตึงเครียดถึงขีดสุดทันที"
+      },
+      {
+        "start": 160.84,
+        "end": 162.84,
+        "text": "คุณจางจึงเข้าใจว่า"
+      },
+      {
+        "start": 162.84,
+        "end": 165.56,
+        "text": "ความต่างทางวัฒนธรรมไม่ใช่แนวคิดที่เป็นนามธรรม"
+      },
+      {
+        "start": 165.56,
+        "end": 170.14,
+        "text": "แต่สร้างปัญหาได้ในทุกขั้นตอนของการทำงานจริง"
+      },
+      {
+        "start": 171.24,
+        "end": 173.66,
+        "text": "เมื่อเข้าใจแล้ว คุณจางก็เริ่มลงมือ"
+      },
+      {
+        "start": 173.66,
+        "end": 177.48,
+        "text": "ขั้นแรก ให้ผู้บริหารชาวจีนไปพักกับครอบครัวพนักงานมาเลเซีย"
+      },
+      {
+        "start": 177.48,
+        "end": 178.9,
+        "text": "กินอาหารร่วมกัน"
+      },
+      {
+        "start": 178.9,
+        "end": 179.84,
+        "text": "ฉลองเทศกาลร่วมกัน"
+      },
+      {
+        "start": 179.84,
+        "end": 182.56,
+        "text": "เพื่อเข้าใจวิถีชีวิตของคนท้องถิ่นอย่างแท้จริง"
+      },
+      {
+        "start": 183.08,
+        "end": 184.64,
+        "text": "จากนั้นเขาใช้มาตรการสี่อย่าง"
+      },
+      {
+        "start": 184.64,
+        "end": 185.76,
+        "text": "อย่างแรกคือ"
+      },
+      {
+        "start": 185.76,
+        "end": 191.5,
+        "text": "« ดาวเด่นประจำเดือน » แทนโบนัสปลายปี เมื่อทำเป้าหมายสำเร็จในเดือนใด ก็ให้รางวัลในเดือนนั้น"
+      },
+      {
+        "start": 191.5,
+        "end": 197.18,
+        "text": "รางวัลไม่ได้มีเพียงเงิน แต่รวมถึงบัตรรับประทานอาหาร วันหยุดเพิ่ม และแม้แต่การพาครอบครัวไปเที่ยว"
+      },
+      {
+        "start": 197.18,
+        "end": 197.74,
+        "text": "ประเทศจีน"
+      },
+      {
+        "start": 198.4,
+        "end": 204.36,
+        "text": "ผู้ได้รับรางวัลคนแรกคือหนุ่มท้องถิ่นชื่อฮาลิม เมื่อเรื่องของเขาแพร่ไป"
+      },
+      {
+        "start": 204.36,
+        "end": 206.24,
+        "text": "เพื่อนร่วมงานก็มีกำลังใจทำงานมากขึ้นทันที"
+      },
+      {
+        "start": 207.24,
+        "end": 213.2,
+        "text": "อย่างที่สองคือ « ศุกร์สุขสันต์ » ทุกวันศุกร์เลิกงานเร็วสองชั่วโมง แล้วพนักงานทั้งโรงงาน"
+      },
+      {
+        "start": 213.2,
+        "end": 215.8,
+        "text": "ร่วมกินบาร์บีคิว ชมดนตรี และเล่นกีฬา"
+      },
+      {
+        "start": 215.8,
+        "end": 218.94,
+        "text": "ตอนแรกคุณจางคิดว่า นี่ไม่ใช่การละเลยงานหรือ"
+      },
+      {
+        "start": 219.4,
+        "end": 225.26,
+        "text": "แต่ต่อมาเขาเข้าใจว่า เมื่อเราเคารพชีวิตส่วนตัวของพนักงาน พวกเขาก็พร้อม"
+      },
+      {
+        "start": 225.26,
+        "end": 225.84,
+        "text": "ทำงานอย่างเต็มที่ในเวลางาน"
+      },
+      {
+        "start": 225.84,
+        "end": 231.5,
+        "text": "อย่างที่สามคือ ให้กลุ่มจัดการการลาเอง ตามข้อเสนอของพนักงาน"
+      },
+      {
+        "start": 231.9,
+        "end": 237.64,
+        "text": "กลุ่มละสามสิบคน ลาได้วันละหนึ่งคน หัวหน้ากลุ่มจัดงานให้ลงตัวเอง"
+      },
+      {
+        "start": 237.84,
+        "end": 243.5,
+        "text": "ไม่ต้องขอบริษัทอนุมัติ คุณจางรับข้อเสนอ และอัตราการมาทำงานก็เพิ่มจาก"
+      },
+      {
+        "start": 243.5,
+        "end": 246.84,
+        "text": "80% เป็น 93%"
+      },
+      {
+        "start": 246.84,
+        "end": 250.12,
+        "text": "อย่างที่สี่คือ การผสานวัฒนธรรม"
+      },
+      {
+        "start": 250.98,
+        "end": 254.94,
+        "text": "ในเทศกาลไหว้พระจันทร์ คุณจางจัดให้พนักงานทั้งโรงงานฉลองร่วมกัน"
+      },
+      {
+        "start": 254.94,
+        "end": 257.8,
+        "text": "มีเชิดสิงโต เล่นทอยลูกเต๋าตามประเพณี และแจกขนมไหว้พระจันทร์"
+      },
+      {
+        "start": 257.8,
+        "end": 261.06,
+        "text": "เขายังขึ้นเวทีเต้นรำแบบมลายูด้วยตนเอง"
+      },
+      {
+        "start": 261.48,
+        "end": 267.46,
+        "text": "เป็นครั้งแรกที่พนักงานท้องถิ่นรู้สึกว่า เจ้านายชาวจีนตั้งใจจริงที่จะ"
+      },
+      {
+        "start": 267.46,
+        "end": 269.82,
+        "text": "พัฒนาโรงงานไปด้วยกันกับพวกเขา"
+      },
+      {
+        "start": 270.56,
+        "end": 276.5,
+        "text": "สุดท้าย คุณจางทำสิ่งสำคัญที่สุด เขาไม่ได้นำค่านิยมสำนักงานใหญ่"
+      },
+      {
+        "start": 276.5,
+        "end": 280.6,
+        "text": "มาใช้ตรง ๆ แต่ให้พนักงานทั้งโรงงานร่วมกันอภิปราย"
+      },
+      {
+        "start": 280.6,
+        "end": 282.36,
+        "text": "แต่ละคนช่วยกันเสนอความคิดเห็น"
+      },
+      {
+        "start": 282.36,
+        "end": 284.92,
+        "text": "จนร่วมกันกำหนดคำขวัญแปดอักษรจีนว่า"
+      },
+      {
+        "start": 284.92,
+        "end": 286.52,
+        "text": "« ทีมคล่องตัว"
+      },
+      {
+        "start": 286.52,
+        "end": 288.42,
+        "text": "บ้านร่วมกันรุ่งเรือง »"
+      },
+      {
+        "start": 288.42,
+        "end": 290.74,
+        "text": "คำขวัญนี้ผสานความสำคัญที่วัฒนธรรมจีน"
+      },
+      {
+        "start": 290.74,
+        "end": 292.24,
+        "text": "ให้แก่ส่วนรวมและประสิทธิภาพ"
+      },
+      {
+        "start": 292.24,
+        "end": 293.58,
+        "text": "เข้ากับความสำคัญที่วัฒนธรรมมาเลเซีย"
+      },
+      {
+        "start": 293.58,
+        "end": 296.26,
+        "text": "ให้แก่ชีวิตและชุมชน"
+      },
+      {
+        "start": 296.86,
+        "end": 299.06,
+        "text": "นี่ไม่ใช่เรื่องที่ฝ่ายหนึ่งต้องยอมอีกฝ่าย"
+      },
+      {
+        "start": 299.06,
+        "end": 300.54,
+        "text": "แต่เป็นสิ่งใหม่"
+      },
+      {
+        "start": 300.54,
+        "end": 303.32,
+        "text": "ที่เกิดจากการพบกันของสองวัฒนธรรม"
+      },
+      {
+        "start": 303.32,
+        "end": 304.7,
+        "text": "แล้วผลเป็นอย่างไร"
+      },
+      {
+        "start": 304.7,
+        "end": 308.3,
+        "text": "อัตราการมาทำงานคงที่สูงกว่า 95%"
+      },
+      {
+        "start": 308.3,
+        "end": 311.44,
+        "text": "ระบบ UMS ก็ได้รับการยอมรับ"
+      },
+      {
+        "start": 311.44,
+        "end": 314.68,
+        "text": "ฮาลิม ผู้ได้รับรางวัลดาวเด่นประจำเดือนคนแรก"
+      },
+      {
+        "start": 314.68,
+        "end": 317.8,
+        "text": "ได้รับการเลื่อนตำแหน่งจนเป็นหัวหน้าฝ่ายการผลิต"
+      },
+      {
+        "start": 318.48,
+        "end": 321.06,
+        "text": "ในงานประชุมประจำปีของสำนักงานใหญ่ คุณจางกล่าวว่า"
+      },
+      {
+        "start": 321.06,
+        "end": 324.78,
+        "text": "« ช่วงแรก ความต่างทางวัฒนธรรมสร้างปัญหาจริง ๆ"
+      },
+      {
+        "start": 324.78,
+        "end": 327.78,
+        "text": "แต่หากเรายอมเรียนรู้ ปรับตัว"
+      },
+      {
+        "start": 327.78,
+        "end": 331.52,
+        "text": "และผสานวัฒนธรรม เราจะเปลี่ยนอุปสรรคให้เป็นแรงสนับสนุนได้"
+      },
+      {
+        "start": 331.52,
+        "end": 333.82,
+        "text": "นี่ไม่ใช่จุดสิ้นสุด แต่เป็นจุดเริ่มต้น »"
+      },
+      {
+        "start": 333.82,
+        "end": 337.26,
+        "text": "จะเห็นว่า สิ่งยากที่สุดในการบริหารข้ามวัฒนธรรม"
+      },
+      {
+        "start": 337.26,
+        "end": 339.02,
+        "text": "ไม่ใช่การเรียนทฤษฎีให้มากเพียงใด"
+      },
+      {
+        "start": 339.02,
+        "end": 341.82,
+        "text": "แต่คือการยอมรับก่อนว่า"
+      },
+      {
+        "start": 341.82,
+        "end": 345.62,
+        "text": "วิธีเดิมของเราอาจใช้ไม่ได้ผลที่นี่"
+      },
+      {
+        "start": 345.62,
+        "end": 348.2,
+        "text": "วางความคิดที่ว่าเราถูกเสมอลง"
+      },
+      {
+        "start": 348.2,
+        "end": 349.98,
+        "text": "แล้วทำความเข้าใจอีกฝ่ายอย่างแท้จริง"
+      },
+      {
+        "start": 349.98,
+        "end": 351.5,
+        "text": "ว่าเหตุใดเขาจึงต่างจากเรา"
+      },
+      {
+        "start": 351.5,
+        "end": 355.6,
+        "text": "นี่คือเส้นทางที่ Yingsu Industry ได้เดินผ่านมา"
+      },
+      {
+        "start": 355.6,
+        "end": 359.02,
+        "text": "วันนี้จบเพียงเท่านี้ แล้วพบกันใหม่"
+      }
+    ],
+    "FR": [
+      {
+        "start": 0.0,
+        "end": 1.96,
+        "text": "Bonjour. Aujourd’hui, voici une histoire vraie."
+      },
+      {
+        "start": 2.26,
+        "end": 7.38,
+        "text": "Yingsu Industry, à Zhangzhou au Fujian, fabrique des pièces plastiques de précision pour l’Asie du Sud-Est."
+      },
+      {
+        "start": 8.26,
+        "end": 13.44,
+        "text": "En 2021, l’entreprise ouvre une usine en Malaisie, mieux équipée que le siège,"
+      },
+      {
+        "start": 13.44,
+        "end": 16.42,
+        "text": "plus proche des clients singapouriens. M. Zhang pense la réussite assurée."
+      },
+      {
+        "start": 16.42,
+        "end": 19.42,
+        "text": "Au lancement, il se tient dans l’atelier neuf."
+      },
+      {
+        "start": 19.42,
+        "end": 22.9,
+        "text": "Équipements modernes, coûts réduits, clients proches, pense-t-il."
+      },
+      {
+        "start": 22.9,
+        "end": 24.44,
+        "text": "Tous les calculs semblent gagnants."
+      },
+      {
+        "start": 24.44,
+        "end": 29.3,
+        "text": "Mais l’épreuve ne fait que commencer."
+      },
+      {
+        "start": 29.78,
+        "end": 32.48,
+        "text": "L’usine recrute plus de cent quatre-vingts salariés locaux."
+      },
+      {
+        "start": 32.48,
+        "end": 34.78,
+        "text": "Le taux de présence n’est pourtant que de quatre-vingts pour cent."
+      },
+      {
+        "start": 34.78,
+        "end": 36.54,
+        "text": "Près de quarante personnes manquent chaque jour."
+      },
+      {
+        "start": 36.54,
+        "end": 38.3,
+        "text": "Les lignes ne tournent pas à pleine capacité. Le client singapourien"
+      },
+      {
+        "start": 38.3,
+        "end": 41.4,
+        "text": "réclame ses livraisons et menace de rompre en cas de nouveaux retards."
+      },
+      {
+        "start": 41.4,
+        "end": 44.5,
+        "text": "Inquiet, Zhang applique une méthode efficace en Chine."
+      },
+      {
+        "start": 44.5,
+        "end": 47.5,
+        "text": "Augmenter de vingt pour cent ceux qui arrivent à l’heure."
+      },
+      {
+        "start": 47.5,
+        "end": 49.1,
+        "text": "Sans effet. Les absences continuent."
+      },
+      {
+        "start": 49.1,
+        "end": 50.8,
+        "text": "Il propose ensuite des heures supplémentaires payées double."
+      },
+      {
+        "start": 50.8,
+        "end": 52.4,
+        "text": "Toujours peu de volontaires."
+      },
+      {
+        "start": 52.4,
+        "end": 54.44,
+        "text": "Il investit alors beaucoup d’efforts dans le système de gestion standardisée UMS."
+      },
+      {
+        "start": 54.44,
+        "end": 57.5,
+        "text": "Ce système, au siège chinois,"
+      },
+      {
+        "start": 57.5,
+        "end": 58.38,
+        "text": "fonctionne très bien."
+      },
+      {
+        "start": 58.38,
+        "end": 60.7,
+        "text": "Mais les salariés malaisiens disent franchement,"
+      },
+      {
+        "start": 60.7,
+        "end": 62.62,
+        "text": "Ce système nous donne l’impression d’être surveillés."
+      },
+      {
+        "start": 62.62,
+        "end": 65.08,
+        "text": "Nous avons l’habitude de travailler plus librement."
+      },
+      {
+        "start": 65.08,
+        "end": 66.66,
+        "text": "Zhang est déconcerté."
+      },
+      {
+        "start": 66.66,
+        "end": 67.78,
+        "text": "Ni hausse de salaire ni heures supplémentaires ne fonctionnent."
+      },
+      {
+        "start": 67.78,
+        "end": 68.7,
+        "text": "Le système non plus."
+      },
+      {
+        "start": 68.7,
+        "end": 69.92,
+        "text": "Que se passe-t-il ?"
+      },
+      {
+        "start": 69.92,
+        "end": 71.0,
+        "text": "Un soir,"
+      },
+      {
+        "start": 71.0,
+        "end": 72.62,
+        "text": "il se promène avec son adjoint."
+      },
+      {
+        "start": 72.62,
+        "end": 73.74,
+        "text": "Celui-ci réalise soudain,"
+      },
+      {
+        "start": 73.74,
+        "end": 75.92,
+        "text": "Cela fait deux mois que nous sommes en Malaisie."
+      },
+      {
+        "start": 75.92,
+        "end": 79.54,
+        "text": "En dehors du travail, nous n’avons jamais vraiment parlé aux salariés locaux."
+      },
+      {
+        "start": 79.54,
+        "end": 81.42,
+        "text": "Ni découvert leur vie."
+      },
+      {
+        "start": 81.42,
+        "end": 83.46,
+        "text": "Nous savions pourtant que les cultures diffèrent."
+      },
+      {
+        "start": 83.46,
+        "end": 83.96,
+        "text": "Pourquoi, en arrivant,"
+      },
+      {
+        "start": 83.96,
+        "end": 85.16,
+        "text": "l’avons-nous oublié ?"
+      },
+      {
+        "start": 85.16,
+        "end": 87.38,
+        "text": "Ces mots ouvrent les yeux à Zhang."
+      },
+      {
+        "start": 87.38,
+        "end": 91.24,
+        "text": "Il réalise qu’il applique la logique d’une usine chinoise"
+      },
+      {
+        "start": 91.24,
+        "end": 94.22,
+        "text": "pour diriger des salariés malaisiens. Un mur les sépare,"
+      },
+      {
+        "start": 94.22,
+        "end": 95.26,
+        "text": "appelé la culture."
+      },
+      {
+        "start": 95.26,
+        "end": 99.1,
+        "text": "M. Zhang a invité un spécialiste de la culture malaisienne à former l’équipe."
+      },
+      {
+        "start": 99.78,
+        "end": 100.96,
+        "text": "À mesure que le spécialiste parlait,"
+      },
+      {
+        "start": 100.96,
+        "end": 103.0,
+        "text": "il a enfin compris ce qui bloquait."
+      },
+      {
+        "start": 103.0,
+        "end": 108.44,
+        "text": "Selon le spécialiste, la Chine et la Malaisie se distinguaient fortement sur deux dimensions."
+      },
+      {
+        "start": 108.44,
+        "end": 114.54,
+        "text": "Premièrement, les Chinois privilégiaient le long terme et acceptaient des sacrifices présents pour l’avenir."
+      },
+      {
+        "start": 114.54,
+        "end": 119.48,
+        "text": "Les Malaisiens privilégiaient davantage le court terme et la vie présente."
+      },
+      {
+        "start": 120.3,
+        "end": 124.22,
+        "text": "Deuxièmement, les Chinois tendaient vers la retenue, valorisant l’endurance et la discipline personnelle."
+      },
+      {
+        "start": 124.22,
+        "end": 129.72,
+        "text": "Les Malaisiens tendaient vers l’indulgence, accordant plus de place au plaisir de vivre et à la satisfaction personnelle."
+      },
+      {
+        "start": 129.72,
+        "end": 133.8,
+        "text": "Ainsi, une hausse de salaire pouvait leur sembler moins importante que le temps passé en famille."
+      },
+      {
+        "start": 133.8,
+        "end": 140.14,
+        "text": "Demander des heures supplémentaires pouvait leur sembler empiéter sur leur vie privée. Ce n’était pas de la paresse, mais une différence de valeurs."
+      },
+      {
+        "start": 140.74,
+        "end": 146.32,
+        "text": "La situation était alors critique : les absences réduisaient la capacité de production,"
+      },
+      {
+        "start": 146.74,
+        "end": 147.46,
+        "text": "et les clients risquaient de partir."
+      },
+      {
+        "start": 147.46,
+        "end": 150.36,
+        "text": "La résistance au système désorganisait aussi la gestion."
+      },
+      {
+        "start": 150.36,
+        "end": 154.34,
+        "text": "M. Zhang a ensuite envisagé de recruter des intérimaires au Népal pour combler les postes vacants."
+      },
+      {
+        "start": 154.34,
+        "end": 158.16,
+        "text": "Les employés locaux ont déposé plainte pour défendre leurs droits, estimant qu’on leur prenait leur travail."
+      },
+      {
+        "start": 158.16,
+        "end": 160.84,
+        "text": "Les relations entre la direction et les salariés se sont brusquement tendues à l’extrême."
+      },
+      {
+        "start": 160.84,
+        "end": 162.84,
+        "text": "M. Zhang a alors compris"
+      },
+      {
+        "start": 162.84,
+        "end": 165.56,
+        "text": "que les différences culturelles n’étaient pas une notion abstraite :"
+      },
+      {
+        "start": 165.56,
+        "end": 170.14,
+        "text": "elles pouvaient créer des difficultés à chaque étape du travail."
+      },
+      {
+        "start": 171.24,
+        "end": 173.66,
+        "text": "Une fois ce constat établi, il est passé à l’action."
+      },
+      {
+        "start": 173.66,
+        "end": 177.48,
+        "text": "D’abord, il a demandé aux cadres chinois de séjourner chez des employés malaisiens,"
+      },
+      {
+        "start": 177.48,
+        "end": 178.9,
+        "text": "de partager leurs repas"
+      },
+      {
+        "start": 178.9,
+        "end": 179.84,
+        "text": "et leurs fêtes,"
+      },
+      {
+        "start": 179.84,
+        "end": 182.56,
+        "text": "pour comprendre réellement leur mode de vie."
+      },
+      {
+        "start": 183.08,
+        "end": 184.64,
+        "text": "Puis il a adopté quatre mesures."
+      },
+      {
+        "start": 184.64,
+        "end": 185.76,
+        "text": "Première mesure :"
+      },
+      {
+        "start": 185.76,
+        "end": 191.5,
+        "text": "« L’étoile du mois ». À la place des primes de fin d’année, les objectifs atteints étaient récompensés dès le mois concerné."
+      },
+      {
+        "start": 191.5,
+        "end": 197.18,
+        "text": "Les récompenses comprenaient de l’argent, mais aussi des bons pour un dîner, des congés supplémentaires, voire un voyage en famille"
+      },
+      {
+        "start": 197.18,
+        "end": 197.74,
+        "text": "en Chine."
+      },
+      {
+        "start": 198.4,
+        "end": 204.36,
+        "text": "Le premier lauréat était un jeune employé local, Halim. Quand son histoire s’est répandue,"
+      },
+      {
+        "start": 204.36,
+        "end": 206.24,
+        "text": "la motivation de ses collègues a rapidement augmenté."
+      },
+      {
+        "start": 207.24,
+        "end": 213.2,
+        "text": "Deuxième mesure : le « vendredi convivial ». Chaque vendredi, le travail finissait deux heures plus tôt et toute l’usine"
+      },
+      {
+        "start": 213.2,
+        "end": 215.8,
+        "text": "se retrouvait pour un barbecue, un concert ou des activités sportives."
+      },
+      {
+        "start": 215.8,
+        "end": 218.94,
+        "text": "Au début, M. Zhang se demandait si cela ne détournait pas les employés de leur travail."
+      },
+      {
+        "start": 219.4,
+        "end": 225.26,
+        "text": "Mais il a peu à peu compris qu’en respectant leur vie personnelle, il leur donnait envie"
+      },
+      {
+        "start": 225.26,
+        "end": 225.84,
+        "text": "de bien travailler pendant leurs heures de travail."
+      },
+      {
+        "start": 225.84,
+        "end": 231.5,
+        "text": "Troisième mesure : la gestion autonome des absences en équipe, proposée par les employés."
+      },
+      {
+        "start": 231.9,
+        "end": 237.64,
+        "text": "Par groupes de trente, une personne pouvait s’absenter chaque jour ; le chef d’équipe organisait lui-même le travail,"
+      },
+      {
+        "start": 237.84,
+        "end": 243.5,
+        "text": "sans autorisation de l’entreprise. M. Zhang a accepté, et le taux de présence est passé de"
+      },
+      {
+        "start": 243.5,
+        "end": 246.84,
+        "text": "80 % à 93 %."
+      },
+      {
+        "start": 246.84,
+        "end": 250.12,
+        "text": "Quatrième mesure : l’intégration culturelle."
+      },
+      {
+        "start": 250.98,
+        "end": 254.94,
+        "text": "Pour la fête de la Mi-Automne, M. Zhang a réuni toute l’usine."
+      },
+      {
+        "start": 254.94,
+        "end": 257.8,
+        "text": "Au programme : danse du lion, jeu de dés traditionnel et distribution de gâteaux de lune."
+      },
+      {
+        "start": 257.8,
+        "end": 261.06,
+        "text": "Il est même monté sur scène pour exécuter une danse malaise."
+      },
+      {
+        "start": 261.48,
+        "end": 267.46,
+        "text": "Pour la première fois, les employés locaux ont senti que leur patron chinois souhaitait sincèrement"
+      },
+      {
+        "start": 267.46,
+        "end": 269.82,
+        "text": "faire prospérer l’usine avec eux."
+      },
+      {
+        "start": 270.56,
+        "end": 276.5,
+        "text": "Enfin, M. Zhang a pris la décision la plus importante. Plutôt que d’importer directement les valeurs du siège,"
+      },
+      {
+        "start": 276.5,
+        "end": 280.6,
+        "text": "il a invité tous les employés à en discuter."
+      },
+      {
+        "start": 280.6,
+        "end": 282.36,
+        "text": "Chacun a apporté ses idées,"
+      },
+      {
+        "start": 282.36,
+        "end": 284.92,
+        "text": "et ils ont finalement choisi une devise de huit caractères chinois :"
+      },
+      {
+        "start": 284.92,
+        "end": 286.52,
+        "text": "« Une équipe agile,"
+      },
+      {
+        "start": 286.52,
+        "end": 288.42,
+        "text": "un foyer prospère »."
+      },
+      {
+        "start": 288.42,
+        "end": 290.74,
+        "text": "Cette devise associait l’importance accordée par la culture chinoise"
+      },
+      {
+        "start": 290.74,
+        "end": 292.24,
+        "text": "au collectif et à l’efficacité,"
+      },
+      {
+        "start": 292.24,
+        "end": 293.58,
+        "text": "et celle accordée par la culture malaisienne"
+      },
+      {
+        "start": 293.58,
+        "end": 296.26,
+        "text": "à la vie et à la communauté."
+      },
+      {
+        "start": 296.86,
+        "end": 299.06,
+        "text": "Il ne s’agissait pas pour l’un de céder à l’autre,"
+      },
+      {
+        "start": 299.06,
+        "end": 300.54,
+        "text": "mais de faire naître quelque chose de nouveau"
+      },
+      {
+        "start": 300.54,
+        "end": 303.32,
+        "text": "de la rencontre des deux cultures."
+      },
+      {
+        "start": 303.32,
+        "end": 304.7,
+        "text": "Et ensuite ?"
+      },
+      {
+        "start": 304.7,
+        "end": 308.3,
+        "text": "Le taux de présence s’est stabilisé au-dessus de 95 %."
+      },
+      {
+        "start": 308.3,
+        "end": 311.44,
+        "text": "Le système UMS a lui aussi été accepté."
+      },
+      {
+        "start": 311.44,
+        "end": 314.68,
+        "text": "Halim, le premier lauréat de « L’étoile du mois »,"
+      },
+      {
+        "start": 314.68,
+        "end": 317.8,
+        "text": "a été promu jusqu’au poste de responsable de la production."
+      },
+      {
+        "start": 318.48,
+        "end": 321.06,
+        "text": "Lors de la réunion annuelle du siège, M. Zhang a déclaré :"
+      },
+      {
+        "start": 321.06,
+        "end": 324.78,
+        "text": "« Au début, les différences culturelles nous ont vraiment compliqué la tâche."
+      },
+      {
+        "start": 324.78,
+        "end": 327.78,
+        "text": "Mais si nous sommes prêts à apprendre, à nous adapter"
+      },
+      {
+        "start": 327.78,
+        "end": 331.52,
+        "text": "et à intégrer nos cultures, nous pouvons transformer les obstacles en atouts."
+      },
+      {
+        "start": 331.52,
+        "end": 333.82,
+        "text": "Ce n’est pas un aboutissement, c’est un point de départ. »"
+      },
+      {
+        "start": 333.82,
+        "end": 337.26,
+        "text": "Vous voyez, le plus difficile dans le management interculturel,"
+      },
+      {
+        "start": 337.26,
+        "end": 339.02,
+        "text": "ce n’est pas d’apprendre une multitude de théories,"
+      },
+      {
+        "start": 339.02,
+        "end": 341.82,
+        "text": "mais d’abord d’admettre ceci :"
+      },
+      {
+        "start": 341.82,
+        "end": 345.62,
+        "text": "mes méthodes habituelles ne fonctionnent peut-être pas ici."
+      },
+      {
+        "start": 345.62,
+        "end": 348.2,
+        "text": "Il faut renoncer à la certitude d’avoir raison"
+      },
+      {
+        "start": 348.2,
+        "end": 349.98,
+        "text": "et chercher réellement à comprendre l’autre,"
+      },
+      {
+        "start": 349.98,
+        "end": 351.5,
+        "text": "à comprendre pourquoi il est différent."
+      },
+      {
+        "start": 351.5,
+        "end": 355.6,
+        "text": "Voilà le chemin parcouru par Yingsu Industry."
+      },
+      {
+        "start": 355.6,
+        "end": 359.02,
+        "text": "C’est tout pour aujourd’hui. À bientôt."
+      }
+    ],
+    "ID": [
+      {
+        "start": 0.0,
+        "end": 1.96,
+        "text": "Halo. Hari ini saya menceritakan sebuah kisah nyata."
+      },
+      {
+        "start": 2.26,
+        "end": 7.38,
+        "text": "Yingsu Industry di Zhangzhou, Fujian, membuat komponen plastik presisi bagi pelanggan terutama di Asia Tenggara."
+      },
+      {
+        "start": 8.26,
+        "end": 13.44,
+        "text": "Pada 2021 mereka membangun pabrik di Malaysia, dengan peralatan lebih baru daripada kantor pusat,"
+      },
+      {
+        "start": 13.44,
+        "end": 16.42,
+        "text": "dan lebih dekat ke pelanggan Singapura. Pak Zhang merasa pasti berhasil."
+      },
+      {
+        "start": 16.42,
+        "end": 19.42,
+        "text": "Pada hari produksi dimulai, ia berdiri di lantai pabrik baru,"
+      },
+      {
+        "start": 19.42,
+        "end": 22.9,
+        "text": "memikirkan mesin canggih, biaya lebih rendah dan pelanggan lebih dekat."
+      },
+      {
+        "start": 22.9,
+        "end": 24.44,
+        "text": "Dari sisi mana pun tampak menguntungkan."
+      },
+      {
+        "start": 24.44,
+        "end": 29.3,
+        "text": "Namun ujian sesungguhnya baru dimulai."
+      },
+      {
+        "start": 29.78,
+        "end": 32.48,
+        "text": "Pabrik merekrut lebih dari seratus delapan puluh pekerja lokal."
+      },
+      {
+        "start": 32.48,
+        "end": 34.78,
+        "text": "Tingkat kehadiran hanya delapan puluh persen."
+      },
+      {
+        "start": 34.78,
+        "end": 36.54,
+        "text": "Hampir empat puluh orang tidak datang setiap hari."
+      },
+      {
+        "start": 36.54,
+        "end": 38.3,
+        "text": "Lini tidak berproduksi penuh. Pelanggan Singapura"
+      },
+      {
+        "start": 38.3,
+        "end": 41.4,
+        "text": "terus mendesak dan mengancam mengakhiri kerja sama jika kembali terlambat."
+      },
+      {
+        "start": 41.4,
+        "end": 44.5,
+        "text": "Zhang cemas dan memakai cara yang berhasil di Tiongkok."
+      },
+      {
+        "start": 44.5,
+        "end": 47.5,
+        "text": "Gaji dinaikkan dua puluh persen bagi yang datang tepat waktu."
+      },
+      {
+        "start": 47.5,
+        "end": 49.1,
+        "text": "Tidak berhasil. Yang perlu izin tetap tidak datang."
+      },
+      {
+        "start": 49.1,
+        "end": 50.8,
+        "text": "Ia kemudian menawarkan upah lembur dua kali lipat."
+      },
+      {
+        "start": 50.8,
+        "end": 52.4,
+        "text": "Tetap sedikit yang mau lembur."
+      },
+      {
+        "start": 52.4,
+        "end": 54.44,
+        "text": "Lalu ia berusaha keras menerapkan sistem manajemen standar UMS."
+      },
+      {
+        "start": 54.44,
+        "end": 57.5,
+        "text": "Sistem ini di kantor pusat Tiongkok"
+      },
+      {
+        "start": 57.5,
+        "end": 58.38,
+        "text": "bekerja sangat baik."
+      },
+      {
+        "start": 58.38,
+        "end": 60.7,
+        "text": "Namun pekerja Malaysia langsung mengatakan,"
+      },
+      {
+        "start": 60.7,
+        "end": 62.62,
+        "text": "Sistem ini membuat kami merasa diawasi."
+      },
+      {
+        "start": 62.62,
+        "end": 65.08,
+        "text": "Kami terbiasa bekerja dengan lebih bebas."
+      },
+      {
+        "start": 65.08,
+        "end": 66.66,
+        "text": "Zhang bingung."
+      },
+      {
+        "start": 66.66,
+        "end": 67.78,
+        "text": "Menaikkan gaji tidak berhasil, lembur pun tidak."
+      },
+      {
+        "start": 67.78,
+        "end": 68.7,
+        "text": "Sistem baru juga tidak."
+      },
+      {
+        "start": 68.7,
+        "end": 69.92,
+        "text": "Sebenarnya ada apa?"
+      },
+      {
+        "start": 69.92,
+        "end": 71.0,
+        "text": "Hingga suatu malam,"
+      },
+      {
+        "start": 71.0,
+        "end": 72.62,
+        "text": "ia berjalan bersama wakilnya."
+      },
+      {
+        "start": 72.62,
+        "end": 73.74,
+        "text": "Wakilnya tiba-tiba sadar dan berkata,"
+      },
+      {
+        "start": 73.74,
+        "end": 75.92,
+        "text": "Kita sudah dua bulan di Malaysia."
+      },
+      {
+        "start": 75.92,
+        "end": 79.54,
+        "text": "Di luar pekerjaan, kita belum sungguh-sungguh mengobrol dengan pekerja lokal."
+      },
+      {
+        "start": 79.54,
+        "end": 81.42,
+        "text": "Belum merasakan kehidupan mereka juga."
+      },
+      {
+        "start": 81.42,
+        "end": 83.46,
+        "text": "Kita tahu budaya kedua tempat berbeda."
+      },
+      {
+        "start": 83.46,
+        "end": 83.96,
+        "text": "Mengapa setelah datang,"
+      },
+      {
+        "start": 83.96,
+        "end": 85.16,
+        "text": "malah melupakannya?"
+      },
+      {
+        "start": 85.16,
+        "end": 87.38,
+        "text": "Ucapan itu menyadarkan Zhang."
+      },
+      {
+        "start": 87.38,
+        "end": 91.24,
+        "text": "Ia memahami bahwa selama ini memakai logika pabrik Tiongkok"
+      },
+      {
+        "start": 91.24,
+        "end": 94.22,
+        "text": "untuk mengelola pekerja Malaysia. Ada tembok di antara mereka,"
+      },
+      {
+        "start": 94.22,
+        "end": 95.26,
+        "text": "yang bernama budaya."
+      },
+      {
+        "start": 95.26,
+        "end": 99.1,
+        "text": "Pak Zhang mengundang ahli budaya Malaysia untuk melatih timnya."
+      },
+      {
+        "start": 99.78,
+        "end": 100.96,
+        "text": "Ketika ahli itu menjelaskan,"
+      },
+      {
+        "start": 100.96,
+        "end": 103.0,
+        "text": "akhirnya ia memahami sumber persoalannya."
+      },
+      {
+        "start": 103.0,
+        "end": 108.44,
+        "text": "Menurut ahli tersebut, Tiongkok dan Malaysia berbeda jauh dalam dua dimensi."
+      },
+      {
+        "start": 108.44,
+        "end": 114.54,
+        "text": "Pertama, orang Tiongkok cenderung berorientasi jangka panjang dan bersedia mengorbankan kenyamanan saat ini demi masa depan."
+      },
+      {
+        "start": 114.54,
+        "end": 119.48,
+        "text": "Orang Malaysia cenderung berorientasi jangka pendek dan lebih mengutamakan kehidupan saat ini."
+      },
+      {
+        "start": 120.3,
+        "end": 124.22,
+        "text": "Kedua, orang Tiongkok cenderung menahan diri, menghargai ketekunan dan disiplin."
+      },
+      {
+        "start": 124.22,
+        "end": 129.72,
+        "text": "Orang Malaysia cenderung pada pemenuhan kesenangan hidup dan kepuasan pribadi."
+      },
+      {
+        "start": 129.72,
+        "end": 133.8,
+        "text": "Jadi, tambahan uang mungkin dianggap kurang berharga daripada waktu bersama keluarga."
+      },
+      {
+        "start": 133.8,
+        "end": 140.14,
+        "text": "Permintaan lembur dapat terasa mengganggu kehidupan pribadi. Ini bukan kemalasan, melainkan perbedaan nilai."
+      },
+      {
+        "start": 140.74,
+        "end": 146.32,
+        "text": "Saat itu situasinya sudah genting: rendahnya kehadiran mengurangi kapasitas produksi,"
+      },
+      {
+        "start": 146.74,
+        "end": 147.46,
+        "text": "dan pelanggan terancam pergi."
+      },
+      {
+        "start": 147.46,
+        "end": 150.36,
+        "text": "Penolakan terhadap sistem juga mengacaukan pengelolaan."
+      },
+      {
+        "start": 150.36,
+        "end": 154.34,
+        "text": "Pak Zhang kemudian mempertimbangkan merekrut pekerja sementara dari Nepal untuk mengisi kekurangan tenaga."
+      },
+      {
+        "start": 154.34,
+        "end": 158.16,
+        "text": "Karyawan lokal mengajukan pengaduan untuk membela hak mereka, karena merasa pekerjaan mereka direbut."
+      },
+      {
+        "start": 158.16,
+        "end": 160.84,
+        "text": "Hubungan antara manajemen dan pekerja mendadak sangat tegang."
+      },
+      {
+        "start": 160.84,
+        "end": 162.84,
+        "text": "Barulah Pak Zhang memahami"
+      },
+      {
+        "start": 162.84,
+        "end": 165.56,
+        "text": "bahwa perbedaan budaya bukan sekadar konsep abstrak."
+      },
+      {
+        "start": 165.56,
+        "end": 170.14,
+        "text": "Perbedaan itu dapat menimbulkan persoalan dalam setiap bagian pekerjaan sehari-hari."
+      },
+      {
+        "start": 171.24,
+        "end": 173.66,
+        "text": "Setelah memahami hal ini, Pak Zhang mulai bertindak."
+      },
+      {
+        "start": 173.66,
+        "end": 177.48,
+        "text": "Langkah pertama: para manajer Tiongkok diminta tinggal bersama keluarga karyawan Malaysia,"
+      },
+      {
+        "start": 177.48,
+        "end": 178.9,
+        "text": "makan bersama,"
+      },
+      {
+        "start": 178.9,
+        "end": 179.84,
+        "text": "merayakan hari raya bersama,"
+      },
+      {
+        "start": 179.84,
+        "end": 182.56,
+        "text": "dan sungguh-sungguh memahami kehidupan masyarakat setempat."
+      },
+      {
+        "start": 183.08,
+        "end": 184.64,
+        "text": "Lalu ia menerapkan empat langkah."
+      },
+      {
+        "start": 184.64,
+        "end": 185.76,
+        "text": "Langkah pertama:"
+      },
+      {
+        "start": 185.76,
+        "end": 191.5,
+        "text": "« Bintang Bulanan ». Alih-alih bonus akhir tahun, pencapaian target diberi penghargaan pada bulan yang sama."
+      },
+      {
+        "start": 191.5,
+        "end": 197.18,
+        "text": "Hadiahnya bukan hanya uang, tetapi juga voucher makan malam, cuti tambahan, bahkan perjalanan bersama keluarga"
+      },
+      {
+        "start": 197.18,
+        "end": 197.74,
+        "text": "ke Tiongkok."
+      },
+      {
+        "start": 198.4,
+        "end": 204.36,
+        "text": "Pemenang pertama adalah pemuda setempat bernama Halim. Ketika kisahnya tersebar,"
+      },
+      {
+        "start": 204.36,
+        "end": 206.24,
+        "text": "semangat kerja rekan-rekannya segera meningkat."
+      },
+      {
+        "start": 207.24,
+        "end": 213.2,
+        "text": "Langkah kedua: « Jumat Ceria ». Setiap Jumat, pekerjaan selesai dua jam lebih awal, dan seluruh karyawan"
+      },
+      {
+        "start": 213.2,
+        "end": 215.8,
+        "text": "menikmati barbeku, pertunjukan musik, serta kegiatan olahraga."
+      },
+      {
+        "start": 215.8,
+        "end": 218.94,
+        "text": "Awalnya Pak Zhang berpikir, bukankah ini mengabaikan pekerjaan?"
+      },
+      {
+        "start": 219.4,
+        "end": 225.26,
+        "text": "Namun, perlahan ia memahami bahwa menghormati kehidupan pribadi karyawan membuat mereka bersedia"
+      },
+      {
+        "start": 225.26,
+        "end": 225.84,
+        "text": "bekerja dengan baik pada jam kerja."
+      },
+      {
+        "start": 225.84,
+        "end": 231.5,
+        "text": "Langkah ketiga: pengaturan izin secara mandiri dalam kelompok, atas usulan karyawan."
+      },
+      {
+        "start": 231.9,
+        "end": 237.64,
+        "text": "Dalam kelompok berisi tiga puluh orang, satu orang boleh izin setiap hari; ketua kelompok mengatur pembagian kerja,"
+      },
+      {
+        "start": 237.84,
+        "end": 243.5,
+        "text": "tanpa persetujuan perusahaan. Pak Zhang menerimanya, dan tingkat kehadiran langsung naik dari"
+      },
+      {
+        "start": 243.5,
+        "end": 246.84,
+        "text": "80% menjadi 93%."
+      },
+      {
+        "start": 246.84,
+        "end": 250.12,
+        "text": "Langkah keempat: integrasi budaya."
+      },
+      {
+        "start": 250.98,
+        "end": 254.94,
+        "text": "Pada Festival Pertengahan Musim Gugur, Pak Zhang mengajak seluruh karyawan merayakannya bersama."
+      },
+      {
+        "start": 254.94,
+        "end": 257.8,
+        "text": "Ada barongsai, permainan dadu tradisional, dan pembagian kue bulan."
+      },
+      {
+        "start": 257.8,
+        "end": 261.06,
+        "text": "Ia bahkan naik ke panggung untuk membawakan tarian Melayu."
+      },
+      {
+        "start": 261.48,
+        "end": 267.46,
+        "text": "Untuk pertama kalinya, karyawan lokal merasa bahwa atasan mereka dari Tiongkok sungguh ingin"
+      },
+      {
+        "start": 267.46,
+        "end": 269.82,
+        "text": "memajukan pabrik bersama mereka."
+      },
+      {
+        "start": 270.56,
+        "end": 276.5,
+        "text": "Terakhir, Pak Zhang melakukan hal yang paling penting. Ia tidak langsung menyalin nilai-nilai kantor pusat,"
+      },
+      {
+        "start": 276.5,
+        "end": 280.6,
+        "text": "melainkan mengajak seluruh karyawan mendiskusikannya."
+      },
+      {
+        "start": 280.6,
+        "end": 282.36,
+        "text": "Setiap orang menyumbangkan gagasan,"
+      },
+      {
+        "start": 282.36,
+        "end": 284.92,
+        "text": "hingga mereka menyepakati semboyan delapan aksara Tionghoa:"
+      },
+      {
+        "start": 284.92,
+        "end": 286.52,
+        "text": "« Tim yang tangkas,"
+      },
+      {
+        "start": 286.52,
+        "end": 288.42,
+        "text": "rumah bersama yang sejahtera »."
+      },
+      {
+        "start": 288.42,
+        "end": 290.74,
+        "text": "Semboyan ini memadukan penekanan budaya Tiongkok"
+      },
+      {
+        "start": 290.74,
+        "end": 292.24,
+        "text": "pada kebersamaan dan efisiensi,"
+      },
+      {
+        "start": 292.24,
+        "end": 293.58,
+        "text": "dengan penekanan budaya Malaysia"
+      },
+      {
+        "start": 293.58,
+        "end": 296.26,
+        "text": "pada kehidupan dan komunitas."
+      },
+      {
+        "start": 296.86,
+        "end": 299.06,
+        "text": "Ini bukan soal satu pihak mengalah kepada pihak lain,"
+      },
+      {
+        "start": 299.06,
+        "end": 300.54,
+        "text": "melainkan sesuatu yang baru"
+      },
+      {
+        "start": 300.54,
+        "end": 303.32,
+        "text": "yang tumbuh dari pertemuan dua budaya."
+      },
+      {
+        "start": 303.32,
+        "end": 304.7,
+        "text": "Lalu bagaimana hasilnya?"
+      },
+      {
+        "start": 304.7,
+        "end": 308.3,
+        "text": "Tingkat kehadiran stabil di atas 95%."
+      },
+      {
+        "start": 308.3,
+        "end": 311.44,
+        "text": "Sistem UMS juga diterima."
+      },
+      {
+        "start": 311.44,
+        "end": 314.68,
+        "text": "Halim, penerima pertama penghargaan « Bintang Bulanan »,"
+      },
+      {
+        "start": 314.68,
+        "end": 317.8,
+        "text": "terus dipromosikan hingga menjadi kepala bagian produksi."
+      },
+      {
+        "start": 318.48,
+        "end": 321.06,
+        "text": "Pada pertemuan tahunan kantor pusat, Pak Zhang berkata:"
+      },
+      {
+        "start": 321.06,
+        "end": 324.78,
+        "text": "« Perbedaan budaya memang merepotkan pada awalnya."
+      },
+      {
+        "start": 324.78,
+        "end": 327.78,
+        "text": "Namun, jika kita mau belajar, menyesuaikan diri,"
+      },
+      {
+        "start": 327.78,
+        "end": 331.52,
+        "text": "dan memadukan budaya, hambatan dapat berubah menjadi kekuatan."
+      },
+      {
+        "start": 331.52,
+        "end": 333.82,
+        "text": "Ini bukan titik akhir, melainkan titik awal. »"
+      },
+      {
+        "start": 333.82,
+        "end": 337.26,
+        "text": "Jadi, bagian tersulit dalam manajemen lintas budaya"
+      },
+      {
+        "start": 337.26,
+        "end": 339.02,
+        "text": "bukanlah mempelajari banyak teori,"
+      },
+      {
+        "start": 339.02,
+        "end": 341.82,
+        "text": "melainkan terlebih dahulu mengakui satu hal:"
+      },
+      {
+        "start": 341.82,
+        "end": 345.62,
+        "text": "cara saya selama ini mungkin tidak cocok di sini."
+      },
+      {
+        "start": 345.62,
+        "end": 348.2,
+        "text": "Lepaskan keyakinan bahwa saya pasti benar,"
+      },
+      {
+        "start": 348.2,
+        "end": 349.98,
+        "text": "dan sungguh-sungguh pahami orang lain,"
+      },
+      {
+        "start": 349.98,
+        "end": 351.5,
+        "text": "termasuk mengapa mereka berbeda dari kita."
+      },
+      {
+        "start": 351.5,
+        "end": 355.6,
+        "text": "Itulah perjalanan Yingsu Industry."
+      },
+      {
+        "start": 355.6,
+        "end": 359.02,
+        "text": "Sekian untuk hari ini. Sampai jumpa."
+      }
+    ],
+    "LAO": [
+      {
+        "start": 0.0,
+        "end": 1.96,
+        "text": "ສະບາຍດີ ມື້ນີ້ຈະເລົ່າເລື່ອງຈິງ."
+      },
+      {
+        "start": 2.26,
+        "end": 7.38,
+        "text": "Yingsu Industry ທີ່ຈາງໂຈວ ຝູຈ້ຽນ ຜະລິດຊິ້ນສ່ວນປລາສຕິກແມ່ນຍຳ ລູກຄ້າຫຼັກຢູ່ອາຊີຕາເວັນອອກສຽງໃຕ້."
+      },
+      {
+        "start": 8.26,
+        "end": 13.44,
+        "text": "ປີ 2021 ສ້າງໂຮງງານໃນມາເລເຊຍ ເຄື່ອງຈັກໃໝ່ກວ່າສຳນັກງານໃຫຍ່"
+      },
+      {
+        "start": 13.44,
+        "end": 16.42,
+        "text": "ແລະໃກ້ລູກຄ້າສິງກະໂປ. ທ່ານຈາງຄິດວ່າສຳເລັດແນ່."
+      },
+      {
+        "start": 16.42,
+        "end": 19.42,
+        "text": "ມື້ເລີ່ມຜະລິດ ລາວຢືນໃນໂຮງງານໃໝ່"
+      },
+      {
+        "start": 19.42,
+        "end": 22.9,
+        "text": "ຄິດວ່າເຄື່ອງທັນສະໄໝ ຕົ້ນທຶນຕ່ຳ ໃກ້ລູກຄ້າ."
+      },
+      {
+        "start": 22.9,
+        "end": 24.44,
+        "text": "ເບິ່ງມຸມໃດກໍໄດ້ປຽບ."
+      },
+      {
+        "start": 24.44,
+        "end": 29.3,
+        "text": "ແຕ່ບົດທົດສອບແທ້ຫາກໍເລີ່ມ."
+      },
+      {
+        "start": 29.78,
+        "end": 32.48,
+        "text": "ໂຮງງານຮັບຄົນທ້ອງຖິ່ນກວ່າ 180 ຄົນ."
+      },
+      {
+        "start": 32.48,
+        "end": 34.78,
+        "text": "ແຕ່ອັດຕາມາວຽກພຽງ 80%."
+      },
+      {
+        "start": 34.78,
+        "end": 36.54,
+        "text": "ເກືອບສີ່ສິບຄົນບໍ່ມາທຸກມື້."
+      },
+      {
+        "start": 36.54,
+        "end": 38.3,
+        "text": "ສາຍຜະລິດບໍ່ເຕັມກຳລັງ. ລູກຄ້າສິງກະໂປ"
+      },
+      {
+        "start": 38.3,
+        "end": 41.4,
+        "text": "ເລັ່ງທຸກມື້ ຖ້າຊ້າອີກຈະຢຸດຮ່ວມມື."
+      },
+      {
+        "start": 41.4,
+        "end": 44.5,
+        "text": "ທ່ານຈາງຮ້ອນໃຈ ໃຊ້ວິທີທີ່ໄດ້ຜົນຢູ່ຈີນ."
+      },
+      {
+        "start": 44.5,
+        "end": 47.5,
+        "text": "ຂຶ້ນຄ່າຈ້າງ 20% ໃຫ້ຄົນມາກົງເວລາ."
+      },
+      {
+        "start": 47.5,
+        "end": 49.1,
+        "text": "ບໍ່ໄດ້ຜົນ ຄົນທີ່ຈະລາກໍຍັງລາ."
+      },
+      {
+        "start": 49.1,
+        "end": 50.8,
+        "text": "ລາວເພີ່ມຄ່າລ່ວງເວລາສອງເທົ່າ."
+      },
+      {
+        "start": 50.8,
+        "end": 52.4,
+        "text": "ກໍຍັງມີຄົນຢາກເຮັດໜ້ອຍ."
+      },
+      {
+        "start": 52.4,
+        "end": 54.44,
+        "text": "ຈາກນັ້ນທຸ່ມເທນຳລະບົບຈັດການມາດຕະຖານ UMS ມາໃຊ້."
+      },
+      {
+        "start": 54.44,
+        "end": 57.5,
+        "text": "ລະບົບນີ້ຢູ່ສຳນັກງານໃຫຍ່ຈີນ"
+      },
+      {
+        "start": 57.5,
+        "end": 58.38,
+        "text": "ໃຊ້ໄດ້ດີຫຼາຍ."
+      },
+      {
+        "start": 58.38,
+        "end": 60.7,
+        "text": "ແຕ່ພະນັກງານມາເລເຊຍບອກກົງໆວ່າ"
+      },
+      {
+        "start": 60.7,
+        "end": 62.62,
+        "text": "ລະບົບນີ້ເຮັດໃຫ້ຮູ້ສຶກຖືກເຝົ້າຈັບຕາ."
+      },
+      {
+        "start": 62.62,
+        "end": 65.08,
+        "text": "ເຮົາຄຸ້ນກັບວິທີເຮັດວຽກທີ່ເສລີກວ່າ."
+      },
+      {
+        "start": 65.08,
+        "end": 66.66,
+        "text": "ທ່ານຈາງງົງ."
+      },
+      {
+        "start": 66.66,
+        "end": 67.78,
+        "text": "ຂຶ້ນເງິນກໍບໍ່ໄດ້ ລ່ວງເວລາກໍບໍ່ໄດ້."
+      },
+      {
+        "start": 67.78,
+        "end": 68.7,
+        "text": "ໃຊ້ລະບົບກໍບໍ່ໄດ້."
+      },
+      {
+        "start": 68.7,
+        "end": 69.92,
+        "text": "ເກີດຫຍັງແທ້?"
+      },
+      {
+        "start": 69.92,
+        "end": 71.0,
+        "text": "ຈົນຄືນໜຶ່ງ"
+      },
+      {
+        "start": 71.0,
+        "end": 72.62,
+        "text": "ລາວຍ່າງກັບຮອງຜູ້ຈັດການ."
+      },
+      {
+        "start": 72.62,
+        "end": 73.74,
+        "text": "ຮອງນຶກຂຶ້ນໄດ້ວ່າ"
+      },
+      {
+        "start": 73.74,
+        "end": 75.92,
+        "text": "ເຮົາມາມາເລເຊຍສອງເດືອນແລ້ວ."
+      },
+      {
+        "start": 75.92,
+        "end": 79.54,
+        "text": "ນອກຈາກວຽກ ບໍ່ເຄີຍລົມກັບຄົນທ້ອງຖິ່ນຈິງຈັງ."
+      },
+      {
+        "start": 79.54,
+        "end": 81.42,
+        "text": "ບໍ່ເຄີຍສຳຜັດຊີວິດເຂົາ."
+      },
+      {
+        "start": 81.42,
+        "end": 83.46,
+        "text": "ທັງທີ່ຮູ້ວ່າວັດທະນະທຳຕ່າງກັນ"
+      },
+      {
+        "start": 83.46,
+        "end": 83.96,
+        "text": "ເປັນຫຍັງພໍມາຮອດ"
+      },
+      {
+        "start": 83.96,
+        "end": 85.16,
+        "text": "ກັບລືມໄປ?"
+      },
+      {
+        "start": 85.16,
+        "end": 87.38,
+        "text": "ຄຳນີ້ເຮັດໃຫ້ທ່ານຈາງເຂົ້າໃຈ."
+      },
+      {
+        "start": 87.38,
+        "end": 91.24,
+        "text": "ລາວຮູ້ວ່າໃຊ້ແນວຄິດໂຮງງານຈີນ"
+      },
+      {
+        "start": 91.24,
+        "end": 94.22,
+        "text": "ບໍລິຫານພະນັກງານມາເລເຊຍ ມີກຳແພງກັ້ນຢູ່"
+      },
+      {
+        "start": 94.22,
+        "end": 95.26,
+        "text": "ທີ່ເອີ້ນວ່າ ວັດທະນະທຳ."
+      },
+      {
+        "start": 95.26,
+        "end": 99.1,
+        "text": "ທ່ານຈາງຈຶ່ງເຊີນຜູ້ຊ່ຽວຊານວັດທະນະທຳມາເລເຊຍມາຝຶກອົບຮົມທີມງານ."
+      },
+      {
+        "start": 99.78,
+        "end": 100.96,
+        "text": "ເມື່ອຜູ້ຊ່ຽວຊານອະທິບາຍ,"
+      },
+      {
+        "start": 100.96,
+        "end": 103.0,
+        "text": "ລາວກໍເຂົ້າໃຈສາເຫດໃນທີ່ສຸດ."
+      },
+      {
+        "start": 103.0,
+        "end": 108.44,
+        "text": "ຜູ້ຊ່ຽວຊານກ່າວວ່າ ຈີນແລະມາເລເຊຍແຕກຕ່າງກັນຫຼາຍໃນສອງມິຕິ."
+      },
+      {
+        "start": 108.44,
+        "end": 114.54,
+        "text": "ທຳອິດ ຄົນຈີນມີແນວໂນ້ມຄິດໄລຍະຍາວ ຍອມເສຍສະຫຼະປັດຈຸບັນເພື່ອອະນາຄົດ."
+      },
+      {
+        "start": 114.54,
+        "end": 119.48,
+        "text": "ຄົນມາເລເຊຍມີແນວໂນ້ມຄິດໄລຍະສັ້ນ ໃຫ້ຄວາມສຳຄັນກັບຊີວິດປັດຈຸບັນ."
+      },
+      {
+        "start": 120.3,
+        "end": 124.22,
+        "text": "ສອງ ຄົນຈີນມີແນວໂນ້ມຍັບຍັ້ງຕົນເອງ ເນັ້ນຄວາມອົດທົນແລະລະບຽບວິໄນ."
+      },
+      {
+        "start": 124.22,
+        "end": 129.72,
+        "text": "ຄົນມາເລເຊຍມີແນວໂນ້ມຜ່ອນປົນຕໍ່ຄວາມຕ້ອງການ ເນັ້ນຄວາມສຸກແລະຄວາມພໍໃຈສ່ວນບຸກຄົນ."
+      },
+      {
+        "start": 129.72,
+        "end": 133.8,
+        "text": "ດັ່ງນັ້ນ ເຖິງເພີ່ມເງິນໃຫ້ ພວກເຂົາກໍອາດເຫັນວ່າເວລາກັບຄອບຄົວມີຄ່າກວ່າ."
+      },
+      {
+        "start": 133.8,
+        "end": 140.14,
+        "text": "ການຂໍໃຫ້ເຮັດວຽກລ່ວງເວລາອາດຖືກມອງວ່າລົບກວນຊີວິດສ່ວນຕົວ. ນີ້ບໍ່ແມ່ນຄວາມຂີ້ຄ້ານ ແຕ່ເປັນຄ່ານິຍົມທີ່ຕ່າງກັນ."
+      },
+      {
+        "start": 140.74,
+        "end": 146.32,
+        "text": "ຕອນນັ້ນສະຖານະການວິກິດແລ້ວ: ອັດຕາມາເຮັດວຽກຕ່ຳ ເຮັດໃຫ້ກຳລັງຜະລິດບໍ່ພໍ,"
+      },
+      {
+        "start": 146.74,
+        "end": 147.46,
+        "text": "ແລະລູກຄ້າກຳລັງຈະຈາກໄປ."
+      },
+      {
+        "start": 147.46,
+        "end": 150.36,
+        "text": "ການຕໍ່ຕ້ານລະບົບຍັງເຮັດໃຫ້ການບໍລິຫານສັບສົນ."
+      },
+      {
+        "start": 150.36,
+        "end": 154.34,
+        "text": "ຕໍ່ມາທ່ານຈາງຄິດຈະຮັບແຮງງານຊົ່ວຄາວຈາກເນປານມາເຕີມກຳລັງຄົນ."
+      },
+      {
+        "start": 154.34,
+        "end": 158.16,
+        "text": "ພະນັກງານທ້ອງຖິ່ນຮ້ອງຮຽນປົກປ້ອງສິດ ເພາະຮູ້ສຶກວ່າຖືກແຍ່ງວຽກ."
+      },
+      {
+        "start": 158.16,
+        "end": 160.84,
+        "text": "ຄວາມສຳພັນລະຫວ່າງນາຍຈ້າງແລະລູກຈ້າງຕຶງຄຽດຢ່າງຮຸນແຮງ."
+      },
+      {
+        "start": 160.84,
+        "end": 162.84,
+        "text": "ທ່ານຈາງຈຶ່ງເຂົ້າໃຈວ່າ"
+      },
+      {
+        "start": 162.84,
+        "end": 165.56,
+        "text": "ຄວາມແຕກຕ່າງທາງວັດທະນະທຳບໍ່ແມ່ນແນວຄິດນາມມະທຳ."
+      },
+      {
+        "start": 165.56,
+        "end": 170.14,
+        "text": "ມັນສາມາດສ້າງບັນຫາໄດ້ໃນທຸກຂັ້ນຕອນຂອງວຽກຈິງ."
+      },
+      {
+        "start": 171.24,
+        "end": 173.66,
+        "text": "ເມື່ອເຂົ້າໃຈແລ້ວ ທ່ານຈາງກໍເລີ່ມລົງມື."
+      },
+      {
+        "start": 173.66,
+        "end": 177.48,
+        "text": "ຂັ້ນທຳອິດ ໃຫ້ຜູ້ບໍລິຫານຊາວຈີນໄປພັກກັບຄອບຄົວພະນັກງານມາເລເຊຍ,"
+      },
+      {
+        "start": 177.48,
+        "end": 178.9,
+        "text": "ກິນເຂົ້ານຳກັນ,"
+      },
+      {
+        "start": 178.9,
+        "end": 179.84,
+        "text": "ສະຫຼອງບຸນນຳກັນ,"
+      },
+      {
+        "start": 179.84,
+        "end": 182.56,
+        "text": "ເພື່ອເຂົ້າໃຈວິຖີຊີວິດທ້ອງຖິ່ນຢ່າງແທ້ຈິງ."
+      },
+      {
+        "start": 183.08,
+        "end": 184.64,
+        "text": "ຈາກນັ້ນ ລາວໃຊ້ສີ່ມາດຕະການ."
+      },
+      {
+        "start": 184.64,
+        "end": 185.76,
+        "text": "ມາດຕະການທຳອິດ:"
+      },
+      {
+        "start": 185.76,
+        "end": 191.5,
+        "text": "« ດາວເດັ່ນປະຈຳເດືອນ ». ແທນໂບນັດທ້າຍປີ ເມື່ອບັນລຸເປົ້າໝາຍເດືອນໃດ ກໍໃຫ້ລາງວັນເດືອນນັ້ນ."
+      },
+      {
+        "start": 191.5,
+        "end": 197.18,
+        "text": "ລາງວັນບໍ່ມີແຕ່ເງິນ ແຕ່ຍັງມີບັດອາຫານຄ່ຳ ວັນພັກເພີ່ມ ແລະແມ່ນແຕ່ພາຄອບຄົວໄປ"
+      },
+      {
+        "start": 197.18,
+        "end": 197.74,
+        "text": "ປະເທດຈີນ."
+      },
+      {
+        "start": 198.4,
+        "end": 204.36,
+        "text": "ຜູ້ໄດ້ລາງວັນຄົນທຳອິດແມ່ນຊາຍໜຸ່ມທ້ອງຖິ່ນຊື່ຮາລິມ. ເມື່ອເລື່ອງຂອງລາວແຜ່ອອກໄປ,"
+      },
+      {
+        "start": 204.36,
+        "end": 206.24,
+        "text": "ທຸກຄົນກໍມີກຳລັງໃຈເຮັດວຽກຫຼາຍຂຶ້ນ."
+      },
+      {
+        "start": 207.24,
+        "end": 213.2,
+        "text": "ມາດຕະການທີສອງ: « ວັນສຸກສຸກສັນ ». ທຸກວັນສຸກເລີກວຽກໄວສອງຊົ່ວໂມງ ແລ້ວທັງໂຮງງານ"
+      },
+      {
+        "start": 213.2,
+        "end": 215.8,
+        "text": "ກິນປີ້ງຢ່າງ ຊົມດົນຕີ ແລະຫຼິ້ນກິລາ."
+      },
+      {
+        "start": 215.8,
+        "end": 218.94,
+        "text": "ທຳອິດ ທ່ານຈາງຄິດວ່າ ນີ້ບໍ່ແມ່ນການລະເລີຍວຽກບໍ?"
+      },
+      {
+        "start": 219.4,
+        "end": 225.26,
+        "text": "ແຕ່ຕໍ່ມາລາວເຂົ້າໃຈວ່າ ເມື່ອເຮົາເຄົາລົບຊີວິດຂອງພະນັກງານ ພວກເຂົາຈຶ່ງພ້ອມ"
+      },
+      {
+        "start": 225.26,
+        "end": 225.84,
+        "text": "ເຮັດວຽກໃຫ້ດີໃນເວລາວຽກ."
+      },
+      {
+        "start": 225.84,
+        "end": 231.5,
+        "text": "ມາດຕະການທີສາມ: ໃຫ້ກຸ່ມຈັດການການລາເອງ ຕາມຂໍ້ສະເໜີຂອງພະນັກງານ."
+      },
+      {
+        "start": 231.9,
+        "end": 237.64,
+        "text": "ກຸ່ມລະສາມສິບຄົນ ລາໄດ້ມື້ລະໜຶ່ງຄົນ ຫົວໜ້າກຸ່ມປະສານວຽກເອງ,"
+      },
+      {
+        "start": 237.84,
+        "end": 243.5,
+        "text": "ບໍ່ຕ້ອງຂໍບໍລິສັດອະນຸມັດ. ທ່ານຈາງຍອມຮັບ ແລະອັດຕາມາເຮັດວຽກເພີ່ມຈາກ"
+      },
+      {
+        "start": 243.5,
+        "end": 246.84,
+        "text": "80% ເປັນ 93%."
+      },
+      {
+        "start": 246.84,
+        "end": 250.12,
+        "text": "ມາດຕະການທີສີ່: ການປະສານວັດທະນະທຳ."
+      },
+      {
+        "start": 250.98,
+        "end": 254.94,
+        "text": "ໃນບຸນໄຫວ້ພະຈັນ ທ່ານຈາງຈັດໃຫ້ທັງໂຮງງານສະຫຼອງນຳກັນ."
+      },
+      {
+        "start": 254.94,
+        "end": 257.8,
+        "text": "ມີຟ້ອນສິງໂຕ ຫຼິ້ນລູກເຕົ໋າຕາມປະເພນີ ແລະແຈກເຂົ້າໜົມໄຫວ້ພະຈັນ."
+      },
+      {
+        "start": 257.8,
+        "end": 261.06,
+        "text": "ລາວເອງຍັງຂຶ້ນເວທີຟ້ອນແບບມາເລ."
+      },
+      {
+        "start": 261.48,
+        "end": 267.46,
+        "text": "ພະນັກງານທ້ອງຖິ່ນຮູ້ສຶກເປັນຄັ້ງທຳອິດວ່າ ນາຍຈ້າງຊາວຈີນຕັ້ງໃຈຈິງທີ່ຈະ"
+      },
+      {
+        "start": 267.46,
+        "end": 269.82,
+        "text": "ພັດທະນາໂຮງງານໄປນຳກັນ."
+      },
+      {
+        "start": 270.56,
+        "end": 276.5,
+        "text": "ສຸດທ້າຍ ທ່ານຈາງເຮັດສິ່ງສຳຄັນທີ່ສຸດ. ລາວບໍ່ໄດ້ນຳຄ່ານິຍົມສຳນັກງານໃຫຍ່"
+      },
+      {
+        "start": 276.5,
+        "end": 280.6,
+        "text": "ມາໃຊ້ໂດຍກົງ ແຕ່ໃຫ້ພະນັກງານທັງໝົດຮ່ວມປຶກສາກັນ."
+      },
+      {
+        "start": 280.6,
+        "end": 282.36,
+        "text": "ແຕ່ລະຄົນສະເໜີຄວາມຄິດ,"
+      },
+      {
+        "start": 282.36,
+        "end": 284.92,
+        "text": "ຈົນຮ່ວມກັນກຳນົດຄຳຂວັນແປດຕົວອັກສອນຈີນ:"
+      },
+      {
+        "start": 284.92,
+        "end": 286.52,
+        "text": "« ທີມຄ່ອງຕົວ,"
+      },
+      {
+        "start": 286.52,
+        "end": 288.42,
+        "text": "ບ້ານຮ່ວມກັນຮຸ່ງເຮືອງ »."
+      },
+      {
+        "start": 288.42,
+        "end": 290.74,
+        "text": "ໃນນີ້ມີທັງຄວາມສຳຄັນທີ່ວັດທະນະທຳຈີນ"
+      },
+      {
+        "start": 290.74,
+        "end": 292.24,
+        "text": "ໃຫ້ແກ່ສ່ວນລວມແລະປະສິດທິພາບ,"
+      },
+      {
+        "start": 292.24,
+        "end": 293.58,
+        "text": "ແລະຄວາມສຳຄັນທີ່ວັດທະນະທຳມາເລເຊຍ"
+      },
+      {
+        "start": 293.58,
+        "end": 296.26,
+        "text": "ໃຫ້ແກ່ຊີວິດແລະຊຸມຊົນ."
+      },
+      {
+        "start": 296.86,
+        "end": 299.06,
+        "text": "ນີ້ບໍ່ແມ່ນຝ່າຍໜຶ່ງຍອມອີກຝ່າຍ,"
+      },
+      {
+        "start": 299.06,
+        "end": 300.54,
+        "text": "ແຕ່ເປັນສິ່ງໃໝ່"
+      },
+      {
+        "start": 300.54,
+        "end": 303.32,
+        "text": "ທີ່ເກີດຈາກການພົບກັນຂອງສອງວັດທະນະທຳ."
+      },
+      {
+        "start": 303.32,
+        "end": 304.7,
+        "text": "ແລ້ວຜົນເປັນແນວໃດ?"
+      },
+      {
+        "start": 304.7,
+        "end": 308.3,
+        "text": "ອັດຕາມາເຮັດວຽກຄົງທີ່ສູງກວ່າ 95%."
+      },
+      {
+        "start": 308.3,
+        "end": 311.44,
+        "text": "ລະບົບ UMS ກໍຖືກຍອມຮັບ."
+      },
+      {
+        "start": 311.44,
+        "end": 314.68,
+        "text": "ຮາລິມ ຜູ້ໄດ້ລາງວັນດາວເດັ່ນປະຈຳເດືອນຄົນທຳອິດ,"
+      },
+      {
+        "start": 314.68,
+        "end": 317.8,
+        "text": "ໄດ້ເລື່ອນຕຳແໜ່ງຈົນເປັນຫົວໜ້າຝ່າຍຜະລິດ."
+      },
+      {
+        "start": 318.48,
+        "end": 321.06,
+        "text": "ໃນປະຊຸມປະຈຳປີຂອງສຳນັກງານໃຫຍ່ ທ່ານຈາງກ່າວວ່າ:"
+      },
+      {
+        "start": 321.06,
+        "end": 324.78,
+        "text": "« ຄວາມຕ່າງທາງວັດທະນະທຳສ້າງບັນຫາໃນຕອນທຳອິດແທ້."
+      },
+      {
+        "start": 324.78,
+        "end": 327.78,
+        "text": "ແຕ່ຖ້າເຮົາພ້ອມຮຽນຮູ້ ປັບຕົວ,"
+      },
+      {
+        "start": 327.78,
+        "end": 331.52,
+        "text": "ແລະປະສານວັດທະນະທຳ ກໍປ່ຽນອຸປະສັກເປັນແຮງສົ່ງໄດ້."
+      },
+      {
+        "start": 331.52,
+        "end": 333.82,
+        "text": "ນີ້ບໍ່ແມ່ນຈຸດຈົບ ແຕ່ເປັນຈຸດເລີ່ມຕົ້ນ »."
+      },
+      {
+        "start": 333.82,
+        "end": 337.26,
+        "text": "ຈະເຫັນວ່າ ສິ່ງທີ່ຍາກທີ່ສຸດໃນການບໍລິຫານຂ້າມວັດທະນະທຳ,"
+      },
+      {
+        "start": 337.26,
+        "end": 339.02,
+        "text": "ບໍ່ແມ່ນການຮຽນທິດສະດີຫຼາຍເທົ່າໃດ,"
+      },
+      {
+        "start": 339.02,
+        "end": 341.82,
+        "text": "ແຕ່ແມ່ນຍອມຮັບກ່ອນວ່າ:"
+      },
+      {
+        "start": 341.82,
+        "end": 345.62,
+        "text": "ວິທີເດີມຂອງເຮົາອາດໃຊ້ບໍ່ໄດ້ຜົນຢູ່ບ່ອນນີ້."
+      },
+      {
+        "start": 345.62,
+        "end": 348.2,
+        "text": "ວາງຄວາມຄິດວ່າຕົນເອງຖືກສະເໝີລົງ,"
+      },
+      {
+        "start": 348.2,
+        "end": 349.98,
+        "text": "ແລ້ວເຂົ້າໃຈອີກຝ່າຍຢ່າງແທ້ຈິງ,"
+      },
+      {
+        "start": 349.98,
+        "end": 351.5,
+        "text": "ວ່າເປັນຫຍັງເຂົາຈຶ່ງຕ່າງຈາກເຮົາ."
+      },
+      {
+        "start": 351.5,
+        "end": 355.6,
+        "text": "ນີ້ແມ່ນເສັ້ນທາງທີ່ Yingsu Industry ໄດ້ຜ່ານມາ."
+      },
+      {
+        "start": 355.6,
+        "end": 359.02,
+        "text": "ມື້ນີ້ຈົບພຽງເທົ່ານີ້ ແລ້ວພົບກັນໃໝ່."
+      }
+    ],
+    "UR": [
+      {
+        "start": 0.0,
+        "end": 1.96,
+        "text": "سلام، آج ایک سچا واقعہ سناتا ہوں۔"
+      },
+      {
+        "start": 2.26,
+        "end": 7.38,
+        "text": "فوجیان کے ژانگژو میں ینگ سو انڈسٹری پلاسٹک کے باریک درستگی والے پرزے بناتی ہے، زیادہ تر گاہک جنوب مشرقی ایشیا میں ہیں۔"
+      },
+      {
+        "start": 8.26,
+        "end": 13.44,
+        "text": "2021 میں ملائیشیا میں فیکٹری بنائی، مشینیں صدر دفتر سے نئی تھیں،"
+      },
+      {
+        "start": 13.44,
+        "end": 16.42,
+        "text": "اور سنگاپور کے گاہک قریب۔ جناب ژانگ نے کامیابی یقینی سمجھی۔"
+      },
+      {
+        "start": 16.42,
+        "end": 19.42,
+        "text": "پیداوار شروع ہونے پر نئے کارخانے میں کھڑے،"
+      },
+      {
+        "start": 19.42,
+        "end": 22.9,
+        "text": "سوچا، جدید آلات، کم لاگت، قریب گاہک۔"
+      },
+      {
+        "start": 22.9,
+        "end": 24.44,
+        "text": "ہر لحاظ سے فائدہ ہی فائدہ۔"
+      },
+      {
+        "start": 24.44,
+        "end": 29.3,
+        "text": "مگر اصل امتحان ابھی شروع ہوا تھا۔"
+      },
+      {
+        "start": 29.78,
+        "end": 32.48,
+        "text": "فیکٹری نے ایک سو اسی سے زیادہ مقامی کارکن لیے،"
+      },
+      {
+        "start": 32.48,
+        "end": 34.78,
+        "text": "لیکن حاضری صرف اسی فیصد تھی۔"
+      },
+      {
+        "start": 34.78,
+        "end": 36.54,
+        "text": "روز تقریباً چالیس لوگ نہیں آتے تھے۔"
+      },
+      {
+        "start": 36.54,
+        "end": 38.3,
+        "text": "پیداوار پوری نہ چلتی۔ سنگاپور کے گاہک،"
+      },
+      {
+        "start": 38.3,
+        "end": 41.4,
+        "text": "روز تقاضا کرتے اور مزید تاخیر پر شراکت ختم کرنے کو کہتے۔"
+      },
+      {
+        "start": 41.4,
+        "end": 44.5,
+        "text": "ژانگ نے گھبرا کر چین میں کامیاب طریقہ اپنایا۔"
+      },
+      {
+        "start": 44.5,
+        "end": 47.5,
+        "text": "وقت پر آنے والوں کی تنخواہ بیس فیصد بڑھائی۔"
+      },
+      {
+        "start": 47.5,
+        "end": 49.1,
+        "text": "فائدہ نہ ہوا، چھٹی لینے والے لیتے رہے۔"
+      },
+      {
+        "start": 49.1,
+        "end": 50.8,
+        "text": "پھر اوورٹائم کی دگنی اجرت دی۔"
+      },
+      {
+        "start": 50.8,
+        "end": 52.4,
+        "text": "پھر بھی بہت کم لوگ تیار ہوئے۔"
+      },
+      {
+        "start": 52.4,
+        "end": 54.44,
+        "text": "اس کے بعد معیاری انتظام کا یو ایم ایس نظام بڑی محنت سے نافذ کیا۔"
+      },
+      {
+        "start": 54.44,
+        "end": 57.5,
+        "text": "یہ نظام چین کے صدر دفتر میں،"
+      },
+      {
+        "start": 57.5,
+        "end": 58.38,
+        "text": "بہت کامیاب تھا۔"
+      },
+      {
+        "start": 58.38,
+        "end": 60.7,
+        "text": "مگر ملائیشیائی کارکنوں نے صاف کہا،"
+      },
+      {
+        "start": 60.7,
+        "end": 62.62,
+        "text": "اس سے ہمیں لگتا ہے ہماری نگرانی ہو رہی ہے۔"
+      },
+      {
+        "start": 62.62,
+        "end": 65.08,
+        "text": "ہم زیادہ آزاد انداز سے کام کے عادی ہیں۔"
+      },
+      {
+        "start": 65.08,
+        "end": 66.66,
+        "text": "ژانگ حیران تھے۔"
+      },
+      {
+        "start": 66.66,
+        "end": 67.78,
+        "text": "تنخواہ بڑھانا نہ چلا، اوورٹائم بھی نہیں۔"
+      },
+      {
+        "start": 67.78,
+        "end": 68.7,
+        "text": "نظام بھی نہ چلا۔"
+      },
+      {
+        "start": 68.7,
+        "end": 69.92,
+        "text": "آخر بات کیا ہے؟"
+      },
+      {
+        "start": 69.92,
+        "end": 71.0,
+        "text": "پھر ایک شام،"
+      },
+      {
+        "start": 71.0,
+        "end": 72.62,
+        "text": "وہ نائب کے ساتھ سیر کر رہے تھے۔"
+      },
+      {
+        "start": 72.62,
+        "end": 73.74,
+        "text": "نائب کو اچانک خیال آیا،"
+      },
+      {
+        "start": 73.74,
+        "end": 75.92,
+        "text": "ہمیں ملائیشیا آئے دو ماہ ہو گئے۔"
+      },
+      {
+        "start": 75.92,
+        "end": 79.54,
+        "text": "کام کے سوا مقامی کارکنوں سے کبھی کھل کر بات نہیں کی۔"
+      },
+      {
+        "start": 79.54,
+        "end": 81.42,
+        "text": "ان کی زندگی بھی نہیں دیکھی۔"
+      },
+      {
+        "start": 81.42,
+        "end": 83.46,
+        "text": "جانتے تھے دونوں جگہوں کی ثقافت مختلف ہے۔"
+      },
+      {
+        "start": 83.46,
+        "end": 83.96,
+        "text": "پھر یہاں آ کر،"
+      },
+      {
+        "start": 83.96,
+        "end": 85.16,
+        "text": "کیوں بھول گئے؟"
+      },
+      {
+        "start": 85.16,
+        "end": 87.38,
+        "text": "اس بات نے ژانگ کو جگا دیا۔"
+      },
+      {
+        "start": 87.38,
+        "end": 91.24,
+        "text": "سمجھ آیا کہ وہ چینی فیکٹری کی سوچ سے،"
+      },
+      {
+        "start": 91.24,
+        "end": 94.22,
+        "text": "ملائیشیائی کارکن چلا رہے تھے۔ درمیان میں دیوار تھی،"
+      },
+      {
+        "start": 94.22,
+        "end": 95.26,
+        "text": "جس کا نام ثقافت تھا۔"
+      },
+      {
+        "start": 95.26,
+        "end": 99.1,
+        "text": "مسٹر ژانگ نے ملائیشیائی ثقافت کے ایک ماہر کو ٹیم کی تربیت کے لیے بلایا۔"
+      },
+      {
+        "start": 99.78,
+        "end": 100.96,
+        "text": "جیسے جیسے ماہر نے وضاحت کی،"
+      },
+      {
+        "start": 100.96,
+        "end": 103.0,
+        "text": "ان کی الجھن دور ہوتی گئی۔"
+      },
+      {
+        "start": 103.0,
+        "end": 108.44,
+        "text": "ماہر نے بتایا کہ چین اور ملائیشیا میں دو ثقافتی جہتوں پر خاصا فرق ہے۔"
+      },
+      {
+        "start": 108.44,
+        "end": 114.54,
+        "text": "اول، چینی لوگ عموماً طویل مدتی رجحان رکھتے ہیں اور مستقبل کے لیے حال میں قربانی دینے کو تیار ہوتے ہیں۔"
+      },
+      {
+        "start": 114.54,
+        "end": 119.48,
+        "text": "ملائیشیائی لوگ عموماً مختصر مدتی رجحان رکھتے ہیں اور موجودہ زندگی کو زیادہ اہمیت دیتے ہیں۔"
+      },
+      {
+        "start": 120.3,
+        "end": 124.22,
+        "text": "دوم، چینی لوگ ضبطِ نفس، محنت برداشت کرنے اور ذاتی نظم و ضبط کی طرف مائل ہوتے ہیں۔"
+      },
+      {
+        "start": 124.22,
+        "end": 129.72,
+        "text": "ملائیشیائی لوگ خواہشات کی تکمیل، زندگی سے لطف اندوز ہونے اور ذاتی اطمینان کو زیادہ اہمیت دیتے ہیں۔"
+      },
+      {
+        "start": 129.72,
+        "end": 133.8,
+        "text": "اس لیے زیادہ تنخواہ کے مقابلے میں گھر والوں کے ساتھ وقت گزارنا انہیں بہتر لگ سکتا ہے۔"
+      },
+      {
+        "start": 133.8,
+        "end": 140.14,
+        "text": "اضافی کام کا مطالبہ انہیں ذاتی زندگی میں مداخلت لگ سکتا ہے۔ یہ سستی نہیں، اقدار کا فرق ہے۔"
+      },
+      {
+        "start": 140.74,
+        "end": 146.32,
+        "text": "تب صورتِ حال نازک ہو چکی تھی: کم حاضری سے پیداوار پوری نہیں ہو رہی تھی،"
+      },
+      {
+        "start": 146.74,
+        "end": 147.46,
+        "text": "اور گاہک ہاتھ سے نکلنے والے تھے۔"
+      },
+      {
+        "start": 147.46,
+        "end": 150.36,
+        "text": "نظام کی مخالفت سے انتظام بھی درہم برہم تھا۔"
+      },
+      {
+        "start": 150.36,
+        "end": 154.34,
+        "text": "پھر مسٹر ژانگ نے کمی پوری کرنے کے لیے نیپال سے عارضی کارکن لانے کا سوچا۔"
+      },
+      {
+        "start": 154.34,
+        "end": 158.16,
+        "text": "مقامی ملازمین نے اپنے حقوق کے لیے شکایت کی کہ ان کا روزگار چھینا جا رہا ہے۔"
+      },
+      {
+        "start": 158.16,
+        "end": 160.84,
+        "text": "انتظامیہ اور کارکنوں کے تعلقات یک دم انتہائی کشیدہ ہو گئے۔"
+      },
+      {
+        "start": 160.84,
+        "end": 162.84,
+        "text": "تب مسٹر ژانگ کو سمجھ آیا"
+      },
+      {
+        "start": 162.84,
+        "end": 165.56,
+        "text": "کہ ثقافتی فرق محض ایک تجریدی تصور نہیں۔"
+      },
+      {
+        "start": 165.56,
+        "end": 170.14,
+        "text": "یہ عملی کام کے ہر مرحلے میں دشواریاں پیدا کر سکتا ہے۔"
+      },
+      {
+        "start": 171.24,
+        "end": 173.66,
+        "text": "یہ سمجھ کر مسٹر ژانگ نے اقدامات شروع کیے۔"
+      },
+      {
+        "start": 173.66,
+        "end": 177.48,
+        "text": "پہلے چینی منتظمین کو ملائیشیائی ملازمین کے گھروں میں قیام کرنے کو کہا،"
+      },
+      {
+        "start": 177.48,
+        "end": 178.9,
+        "text": "ان کے ساتھ کھانا کھانے،"
+      },
+      {
+        "start": 178.9,
+        "end": 179.84,
+        "text": "تہوار منانے،"
+      },
+      {
+        "start": 179.84,
+        "end": 182.56,
+        "text": "اور مقامی زندگی کو واقعی سمجھنے کے لیے۔"
+      },
+      {
+        "start": 183.08,
+        "end": 184.64,
+        "text": "پھر انہوں نے چار اقدامات کیے۔"
+      },
+      {
+        "start": 184.64,
+        "end": 185.76,
+        "text": "پہلا اقدام:"
+      },
+      {
+        "start": 185.76,
+        "end": 191.5,
+        "text": "« ماہ کا ستارہ »۔ سال کے آخر کے بونس کی جگہ، جس مہینے ہدف پورا ہو اسی مہینے انعام دیا گیا۔"
+      },
+      {
+        "start": 191.5,
+        "end": 197.18,
+        "text": "انعامات میں صرف رقم نہیں، کھانے کے واؤچر، اضافی چھٹیاں، حتیٰ کہ اہلِ خانہ کے ساتھ سفر بھی شامل تھا،"
+      },
+      {
+        "start": 197.18,
+        "end": 197.74,
+        "text": "چین کا سفر۔"
+      },
+      {
+        "start": 198.4,
+        "end": 204.36,
+        "text": "پہلا انعام حلیم نامی ایک مقامی نوجوان کو ملا۔ اس کی کہانی پھیلی تو"
+      },
+      {
+        "start": 204.36,
+        "end": 206.24,
+        "text": "سب کا کام کرنے کا جوش فوراً بڑھ گیا۔"
+      },
+      {
+        "start": 207.24,
+        "end": 213.2,
+        "text": "دوسرا اقدام: « خوشگوار جمعہ »۔ ہر جمعے دو گھنٹے پہلے چھٹی ہوتی اور پوری فیکٹری کے لوگ"
+      },
+      {
+        "start": 213.2,
+        "end": 215.8,
+        "text": "باربی کیو، موسیقی اور کھیلوں میں شریک ہوتے۔"
+      },
+      {
+        "start": 215.8,
+        "end": 218.94,
+        "text": "پہلے مسٹر ژانگ نے سوچا: کیا یہ کام سے توجہ ہٹانا نہیں؟"
+      },
+      {
+        "start": 219.4,
+        "end": 225.26,
+        "text": "مگر آہستہ آہستہ انہیں سمجھ آیا کہ ملازمین کی ذاتی زندگی کا احترام کریں تو وہ اوقاتِ کار میں"
+      },
+      {
+        "start": 225.26,
+        "end": 225.84,
+        "text": "دل لگا کر کام کرتے ہیں۔"
+      },
+      {
+        "start": 225.84,
+        "end": 231.5,
+        "text": "تیسرا اقدام: گروپ کے اندر چھٹی کا خود انتظام، جو ملازمین کی تجویز تھی۔"
+      },
+      {
+        "start": 231.9,
+        "end": 237.64,
+        "text": "تیس افراد کے ہر گروپ میں روز ایک شخص چھٹی لے سکتا تھا؛ گروپ لیڈر خود کام کا انتظام کرتا،"
+      },
+      {
+        "start": 237.84,
+        "end": 243.5,
+        "text": "کمپنی کی منظوری درکار نہیں تھی۔ مسٹر ژانگ نے مان لیا، اور حاضری کی شرح فوراً"
+      },
+      {
+        "start": 243.5,
+        "end": 246.84,
+        "text": "80% سے بڑھ کر 93% ہو گئی۔"
+      },
+      {
+        "start": 246.84,
+        "end": 250.12,
+        "text": "چوتھا اقدام: ثقافتی انضمام۔"
+      },
+      {
+        "start": 250.98,
+        "end": 254.94,
+        "text": "وسطِ خزاں کے تہوار پر مسٹر ژانگ نے پوری فیکٹری کو اکٹھا کیا۔"
+      },
+      {
+        "start": 254.94,
+        "end": 257.8,
+        "text": "شیر کا روایتی رقص، پاسوں کا روایتی کھیل، اور چاند کیک تقسیم کیے گئے۔"
+      },
+      {
+        "start": 257.8,
+        "end": 261.06,
+        "text": "وہ خود بھی اسٹیج پر ملائی رقص کرنے آئے۔"
+      },
+      {
+        "start": 261.48,
+        "end": 267.46,
+        "text": "مقامی ملازمین نے پہلی بار محسوس کیا کہ ان کا چینی سربراہ خلوص سے ان کے ساتھ مل کر"
+      },
+      {
+        "start": 267.46,
+        "end": 269.82,
+        "text": "فیکٹری کو کامیاب بنانا چاہتا ہے۔"
+      },
+      {
+        "start": 270.56,
+        "end": 276.5,
+        "text": "آخر میں مسٹر ژانگ نے سب سے اہم کام کیا۔ انہوں نے صدر دفتر کی اقدار"
+      },
+      {
+        "start": 276.5,
+        "end": 280.6,
+        "text": "براہِ راست نافذ کرنے کے بجائے تمام ملازمین کو گفتگو میں شریک کیا۔"
+      },
+      {
+        "start": 280.6,
+        "end": 282.36,
+        "text": "ہر شخص نے اپنی رائے دی،"
+      },
+      {
+        "start": 282.36,
+        "end": 284.92,
+        "text": "اور آخرکار چینی کے آٹھ حروف پر مشتمل ایک نعرے پر اتفاق ہوا:"
+      },
+      {
+        "start": 284.92,
+        "end": 286.52,
+        "text": "« چست ٹیم،"
+      },
+      {
+        "start": 286.52,
+        "end": 288.42,
+        "text": "خوش حال گھر »۔"
+      },
+      {
+        "start": 288.42,
+        "end": 290.74,
+        "text": "اس میں چینی ثقافت کی"
+      },
+      {
+        "start": 290.74,
+        "end": 292.24,
+        "text": "اجتماعیت اور کارکردگی کی اہمیت بھی تھی،"
+      },
+      {
+        "start": 292.24,
+        "end": 293.58,
+        "text": "اور ملائیشیائی ثقافت کی"
+      },
+      {
+        "start": 293.58,
+        "end": 296.26,
+        "text": "زندگی اور برادری کی اہمیت بھی۔"
+      },
+      {
+        "start": 296.86,
+        "end": 299.06,
+        "text": "یہ ایک فریق کے دوسرے کے آگے جھکنے کی بات نہیں تھی،"
+      },
+      {
+        "start": 299.06,
+        "end": 300.54,
+        "text": "بلکہ دو ثقافتوں کے ملاپ سے"
+      },
+      {
+        "start": 300.54,
+        "end": 303.32,
+        "text": "پیدا ہونے والی ایک نئی چیز تھی۔"
+      },
+      {
+        "start": 303.32,
+        "end": 304.7,
+        "text": "پھر کیا ہوا؟"
+      },
+      {
+        "start": 304.7,
+        "end": 308.3,
+        "text": "حاضری کی شرح 95% سے اوپر مستحکم ہو گئی۔"
+      },
+      {
+        "start": 308.3,
+        "end": 311.44,
+        "text": "UMS نظام بھی قبول کر لیا گیا۔"
+      },
+      {
+        "start": 311.44,
+        "end": 314.68,
+        "text": "« ماہ کا ستارہ » کا پہلا فاتح حلیم،"
+      },
+      {
+        "start": 314.68,
+        "end": 317.8,
+        "text": "ترقی کرتے کرتے شعبۂ پیداوار کا سربراہ بن گیا۔"
+      },
+      {
+        "start": 318.48,
+        "end": 321.06,
+        "text": "صدر دفتر کے سالانہ اجلاس میں مسٹر ژانگ نے کہا:"
+      },
+      {
+        "start": 321.06,
+        "end": 324.78,
+        "text": "« ثقافتی فرق نے شروع میں واقعی پریشان کیا۔"
+      },
+      {
+        "start": 324.78,
+        "end": 327.78,
+        "text": "لیکن اگر ہم سیکھنے، خود کو ڈھالنے،"
+      },
+      {
+        "start": 327.78,
+        "end": 331.52,
+        "text": "اور ثقافتوں کو یکجا کرنے کے لیے تیار ہوں تو رکاوٹیں مددگار قوت بن سکتی ہیں۔"
+      },
+      {
+        "start": 331.52,
+        "end": 333.82,
+        "text": "یہ اختتام نہیں، آغاز ہے۔ »"
+      },
+      {
+        "start": 333.82,
+        "end": 337.26,
+        "text": "دیکھیے، بین الثقافتی انتظام میں سب سے مشکل کام"
+      },
+      {
+        "start": 337.26,
+        "end": 339.02,
+        "text": "بہت سے نظریات سیکھنا نہیں،"
+      },
+      {
+        "start": 339.02,
+        "end": 341.82,
+        "text": "بلکہ پہلے یہ تسلیم کرنا ہے کہ"
+      },
+      {
+        "start": 341.82,
+        "end": 345.62,
+        "text": "میرا پرانا طریقہ شاید یہاں کارگر نہ ہو۔"
+      },
+      {
+        "start": 345.62,
+        "end": 348.2,
+        "text": "اس یقین کو چھوڑیں کہ میں ہی درست ہوں،"
+      },
+      {
+        "start": 348.2,
+        "end": 349.98,
+        "text": "اور واقعی دوسرے کو سمجھیں،"
+      },
+      {
+        "start": 349.98,
+        "end": 351.5,
+        "text": "کہ وہ آپ سے مختلف کیوں ہے۔"
+      },
+      {
+        "start": 351.5,
+        "end": 355.6,
+        "text": "یہی سفر ینگ سو انڈسٹری نے طے کیا۔"
+      },
+      {
+        "start": 355.6,
+        "end": 359.02,
+        "text": "آج کے لیے اتنا ہی۔ پھر ملیں گے۔"
+      }
+    ]
+  }
+}

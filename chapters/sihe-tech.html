@@ -532,6 +532,7 @@ let unlockedCount = 1;      // 默认解锁第1个
 let audioCtx = null;
 const audio = new Audio();
 let typeTimer = null;
+let overlayTimer = null;
 let isPlaying = false;
 
 const $ = id => document.getElementById(id);
@@ -598,20 +599,13 @@ function renderNav() {
  *  打字机字幕
  * ============================================================ */
 function typeSubtitle(text, done) {
+  window.__siheActiveSubtitle = text;
+  if (window.CCMSiheI18n) text = window.CCMSiheI18n.pairText(text);
   clearInterval(typeTimer);
-  subtitleText.textContent = '';
-  cursor.style.display = 'inline-block';
-  let i = 0;
-  typeTimer = setInterval(() => {
-    if (i >= text.length) {
-      clearInterval(typeTimer);
-      cursor.style.display = 'none';
-      if (done) done();
-      return;
-    }
-    subtitleText.textContent += text[i];
-    i++;
-  }, 55);
+  cursor.style.display = 'none';
+  subtitleText.textContent = text;
+  $('subtitleBar').scrollTop = 0;
+  if (done) done();
 }
 
 /* ============================================================
@@ -666,19 +660,15 @@ function playSequence(segs, onAllEnd) {
  * ============================================================ */
 function showOverlay(text, buttons, cb) {
   const gen = playGen;
+  window.__siheActiveOverlay = text;
+  if (window.CCMSiheI18n) text = window.CCMSiheI18n.pairText(text);
   overlay.classList.add('show');
   overlayTextInner.textContent = '';
   cursor.style.display = 'none';
 
-  // 叠加层打字机
-  let i = 0;
-  const oc = setInterval(() => {
-    if (gen !== playGen) { clearInterval(oc); return; }
-    if (i >= text.length) { clearInterval(oc); return; }
-    overlayTextInner.textContent += text[i];
-    i++;
-  }, 50);
-
+  clearInterval(overlayTimer);
+  overlayTextInner.textContent = text;
+  overlay.scrollTop = 0;
   overlayBtns.innerHTML = '';
   buttons.forEach(btn => {
     const b = document.createElement('button');
@@ -693,6 +683,18 @@ function showOverlay(text, buttons, cb) {
     overlayBtns.appendChild(b);
   });
 }
+
+window.addEventListener('sihe-language-change', () => {
+  if (window.__siheActiveSubtitle && window.CCMSiheI18n) {
+    clearInterval(typeTimer);
+    subtitleText.textContent = window.CCMSiheI18n.pairText(window.__siheActiveSubtitle);
+    cursor.style.display = 'none';
+  }
+  if (window.__siheActiveOverlay && overlay.classList.contains('show') && overlayTextInner.style.display !== 'none' && window.CCMSiheI18n) {
+    clearInterval(overlayTimer);
+    overlayTextInner.textContent = window.CCMSiheI18n.pairText(window.__siheActiveOverlay);
+  }
+});
 
 function hideOverlay() {
   overlay.classList.remove('show');
@@ -936,5 +938,5 @@ backBtn.addEventListener('click', () => {
   loadScene(currentSceneIdx - 1);
 });
 </script>
-<script src="../assets/reflection-cloud.js?v=20261106-3"></script></body>
+<script src="../assets/sihe-languages.js?v=20261213-multilingual"></script><script src="../assets/sihe-localization-runtime.js?v=20261213-multilingual"></script><script src="../assets/reflection-cloud.js?v=20261106-3"></script></body>
 </html>

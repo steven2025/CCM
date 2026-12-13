@@ -1,0 +1,3392 @@
+{
+  "meta": {
+    "defaultLanguage": "NONE",
+    "languages": {
+      "EN": "English",
+      "ZH": "中文",
+      "TH": "ไทย",
+      "FR": "Français",
+      "ID": "Bahasa Indonesia",
+      "LAO": "ລາວ",
+      "UR": "اردو"
+    },
+    "sourceFile": "10-BELBIN-EN.srt",
+    "translationStatus": "Draft translations aligned to EN cue times. Audio and language review pending."
+  },
+  "subtitles": {
+    "EN": [
+      {
+        "start": 7.266,
+        "end": 8.933,
+        "text": "today is the day you begin a new"
+      },
+      {
+        "start": 8.933,
+        "end": 10.8,
+        "text": "project and you've got a new team"
+      },
+      {
+        "start": 11.3,
+        "end": 13.166,
+        "text": "but how can you turn this cast of"
+      },
+      {
+        "start": 13.166,
+        "end": 15.266,
+        "text": "characters into a well oiled machine"
+      },
+      {
+        "start": 16.533,
+        "end": 19.133,
+        "text": "how can you determine how they'll approach their work"
+      },
+      {
+        "start": 19.266,
+        "end": 21.0,
+        "text": "and how can you identify their"
+      },
+      {
+        "start": 21.0,
+        "end": 22.133,
+        "text": "strengths and weaknesses"
+      },
+      {
+        "start": 25.366,
+        "end": 26.566,
+        "text": "to answer these questions"
+      },
+      {
+        "start": 26.966,
+        "end": 29.066,
+        "text": "Meredith Belbin developed a model to"
+      },
+      {
+        "start": 29.066,
+        "end": 31.466,
+        "text": "assess how individuals behave in a team"
+      },
+      {
+        "start": 32.266,
+        "end": 34.333,
+        "text": "the model describes how each role comes"
+      },
+      {
+        "start": 34.333,
+        "end": 36.3,
+        "text": "with various strengths and weaknesses"
+      },
+      {
+        "start": 36.4,
+        "end": 38.866,
+        "text": "which can affect the productivity of a team"
+      },
+      {
+        "start": 39.866,
+        "end": 41.9,
+        "text": "Belbin says that an effective team"
+      },
+      {
+        "start": 41.9,
+        "end": 44.133,
+        "text": "requires all nine roles to be fulfilled"
+      },
+      {
+        "start": 45.166,
+        "end": 47.6,
+        "text": "however this does not mean that a team"
+      },
+      {
+        "start": 47.6,
+        "end": 49.333,
+        "text": "always requires 9 people"
+      },
+      {
+        "start": 50.3,
+        "end": 52.333,
+        "text": "most people fulfill two or three"
+      },
+      {
+        "start": 52.333,
+        "end": 53.933,
+        "text": "roles that can either be preferred"
+      },
+      {
+        "start": 54.4,
+        "end": 56.2,
+        "text": "manageable or least preferred"
+      },
+      {
+        "start": 56.5,
+        "end": 58.366,
+        "text": "all of which should be taken into"
+      },
+      {
+        "start": 58.466,
+        "end": 60.333,
+        "text": "consideration when forming a team"
+      },
+      {
+        "start": 61.2,
+        "end": 63.166,
+        "text": "let's dive deeper into the model"
+      },
+      {
+        "start": 64.0,
+        "end": 66.0,
+        "text": "Belbin's team roles can be grouped"
+      },
+      {
+        "start": 66.0,
+        "end": 67.7,
+        "text": "into three distinct orientations"
+      },
+      {
+        "start": 68.666,
+        "end": 70.466,
+        "text": "they are action oriented roles"
+      },
+      {
+        "start": 70.766,
+        "end": 73.566,
+        "text": "thinking roles and social oriented roles"
+      },
+      {
+        "start": 75.266,
+        "end": 78.2,
+        "text": "action oriented roles focus on team improvement"
+      },
+      {
+        "start": 78.5,
+        "end": 79.966,
+        "text": "putting ideas into action"
+      },
+      {
+        "start": 80.166,
+        "end": 81.5,
+        "text": "and completing tasks"
+      },
+      {
+        "start": 82.5,
+        "end": 84.0,
+        "text": "shapers implementers"
+      },
+      {
+        "start": 84.066,
+        "end": 87.2,
+        "text": "and completer finishers fit into this orientation"
+      },
+      {
+        "start": 88.933,
+        "end": 90.8,
+        "text": "shapers are dynamic individuals"
+      },
+      {
+        "start": 90.8,
+        "end": 92.366,
+        "text": "who enjoy questioning norms"
+      },
+      {
+        "start": 92.566,
+        "end": 94.9,
+        "text": "infuriating others and problem solving"
+      },
+      {
+        "start": 95.866,
+        "end": 98.2,
+        "text": "however they may be easily provoked and"
+      },
+      {
+        "start": 98.2,
+        "end": 100.4,
+        "text": "aggressive when communicating with others"
+      },
+      {
+        "start": 101.9,
+        "end": 104.533,
+        "text": "an implementer's strength is that they like to take"
+      },
+      {
+        "start": 104.533,
+        "end": 107.266,
+        "text": "their colleague's ideas and put it into action"
+      },
+      {
+        "start": 108.133,
+        "end": 110.7,
+        "text": "they are usually efficient organized"
+      },
+      {
+        "start": 111.133,
+        "end": 112.966,
+        "text": "reliable and practical"
+      },
+      {
+        "start": 114.1,
+        "end": 116.533,
+        "text": "however they may be slightly inflexible"
+      },
+      {
+        "start": 116.533,
+        "end": 118.466,
+        "text": "and close minded at times"
+      },
+      {
+        "start": 119.533,
+        "end": 122.3,
+        "text": "the completer finisher likes to make sure that"
+      },
+      {
+        "start": 122.3,
+        "end": 125.066,
+        "text": "every detail in the project is just right"
+      },
+      {
+        "start": 125.766,
+        "end": 128.7,
+        "text": "their allowable weaknesses include being excessively"
+      },
+      {
+        "start": 128.766,
+        "end": 131.566,
+        "text": "worried and that they can be reluctant to delegate"
+      },
+      {
+        "start": 131.666,
+        "end": 132.466,
+        "text": "tasks"
+      },
+      {
+        "start": 134.0,
+        "end": 136.1,
+        "text": "thinking oriented roles focus on"
+      },
+      {
+        "start": 136.1,
+        "end": 138.766,
+        "text": "providing technical expertise and analysis"
+      },
+      {
+        "start": 139.7,
+        "end": 142.5,
+        "text": "Plants, Monitor Evaluators, and"
+      },
+      {
+        "start": 142.5,
+        "end": 144.866,
+        "text": "specialists fit into this orientation"
+      },
+      {
+        "start": 146.366,
+        "end": 147.966,
+        "text": "A Plant provides creative"
+      },
+      {
+        "start": 148.1,
+        "end": 149.8,
+        "text": "solutions and innovative ideas"
+      },
+      {
+        "start": 150.966,
+        "end": 153.666,
+        "text": "however they may have the tendency to ignore"
+      },
+      {
+        "start": 153.7,
+        "end": 156.2,
+        "text": "incidentals and have a lack of motivation"
+      },
+      {
+        "start": 156.2,
+        "end": 158.066,
+        "text": "to carry out their brilliant ideas"
+      },
+      {
+        "start": 159.3,
+        "end": 161.066,
+        "text": "monitor evaluators add to the"
+      },
+      {
+        "start": 161.066,
+        "end": 162.866,
+        "text": "team by being logical observers"
+      },
+      {
+        "start": 163.566,
+        "end": 166.5,
+        "text": "they're great at judging options fairly and accurately"
+      },
+      {
+        "start": 167.3,
+        "end": 168.966,
+        "text": "but at times they can be"
+      },
+      {
+        "start": 168.966,
+        "end": 171.2,
+        "text": "uninspiring and overly critical"
+      },
+      {
+        "start": 173.266,
+        "end": 175.533,
+        "text": "the specialist contributes by being"
+      },
+      {
+        "start": 175.666,
+        "end": 178.066,
+        "text": "especially knowledgeable in a particular area"
+      },
+      {
+        "start": 178.8,
+        "end": 180.866,
+        "text": "a downside to that might be that they"
+      },
+      {
+        "start": 180.866,
+        "end": 183.0,
+        "text": "can only contribute on a narrow front"
+      },
+      {
+        "start": 183.133,
+        "end": 185.366,
+        "text": "and that they may dwell on technicalities"
+      },
+      {
+        "start": 186.6,
+        "end": 190.066,
+        "text": "social oriented roles bring ideas and people together"
+      },
+      {
+        "start": 190.966,
+        "end": 191.866,
+        "text": "coordinators"
+      },
+      {
+        "start": 192.166,
+        "end": 193.866,
+        "text": "team workers and resource"
+      },
+      {
+        "start": 193.866,
+        "end": 196.5,
+        "text": "investigators fit into this orientation"
+      },
+      {
+        "start": 198.166,
+        "end": 200.533,
+        "text": "the coordinator is an asset as they have"
+      },
+      {
+        "start": 200.533,
+        "end": 202.933,
+        "text": "the ability to clearly visualize goals"
+      },
+      {
+        "start": 203.7,
+        "end": 205.4,
+        "text": "they make great leaders and are"
+      },
+      {
+        "start": 205.4,
+        "end": 208.733,
+        "text": "excellent with task delegation however"
+      },
+      {
+        "start": 209.066,
+        "end": 212.266,
+        "text": "they may be seen as manipulative and work shy because"
+      },
+      {
+        "start": 212.266,
+        "end": 215.0,
+        "text": "they may sometimes offload their share of the work"
+      },
+      {
+        "start": 216.6,
+        "end": 219.9,
+        "text": "the team worker helps the team function smoothly as"
+      },
+      {
+        "start": 219.9,
+        "end": 222.266,
+        "text": "they are good at diffusing conflicts without"
+      },
+      {
+        "start": 222.266,
+        "end": 223.066,
+        "text": "confrontation"
+      },
+      {
+        "start": 224.1,
+        "end": 226.8,
+        "text": "they are usually cooperative attentive"
+      },
+      {
+        "start": 227.166,
+        "end": 229.4,
+        "text": "perceptive and diplomatic"
+      },
+      {
+        "start": 230.666,
+        "end": 233.566,
+        "text": "however they can sometimes be overly avoidant of"
+      },
+      {
+        "start": 233.566,
+        "end": 236.366,
+        "text": "confrontation and a little indecisive"
+      },
+      {
+        "start": 238.7,
+        "end": 240.733,
+        "text": "resource investigators contribute to"
+      },
+      {
+        "start": 240.733,
+        "end": 242.533,
+        "text": "the team by being exploratory"
+      },
+      {
+        "start": 242.966,
+        "end": 244.933,
+        "text": "outgoing and enthusiastic"
+      },
+      {
+        "start": 245.7,
+        "end": 246.933,
+        "text": "they like to explore"
+      },
+      {
+        "start": 247.266,
+        "end": 249.3,
+        "text": "opportunities and develop contacts"
+      },
+      {
+        "start": 250.333,
+        "end": 253.566,
+        "text": "however they can sometimes be overly optimistic and"
+      },
+      {
+        "start": 253.566,
+        "end": 255.6,
+        "text": "can lose interest in projects quickly"
+      },
+      {
+        "start": 256.933,
+        "end": 260.2,
+        "text": "in summary Belbin's model can help to better"
+      },
+      {
+        "start": 260.366,
+        "end": 261.866,
+        "text": "understand your team's dynamic"
+      },
+      {
+        "start": 261.966,
+        "end": 264.166,
+        "text": "and utilize every individual's"
+      },
+      {
+        "start": 264.166,
+        "end": 266.466,
+        "text": "strengths while managing their weaknesses"
+      },
+      {
+        "start": 267.5,
+        "end": 270.566,
+        "text": "this can bring your team a step closer to realize"
+      }
+    ],
+    "ZH": [
+      {
+        "start": 7.266,
+        "end": 8.933,
+        "text": "今天是你开启一个新项目的日子，"
+      },
+      {
+        "start": 8.933,
+        "end": 10.8,
+        "text": "你还组建了一支新团队。"
+      },
+      {
+        "start": 11.3,
+        "end": 13.166,
+        "text": "可怎样把这些不同个性的人"
+      },
+      {
+        "start": 13.166,
+        "end": 15.266,
+        "text": "凝聚成一支高效运转的团队？"
+      },
+      {
+        "start": 16.533,
+        "end": 19.133,
+        "text": "如何判断他们会怎样开展工作？"
+      },
+      {
+        "start": 19.266,
+        "end": 21.0,
+        "text": "又如何识别他们的"
+      },
+      {
+        "start": 21.0,
+        "end": 22.133,
+        "text": "优势与不足？"
+      },
+      {
+        "start": 25.366,
+        "end": 26.566,
+        "text": "为了回答这些问题，"
+      },
+      {
+        "start": 26.966,
+        "end": 29.066,
+        "text": "梅雷迪思·贝尔宾提出了一个模型，"
+      },
+      {
+        "start": 29.066,
+        "end": 31.466,
+        "text": "用于评估个人在团队中的行为方式。"
+      },
+      {
+        "start": 32.266,
+        "end": 34.333,
+        "text": "该模型说明，每种角色"
+      },
+      {
+        "start": 34.333,
+        "end": 36.3,
+        "text": "都各有优势与不足，"
+      },
+      {
+        "start": 36.4,
+        "end": 38.866,
+        "text": "这些特点会影响团队的工作效率。"
+      },
+      {
+        "start": 39.866,
+        "end": 41.9,
+        "text": "贝尔宾认为，一支高效的团队"
+      },
+      {
+        "start": 41.9,
+        "end": 44.133,
+        "text": "需要九种角色都得到发挥。"
+      },
+      {
+        "start": 45.166,
+        "end": 47.6,
+        "text": "但这并不意味着团队"
+      },
+      {
+        "start": 47.6,
+        "end": 49.333,
+        "text": "一定要有九个人。"
+      },
+      {
+        "start": 50.3,
+        "end": 52.333,
+        "text": "多数人会承担两三种"
+      },
+      {
+        "start": 52.333,
+        "end": 53.933,
+        "text": "角色，这些角色可能是偏好角色、"
+      },
+      {
+        "start": 54.4,
+        "end": 56.2,
+        "text": "可胜任角色或较不偏好的角色。"
+      },
+      {
+        "start": 56.5,
+        "end": 58.366,
+        "text": "组建团队时，都应将这些因素"
+      },
+      {
+        "start": 58.466,
+        "end": 60.333,
+        "text": "纳入考虑。"
+      },
+      {
+        "start": 61.2,
+        "end": 63.166,
+        "text": "我们来深入了解这个模型。"
+      },
+      {
+        "start": 64.0,
+        "end": 66.0,
+        "text": "贝尔宾团队角色可分为"
+      },
+      {
+        "start": 66.0,
+        "end": 67.7,
+        "text": "三种不同的行为取向："
+      },
+      {
+        "start": 68.666,
+        "end": 70.466,
+        "text": "行动导向型角色、"
+      },
+      {
+        "start": 70.766,
+        "end": 73.566,
+        "text": "思考导向型角色和社交导向型角色。"
+      },
+      {
+        "start": 75.266,
+        "end": 78.2,
+        "text": "行动导向型角色关注改善团队、"
+      },
+      {
+        "start": 78.5,
+        "end": 79.966,
+        "text": "把想法付诸行动，"
+      },
+      {
+        "start": 80.166,
+        "end": 81.5,
+        "text": "并完成任务。"
+      },
+      {
+        "start": 82.5,
+        "end": 84.0,
+        "text": "推进者、执行者"
+      },
+      {
+        "start": 84.066,
+        "end": 87.2,
+        "text": "和完善者属于这一类。"
+      },
+      {
+        "start": 88.933,
+        "end": 90.8,
+        "text": "推进者是充满活力的人，"
+      },
+      {
+        "start": 90.8,
+        "end": 92.366,
+        "text": "喜欢质疑常规，"
+      },
+      {
+        "start": 92.566,
+        "end": 94.9,
+        "text": "有时会让人恼火，但也善于解决问题。"
+      },
+      {
+        "start": 95.866,
+        "end": 98.2,
+        "text": "不过，他们可能容易被激怒，"
+      },
+      {
+        "start": 98.2,
+        "end": 100.4,
+        "text": "与他人沟通时显得咄咄逼人。"
+      },
+      {
+        "start": 101.9,
+        "end": 104.533,
+        "text": "执行者的优势在于善于把"
+      },
+      {
+        "start": 104.533,
+        "end": 107.266,
+        "text": "同事的想法付诸行动。"
+      },
+      {
+        "start": 108.133,
+        "end": 110.7,
+        "text": "他们通常效率高、组织有序，"
+      },
+      {
+        "start": 111.133,
+        "end": 112.966,
+        "text": "可靠而务实。"
+      },
+      {
+        "start": 114.1,
+        "end": 116.533,
+        "text": "但有时可能不够灵活，"
+      },
+      {
+        "start": 116.533,
+        "end": 118.466,
+        "text": "思维也较为固化。"
+      },
+      {
+        "start": 119.533,
+        "end": 122.3,
+        "text": "完善者力求确保"
+      },
+      {
+        "start": 122.3,
+        "end": 125.066,
+        "text": "项目中的每个细节都恰到好处。"
+      },
+      {
+        "start": 125.766,
+        "end": 128.7,
+        "text": "他们可以接受的弱点包括"
+      },
+      {
+        "start": 128.766,
+        "end": 131.566,
+        "text": "过分担忧，以及不愿把任务"
+      },
+      {
+        "start": 131.666,
+        "end": 132.466,
+        "text": "交给别人。"
+      },
+      {
+        "start": 134.0,
+        "end": 136.1,
+        "text": "思考导向型角色侧重于"
+      },
+      {
+        "start": 136.1,
+        "end": 138.766,
+        "text": "提供专业知识与分析。"
+      },
+      {
+        "start": 139.7,
+        "end": 142.5,
+        "text": "创意者、监控评价者和"
+      },
+      {
+        "start": 142.5,
+        "end": 144.866,
+        "text": "专家属于这一类。"
+      },
+      {
+        "start": 146.366,
+        "end": 147.966,
+        "text": "创意者善于提出创新的"
+      },
+      {
+        "start": 148.1,
+        "end": 149.8,
+        "text": "解决方案和新颖想法。"
+      },
+      {
+        "start": 150.966,
+        "end": 153.666,
+        "text": "但他们有时容易忽略细节，"
+      },
+      {
+        "start": 153.7,
+        "end": 156.2,
+        "text": "也可能缺乏动力"
+      },
+      {
+        "start": 156.2,
+        "end": 158.066,
+        "text": "将出色的想法付诸实践。"
+      },
+      {
+        "start": 159.3,
+        "end": 161.066,
+        "text": "监控评价者通过理性观察"
+      },
+      {
+        "start": 161.066,
+        "end": 162.866,
+        "text": "为团队作出贡献。"
+      },
+      {
+        "start": 163.566,
+        "end": 166.5,
+        "text": "他们擅长公平、准确地评估各种选择。"
+      },
+      {
+        "start": 167.3,
+        "end": 168.966,
+        "text": "但有时可能"
+      },
+      {
+        "start": 168.966,
+        "end": 171.2,
+        "text": "缺乏感染力，且过于挑剔。"
+      },
+      {
+        "start": 173.266,
+        "end": 175.533,
+        "text": "专家凭借自己在特定领域的"
+      },
+      {
+        "start": 175.666,
+        "end": 178.066,
+        "text": "深厚知识作出贡献。"
+      },
+      {
+        "start": 178.8,
+        "end": 180.866,
+        "text": "但他们的贡献范围"
+      },
+      {
+        "start": 180.866,
+        "end": 183.0,
+        "text": "可能比较狭窄，"
+      },
+      {
+        "start": 183.133,
+        "end": 185.366,
+        "text": "也可能过分关注技术细节。"
+      },
+      {
+        "start": 186.6,
+        "end": 190.066,
+        "text": "社交导向型角色有助于把想法和人联系起来。"
+      },
+      {
+        "start": 190.966,
+        "end": 191.866,
+        "text": "协调者、"
+      },
+      {
+        "start": 192.166,
+        "end": 193.866,
+        "text": "团队协作者和资源调查者"
+      },
+      {
+        "start": 193.866,
+        "end": 196.5,
+        "text": "都属于这一类。"
+      },
+      {
+        "start": 198.166,
+        "end": 200.533,
+        "text": "协调者的优势在于"
+      },
+      {
+        "start": 200.533,
+        "end": 202.933,
+        "text": "能够清晰地把握目标。"
+      },
+      {
+        "start": 203.7,
+        "end": 205.4,
+        "text": "他们往往是出色的领导者，"
+      },
+      {
+        "start": 205.4,
+        "end": 208.733,
+        "text": "也善于委派任务。不过，"
+      },
+      {
+        "start": 209.066,
+        "end": 212.266,
+        "text": "他们可能被认为善于操控、逃避工作，"
+      },
+      {
+        "start": 212.266,
+        "end": 215.0,
+        "text": "因为有时会把自己应做的工作推给别人。"
+      },
+      {
+        "start": 216.6,
+        "end": 219.9,
+        "text": "团队协作者帮助团队顺畅运作，"
+      },
+      {
+        "start": 219.9,
+        "end": 222.266,
+        "text": "善于缓和冲突，"
+      },
+      {
+        "start": 222.266,
+        "end": 223.066,
+        "text": "避免正面冲突。"
+      },
+      {
+        "start": 224.1,
+        "end": 226.8,
+        "text": "他们通常善于合作、细心，"
+      },
+      {
+        "start": 227.166,
+        "end": 229.4,
+        "text": "善于体察他人，也懂得圆融沟通。"
+      },
+      {
+        "start": 230.666,
+        "end": 233.566,
+        "text": "但有时可能过度回避"
+      },
+      {
+        "start": 233.566,
+        "end": 236.366,
+        "text": "冲突，显得有些犹豫不决。"
+      },
+      {
+        "start": 238.7,
+        "end": 240.733,
+        "text": "资源调查者通过探索精神"
+      },
+      {
+        "start": 240.733,
+        "end": 242.533,
+        "text": "为团队作出贡献，"
+      },
+      {
+        "start": 242.966,
+        "end": 244.933,
+        "text": "他们外向而热情。"
+      },
+      {
+        "start": 245.7,
+        "end": 246.933,
+        "text": "他们喜欢探索"
+      },
+      {
+        "start": 247.266,
+        "end": 249.3,
+        "text": "机会并拓展人脉。"
+      },
+      {
+        "start": 250.333,
+        "end": 253.566,
+        "text": "但有时可能过于乐观，"
+      },
+      {
+        "start": 253.566,
+        "end": 255.6,
+        "text": "很快对项目失去兴趣。"
+      },
+      {
+        "start": 256.933,
+        "end": 260.2,
+        "text": "总的来说，贝尔宾模型有助于更好地"
+      },
+      {
+        "start": 260.366,
+        "end": 261.866,
+        "text": "理解团队动态，"
+      },
+      {
+        "start": 261.966,
+        "end": 264.166,
+        "text": "发挥每个人的"
+      },
+      {
+        "start": 264.166,
+        "end": 266.466,
+        "text": "优势，同时管理其不足。"
+      },
+      {
+        "start": 267.5,
+        "end": 270.566,
+        "text": "这能让团队向目标再迈进一步。"
+      }
+    ],
+    "TH": [
+      {
+        "start": 7.266,
+        "end": 8.933,
+        "text": "วันนี้คือวันที่คุณจะเริ่มต้น"
+      },
+      {
+        "start": 8.933,
+        "end": 10.8,
+        "text": "โครงการใหม่ พร้อมทีมชุดใหม่"
+      },
+      {
+        "start": 11.3,
+        "end": 13.166,
+        "text": "แต่จะทำให้คนหลากหลายเหล่านี้"
+      },
+      {
+        "start": 13.166,
+        "end": 15.266,
+        "text": "ทำงานร่วมกันอย่างมีประสิทธิภาพได้อย่างไร"
+      },
+      {
+        "start": 16.533,
+        "end": 19.133,
+        "text": "จะรู้ได้อย่างไรว่าพวกเขาทำงานแบบไหน"
+      },
+      {
+        "start": 19.266,
+        "end": 21.0,
+        "text": "และจะระบุ"
+      },
+      {
+        "start": 21.0,
+        "end": 22.133,
+        "text": "จุดแข็งกับจุดอ่อนของพวกเขาได้อย่างไร"
+      },
+      {
+        "start": 25.366,
+        "end": 26.566,
+        "text": "เพื่อหาคำตอบให้คำถามเหล่านี้"
+      },
+      {
+        "start": 26.966,
+        "end": 29.066,
+        "text": "เมอริดิธ เบลบินพัฒนาแบบจำลองขึ้นมา"
+      },
+      {
+        "start": 29.066,
+        "end": 31.466,
+        "text": "เพื่อประเมินพฤติกรรมของแต่ละคนในทีม"
+      },
+      {
+        "start": 32.266,
+        "end": 34.333,
+        "text": "แบบจำลองนี้อธิบายว่าแต่ละบทบาท"
+      },
+      {
+        "start": 34.333,
+        "end": 36.3,
+        "text": "มีจุดแข็งและจุดอ่อนแตกต่างกัน"
+      },
+      {
+        "start": 36.4,
+        "end": 38.866,
+        "text": "ซึ่งส่งผลต่อประสิทธิภาพของทีม"
+      },
+      {
+        "start": 39.866,
+        "end": 41.9,
+        "text": "เบลบินกล่าวว่าทีมที่มีประสิทธิผล"
+      },
+      {
+        "start": 41.9,
+        "end": 44.133,
+        "text": "ต้องมีบทบาททั้งเก้าครบถ้วน"
+      },
+      {
+        "start": 45.166,
+        "end": 47.6,
+        "text": "แต่นั่นไม่ได้หมายความว่าทีม"
+      },
+      {
+        "start": 47.6,
+        "end": 49.333,
+        "text": "ต้องมีสมาชิกเก้าคนเสมอไป"
+      },
+      {
+        "start": 50.3,
+        "end": 52.333,
+        "text": "คนส่วนใหญ่รับสองหรือสามบทบาท"
+      },
+      {
+        "start": 52.333,
+        "end": 53.933,
+        "text": "บางบทบาทเป็นบทบาทที่ชอบ"
+      },
+      {
+        "start": 54.4,
+        "end": 56.2,
+        "text": "บางบทบาทพอทำได้ หรือชอบน้อยที่สุด"
+      },
+      {
+        "start": 56.5,
+        "end": 58.366,
+        "text": "ทั้งหมดนี้ควรนำมา"
+      },
+      {
+        "start": 58.466,
+        "end": 60.333,
+        "text": "พิจารณาเมื่อจัดตั้งทีม"
+      },
+      {
+        "start": 61.2,
+        "end": 63.166,
+        "text": "มาดูแบบจำลองให้ลึกขึ้น"
+      },
+      {
+        "start": 64.0,
+        "end": 66.0,
+        "text": "บทบาททีมของเบลบินแบ่งได้"
+      },
+      {
+        "start": 66.0,
+        "end": 67.7,
+        "text": "เป็นแนวโน้มหลักสามด้าน"
+      },
+      {
+        "start": 68.666,
+        "end": 70.466,
+        "text": "ได้แก่บทบาทที่เน้นการลงมือทำ"
+      },
+      {
+        "start": 70.766,
+        "end": 73.566,
+        "text": "บทบาทด้านความคิด และบทบาทด้านสังคม"
+      },
+      {
+        "start": 75.266,
+        "end": 78.2,
+        "text": "บทบาทด้านการลงมือทำมุ่งพัฒนาทีม"
+      },
+      {
+        "start": 78.5,
+        "end": 79.966,
+        "text": "นำแนวคิดไปปฏิบัติ"
+      },
+      {
+        "start": 80.166,
+        "end": 81.5,
+        "text": "และทำงานให้สำเร็จ"
+      },
+      {
+        "start": 82.5,
+        "end": 84.0,
+        "text": "ผู้ผลักดัน ผู้ปฏิบัติ"
+      },
+      {
+        "start": 84.066,
+        "end": 87.2,
+        "text": "และผู้ทำงานให้สมบูรณ์อยู่ในกลุ่มนี้"
+      },
+      {
+        "start": 88.933,
+        "end": 90.8,
+        "text": "ผู้ผลักดันเป็นคนกระตือรือร้น"
+      },
+      {
+        "start": 90.8,
+        "end": 92.366,
+        "text": "ชอบตั้งคำถามกับวิธีปฏิบัติเดิม"
+      },
+      {
+        "start": 92.566,
+        "end": 94.9,
+        "text": "อาจทำให้คนอื่นหงุดหงิด แต่เก่งแก้ปัญหา"
+      },
+      {
+        "start": 95.866,
+        "end": 98.2,
+        "text": "อย่างไรก็ตาม พวกเขาอาจถูกยั่วยุได้ง่าย"
+      },
+      {
+        "start": 98.2,
+        "end": 100.4,
+        "text": "และสื่อสารกับผู้อื่นอย่างก้าวร้าว"
+      },
+      {
+        "start": 101.9,
+        "end": 104.533,
+        "text": "จุดแข็งของผู้ปฏิบัติคือการนำ"
+      },
+      {
+        "start": 104.533,
+        "end": 107.266,
+        "text": "แนวคิดของเพื่อนร่วมงานไปลงมือทำ"
+      },
+      {
+        "start": 108.133,
+        "end": 110.7,
+        "text": "โดยทั่วไปพวกเขาทำงานมีประสิทธิภาพ เป็นระบบ"
+      },
+      {
+        "start": 111.133,
+        "end": 112.966,
+        "text": "ไว้ใจได้และเน้นผลในทางปฏิบัติ"
+      },
+      {
+        "start": 114.1,
+        "end": 116.533,
+        "text": "แต่อาจยืดหยุ่นน้อยไปบ้าง"
+      },
+      {
+        "start": 116.533,
+        "end": 118.466,
+        "text": "และปิดกั้นความคิดใหม่ในบางครั้ง"
+      },
+      {
+        "start": 119.533,
+        "end": 122.3,
+        "text": "ผู้ทำงานให้สมบูรณ์จะตรวจให้แน่ใจว่า"
+      },
+      {
+        "start": 122.3,
+        "end": 125.066,
+        "text": "ทุกรายละเอียดของโครงการถูกต้อง"
+      },
+      {
+        "start": 125.766,
+        "end": 128.7,
+        "text": "จุดอ่อนที่ยอมรับได้คือความกังวลมากเกินไป"
+      },
+      {
+        "start": 128.766,
+        "end": 131.566,
+        "text": "และไม่ค่อยเต็มใจมอบหมายงาน"
+      },
+      {
+        "start": 131.666,
+        "end": 132.466,
+        "text": "ให้ผู้อื่น"
+      },
+      {
+        "start": 134.0,
+        "end": 136.1,
+        "text": "บทบาทด้านความคิดมุ่งเน้น"
+      },
+      {
+        "start": 136.1,
+        "end": 138.766,
+        "text": "ความเชี่ยวชาญทางเทคนิคและการวิเคราะห์"
+      },
+      {
+        "start": 139.7,
+        "end": 142.5,
+        "text": "นักคิดสร้างสรรค์ ผู้ประเมินและติดตาม"
+      },
+      {
+        "start": 142.5,
+        "end": 144.866,
+        "text": "และผู้เชี่ยวชาญอยู่ในกลุ่มนี้"
+      },
+      {
+        "start": 146.366,
+        "end": 147.966,
+        "text": "นักคิดสร้างสรรค์เสนอ"
+      },
+      {
+        "start": 148.1,
+        "end": 149.8,
+        "text": "แนวทางแก้ไขและแนวคิดใหม่ ๆ"
+      },
+      {
+        "start": 150.966,
+        "end": 153.666,
+        "text": "แต่อาจมองข้ามรายละเอียดปลีกย่อย"
+      },
+      {
+        "start": 153.7,
+        "end": 156.2,
+        "text": "และขาดแรงจูงใจ"
+      },
+      {
+        "start": 156.2,
+        "end": 158.066,
+        "text": "ที่จะทำให้แนวคิดยอดเยี่ยมเกิดขึ้นจริง"
+      },
+      {
+        "start": 159.3,
+        "end": 161.066,
+        "text": "ผู้ประเมินและติดตามช่วยทีมด้วย"
+      },
+      {
+        "start": 161.066,
+        "end": 162.866,
+        "text": "การสังเกตอย่างมีเหตุผล"
+      },
+      {
+        "start": 163.566,
+        "end": 166.5,
+        "text": "พวกเขาประเมินทางเลือกได้อย่างเป็นธรรมและแม่นยำ"
+      },
+      {
+        "start": 167.3,
+        "end": 168.966,
+        "text": "แต่บางครั้งอาจ"
+      },
+      {
+        "start": 168.966,
+        "end": 171.2,
+        "text": "สร้างแรงบันดาลใจให้ผู้อื่นได้ไม่มากและวิจารณ์มากเกินไป"
+      },
+      {
+        "start": 173.266,
+        "end": 175.533,
+        "text": "ผู้เชี่ยวชาญมีส่วนช่วยด้วยความรู้"
+      },
+      {
+        "start": 175.666,
+        "end": 178.066,
+        "text": "เชิงลึกในสาขาเฉพาะ"
+      },
+      {
+        "start": 178.8,
+        "end": 180.866,
+        "text": "ข้อจำกัดคือพวกเขาอาจช่วยได้"
+      },
+      {
+        "start": 180.866,
+        "end": 183.0,
+        "text": "เพียงในขอบเขตที่แคบ"
+      },
+      {
+        "start": 183.133,
+        "end": 185.366,
+        "text": "และอาจหมกมุ่นกับรายละเอียดทางเทคนิค"
+      },
+      {
+        "start": 186.6,
+        "end": 190.066,
+        "text": "บทบาทด้านสังคมช่วยเชื่อมแนวคิดกับผู้คน"
+      },
+      {
+        "start": 190.966,
+        "end": 191.866,
+        "text": "ผู้ประสานงาน"
+      },
+      {
+        "start": 192.166,
+        "end": 193.866,
+        "text": "ผู้ทำงานเป็นทีม และผู้แสวงหาแหล่งทรัพยากร"
+      },
+      {
+        "start": 193.866,
+        "end": 196.5,
+        "text": "อยู่ในกลุ่มนี้"
+      },
+      {
+        "start": 198.166,
+        "end": 200.533,
+        "text": "ผู้ประสานงานเป็นกำลังสำคัญ เพราะมี"
+      },
+      {
+        "start": 200.533,
+        "end": 202.933,
+        "text": "ความสามารถในการมองเห็นเป้าหมายชัดเจน"
+      },
+      {
+        "start": 203.7,
+        "end": 205.4,
+        "text": "พวกเขาเป็นผู้นำที่ดี"
+      },
+      {
+        "start": 205.4,
+        "end": 208.733,
+        "text": "และมอบหมายงานได้ยอดเยี่ยม แต่"
+      },
+      {
+        "start": 209.066,
+        "end": 212.266,
+        "text": "อาจถูกมองว่าชอบควบคุมและไม่ค่อยทำงาน"
+      },
+      {
+        "start": 212.266,
+        "end": 215.0,
+        "text": "เพราะบางครั้งผลักภาระงานของตนให้ผู้อื่น"
+      },
+      {
+        "start": 216.6,
+        "end": 219.9,
+        "text": "ผู้ทำงานเป็นทีมช่วยให้ทีมทำงานราบรื่น"
+      },
+      {
+        "start": 219.9,
+        "end": 222.266,
+        "text": "โดยคลี่คลายความขัดแย้ง"
+      },
+      {
+        "start": 222.266,
+        "end": 223.066,
+        "text": "โดยไม่เผชิญหน้า"
+      },
+      {
+        "start": 224.1,
+        "end": 226.8,
+        "text": "โดยทั่วไปพวกเขาร่วมมือดี เอาใจใส่"
+      },
+      {
+        "start": 227.166,
+        "end": 229.4,
+        "text": "เข้าใจความรู้สึกผู้อื่นและรู้จักพูดอย่างมีชั้นเชิง"
+      },
+      {
+        "start": 230.666,
+        "end": 233.566,
+        "text": "แต่อาจหลีกเลี่ยง"
+      },
+      {
+        "start": 233.566,
+        "end": 236.366,
+        "text": "การเผชิญหน้ามากเกินไปและลังเล"
+      },
+      {
+        "start": 238.7,
+        "end": 240.733,
+        "text": "ผู้แสวงหาแหล่งทรัพยากรช่วยทีมด้วย"
+      },
+      {
+        "start": 240.733,
+        "end": 242.533,
+        "text": "ความชอบสำรวจ"
+      },
+      {
+        "start": 242.966,
+        "end": 244.933,
+        "text": "ความเป็นมิตรและกระตือรือร้น"
+      },
+      {
+        "start": 245.7,
+        "end": 246.933,
+        "text": "พวกเขาชอบสำรวจ"
+      },
+      {
+        "start": 247.266,
+        "end": 249.3,
+        "text": "โอกาสและสร้างเครือข่าย"
+      },
+      {
+        "start": 250.333,
+        "end": 253.566,
+        "text": "แต่อาจมองโลกในแง่ดีเกินไป"
+      },
+      {
+        "start": 253.566,
+        "end": 255.6,
+        "text": "และหมดความสนใจในโครงการอย่างรวดเร็ว"
+      },
+      {
+        "start": 256.933,
+        "end": 260.2,
+        "text": "โดยสรุป แบบจำลองของเบลบินช่วยให้เข้าใจ"
+      },
+      {
+        "start": 260.366,
+        "end": 261.866,
+        "text": "พลวัตของทีมได้ดีขึ้น"
+      },
+      {
+        "start": 261.966,
+        "end": 264.166,
+        "text": "และนำจุดแข็งของแต่ละคนมาใช้"
+      },
+      {
+        "start": 264.166,
+        "end": 266.466,
+        "text": "พร้อมจัดการจุดอ่อนของพวกเขา"
+      },
+      {
+        "start": 267.5,
+        "end": 270.566,
+        "text": "สิ่งนี้ช่วยให้ทีมเข้าใกล้การบรรลุเป้าหมายมากขึ้น"
+      }
+    ],
+    "FR": [
+      {
+        "start": 7.266,
+        "end": 8.933,
+        "text": "Aujourd’hui, vous commencez"
+      },
+      {
+        "start": 8.933,
+        "end": 10.8,
+        "text": "un nouveau projet avec une nouvelle équipe."
+      },
+      {
+        "start": 11.3,
+        "end": 13.166,
+        "text": "Mais comment transformer ces profils variés"
+      },
+      {
+        "start": 13.166,
+        "end": 15.266,
+        "text": "en une équipe qui fonctionne efficacement ?"
+      },
+      {
+        "start": 16.533,
+        "end": 19.133,
+        "text": "Comment prévoir leur façon de travailler ?"
+      },
+      {
+        "start": 19.266,
+        "end": 21.0,
+        "text": "Et comment repérer"
+      },
+      {
+        "start": 21.0,
+        "end": 22.133,
+        "text": "leurs forces et leurs faiblesses ?"
+      },
+      {
+        "start": 25.366,
+        "end": 26.566,
+        "text": "Pour répondre à ces questions,"
+      },
+      {
+        "start": 26.966,
+        "end": 29.066,
+        "text": "Meredith Belbin a élaboré un modèle"
+      },
+      {
+        "start": 29.066,
+        "end": 31.466,
+        "text": "qui évalue les comportements individuels en équipe."
+      },
+      {
+        "start": 32.266,
+        "end": 34.333,
+        "text": "Ce modèle montre que chaque rôle"
+      },
+      {
+        "start": 34.333,
+        "end": 36.3,
+        "text": "possède ses forces et ses faiblesses,"
+      },
+      {
+        "start": 36.4,
+        "end": 38.866,
+        "text": "qui peuvent influer sur la performance de l’équipe."
+      },
+      {
+        "start": 39.866,
+        "end": 41.9,
+        "text": "Selon Belbin, une équipe efficace"
+      },
+      {
+        "start": 41.9,
+        "end": 44.133,
+        "text": "mobilise les neuf rôles."
+      },
+      {
+        "start": 45.166,
+        "end": 47.6,
+        "text": "Cela ne signifie toutefois pas"
+      },
+      {
+        "start": 47.6,
+        "end": 49.333,
+        "text": "qu’il faut toujours neuf personnes."
+      },
+      {
+        "start": 50.3,
+        "end": 52.333,
+        "text": "La plupart des gens assument deux ou trois rôles."
+      },
+      {
+        "start": 52.333,
+        "end": 53.933,
+        "text": "Certains ont leur préférence,"
+      },
+      {
+        "start": 54.4,
+        "end": 56.2,
+        "text": "d’autres leur conviennent ou les attirent moins."
+      },
+      {
+        "start": 56.5,
+        "end": 58.366,
+        "text": "Tous ces éléments doivent être pris"
+      },
+      {
+        "start": 58.466,
+        "end": 60.333,
+        "text": "en compte lors de la constitution d’une équipe."
+      },
+      {
+        "start": 61.2,
+        "end": 63.166,
+        "text": "Examinons le modèle de plus près."
+      },
+      {
+        "start": 64.0,
+        "end": 66.0,
+        "text": "Les rôles de Belbin se répartissent"
+      },
+      {
+        "start": 66.0,
+        "end": 67.7,
+        "text": "en trois grandes orientations :"
+      },
+      {
+        "start": 68.666,
+        "end": 70.466,
+        "text": "les rôles d’action,"
+      },
+      {
+        "start": 70.766,
+        "end": 73.566,
+        "text": "les rôles de réflexion et les rôles sociaux."
+      },
+      {
+        "start": 75.266,
+        "end": 78.2,
+        "text": "Les rôles d’action visent à améliorer l’équipe,"
+      },
+      {
+        "start": 78.5,
+        "end": 79.966,
+        "text": "à mettre les idées en pratique"
+      },
+      {
+        "start": 80.166,
+        "end": 81.5,
+        "text": "et à accomplir les tâches."
+      },
+      {
+        "start": 82.5,
+        "end": 84.0,
+        "text": "Les propulseurs et les réalisateurs,"
+      },
+      {
+        "start": 84.066,
+        "end": 87.2,
+        "text": "ainsi que les perfectionneurs, en font partie."
+      },
+      {
+        "start": 88.933,
+        "end": 90.8,
+        "text": "Les propulseurs sont dynamiques."
+      },
+      {
+        "start": 90.8,
+        "end": 92.366,
+        "text": "Ils aiment remettre les normes en question,"
+      },
+      {
+        "start": 92.566,
+        "end": 94.9,
+        "text": "peuvent irriter les autres et savent résoudre les problèmes."
+      },
+      {
+        "start": 95.866,
+        "end": 98.2,
+        "text": "Cependant, ils peuvent s’emporter facilement"
+      },
+      {
+        "start": 98.2,
+        "end": 100.4,
+        "text": "et communiquer de façon agressive."
+      },
+      {
+        "start": 101.9,
+        "end": 104.533,
+        "text": "La force du réalisateur est de reprendre"
+      },
+      {
+        "start": 104.533,
+        "end": 107.266,
+        "text": "les idées de ses collègues pour les concrétiser."
+      },
+      {
+        "start": 108.133,
+        "end": 110.7,
+        "text": "Il est généralement efficace et organisé,"
+      },
+      {
+        "start": 111.133,
+        "end": 112.966,
+        "text": "fiable et pragmatique."
+      },
+      {
+        "start": 114.1,
+        "end": 116.533,
+        "text": "Mais il peut manquer un peu de souplesse"
+      },
+      {
+        "start": 116.533,
+        "end": 118.466,
+        "text": "et se montrer fermé aux idées nouvelles."
+      },
+      {
+        "start": 119.533,
+        "end": 122.3,
+        "text": "Le perfectionneur veille à ce que"
+      },
+      {
+        "start": 122.3,
+        "end": 125.066,
+        "text": "chaque détail du projet soit impeccable."
+      },
+      {
+        "start": 125.766,
+        "end": 128.7,
+        "text": "Ses faiblesses acceptables incluent une inquiétude excessive"
+      },
+      {
+        "start": 128.766,
+        "end": 131.566,
+        "text": "et une réticence à déléguer"
+      },
+      {
+        "start": 131.666,
+        "end": 132.466,
+        "text": "les tâches."
+      },
+      {
+        "start": 134.0,
+        "end": 136.1,
+        "text": "Les rôles de réflexion mettent l’accent sur"
+      },
+      {
+        "start": 136.1,
+        "end": 138.766,
+        "text": "l’expertise technique et l’analyse."
+      },
+      {
+        "start": 139.7,
+        "end": 142.5,
+        "text": "Les concepteurs, les évaluateurs"
+      },
+      {
+        "start": 142.5,
+        "end": 144.866,
+        "text": "et les experts en font partie."
+      },
+      {
+        "start": 146.366,
+        "end": 147.966,
+        "text": "Le concepteur apporte des solutions créatives"
+      },
+      {
+        "start": 148.1,
+        "end": 149.8,
+        "text": "et des idées novatrices."
+      },
+      {
+        "start": 150.966,
+        "end": 153.666,
+        "text": "Mais il peut négliger les détails"
+      },
+      {
+        "start": 153.7,
+        "end": 156.2,
+        "text": "et manquer de motivation"
+      },
+      {
+        "start": 156.2,
+        "end": 158.066,
+        "text": "pour concrétiser ses idées brillantes."
+      },
+      {
+        "start": 159.3,
+        "end": 161.066,
+        "text": "L’évaluateur contribue à l’équipe"
+      },
+      {
+        "start": 161.066,
+        "end": 162.866,
+        "text": "par son regard rationnel."
+      },
+      {
+        "start": 163.566,
+        "end": 166.5,
+        "text": "Il sait juger les options avec équité et précision."
+      },
+      {
+        "start": 167.3,
+        "end": 168.966,
+        "text": "Mais il peut parfois peiner à motiver les autres"
+      },
+      {
+        "start": 168.966,
+        "end": 171.2,
+        "text": "et se montrer trop critique."
+      },
+      {
+        "start": 173.266,
+        "end": 175.533,
+        "text": "L’expert contribue grâce à ses connaissances"
+      },
+      {
+        "start": 175.666,
+        "end": 178.066,
+        "text": "approfondies dans un domaine précis."
+      },
+      {
+        "start": 178.8,
+        "end": 180.866,
+        "text": "Il risque toutefois de n’apporter"
+      },
+      {
+        "start": 180.866,
+        "end": 183.0,
+        "text": "qu’une contribution limitée"
+      },
+      {
+        "start": 183.133,
+        "end": 185.366,
+        "text": "et de s’attarder sur les détails techniques."
+      },
+      {
+        "start": 186.6,
+        "end": 190.066,
+        "text": "Les rôles sociaux rapprochent les idées et les personnes."
+      },
+      {
+        "start": 190.966,
+        "end": 191.866,
+        "text": "Les coordinateurs,"
+      },
+      {
+        "start": 192.166,
+        "end": 193.866,
+        "text": "les équipiers et les explorateurs de ressources"
+      },
+      {
+        "start": 193.866,
+        "end": 196.5,
+        "text": "en font partie."
+      },
+      {
+        "start": 198.166,
+        "end": 200.533,
+        "text": "Le coordinateur est un atout : il sait"
+      },
+      {
+        "start": 200.533,
+        "end": 202.933,
+        "text": "visualiser clairement les objectifs."
+      },
+      {
+        "start": 203.7,
+        "end": 205.4,
+        "text": "Il fait un excellent chef d’équipe"
+      },
+      {
+        "start": 205.4,
+        "end": 208.733,
+        "text": "et délègue très bien. Cependant,"
+      },
+      {
+        "start": 209.066,
+        "end": 212.266,
+        "text": "il peut sembler manipulateur et peu travailleur"
+      },
+      {
+        "start": 212.266,
+        "end": 215.0,
+        "text": "car il lui arrive de confier sa part du travail aux autres."
+      },
+      {
+        "start": 216.6,
+        "end": 219.9,
+        "text": "L’équipier contribue au bon fonctionnement de l’équipe"
+      },
+      {
+        "start": 219.9,
+        "end": 222.266,
+        "text": "et sait apaiser les conflits"
+      },
+      {
+        "start": 222.266,
+        "end": 223.066,
+        "text": "sans confrontation."
+      },
+      {
+        "start": 224.1,
+        "end": 226.8,
+        "text": "Il est généralement coopératif, attentif,"
+      },
+      {
+        "start": 227.166,
+        "end": 229.4,
+        "text": "perspicace et diplomate."
+      },
+      {
+        "start": 230.666,
+        "end": 233.566,
+        "text": "Mais il peut chercher à tout prix à éviter"
+      },
+      {
+        "start": 233.566,
+        "end": 236.366,
+        "text": "les confrontations et se montrer indécis."
+      },
+      {
+        "start": 238.7,
+        "end": 240.733,
+        "text": "L’explorateur de ressources contribue"
+      },
+      {
+        "start": 240.733,
+        "end": 242.533,
+        "text": "par son goût de l’exploration,"
+      },
+      {
+        "start": 242.966,
+        "end": 244.933,
+        "text": "son ouverture et son enthousiasme."
+      },
+      {
+        "start": 245.7,
+        "end": 246.933,
+        "text": "Il aime explorer"
+      },
+      {
+        "start": 247.266,
+        "end": 249.3,
+        "text": "les possibilités et nouer des contacts."
+      },
+      {
+        "start": 250.333,
+        "end": 253.566,
+        "text": "Mais il peut être trop optimiste"
+      },
+      {
+        "start": 253.566,
+        "end": 255.6,
+        "text": "et se désintéresser rapidement des projets."
+      },
+      {
+        "start": 256.933,
+        "end": 260.2,
+        "text": "En résumé, le modèle de Belbin aide à mieux comprendre"
+      },
+      {
+        "start": 260.366,
+        "end": 261.866,
+        "text": "la dynamique de votre équipe,"
+      },
+      {
+        "start": 261.966,
+        "end": 264.166,
+        "text": "et à mobiliser les forces de chacun"
+      },
+      {
+        "start": 264.166,
+        "end": 266.466,
+        "text": "tout en gérant ses faiblesses."
+      },
+      {
+        "start": 267.5,
+        "end": 270.566,
+        "text": "Cela peut rapprocher votre équipe de son objectif."
+      }
+    ],
+    "ID": [
+      {
+        "start": 7.266,
+        "end": 8.933,
+        "text": "Hari ini adalah hari dimulainya proyek baru"
+      },
+      {
+        "start": 8.933,
+        "end": 10.8,
+        "text": "Dan Anda memiliki tim baru"
+      },
+      {
+        "start": 11.3,
+        "end": 13.166,
+        "text": "Namun, bagaimana mengubah kumpulan karakter ini"
+      },
+      {
+        "start": 13.166,
+        "end": 15.266,
+        "text": "menjadi tim yang bekerja dengan sangat kompak?"
+      },
+      {
+        "start": 16.533,
+        "end": 19.133,
+        "text": "Bagaimana mengetahui cara mereka akan bekerja"
+      },
+      {
+        "start": 19.266,
+        "end": 21.0,
+        "text": "Dan bagaimana mengenali"
+      },
+      {
+        "start": 21.0,
+        "end": 22.133,
+        "text": "kekuatan serta kelemahan mereka?"
+      },
+      {
+        "start": 25.366,
+        "end": 26.566,
+        "text": "Untuk menjawab pertanyaan-pertanyaan ini,"
+      },
+      {
+        "start": 26.966,
+        "end": 29.066,
+        "text": "Meredith Belbin mengembangkan sebuah model untuk"
+      },
+      {
+        "start": 29.066,
+        "end": 31.466,
+        "text": "menilai perilaku individu dalam tim"
+      },
+      {
+        "start": 32.266,
+        "end": 34.333,
+        "text": "Model ini menjelaskan bahwa setiap peran memiliki"
+      },
+      {
+        "start": 34.333,
+        "end": 36.3,
+        "text": "berbagai kekuatan dan kelemahan"
+      },
+      {
+        "start": 36.4,
+        "end": 38.866,
+        "text": "yang dapat memengaruhi produktivitas tim"
+      },
+      {
+        "start": 39.866,
+        "end": 41.9,
+        "text": "Menurut Belbin, tim yang efektif"
+      },
+      {
+        "start": 41.9,
+        "end": 44.133,
+        "text": "perlu menjalankan kesembilan peran tersebut"
+      },
+      {
+        "start": 45.166,
+        "end": 47.6,
+        "text": "Namun, bukan berarti sebuah tim"
+      },
+      {
+        "start": 47.6,
+        "end": 49.333,
+        "text": "selalu membutuhkan sembilan orang"
+      },
+      {
+        "start": 50.3,
+        "end": 52.333,
+        "text": "Kebanyakan orang menjalankan dua atau tiga"
+      },
+      {
+        "start": 52.333,
+        "end": 53.933,
+        "text": "peran yang dapat menjadi pilihan utama,"
+      },
+      {
+        "start": 54.4,
+        "end": 56.2,
+        "text": "peran yang bisa dijalankan atau yang paling tidak disukai."
+      },
+      {
+        "start": 56.5,
+        "end": 58.366,
+        "text": "Semua hal ini perlu dipertimbangkan"
+      },
+      {
+        "start": 58.466,
+        "end": 60.333,
+        "text": "ketika membentuk sebuah tim"
+      },
+      {
+        "start": 61.2,
+        "end": 63.166,
+        "text": "Mari kita bahas model ini lebih dalam"
+      },
+      {
+        "start": 64.0,
+        "end": 66.0,
+        "text": "Peran tim Belbin dapat dikelompokkan"
+      },
+      {
+        "start": 66.0,
+        "end": 67.7,
+        "text": "menjadi tiga orientasi yang berbeda"
+      },
+      {
+        "start": 68.666,
+        "end": 70.466,
+        "text": "Yaitu peran berorientasi tindakan,"
+      },
+      {
+        "start": 70.766,
+        "end": 73.566,
+        "text": "peran berpikir, dan peran berorientasi sosial"
+      },
+      {
+        "start": 75.266,
+        "end": 78.2,
+        "text": "Peran berorientasi tindakan berfokus pada peningkatan tim,"
+      },
+      {
+        "start": 78.5,
+        "end": 79.966,
+        "text": "mewujudkan gagasan menjadi tindakan,"
+      },
+      {
+        "start": 80.166,
+        "end": 81.5,
+        "text": "dan menyelesaikan tugas"
+      },
+      {
+        "start": 82.5,
+        "end": 84.0,
+        "text": "Pendorong dan pelaksana"
+      },
+      {
+        "start": 84.066,
+        "end": 87.2,
+        "text": "serta penyempurna termasuk dalam kelompok ini."
+      },
+      {
+        "start": 88.933,
+        "end": 90.8,
+        "text": "Pendorong adalah sosok yang dinamis."
+      },
+      {
+        "start": 90.8,
+        "end": 92.366,
+        "text": "Mereka suka mempertanyakan kebiasaan,"
+      },
+      {
+        "start": 92.566,
+        "end": 94.9,
+        "text": "kadang membuat orang kesal, dan senang memecahkan masalah."
+      },
+      {
+        "start": 95.866,
+        "end": 98.2,
+        "text": "Namun, mereka mudah terpancing"
+      },
+      {
+        "start": 98.2,
+        "end": 100.4,
+        "text": "serta dapat berkomunikasi secara agresif"
+      },
+      {
+        "start": 101.9,
+        "end": 104.533,
+        "text": "Kekuatan pelaksana adalah kemampuannya mengambil"
+      },
+      {
+        "start": 104.533,
+        "end": 107.266,
+        "text": "gagasan rekan kerja dan mewujudkannya"
+      },
+      {
+        "start": 108.133,
+        "end": 110.7,
+        "text": "Mereka biasanya efisien, teratur,"
+      },
+      {
+        "start": 111.133,
+        "end": 112.966,
+        "text": "dapat diandalkan, dan praktis"
+      },
+      {
+        "start": 114.1,
+        "end": 116.533,
+        "text": "Namun, terkadang mereka agak kaku"
+      },
+      {
+        "start": 116.533,
+        "end": 118.466,
+        "text": "dan berpikiran tertutup"
+      },
+      {
+        "start": 119.533,
+        "end": 122.3,
+        "text": "Penyempurna memastikan"
+      },
+      {
+        "start": 122.3,
+        "end": 125.066,
+        "text": "setiap detail proyek benar-benar tepat"
+      },
+      {
+        "start": 125.766,
+        "end": 128.7,
+        "text": "Kelemahan yang masih dapat dimaklumi antara lain"
+      },
+      {
+        "start": 128.766,
+        "end": 131.566,
+        "text": "terlalu khawatir dan enggan mendelegasikan"
+      },
+      {
+        "start": 131.666,
+        "end": 132.466,
+        "text": "tugas"
+      },
+      {
+        "start": 134.0,
+        "end": 136.1,
+        "text": "Peran berorientasi pemikiran berfokus pada"
+      },
+      {
+        "start": 136.1,
+        "end": 138.766,
+        "text": "keahlian teknis dan analisis"
+      },
+      {
+        "start": 139.7,
+        "end": 142.5,
+        "text": "Penggagas, penilai, dan"
+      },
+      {
+        "start": 142.5,
+        "end": 144.866,
+        "text": "spesialis termasuk dalam kelompok ini."
+      },
+      {
+        "start": 146.366,
+        "end": 147.966,
+        "text": "Penggagas menawarkan solusi kreatif"
+      },
+      {
+        "start": 148.1,
+        "end": 149.8,
+        "text": "dan gagasan inovatif."
+      },
+      {
+        "start": 150.966,
+        "end": 153.666,
+        "text": "Namun, mereka cenderung mengabaikan"
+      },
+      {
+        "start": 153.7,
+        "end": 156.2,
+        "text": "hal-hal kecil dan kurang termotivasi"
+      },
+      {
+        "start": 156.2,
+        "end": 158.066,
+        "text": "untuk mewujudkan gagasan cemerlang mereka"
+      },
+      {
+        "start": 159.3,
+        "end": 161.066,
+        "text": "Penilai membantu tim"
+      },
+      {
+        "start": 161.066,
+        "end": 162.866,
+        "text": "dengan menjadi pengamat yang logis"
+      },
+      {
+        "start": 163.566,
+        "end": 166.5,
+        "text": "Mereka piawai menilai berbagai pilihan secara adil dan akurat"
+      },
+      {
+        "start": 167.3,
+        "end": 168.966,
+        "text": "Namun, terkadang mereka kurang menginspirasi"
+      },
+      {
+        "start": 168.966,
+        "end": 171.2,
+        "text": "dan terlalu kritis"
+      },
+      {
+        "start": 173.266,
+        "end": 175.533,
+        "text": "Spesialis berkontribusi melalui"
+      },
+      {
+        "start": 175.666,
+        "end": 178.066,
+        "text": "pengetahuan mendalam di bidang tertentu"
+      },
+      {
+        "start": 178.8,
+        "end": 180.866,
+        "text": "Kekurangannya, kontribusi mereka mungkin"
+      },
+      {
+        "start": 180.866,
+        "end": 183.0,
+        "text": "hanya terbatas pada bidang yang sempit"
+      },
+      {
+        "start": 183.133,
+        "end": 185.366,
+        "text": "dan mereka dapat terlalu terpaku pada hal teknis"
+      },
+      {
+        "start": 186.6,
+        "end": 190.066,
+        "text": "Peran berorientasi sosial menyatukan gagasan dan orang"
+      },
+      {
+        "start": 190.966,
+        "end": 191.866,
+        "text": "Koordinator,"
+      },
+      {
+        "start": 192.166,
+        "end": 193.866,
+        "text": "pembangun kerja sama tim, dan pencari sumber daya"
+      },
+      {
+        "start": 193.866,
+        "end": 196.5,
+        "text": "termasuk dalam orientasi ini"
+      },
+      {
+        "start": 198.166,
+        "end": 200.533,
+        "text": "Kekuatan koordinator terletak pada"
+      },
+      {
+        "start": 200.533,
+        "end": 202.933,
+        "text": "kemampuan membayangkan tujuan dengan jelas"
+      },
+      {
+        "start": 203.7,
+        "end": 205.4,
+        "text": "Mereka dapat menjadi pemimpin yang baik dan"
+      },
+      {
+        "start": 205.4,
+        "end": 208.733,
+        "text": "piawai mendelegasikan tugas. Namun,"
+      },
+      {
+        "start": 209.066,
+        "end": 212.266,
+        "text": "mereka bisa dianggap manipulatif dan malas"
+      },
+      {
+        "start": 212.266,
+        "end": 215.0,
+        "text": "karena terkadang melimpahkan tugas sendiri kepada orang lain."
+      },
+      {
+        "start": 216.6,
+        "end": 219.9,
+        "text": "Pembangun kerja sama tim memperlancar kerja tim karena"
+      },
+      {
+        "start": 219.9,
+        "end": 222.266,
+        "text": "mereka mampu meredakan konflik tanpa"
+      },
+      {
+        "start": 222.266,
+        "end": 223.066,
+        "text": "konfrontasi"
+      },
+      {
+        "start": 224.1,
+        "end": 226.8,
+        "text": "Biasanya mereka kooperatif, penuh perhatian,"
+      },
+      {
+        "start": 227.166,
+        "end": 229.4,
+        "text": "peka, dan diplomatis"
+      },
+      {
+        "start": 230.666,
+        "end": 233.566,
+        "text": "Namun, terkadang mereka terlalu menghindari"
+      },
+      {
+        "start": 233.566,
+        "end": 236.366,
+        "text": "konfrontasi dan agak sulit mengambil keputusan"
+      },
+      {
+        "start": 238.7,
+        "end": 240.733,
+        "text": "Pencari sumber daya membantu tim"
+      },
+      {
+        "start": 240.733,
+        "end": 242.533,
+        "text": "dengan sikap eksploratif,"
+      },
+      {
+        "start": 242.966,
+        "end": 244.933,
+        "text": "terbuka, dan antusias"
+      },
+      {
+        "start": 245.7,
+        "end": 246.933,
+        "text": "Mereka senang menjajaki"
+      },
+      {
+        "start": 247.266,
+        "end": 249.3,
+        "text": "peluang dan membangun relasi"
+      },
+      {
+        "start": 250.333,
+        "end": 253.566,
+        "text": "Namun, terkadang mereka terlalu optimistis dan"
+      },
+      {
+        "start": 253.566,
+        "end": 255.6,
+        "text": "cepat kehilangan minat terhadap proyek"
+      },
+      {
+        "start": 256.933,
+        "end": 260.2,
+        "text": "Kesimpulannya, model Belbin dapat membantu kita"
+      },
+      {
+        "start": 260.366,
+        "end": 261.866,
+        "text": "memahami dinamika tim dengan lebih baik"
+      },
+      {
+        "start": 261.966,
+        "end": 264.166,
+        "text": "dan memanfaatkan kekuatan setiap individu"
+      },
+      {
+        "start": 264.166,
+        "end": 266.466,
+        "text": "serta mengelola kelemahan mereka"
+      },
+      {
+        "start": 267.5,
+        "end": 270.566,
+        "text": "Dengan begitu, tim Anda selangkah lebih dekat ke tujuannya."
+      }
+    ],
+    "LAO": [
+      {
+        "start": 7.266,
+        "end": 8.933,
+        "text": "ມື້ນີ້ທ່ານເລີ່ມໂຄງການໃໝ່"
+      },
+      {
+        "start": 8.933,
+        "end": 10.8,
+        "text": "ແລະມີທີມງານໃໝ່"
+      },
+      {
+        "start": 11.3,
+        "end": 13.166,
+        "text": "ຈະເຮັດແນວໃດໃຫ້ຄົນທີ່ຕ່າງນິໄສກັນ"
+      },
+      {
+        "start": 13.166,
+        "end": 15.266,
+        "text": "ຮ່ວມງານກັນໄດ້ຢ່າງລາບລື່ນ?"
+      },
+      {
+        "start": 16.533,
+        "end": 19.133,
+        "text": "ທ່ານຈະຮູ້ໄດ້ແນວໃດວ່າແຕ່ລະຄົນຈະເຮັດວຽກແນວໃດ?"
+      },
+      {
+        "start": 19.266,
+        "end": 21.0,
+        "text": "ແລ້ວຈະຮູ້ຈັກຈຸດແຂງ"
+      },
+      {
+        "start": 21.0,
+        "end": 22.133,
+        "text": "ແລະຈຸດອ່ອນຂອງເຂົາເຈົ້າໄດ້ແນວໃດ?"
+      },
+      {
+        "start": 25.366,
+        "end": 26.566,
+        "text": "ເພື່ອຕອບຄໍາຖາມເຫຼົ່ານີ້"
+      },
+      {
+        "start": 26.966,
+        "end": 29.066,
+        "text": "Meredith Belbin ໄດ້ພັດທະນາແບບຈຳລອງ"
+      },
+      {
+        "start": 29.066,
+        "end": 31.466,
+        "text": "ເພື່ອປະເມີນພຶດຕິກຳຂອງແຕ່ລະຄົນໃນທີມ"
+      },
+      {
+        "start": 32.266,
+        "end": 34.333,
+        "text": "ແບບຈຳລອງນີ້ຊີ້ວ່າແຕ່ລະບົດບາດ"
+      },
+      {
+        "start": 34.333,
+        "end": 36.3,
+        "text": "ມີຈຸດແຂງ ແລະ ຈຸດອ່ອນຕ່າງໆ"
+      },
+      {
+        "start": 36.4,
+        "end": 38.866,
+        "text": "ເຊິ່ງສາມາດສົ່ງຜົນກະທົບຕໍ່ຜົນຜະລິດຂອງທີມງານ"
+      },
+      {
+        "start": 39.866,
+        "end": 41.9,
+        "text": "ທ່ານ Belbin ກ່າວວ່າ ທີມງານທີ່ມີປະສິດທິພາບ"
+      },
+      {
+        "start": 41.9,
+        "end": 44.133,
+        "text": "ຕ້ອງມີຄົນຮັບຜິດຊອບຄົບທັງ 9 ບົດບາດ"
+      },
+      {
+        "start": 45.166,
+        "end": 47.6,
+        "text": "ແຕ່ບໍ່ໄດ້ໝາຍຄວາມວ່າ"
+      },
+      {
+        "start": 47.6,
+        "end": 49.333,
+        "text": "ທີມຕ້ອງມີ 9 ຄົນສະເໝີໄປ"
+      },
+      {
+        "start": 50.3,
+        "end": 52.333,
+        "text": "ຄົນສ່ວນໃຫຍ່ຮັບສອງຫາສາມບົດບາດ"
+      },
+      {
+        "start": 52.333,
+        "end": 53.933,
+        "text": "ບາງບົດບາດເປັນບົດບາດທີ່ມັກ"
+      },
+      {
+        "start": 54.4,
+        "end": 56.2,
+        "text": "ບາງບົດບາດເຮັດໄດ້ ຫຼືມັກໜ້ອຍທີ່ສຸດ"
+      },
+      {
+        "start": 56.5,
+        "end": 58.366,
+        "text": "ຄວນຄຳນຶງເຖິງທຸກດ້ານນີ້"
+      },
+      {
+        "start": 58.466,
+        "end": 60.333,
+        "text": "ໃນເວລາສ້າງທີມ"
+      },
+      {
+        "start": 61.2,
+        "end": 63.166,
+        "text": "ລອງມາເບິ່ງແບບຈຳລອງນີ້ໃຫ້ລະອຽດຂຶ້ນ"
+      },
+      {
+        "start": 64.0,
+        "end": 66.0,
+        "text": "Belbin ແບ່ງບົດບາດໃນທີມ"
+      },
+      {
+        "start": 66.0,
+        "end": 67.7,
+        "text": "ອອກເປັນສາມກຸ່ມ"
+      },
+      {
+        "start": 68.666,
+        "end": 70.466,
+        "text": "ກຸ່ມທີ່ເນັ້ນການລົງມືເຮັດ"
+      },
+      {
+        "start": 70.766,
+        "end": 73.566,
+        "text": "ກຸ່ມທີ່ເນັ້ນການຄິດ ແລະກຸ່ມທີ່ເນັ້ນຄວາມສຳພັນ"
+      },
+      {
+        "start": 75.266,
+        "end": 78.2,
+        "text": "ກຸ່ມລົງມືເຮັດເນັ້ນການພັດທະນາທີມ"
+      },
+      {
+        "start": 78.5,
+        "end": 79.966,
+        "text": "ນຳແນວຄິດໄປປະຕິບັດ"
+      },
+      {
+        "start": 80.166,
+        "end": 81.5,
+        "text": "ແລະເຮັດວຽກໃຫ້ສຳເລັດ"
+      },
+      {
+        "start": 82.5,
+        "end": 84.0,
+        "text": "ຜູ້ຜັກດັນ, ຜູ້ລົງມືປະຕິບັດ"
+      },
+      {
+        "start": 84.066,
+        "end": 87.2,
+        "text": "ແລະຜູ້ກວດກາວຽກຂັ້ນສຸດທ້າຍຢູ່ໃນກຸ່ມນີ້"
+      },
+      {
+        "start": 88.933,
+        "end": 90.8,
+        "text": "ຜູ້ຜັກດັນເປັນຄົນກະຕືລືລົ້ນ"
+      },
+      {
+        "start": 90.8,
+        "end": 92.366,
+        "text": "ມັກຕັ້ງຄຳຖາມຕໍ່ວິທີເຮັດວຽກແບບເກົ່າ"
+      },
+      {
+        "start": 92.566,
+        "end": 94.9,
+        "text": "ອາດເຮັດໃຫ້ຄົນອື່ນຄຽດ ແລະມັກແກ້ບັນຫາ"
+      },
+      {
+        "start": 95.866,
+        "end": 98.2,
+        "text": "ແຕ່ອາດໃຈຮ້ອນ"
+      },
+      {
+        "start": 98.2,
+        "end": 100.4,
+        "text": "ແລະເວົ້າຈາຮຸນແຮງກັບຜູ້ອື່ນ"
+      },
+      {
+        "start": 101.9,
+        "end": 104.533,
+        "text": "ຈຸດແຂງຂອງຜູ້ລົງມືປະຕິບັດຄື"
+      },
+      {
+        "start": 104.533,
+        "end": 107.266,
+        "text": "ນຳແນວຄິດຂອງເພື່ອນຮ່ວມງານໄປເຮັດຈິງ"
+      },
+      {
+        "start": 108.133,
+        "end": 110.7,
+        "text": "ເຂົາເຈົ້າເຮັດວຽກໄດ້ດີ ເປັນລະບົບ"
+      },
+      {
+        "start": 111.133,
+        "end": 112.966,
+        "text": "ໄວ້ໃຈໄດ້ ແລະເນັ້ນຜົນທາງປະຕິບັດ"
+      },
+      {
+        "start": 114.1,
+        "end": 116.533,
+        "text": "ແຕ່ບາງຄັ້ງອາດຂາດຄວາມຍືດຫຍຸ່ນ"
+      },
+      {
+        "start": 116.533,
+        "end": 118.466,
+        "text": "ແລະບໍ່ຄ່ອຍເປີດຮັບແນວຄິດໃໝ່"
+      },
+      {
+        "start": 119.533,
+        "end": 122.3,
+        "text": "ຜູ້ກວດກາວຽກຂັ້ນສຸດທ້າຍຈະກວດໃຫ້ແນ່ໃຈວ່າ"
+      },
+      {
+        "start": 122.3,
+        "end": 125.066,
+        "text": "ທຸກລາຍລະອຽດໃນໂຄງການແມ່ນຖືກຕ້ອງ"
+      },
+      {
+        "start": 125.766,
+        "end": 128.7,
+        "text": "ຈຸດອ່ອນທີ່ພໍຍອມຮັບໄດ້ແມ່ນ"
+      },
+      {
+        "start": 128.766,
+        "end": 131.566,
+        "text": "ກັງວົນເກີນໄປ ແລະບໍ່ຢາກມອບວຽກ"
+      },
+      {
+        "start": 131.666,
+        "end": 132.466,
+        "text": "ໃຫ້ຄົນອື່ນເຮັດ"
+      },
+      {
+        "start": 134.0,
+        "end": 136.1,
+        "text": "ກຸ່ມທີ່ເນັ້ນການຄິດສຸມໃສ່"
+      },
+      {
+        "start": 136.1,
+        "end": 138.766,
+        "text": "ການສະຫນອງຄວາມຊ່ຽວຊານດ້ານວິຊາການ ແລະ ການວິເຄາະ"
+      },
+      {
+        "start": 139.7,
+        "end": 142.5,
+        "text": "ນັກຄິດສ້າງສັນ, ຜູ້ວິເຄາະປະເມີນ"
+      },
+      {
+        "start": 142.5,
+        "end": 144.866,
+        "text": "ແລະຜູ້ຊ່ຽວຊານຢູ່ໃນກຸ່ມນີ້"
+      },
+      {
+        "start": 146.366,
+        "end": 147.966,
+        "text": "ນັກຄິດສ້າງສັນສະເໜີ"
+      },
+      {
+        "start": 148.1,
+        "end": 149.8,
+        "text": "ວິທີແກ້ບັນຫາແລະແນວຄິດໃໝ່ໆ"
+      },
+      {
+        "start": 150.966,
+        "end": 153.666,
+        "text": "ແຕ່ອາດມອງຂ້າມລາຍລະອຽດ"
+      },
+      {
+        "start": 153.7,
+        "end": 156.2,
+        "text": "ແລະຂາດແຮງຈູງໃຈ"
+      },
+      {
+        "start": 156.2,
+        "end": 158.066,
+        "text": "ທີ່ຈະນຳແນວຄິດດີໆໄປປະຕິບັດ"
+      },
+      {
+        "start": 159.3,
+        "end": 161.066,
+        "text": "ຜູ້ວິເຄາະປະເມີນຊ່ວຍທີມ"
+      },
+      {
+        "start": 161.066,
+        "end": 162.866,
+        "text": "ໂດຍສັງເກດຢ່າງມີເຫດຜົນ"
+      },
+      {
+        "start": 163.566,
+        "end": 166.5,
+        "text": "ປະເມີນທາງເລືອກໄດ້ຢ່າງທ່ຽງທຳແລະຖືກຕ້ອງ"
+      },
+      {
+        "start": 167.3,
+        "end": 168.966,
+        "text": "ແຕ່ບາງຄັ້ງອາດບໍ່ຄ່ອຍສ້າງແຮງບັນດານໃຈ"
+      },
+      {
+        "start": 168.966,
+        "end": 171.2,
+        "text": "ແລະວິຈານຫຼາຍເກີນໄປ"
+      },
+      {
+        "start": 173.266,
+        "end": 175.533,
+        "text": "ຜູ້ຊ່ຽວຊານຊ່ວຍທີມດ້ວຍ"
+      },
+      {
+        "start": 175.666,
+        "end": 178.066,
+        "text": "ຄວາມຮູ້ເລິກເຊິ່ງໃນສາຂາໃດໜຶ່ງ"
+      },
+      {
+        "start": 178.8,
+        "end": 180.866,
+        "text": "ແຕ່ຂໍ້ຈຳກັດຄື"
+      },
+      {
+        "start": 180.866,
+        "end": 183.0,
+        "text": "ອາດຊ່ວຍໄດ້ພຽງບາງດ້ານ"
+      },
+      {
+        "start": 183.133,
+        "end": 185.366,
+        "text": "ແລະໝົກມຸ່ນກັບລາຍລະອຽດທາງເຕັກນິກເກີນໄປ"
+      },
+      {
+        "start": 186.6,
+        "end": 190.066,
+        "text": "ບົດບາດທີ່ສຸມໃສ່ສັງຄົມ ນໍາເອົາແນວຄິດແລະຄົນເຂົ້າກັນ"
+      },
+      {
+        "start": 190.966,
+        "end": 191.866,
+        "text": "ຜູ້ປະສານງານ"
+      },
+      {
+        "start": 192.166,
+        "end": 193.866,
+        "text": "ຜູ້ສົ່ງເສີມການຮ່ວມມື ແລະຜູ້ຊອກຫາຊັບພະຍາກອນ"
+      },
+      {
+        "start": 193.866,
+        "end": 196.5,
+        "text": "ຢູ່ໃນກຸ່ມນີ້"
+      },
+      {
+        "start": 198.166,
+        "end": 200.533,
+        "text": "ຈຸດແຂງຂອງຜູ້ປະສານງານຄື"
+      },
+      {
+        "start": 200.533,
+        "end": 202.933,
+        "text": "ມອງເຫັນເປົ້າໝາຍໄດ້ຊັດເຈນ"
+      },
+      {
+        "start": 203.7,
+        "end": 205.4,
+        "text": "ເຂົາເຈົ້າເປັນຜູ້ນຳທີ່ດີ"
+      },
+      {
+        "start": 205.4,
+        "end": 208.733,
+        "text": "ແລະເກັ່ງໃນການແບ່ງວຽກ ແຕ່"
+      },
+      {
+        "start": 209.066,
+        "end": 212.266,
+        "text": "ອາດຖືກມອງວ່າມັກບົງການແລະຫຼີກວຽກ"
+      },
+      {
+        "start": 212.266,
+        "end": 215.0,
+        "text": "ເພາະບາງຄັ້ງຍູ້ວຽກຂອງຕົນໃຫ້ຄົນອື່ນ"
+      },
+      {
+        "start": 216.6,
+        "end": 219.9,
+        "text": "ຜູ້ສົ່ງເສີມການຮ່ວມມືຊ່ວຍໃຫ້ທີມເຮັດວຽກໄດ້ລາບລື່ນ"
+      },
+      {
+        "start": 219.9,
+        "end": 222.266,
+        "text": "ໂດຍຜ່ອນຄາຍຄວາມຂັດແຍ່ງ"
+      },
+      {
+        "start": 222.266,
+        "end": 223.066,
+        "text": "ໂດຍບໍ່ຕ້ອງປະທະກັນ"
+      },
+      {
+        "start": 224.1,
+        "end": 226.8,
+        "text": "ເຂົາເຈົ້າມັກຮ່ວມມື ແລະເອົາໃຈໃສ່"
+      },
+      {
+        "start": 227.166,
+        "end": 229.4,
+        "text": "ເຂົ້າໃຈຄົນອື່ນ ແລະເວົ້າຈາມີສິນລະປະ"
+      },
+      {
+        "start": 230.666,
+        "end": 233.566,
+        "text": "ແຕ່ບາງຄັ້ງຫຼີກລ້ຽງການປະທະຫຼາຍເກີນໄປ"
+      },
+      {
+        "start": 233.566,
+        "end": 236.366,
+        "text": "ແລະລັງເລໃນການຕັດສິນໃຈ"
+      },
+      {
+        "start": 238.7,
+        "end": 240.733,
+        "text": "ຜູ້ຊອກຫາຊັບພະຍາກອນຊ່ວຍທີມ"
+      },
+      {
+        "start": 240.733,
+        "end": 242.533,
+        "text": "ໂດຍສຳຫຼວດສິ່ງໃໝ່ໆ"
+      },
+      {
+        "start": 242.966,
+        "end": 244.933,
+        "text": "ເຂົາເຈົ້າເຂົ້າກັບຄົນງ່າຍ ແລະກະຕືລືລົ້ນ"
+      },
+      {
+        "start": 245.7,
+        "end": 246.933,
+        "text": "ມັກຊອກຫາໂອກາດ"
+      },
+      {
+        "start": 247.266,
+        "end": 249.3,
+        "text": "ແລະສ້າງເຄືອຂ່າຍຕິດຕໍ່"
+      },
+      {
+        "start": 250.333,
+        "end": 253.566,
+        "text": "ແຕ່ບາງຄັ້ງອາດເບິ່ງໂລກໃນແງ່ດີເກີນໄປ"
+      },
+      {
+        "start": 253.566,
+        "end": 255.6,
+        "text": "ແລະໝົດຄວາມສົນໃຈໃນໂຄງການຢ່າງໄວວາ"
+      },
+      {
+        "start": 256.933,
+        "end": 260.2,
+        "text": "ໂດຍສະຫຼຸບ ແບບຈຳລອງຂອງ Belbin ຊ່ວຍໃຫ້"
+      },
+      {
+        "start": 260.366,
+        "end": 261.866,
+        "text": "ເຂົ້າໃຈວ່າສະມາຊິກໃນທີມຮ່ວມງານກັນແນວໃດ"
+      },
+      {
+        "start": 261.966,
+        "end": 264.166,
+        "text": "ໃຊ້ຈຸດແຂງຂອງແຕ່ລະຄົນ"
+      },
+      {
+        "start": 264.166,
+        "end": 266.466,
+        "text": "ພ້ອມທັງຈັດການກັບຈຸດອ່ອນ"
+      },
+      {
+        "start": 267.5,
+        "end": 270.566,
+        "text": "ຊ່ວຍໃຫ້ທີມໃກ້ເປົ້າໝາຍອີກກ້າວໜຶ່ງ"
+      }
+    ],
+    "UR": [
+      {
+        "start": 7.266,
+        "end": 8.933,
+        "text": "آج آپ ایک نیا منصوبہ"
+      },
+      {
+        "start": 8.933,
+        "end": 10.8,
+        "text": "شروع کر رہے ہیں اور آپ کی ٹیم بھی نئی ہے۔"
+      },
+      {
+        "start": 11.3,
+        "end": 13.166,
+        "text": "الگ الگ مزاج رکھنے والے ان لوگوں کو"
+      },
+      {
+        "start": 13.166,
+        "end": 15.266,
+        "text": "ایک مؤثر ٹیم کیسے بنائیں گے؟"
+      },
+      {
+        "start": 16.533,
+        "end": 19.133,
+        "text": "آپ کیسے جانیں گے کہ وہ کام کیسے کرتے ہیں؟"
+      },
+      {
+        "start": 19.266,
+        "end": 21.0,
+        "text": "اور آپ ان کی خوبیوں"
+      },
+      {
+        "start": 21.0,
+        "end": 22.133,
+        "text": "اور کمزوریوں کو کیسے پہچانیں گے؟"
+      },
+      {
+        "start": 25.366,
+        "end": 26.566,
+        "text": "ان سوالوں کا جواب دینے کے لیے"
+      },
+      {
+        "start": 26.966,
+        "end": 29.066,
+        "text": "میریڈتھ بیلبن نے ایک ماڈل تیار کیا"
+      },
+      {
+        "start": 29.066,
+        "end": 31.466,
+        "text": "جس سے ٹیم میں ہر فرد کے رویے کا جائزہ لیا جا سکتا ہے۔"
+      },
+      {
+        "start": 32.266,
+        "end": 34.333,
+        "text": "اس ماڈل کے مطابق ہر کردار کی"
+      },
+      {
+        "start": 34.333,
+        "end": 36.3,
+        "text": "اپنی خوبیاں اور کمزوریاں ہوتی ہیں،"
+      },
+      {
+        "start": 36.4,
+        "end": 38.866,
+        "text": "جو ٹیم کی کارکردگی پر اثر ڈال سکتی ہیں۔"
+      },
+      {
+        "start": 39.866,
+        "end": 41.9,
+        "text": "بیلبن کے مطابق ایک مؤثر ٹیم میں"
+      },
+      {
+        "start": 41.9,
+        "end": 44.133,
+        "text": "تمام نو کردار ادا ہونے چاہییں۔"
+      },
+      {
+        "start": 45.166,
+        "end": 47.6,
+        "text": "لیکن اس کا مطلب یہ نہیں کہ ٹیم میں"
+      },
+      {
+        "start": 47.6,
+        "end": 49.333,
+        "text": "نو افراد کا ہونا لازمی ہے۔"
+      },
+      {
+        "start": 50.3,
+        "end": 52.333,
+        "text": "زیادہ تر لوگ دو یا تین کردار نبھاتے ہیں۔"
+      },
+      {
+        "start": 52.333,
+        "end": 53.933,
+        "text": "کچھ کردار انہیں زیادہ پسند ہوتے ہیں،"
+      },
+      {
+        "start": 54.4,
+        "end": 56.2,
+        "text": "کچھ وہ نبھا سکتے ہیں اور کچھ انہیں سب سے کم پسند ہوتے ہیں۔"
+      },
+      {
+        "start": 56.5,
+        "end": 58.366,
+        "text": "ان سب باتوں کو"
+      },
+      {
+        "start": 58.466,
+        "end": 60.333,
+        "text": "ٹیم بناتے وقت مدنظر رکھنا چاہیے۔"
+      },
+      {
+        "start": 61.2,
+        "end": 63.166,
+        "text": "آئیے اس ماڈل کو تفصیل سے سمجھیں۔"
+      },
+      {
+        "start": 64.0,
+        "end": 66.0,
+        "text": "بیلبن نے ٹیم کے کرداروں کو"
+      },
+      {
+        "start": 66.0,
+        "end": 67.7,
+        "text": "تین زمروں میں تقسیم کیا ہے۔"
+      },
+      {
+        "start": 68.666,
+        "end": 70.466,
+        "text": "عمل پر زور دینے والے،"
+      },
+      {
+        "start": 70.766,
+        "end": 73.566,
+        "text": "غور و فکر کرنے والے اور باہمی تعلقات پر توجہ دینے والے۔"
+      },
+      {
+        "start": 75.266,
+        "end": 78.2,
+        "text": "عمل پر زور دینے والے ٹیم کی کارکردگی بہتر بناتے ہیں،"
+      },
+      {
+        "start": 78.5,
+        "end": 79.966,
+        "text": "خیالات کو عملی شکل دیتے ہیں"
+      },
+      {
+        "start": 80.166,
+        "end": 81.5,
+        "text": "اور کام مکمل کرتے ہیں۔"
+      },
+      {
+        "start": 82.5,
+        "end": 84.0,
+        "text": "ٹیم کو آگے بڑھانے والے، منصوبوں پر عمل کرنے والے"
+      },
+      {
+        "start": 84.066,
+        "end": 87.2,
+        "text": "اور کام کو حتمی شکل دینے والے اس زمرے میں آتے ہیں۔"
+      },
+      {
+        "start": 88.933,
+        "end": 90.8,
+        "text": "ٹیم کو آگے بڑھانے والے پُرجوش ہوتے ہیں۔"
+      },
+      {
+        "start": 90.8,
+        "end": 92.366,
+        "text": "وہ رائج طریقوں پر سوال اٹھاتے ہیں،"
+      },
+      {
+        "start": 92.566,
+        "end": 94.9,
+        "text": "کبھی دوسروں کو ناراض بھی کرتے ہیں اور مسائل حل کرنا پسند کرتے ہیں۔"
+      },
+      {
+        "start": 95.866,
+        "end": 98.2,
+        "text": "البتہ وہ جلد بھڑک سکتے ہیں"
+      },
+      {
+        "start": 98.2,
+        "end": 100.4,
+        "text": "اور گفتگو میں جارحانہ انداز اپنا سکتے ہیں۔"
+      },
+      {
+        "start": 101.9,
+        "end": 104.533,
+        "text": "منصوبوں پر عمل کرنے والوں کی خوبی یہ ہے کہ"
+      },
+      {
+        "start": 104.533,
+        "end": 107.266,
+        "text": "وہ ساتھیوں کے خیالات کو عملی شکل دیتے ہیں۔"
+      },
+      {
+        "start": 108.133,
+        "end": 110.7,
+        "text": "وہ عموماً منظم اور کام میں تیز ہوتے ہیں،"
+      },
+      {
+        "start": 111.133,
+        "end": 112.966,
+        "text": "ان پر بھروسا کیا جا سکتا ہے اور وہ عملی سوچ رکھتے ہیں۔"
+      },
+      {
+        "start": 114.1,
+        "end": 116.533,
+        "text": "البتہ کبھی ان میں لچک کی کمی ہوتی ہے"
+      },
+      {
+        "start": 116.533,
+        "end": 118.466,
+        "text": "اور وہ نئے خیالات قبول کرنے سے ہچکچاتے ہیں۔"
+      },
+      {
+        "start": 119.533,
+        "end": 122.3,
+        "text": "کام کو حتمی شکل دینے والے یقینی بناتے ہیں کہ"
+      },
+      {
+        "start": 122.3,
+        "end": 125.066,
+        "text": "منصوبے کی ہر چھوٹی بڑی تفصیل درست ہو۔"
+      },
+      {
+        "start": 125.766,
+        "end": 128.7,
+        "text": "ان کی قابلِ قبول کمزوریوں میں"
+      },
+      {
+        "start": 128.766,
+        "end": 131.566,
+        "text": "ضرورت سے زیادہ فکر کرنا اور دوسروں کو"
+      },
+      {
+        "start": 131.666,
+        "end": 132.466,
+        "text": "کام سونپنے سے ہچکچانا شامل ہیں۔"
+      },
+      {
+        "start": 134.0,
+        "end": 136.1,
+        "text": "غور و فکر پر زور دینے والے"
+      },
+      {
+        "start": 136.1,
+        "end": 138.766,
+        "text": "تکنیکی مہارت اور تجزیہ فراہم کرتے ہیں۔"
+      },
+      {
+        "start": 139.7,
+        "end": 142.5,
+        "text": "نئے خیالات پیش کرنے والے، تجزیہ کار"
+      },
+      {
+        "start": 142.5,
+        "end": 144.866,
+        "text": "اور ماہرین اس زمرے میں آتے ہیں۔"
+      },
+      {
+        "start": 146.366,
+        "end": 147.966,
+        "text": "نئے خیالات پیش کرنے والے"
+      },
+      {
+        "start": 148.1,
+        "end": 149.8,
+        "text": "تخلیقی حل اور منفرد تجاویز دیتے ہیں۔"
+      },
+      {
+        "start": 150.966,
+        "end": 153.666,
+        "text": "البتہ وہ کبھی چھوٹی باتوں کو"
+      },
+      {
+        "start": 153.7,
+        "end": 156.2,
+        "text": "نظرانداز کر دیتے ہیں اور اپنے عمدہ خیالات پر"
+      },
+      {
+        "start": 156.2,
+        "end": 158.066,
+        "text": "عمل کرنے کا جذبہ بھی کم ہو سکتا ہے۔"
+      },
+      {
+        "start": 159.3,
+        "end": 161.066,
+        "text": "تجزیہ کار ٹیم کی مدد کے لیے"
+      },
+      {
+        "start": 161.066,
+        "end": 162.866,
+        "text": "معاملات کا منطقی جائزہ لیتے ہیں۔"
+      },
+      {
+        "start": 163.566,
+        "end": 166.5,
+        "text": "وہ مختلف راستوں کو درست اور غیر جانب دار انداز میں پرکھتے ہیں۔"
+      },
+      {
+        "start": 167.3,
+        "end": 168.966,
+        "text": "مگر کبھی وہ دوسروں میں جوش نہیں جگا پاتے"
+      },
+      {
+        "start": 168.966,
+        "end": 171.2,
+        "text": "اور ضرورت سے زیادہ تنقید کرتے ہیں۔"
+      },
+      {
+        "start": 173.266,
+        "end": 175.533,
+        "text": "ماہرین کی خاص خوبی"
+      },
+      {
+        "start": 175.666,
+        "end": 178.066,
+        "text": "کسی ایک شعبے کا گہرا علم ہے۔"
+      },
+      {
+        "start": 178.8,
+        "end": 180.866,
+        "text": "اس کا ایک نقصان یہ ہے کہ"
+      },
+      {
+        "start": 180.866,
+        "end": 183.0,
+        "text": "ان کا کردار ایک محدود دائرے تک رہ سکتا ہے"
+      },
+      {
+        "start": 183.133,
+        "end": 185.366,
+        "text": "اور وہ تکنیکی باریکیوں میں الجھ سکتے ہیں۔"
+      },
+      {
+        "start": 186.6,
+        "end": 190.066,
+        "text": "سماجی کردار لوگوں اور خیالات کو یکجا کرتے ہیں۔"
+      },
+      {
+        "start": 190.966,
+        "end": 191.866,
+        "text": "رابطہ کار،"
+      },
+      {
+        "start": 192.166,
+        "end": 193.866,
+        "text": "ٹیم میں تعاون بڑھانے والے اور وسائل تلاش کرنے والے"
+      },
+      {
+        "start": 193.866,
+        "end": 196.5,
+        "text": "اس زمرے میں آتے ہیں۔"
+      },
+      {
+        "start": 198.166,
+        "end": 200.533,
+        "text": "رابطہ کار کی خوبی یہ ہے کہ"
+      },
+      {
+        "start": 200.533,
+        "end": 202.933,
+        "text": "اس کے ذہن میں اہداف کی واضح تصویر ہوتی ہے۔"
+      },
+      {
+        "start": 203.7,
+        "end": 205.4,
+        "text": "وہ اچھے رہنما ہوتے ہیں"
+      },
+      {
+        "start": 205.4,
+        "end": 208.733,
+        "text": "اور کام بانٹنے میں ماہر ہوتے ہیں۔ تاہم"
+      },
+      {
+        "start": 209.066,
+        "end": 212.266,
+        "text": "لوگ انہیں چالاک اور کام چور سمجھ سکتے ہیں،"
+      },
+      {
+        "start": 212.266,
+        "end": 215.0,
+        "text": "کیونکہ کبھی وہ اپنا کام دوسروں پر ڈال دیتے ہیں۔"
+      },
+      {
+        "start": 216.6,
+        "end": 219.9,
+        "text": "تعاون بڑھانے والے ٹیم کا کام رواں رکھتے ہیں۔"
+      },
+      {
+        "start": 219.9,
+        "end": 222.266,
+        "text": "وہ اختلافات کو ٹھنڈا کرنا جانتے ہیں"
+      },
+      {
+        "start": 222.266,
+        "end": 223.066,
+        "text": "اور براہِ راست ٹکراؤ سے بچتے ہیں۔"
+      },
+      {
+        "start": 224.1,
+        "end": 226.8,
+        "text": "وہ عموماً تعاون کرتے ہیں، توجہ سے سنتے ہیں،"
+      },
+      {
+        "start": 227.166,
+        "end": 229.4,
+        "text": "دوسروں کو سمجھتے ہیں اور معاملہ فہم ہوتے ہیں۔"
+      },
+      {
+        "start": 230.666,
+        "end": 233.566,
+        "text": "البتہ کبھی وہ محاذ آرائی سے ضرورت سے زیادہ بچتے ہیں"
+      },
+      {
+        "start": 233.566,
+        "end": 236.366,
+        "text": "اور فیصلہ کرنے میں ہچکچاتے ہیں۔"
+      },
+      {
+        "start": 238.7,
+        "end": 240.733,
+        "text": "وسائل تلاش کرنے والے ٹیم کے لیے"
+      },
+      {
+        "start": 240.733,
+        "end": 242.533,
+        "text": "نئے امکانات کا جائزہ لیتے ہیں۔"
+      },
+      {
+        "start": 242.966,
+        "end": 244.933,
+        "text": "وہ ملنسار اور پُرجوش ہوتے ہیں۔"
+      },
+      {
+        "start": 245.7,
+        "end": 246.933,
+        "text": "انہیں نئے مواقع تلاش کرنا"
+      },
+      {
+        "start": 247.266,
+        "end": 249.3,
+        "text": "اور تعلقات بڑھانا پسند ہے۔"
+      },
+      {
+        "start": 250.333,
+        "end": 253.566,
+        "text": "مگر کبھی وہ حد سے زیادہ پُرامید ہوتے ہیں"
+      },
+      {
+        "start": 253.566,
+        "end": 255.6,
+        "text": "اور منصوبے میں ان کی دلچسپی جلد ختم ہو جاتی ہے۔"
+      },
+      {
+        "start": 256.933,
+        "end": 260.2,
+        "text": "مختصراً، بیلبن کا ماڈل آپ کو"
+      },
+      {
+        "start": 260.366,
+        "end": 261.866,
+        "text": "ٹیم کے باہمی تعلقات سمجھنے میں مدد دیتا ہے۔"
+      },
+      {
+        "start": 261.966,
+        "end": 264.166,
+        "text": "اس سے آپ ہر فرد کی خوبیوں سے فائدہ اٹھاتے ہوئے"
+      },
+      {
+        "start": 264.166,
+        "end": 266.466,
+        "text": "اس کی کمزوریوں کو بھی سنبھال سکتے ہیں۔"
+      },
+      {
+        "start": 267.5,
+        "end": 270.566,
+        "text": "یوں آپ کی ٹیم اپنے مقصد کے قریب پہنچ سکتی ہے۔"
+      }
+    ]
+  }
+}

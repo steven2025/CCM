@@ -122,19 +122,21 @@
   .mm-svg .mm-link{fill:none;stroke:#94a3b8;stroke-width:1.5;stroke-dasharray:3 3}
 
   @media print{.topbar{display:none}}</style>
+<link rel="stylesheet" href="../assets/course-bilingual.css?v=20261213-multilingual">
 </head>
 <body>
 
 <div class="topbar">
+<!-- CCM bilingual controls --><select id="course-bilingual-language" aria-label="Bilingual language"><option value="zh">English / 中文</option><option value="th">English / ไทย</option><option value="fr">English / Français</option><option value="id">English / Bahasa Indonesia</option><option value="lo">English / ລາວ</option><option value="ur">English / اردو</option></select><!-- /CCM bilingual controls -->
   <span id="navLabel" style="font-weight:700">第六章 · 全球薪酬体系</span>
   <span id="pageNum">1 / 15</span>
-  <button id="btnPrev">← 上一页</button>
-  <button id="btnNext">下一页 →</button>
+  <button id="btnPrev" data-bilingual-skip>← Previous</button>
+  <button id="btnNext" data-bilingual-skip>Next →</button>
   <select id="pageJump"><option value="-1">跳转…</option></select>
   <span class="spacer"></span>
   <div class="mode-toggle">
-    <button id="btnClass" class="active">课堂</button>
-    <button id="btnSelf">自主</button>
+    <button id="btnClass" class="active" data-bilingual-skip>Classroom</button>
+    <button id="btnSelf" data-bilingual-skip>Self-study</button>
   </div>
 </div>
 
@@ -1912,5 +1914,7 @@
 
   show(0);
 </script>
-<script src="../assets/chapter6-integration.js?v=20261106-3"></script><link rel="stylesheet" href="../assets/chapter-notes.css?v=7"><script src="../assets/chapter-notes.js?v=7"></script><script src="../assets/course-reference-link.js?v=1"></script></body>
+<script src="../assets/chapter6-integration.js?v=20261213-multilingual"></script><link rel="stylesheet" href="../assets/chapter-notes.css?v=7"><script src="../assets/chapter-notes.js?v=7"></script><script src="../assets/course-reference-link.js?v=1"></script><script src="../assets/ch6-languages.js?v=20261213-multilingual"></script>
+<script src="../assets/course-bilingual.js?v=20261213-multilingual"></script>
+</body>
 </html>

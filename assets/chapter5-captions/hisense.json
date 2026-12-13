@@ -1,0 +1,1158 @@
+{
+  "meta": {
+    "defaultLanguage": "NONE",
+    "languages": {
+      "EN": "English",
+      "ZH": "中文",
+      "TH": "ไทย",
+      "FR": "Français",
+      "ID": "Bahasa Indonesia",
+      "LAO": "ລາວ",
+      "UR": "اردو"
+    },
+    "sourceLanguages": [
+      "EN"
+    ],
+    "translationStatus": "Draft translations. Audio review pending.",
+    "reviewCues": [
+      17,
+      18
+    ]
+  },
+  "subtitles": {
+    "EN": [
+      {
+        "start": 21.166,
+        "end": 22.4,
+        "text": "i think um"
+      },
+      {
+        "start": 23.0,
+        "end": 26.566,
+        "text": "i've worked for the company now for four years"
+      },
+      {
+        "start": 26.566,
+        "end": 31.066,
+        "text": "and they are truths in human nature doesn't matter whether we"
+      },
+      {
+        "start": 31.066,
+        "end": 34.066,
+        "text": "Chinese south African doesn't matter"
+      },
+      {
+        "start": 34.066,
+        "end": 35.666,
+        "text": "we have the same values"
+      },
+      {
+        "start": 35.666,
+        "end": 38.5,
+        "text": "we have the same things that we take care of"
+      },
+      {
+        "start": 38.8,
+        "end": 41.366,
+        "text": "and i think the biggest thing for all of us is"
+      },
+      {
+        "start": 41.366,
+        "end": 43.333,
+        "text": "to be able to take care of our families"
+      },
+      {
+        "start": 44.4,
+        "end": 45.9,
+        "text": "to understand each other"
+      },
+      {
+        "start": 45.966,
+        "end": 50.866,
+        "text": "to understand that what is important to me is also important to someone else"
+      },
+      {
+        "start": 63.066,
+        "end": 63.866,
+        "text": "morning guys"
+      },
+      {
+        "start": 64.066,
+        "end": 64.866,
+        "text": "morning"
+      },
+      {
+        "start": 65.3,
+        "end": 67.266,
+        "text": "how are you on this beautiful Tuesday"
+      },
+      {
+        "start": 69.066,
+        "end": 69.133,
+        "text": "good"
+      },
+      {
+        "start": 69.133,
+        "end": 71.4,
+        "text": "good are you looking forward to your training today"
+      },
+      {
+        "start": 71.7,
+        "end": 72.5,
+        "text": "yes"
+      },
+      {
+        "start": 77.8,
+        "end": 78.766,
+        "text": "end of meeting"
+      },
+      {
+        "start": 79.066,
+        "end": 80.966,
+        "text": "after sports day is is just to"
+      },
+      {
+        "start": 104.6,
+        "end": 109.366,
+        "text": "so there's huge respect amongst our colleagues"
+      },
+      {
+        "start": 109.366,
+        "end": 113.766,
+        "text": "even for our differences we didn't necessarily all grow up the same"
+      },
+      {
+        "start": 114.3,
+        "end": 115.9,
+        "text": "but we understand the differences"
+      },
+      {
+        "start": 115.9,
+        "end": 117.333,
+        "text": "we respect the differences"
+      },
+      {
+        "start": 117.8,
+        "end": 119.466,
+        "text": "and we work together"
+      },
+      {
+        "start": 119.866,
+        "end": 121.933,
+        "text": "and the best thing from this company"
+      },
+      {
+        "start": 122.1,
+        "end": 124.3,
+        "text": "what i have learned is the sense of family"
+      },
+      {
+        "start": 124.866,
+        "end": 126.8,
+        "text": "the scenes that we belong together"
+      },
+      {
+        "start": 126.966,
+        "end": 129.1,
+        "text": "that we cannot work without each other"
+      },
+      {
+        "start": 129.3,
+        "end": 131.0,
+        "text": "we have to work as a team"
+      },
+      {
+        "start": 131.133,
+        "end": 134.3,
+        "text": "and not that the one side is better than the other"
+      },
+      {
+        "start": 134.5,
+        "end": 135.6,
+        "text": "we are all a team"
+      },
+      {
+        "start": 135.6,
+        "end": 137.1,
+        "text": "and essentially"
+      },
+      {
+        "start": 137.3,
+        "end": 138.533,
+        "text": "it feels like family"
+      }
+    ],
+    "ZH": [
+      {
+        "start": 21.166,
+        "end": 22.4,
+        "text": "我觉得……"
+      },
+      {
+        "start": 23.0,
+        "end": 26.566,
+        "text": "我在公司工作四年了。"
+      },
+      {
+        "start": 26.566,
+        "end": 31.066,
+        "text": "有些人性中的共通之处，"
+      },
+      {
+        "start": 31.066,
+        "end": 34.066,
+        "text": "不分中国人还是南非人。"
+      },
+      {
+        "start": 34.066,
+        "end": 35.666,
+        "text": "我们有相同的价值观，"
+      },
+      {
+        "start": 35.666,
+        "end": 38.5,
+        "text": "也在意同样的事情。"
+      },
+      {
+        "start": 38.8,
+        "end": 41.366,
+        "text": "我觉得对大家来说最重要的，"
+      },
+      {
+        "start": 41.366,
+        "end": 43.333,
+        "text": "就是能照顾好家人。"
+      },
+      {
+        "start": 44.4,
+        "end": 45.9,
+        "text": "我们要相互理解，"
+      },
+      {
+        "start": 45.966,
+        "end": 50.866,
+        "text": "明白我在意的事，别人也同样在意。"
+      },
+      {
+        "start": 63.066,
+        "end": 63.866,
+        "text": "各位早上好！"
+      },
+      {
+        "start": 64.066,
+        "end": 64.866,
+        "text": "早上好！"
+      },
+      {
+        "start": 65.3,
+        "end": 67.266,
+        "text": "今天是美好的星期二，大家好吗？"
+      },
+      {
+        "start": 69.066,
+        "end": 69.133,
+        "text": "很好！"
+      },
+      {
+        "start": 69.133,
+        "end": 71.4,
+        "text": "好，大家期待今天的培训吗？"
+      },
+      {
+        "start": 71.7,
+        "end": 72.5,
+        "text": "期待！"
+      },
+      {
+        "start": 77.8,
+        "end": 78.766,
+        "text": "会议结束。"
+      },
+      {
+        "start": 79.066,
+        "end": 80.966,
+        "text": "运动会之后……"
+      },
+      {
+        "start": 104.6,
+        "end": 109.366,
+        "text": "同事间非常尊重彼此，"
+      },
+      {
+        "start": 109.366,
+        "end": 113.766,
+        "text": "也尊重彼此的差异。我们的成长经历各不相同，"
+      },
+      {
+        "start": 114.3,
+        "end": 115.9,
+        "text": "但我们理解这些差异，"
+      },
+      {
+        "start": 115.9,
+        "end": 117.333,
+        "text": "尊重这些差异，"
+      },
+      {
+        "start": 117.8,
+        "end": 119.466,
+        "text": "一起共事。"
+      },
+      {
+        "start": 119.866,
+        "end": 121.933,
+        "text": "在这家公司，"
+      },
+      {
+        "start": 122.1,
+        "end": 124.3,
+        "text": "我最大的收获就是家的感觉。"
+      },
+      {
+        "start": 124.866,
+        "end": 126.8,
+        "text": "我们有共同的归属感，"
+      },
+      {
+        "start": 126.966,
+        "end": 129.1,
+        "text": "工作中谁也离不开谁。"
+      },
+      {
+        "start": 129.3,
+        "end": 131.0,
+        "text": "我们必须像一个团队那样协作，"
+      },
+      {
+        "start": 131.133,
+        "end": 134.3,
+        "text": "没有哪一方比另一方更优越。"
+      },
+      {
+        "start": 134.5,
+        "end": 135.6,
+        "text": "我们是一个团队。"
+      },
+      {
+        "start": 135.6,
+        "end": 137.1,
+        "text": "说到底，"
+      },
+      {
+        "start": 137.3,
+        "end": 138.533,
+        "text": "我们就像一家人。"
+      }
+    ],
+    "TH": [
+      {
+        "start": 21.166,
+        "end": 22.4,
+        "text": "ผมคิดว่า…"
+      },
+      {
+        "start": 23.0,
+        "end": 26.566,
+        "text": "ผมทำงานที่บริษัทนี้มาสี่ปีแล้ว"
+      },
+      {
+        "start": 26.566,
+        "end": 31.066,
+        "text": "มนุษย์เรามีบางอย่างร่วมกัน"
+      },
+      {
+        "start": 31.066,
+        "end": 34.066,
+        "text": "ไม่ว่าจะเป็นคนจีนหรือคนแอฟริกาใต้"
+      },
+      {
+        "start": 34.066,
+        "end": 35.666,
+        "text": "เรามีค่านิยมเหมือนกัน"
+      },
+      {
+        "start": 35.666,
+        "end": 38.5,
+        "text": "และให้ความสำคัญกับเรื่องเดียวกัน"
+      },
+      {
+        "start": 38.8,
+        "end": 41.366,
+        "text": "และผมคิดว่าสิ่งที่สําคัญที่สุดสําหรับพวกเราทุกคน คือ"
+      },
+      {
+        "start": 41.366,
+        "end": 43.333,
+        "text": "การได้ดูแลครอบครัวของเรา"
+      },
+      {
+        "start": 44.4,
+        "end": 45.9,
+        "text": "การเข้าใจกัน"
+      },
+      {
+        "start": 45.966,
+        "end": 50.866,
+        "text": "และรู้ว่าสิ่งที่สำคัญกับผมก็สำคัญกับคนอื่นเช่นกัน"
+      },
+      {
+        "start": 63.066,
+        "end": 63.866,
+        "text": "สวัสดีตอนเช้าทุกคน"
+      },
+      {
+        "start": 64.066,
+        "end": 64.866,
+        "text": "สวัสดีครับ"
+      },
+      {
+        "start": 65.3,
+        "end": 67.266,
+        "text": "วันอังคารที่สวยงามนี้ คุณเป็นยังไงบ้าง"
+      },
+      {
+        "start": 69.066,
+        "end": 69.133,
+        "text": "ดี"
+      },
+      {
+        "start": 69.133,
+        "end": 71.4,
+        "text": "ดีเลย ทุกคนตั้งตารอการอบรมวันนี้ไหม"
+      },
+      {
+        "start": 71.7,
+        "end": 72.5,
+        "text": "ใช่"
+      },
+      {
+        "start": 77.8,
+        "end": 78.766,
+        "text": "จบการประชุม"
+      },
+      {
+        "start": 79.066,
+        "end": 80.966,
+        "text": "หลังงานกีฬาสี…"
+      },
+      {
+        "start": 104.6,
+        "end": 109.366,
+        "text": "เพื่อนร่วมงานของเราเคารพกันมาก"
+      },
+      {
+        "start": 109.366,
+        "end": 113.766,
+        "text": "รวมถึงเคารพความต่างด้วย เราเติบโตมาต่างกัน"
+      },
+      {
+        "start": 114.3,
+        "end": 115.9,
+        "text": "แต่เราเข้าใจความแตกต่าง"
+      },
+      {
+        "start": 115.9,
+        "end": 117.333,
+        "text": "เราเคารพความแตกต่าง"
+      },
+      {
+        "start": 117.8,
+        "end": 119.466,
+        "text": "และเราทํางานร่วมกัน"
+      },
+      {
+        "start": 119.866,
+        "end": 121.933,
+        "text": "สิ่งที่ดีที่สุดที่ได้จากบริษัทนี้"
+      },
+      {
+        "start": 122.1,
+        "end": 124.3,
+        "text": "คือความรู้สึกว่าเราเป็นครอบครัวเดียวกัน"
+      },
+      {
+        "start": 124.866,
+        "end": 126.8,
+        "text": "เรารู้สึกเป็นส่วนหนึ่งของทีม"
+      },
+      {
+        "start": 126.966,
+        "end": 129.1,
+        "text": "ในการทำงานเราต่างต้องพึ่งพากัน"
+      },
+      {
+        "start": 129.3,
+        "end": 131.0,
+        "text": "เราต้องทํางานเป็นทีม"
+      },
+      {
+        "start": 131.133,
+        "end": 134.3,
+        "text": "ไม่มีฝ่ายไหนเหนือกว่าอีกฝ่าย"
+      },
+      {
+        "start": 134.5,
+        "end": 135.6,
+        "text": "เราทุกคนเป็นทีมเดียวกัน"
+      },
+      {
+        "start": 135.6,
+        "end": 137.1,
+        "text": "พูดง่าย ๆ ก็คือ"
+      },
+      {
+        "start": 137.3,
+        "end": 138.533,
+        "text": "เรารู้สึกเหมือนเป็นครอบครัวเดียวกัน"
+      }
+    ],
+    "FR": [
+      {
+        "start": 21.166,
+        "end": 22.4,
+        "text": "Je pense que"
+      },
+      {
+        "start": 23.0,
+        "end": 26.566,
+        "text": "Je travaille pour l'entreprise depuis quatre ans."
+      },
+      {
+        "start": 26.566,
+        "end": 31.066,
+        "text": "Il y a des traits humains universels,"
+      },
+      {
+        "start": 31.066,
+        "end": 34.066,
+        "text": "que l’on soit chinois ou sud-africain."
+      },
+      {
+        "start": 34.066,
+        "end": 35.666,
+        "text": "Nous avons les mêmes valeurs."
+      },
+      {
+        "start": 35.666,
+        "end": 38.5,
+        "text": "Les mêmes choses nous tiennent à cœur."
+      },
+      {
+        "start": 38.8,
+        "end": 41.366,
+        "text": "Je pense que l’essentiel pour nous tous,"
+      },
+      {
+        "start": 41.366,
+        "end": 43.333,
+        "text": "c’est de pouvoir prendre soin de nos familles,"
+      },
+      {
+        "start": 44.4,
+        "end": 45.9,
+        "text": "de nous comprendre"
+      },
+      {
+        "start": 45.966,
+        "end": 50.866,
+        "text": "et de voir que ce qui compte pour moi compte aussi pour les autres."
+      },
+      {
+        "start": 63.066,
+        "end": 63.866,
+        "text": "Bonjour à tous !"
+      },
+      {
+        "start": 64.066,
+        "end": 64.866,
+        "text": "Bonjour !"
+      },
+      {
+        "start": 65.3,
+        "end": 67.266,
+        "text": "Comment allez-vous en ce beau mardi ?"
+      },
+      {
+        "start": 69.066,
+        "end": 69.133,
+        "text": "Très bien !"
+      },
+      {
+        "start": 69.133,
+        "end": 71.4,
+        "text": "Vous avez hâte de commencer la formation ?"
+      },
+      {
+        "start": 71.7,
+        "end": 72.5,
+        "text": "Oui !"
+      },
+      {
+        "start": 77.8,
+        "end": 78.766,
+        "text": "Fin de la réunion."
+      },
+      {
+        "start": 79.066,
+        "end": 80.966,
+        "text": "Après la journée sportive…"
+      },
+      {
+        "start": 104.6,
+        "end": 109.366,
+        "text": "Il y a donc un grand respect parmi nos collègues."
+      },
+      {
+        "start": 109.366,
+        "end": 113.766,
+        "text": "Nous respectons aussi nos différences. Nos parcours sont variés."
+      },
+      {
+        "start": 114.3,
+        "end": 115.9,
+        "text": "Mais nous comprenons les différences"
+      },
+      {
+        "start": 115.9,
+        "end": 117.333,
+        "text": "Nous respectons les différences."
+      },
+      {
+        "start": 117.8,
+        "end": 119.466,
+        "text": "et nous travaillons ensemble"
+      },
+      {
+        "start": 119.866,
+        "end": 121.933,
+        "text": "Ce que cette entreprise m’a surtout apporté,"
+      },
+      {
+        "start": 122.1,
+        "end": 124.3,
+        "text": "c’est le sentiment de faire partie d’une famille."
+      },
+      {
+        "start": 124.866,
+        "end": 126.8,
+        "text": "Nous avons ce sentiment d’appartenance."
+      },
+      {
+        "start": 126.966,
+        "end": 129.1,
+        "text": "Au travail, nous avons besoin les uns des autres."
+      },
+      {
+        "start": 129.3,
+        "end": 131.0,
+        "text": "Nous devons travailler en équipe."
+      },
+      {
+        "start": 131.133,
+        "end": 134.3,
+        "text": "Personne n’est supérieur aux autres."
+      },
+      {
+        "start": 134.5,
+        "end": 135.6,
+        "text": "Nous sommes une équipe."
+      },
+      {
+        "start": 135.6,
+        "end": 137.1,
+        "text": "Au fond,"
+      },
+      {
+        "start": 137.3,
+        "end": 138.533,
+        "text": "on se sent en famille."
+      }
+    ],
+    "ID": [
+      {
+        "start": 21.166,
+        "end": 22.4,
+        "text": "Menurut saya…"
+      },
+      {
+        "start": 23.0,
+        "end": 26.566,
+        "text": "Saya sudah empat tahun bekerja di perusahaan ini."
+      },
+      {
+        "start": 26.566,
+        "end": 31.066,
+        "text": "Ada hal-hal yang sama dalam diri kita sebagai manusia,"
+      },
+      {
+        "start": 31.066,
+        "end": 34.066,
+        "text": "baik kita berasal dari Tiongkok maupun Afrika Selatan."
+      },
+      {
+        "start": 34.066,
+        "end": 35.666,
+        "text": "Kita menganut nilai-nilai yang sama"
+      },
+      {
+        "start": 35.666,
+        "end": 38.5,
+        "text": "dan peduli pada hal-hal yang sama."
+      },
+      {
+        "start": 38.8,
+        "end": 41.366,
+        "text": "Bagi saya, yang terpenting bagi kita semua"
+      },
+      {
+        "start": 41.366,
+        "end": 43.333,
+        "text": "untuk bisa menjaga keluarga kita"
+      },
+      {
+        "start": 44.4,
+        "end": 45.9,
+        "text": "untuk saling memahami"
+      },
+      {
+        "start": 45.966,
+        "end": 50.866,
+        "text": "untuk memahami bahwa apa yang penting bagi saya juga penting bagi orang lain"
+      },
+      {
+        "start": 63.066,
+        "end": 63.866,
+        "text": "Selamat pagi, semuanya!"
+      },
+      {
+        "start": 64.066,
+        "end": 64.866,
+        "text": "Pagi!"
+      },
+      {
+        "start": 65.3,
+        "end": 67.266,
+        "text": "Apa kabar di hari Selasa yang cerah ini?"
+      },
+      {
+        "start": 69.066,
+        "end": 69.133,
+        "text": "Baik!"
+      },
+      {
+        "start": 69.133,
+        "end": 71.4,
+        "text": "Sudah tidak sabar mengikuti pelatihan hari ini?"
+      },
+      {
+        "start": 71.7,
+        "end": 72.5,
+        "text": "Ya!"
+      },
+      {
+        "start": 77.8,
+        "end": 78.766,
+        "text": "Rapat selesai."
+      },
+      {
+        "start": 79.066,
+        "end": 80.966,
+        "text": "Setelah hari olahraga…"
+      },
+      {
+        "start": 104.6,
+        "end": 109.366,
+        "text": "Jadi ada rasa hormat besar di antara rekan-rekan kita"
+      },
+      {
+        "start": 109.366,
+        "end": 113.766,
+        "text": "Kami juga menghargai perbedaan. Kami tumbuh dalam lingkungan yang berbeda."
+      },
+      {
+        "start": 114.3,
+        "end": 115.9,
+        "text": "Namun, kami memahami perbedaan itu,"
+      },
+      {
+        "start": 115.9,
+        "end": 117.333,
+        "text": "menghargainya,"
+      },
+      {
+        "start": 117.8,
+        "end": 119.466,
+        "text": "dan bekerja sama."
+      },
+      {
+        "start": 119.866,
+        "end": 121.933,
+        "text": "Hal terbaik yang saya dapatkan di perusahaan ini"
+      },
+      {
+        "start": 122.1,
+        "end": 124.3,
+        "text": "adalah rasa kekeluargaan."
+      },
+      {
+        "start": 124.866,
+        "end": 126.8,
+        "text": "Kami merasa menjadi bagian dari satu keluarga."
+      },
+      {
+        "start": 126.966,
+        "end": 129.1,
+        "text": "Kami saling membutuhkan dalam bekerja."
+      },
+      {
+        "start": 129.3,
+        "end": 131.0,
+        "text": "Kami harus bekerja sebagai satu tim."
+      },
+      {
+        "start": 131.133,
+        "end": 134.3,
+        "text": "Tidak ada pihak yang lebih unggul."
+      },
+      {
+        "start": 134.5,
+        "end": 135.6,
+        "text": "Kami semua satu tim."
+      },
+      {
+        "start": 135.6,
+        "end": 137.1,
+        "text": "Pada akhirnya,"
+      },
+      {
+        "start": 137.3,
+        "end": 138.533,
+        "text": "kami merasa seperti keluarga."
+      }
+    ],
+    "LAO": [
+      {
+        "start": 21.166,
+        "end": 22.4,
+        "text": "ຂ້ອຍຄິດວ່າ"
+      },
+      {
+        "start": 23.0,
+        "end": 26.566,
+        "text": "ຂ້ອຍເຮັດວຽກຢູ່ນີ້ມາສີ່ປີແລ້ວ"
+      },
+      {
+        "start": 26.566,
+        "end": 31.066,
+        "text": "ມະນຸດເຮົາມີບາງຢ່າງຮ່ວມກັນ"
+      },
+      {
+        "start": 31.066,
+        "end": 34.066,
+        "text": "ບໍ່ວ່າຈະເປັນຄົນຈີນຫຼືຄົນອາຟຣິກາໃຕ້"
+      },
+      {
+        "start": 34.066,
+        "end": 35.666,
+        "text": "ເຮົາມີຄ່ານິຍົມຄືກັນ"
+      },
+      {
+        "start": 35.666,
+        "end": 38.5,
+        "text": "ແລະໃສ່ໃຈເລື່ອງດຽວກັນ"
+      },
+      {
+        "start": 38.8,
+        "end": 41.366,
+        "text": "ແລະ ຂ້າພະເຈົ້າຄິດວ່າສິ່ງສໍາຄັນທີ່ສຸດສໍາລັບພວກເຮົາທຸກຄົນແມ່ນ"
+      },
+      {
+        "start": 41.366,
+        "end": 43.333,
+        "text": "ເພື່ອຈະສາມາດເບິ່ງແຍງຄອບຄົວຂອງພວກເຮົາໄດ້"
+      },
+      {
+        "start": 44.4,
+        "end": 45.9,
+        "text": "ເພື່ອເຂົ້າໃຈກັນ"
+      },
+      {
+        "start": 45.966,
+        "end": 50.866,
+        "text": "ສິ່ງທີ່ສຳຄັນຕໍ່ຂ້ອຍກໍສຳຄັນຕໍ່ຄົນອື່ນ"
+      },
+      {
+        "start": 63.066,
+        "end": 63.866,
+        "text": "ສະບາຍດີທຸກຄົນ!"
+      },
+      {
+        "start": 64.066,
+        "end": 64.866,
+        "text": "ສະບາຍດີ!"
+      },
+      {
+        "start": 65.3,
+        "end": 67.266,
+        "text": "ວັນອັງຄານທີ່ສົດໃສນີ້ ທຸກຄົນເປັນແນວໃດແດ່?"
+      },
+      {
+        "start": 69.066,
+        "end": 69.133,
+        "text": "ດີ"
+      },
+      {
+        "start": 69.133,
+        "end": 71.4,
+        "text": "ດີຫຼາຍ! ທຸກຄົນຕື່ນເຕັ້ນກັບການຝຶກອົບຮົມມື້ນີ້ບໍ?"
+      },
+      {
+        "start": 71.7,
+        "end": 72.5,
+        "text": "ແມ່ນແລ້ວ"
+      },
+      {
+        "start": 77.8,
+        "end": 78.766,
+        "text": "ຈົບການປະຊຸມ"
+      },
+      {
+        "start": 79.066,
+        "end": 80.966,
+        "text": "ຫຼັງຈາກວັນກິລາ…"
+      },
+      {
+        "start": 104.6,
+        "end": 109.366,
+        "text": "ເພື່ອນຮ່ວມງານຂອງເຮົາເຄົາລົບກັນຫຼາຍ"
+      },
+      {
+        "start": 109.366,
+        "end": 113.766,
+        "text": "ເຮົາເຄົາລົບຄວາມຕ່າງ ເພາະເຕີບໃຫຍ່ມາຕ່າງກັນ"
+      },
+      {
+        "start": 114.3,
+        "end": 115.9,
+        "text": "ແຕ່ເຮົາເຂົ້າໃຈຄວາມຕ່າງນັ້ນ"
+      },
+      {
+        "start": 115.9,
+        "end": 117.333,
+        "text": "ເຄົາລົບຄວາມຕ່າງ"
+      },
+      {
+        "start": 117.8,
+        "end": 119.466,
+        "text": "ແລະເຮັດວຽກຮ່ວມກັນ"
+      },
+      {
+        "start": 119.866,
+        "end": 121.933,
+        "text": "ສິ່ງທີ່ດີທີ່ສຸດທີ່ຂ້ອຍໄດ້ຈາກບໍລິສັດນີ້"
+      },
+      {
+        "start": 122.1,
+        "end": 124.3,
+        "text": "ຄືຄວາມຮູ້ສຶກວ່າເຮົາເປັນຄອບຄົວດຽວກັນ"
+      },
+      {
+        "start": 124.866,
+        "end": 126.8,
+        "text": "ເຮົາຮູ້ສຶກວ່າເປັນສ່ວນໜຶ່ງຂອງທີມ"
+      },
+      {
+        "start": 126.966,
+        "end": 129.1,
+        "text": "ໃນວຽກງານ ເຮົາຕ້ອງເພິ່ງພາກັນ"
+      },
+      {
+        "start": 129.3,
+        "end": 131.0,
+        "text": "ເຮົາຕ້ອງເຮັດວຽກເປັນທີມ"
+      },
+      {
+        "start": 131.133,
+        "end": 134.3,
+        "text": "ບໍ່ມີຝ່າຍໃດເໜືອກວ່າອີກຝ່າຍ"
+      },
+      {
+        "start": 134.5,
+        "end": 135.6,
+        "text": "ພວກເຮົາທຸກຄົນແມ່ນທີມ"
+      },
+      {
+        "start": 135.6,
+        "end": 137.1,
+        "text": "ແລະໂດຍພື້ນຖານ"
+      },
+      {
+        "start": 137.3,
+        "end": 138.533,
+        "text": "ເຮົາຮູ້ສຶກຄືເປັນຄອບຄົວດຽວກັນ"
+      }
+    ],
+    "UR": [
+      {
+        "start": 21.166,
+        "end": 22.4,
+        "text": "میرے خیال میں…"
+      },
+      {
+        "start": 23.0,
+        "end": 26.566,
+        "text": "میں چار سال سے کمپنی کے لیے کام کر رہا ہوں"
+      },
+      {
+        "start": 26.566,
+        "end": 31.066,
+        "text": "انسانی فطرت میں کچھ باتیں مشترک ہیں،"
+      },
+      {
+        "start": 31.066,
+        "end": 34.066,
+        "text": "چاہے ہم چینی ہوں یا جنوبی افریقی۔"
+      },
+      {
+        "start": 34.066,
+        "end": 35.666,
+        "text": "ہماری اقدار ایک جیسی ہیں،"
+      },
+      {
+        "start": 35.666,
+        "end": 38.5,
+        "text": "اور ہمیں ایک ہی طرح کی باتوں کی فکر ہوتی ہے۔"
+      },
+      {
+        "start": 38.8,
+        "end": 41.366,
+        "text": "میری نظر میں ہم سب کے لیے سب سے اہم بات یہ ہے"
+      },
+      {
+        "start": 41.366,
+        "end": 43.333,
+        "text": "کہ ہم اپنے گھر والوں کا خیال رکھ سکیں،"
+      },
+      {
+        "start": 44.4,
+        "end": 45.9,
+        "text": "ایک دوسرے کو سمجھیں"
+      },
+      {
+        "start": 45.966,
+        "end": 50.866,
+        "text": "اور جانیں کہ جو میرے لیے اہم ہے وہ دوسروں کے لیے بھی اہم ہے۔"
+      },
+      {
+        "start": 63.066,
+        "end": 63.866,
+        "text": "سب کو صبح بخیر!"
+      },
+      {
+        "start": 64.066,
+        "end": 64.866,
+        "text": "صبح بخیر!"
+      },
+      {
+        "start": 65.3,
+        "end": 67.266,
+        "text": "آپ اس خوبصورت منگل کو کیسے ہیں"
+      },
+      {
+        "start": 69.066,
+        "end": 69.133,
+        "text": "اچھا"
+      },
+      {
+        "start": 69.133,
+        "end": 71.4,
+        "text": "خوب! کیا آپ آج کی تربیت کے لیے پُرجوش ہیں؟"
+      },
+      {
+        "start": 71.7,
+        "end": 72.5,
+        "text": "ہاں"
+      },
+      {
+        "start": 77.8,
+        "end": 78.766,
+        "text": "اجلاس کا اختتام"
+      },
+      {
+        "start": 79.066,
+        "end": 80.966,
+        "text": "کھیلوں کے دن کے بعد…"
+      },
+      {
+        "start": 104.6,
+        "end": 109.366,
+        "text": "تو ہمارے ساتھیوں کے درمیان بہت احترام ہے"
+      },
+      {
+        "start": 109.366,
+        "end": 113.766,
+        "text": "ہم ایک دوسرے کے فرق کا بھی احترام کرتے ہیں۔ ہماری پرورش مختلف ماحول میں ہوئی۔"
+      },
+      {
+        "start": 114.3,
+        "end": 115.9,
+        "text": "لیکن ہم ان فرقوں کو سمجھتے ہیں،"
+      },
+      {
+        "start": 115.9,
+        "end": 117.333,
+        "text": "ہم اختلافات کا احترام کرتے ہیں"
+      },
+      {
+        "start": 117.8,
+        "end": 119.466,
+        "text": "اور ہم مل کر کام کرتے ہیں"
+      },
+      {
+        "start": 119.866,
+        "end": 121.933,
+        "text": "اس کمپنی سے مجھے جو سب سے قیمتی چیز ملی"
+      },
+      {
+        "start": 122.1,
+        "end": 124.3,
+        "text": "وہ ایک خاندان کا حصہ ہونے کا احساس ہے۔"
+      },
+      {
+        "start": 124.866,
+        "end": 126.8,
+        "text": "ہمیں ایک دوسرے سے اپنائیت محسوس ہوتی ہے۔"
+      },
+      {
+        "start": 126.966,
+        "end": 129.1,
+        "text": "کہ ہم ایک دوسرے کے بغیر کام نہیں کر سکتے ہیں"
+      },
+      {
+        "start": 129.3,
+        "end": 131.0,
+        "text": "ہمیں ٹیم کے طور پر کام کرنا ہے"
+      },
+      {
+        "start": 131.133,
+        "end": 134.3,
+        "text": "کوئی فریق دوسرے سے برتر نہیں۔"
+      },
+      {
+        "start": 134.5,
+        "end": 135.6,
+        "text": "ہم سب ایک ٹیم ہیں"
+      },
+      {
+        "start": 135.6,
+        "end": 137.1,
+        "text": "اور بنیادی طور پر"
+      },
+      {
+        "start": 137.3,
+        "end": 138.533,
+        "text": "ہمیں لگتا ہے کہ ہم ایک خاندان ہیں۔"
+      }
+    ]
+  }
+}

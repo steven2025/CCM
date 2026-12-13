@@ -1,0 +1,869 @@
+{
+  "videoId": "german-worktime",
+  "source": "chapter3/SRT/德国人的时间观-CN.srt",
+  "tracks": {
+    "zh": [
+      {
+        "startMs": 2000,
+        "endMs": 4066,
+        "text": "说实话德国人的上班态度"
+      },
+      {
+        "startMs": 4066,
+        "endMs": 5700,
+        "text": "你想学也不一定学得来"
+      },
+      {
+        "startMs": 5700,
+        "endMs": 7533,
+        "text": "真不是自家人贬低自家人"
+      },
+      {
+        "startMs": 7533,
+        "endMs": 9466,
+        "text": "而是可能真的是文化不同"
+      },
+      {
+        "startMs": 9466,
+        "endMs": 11400,
+        "text": "导致的工作时间观念不同"
+      },
+      {
+        "startMs": 11500,
+        "endMs": 13333,
+        "text": "我们公司是一个做教育业务的"
+      },
+      {
+        "startMs": 13333,
+        "endMs": 15600,
+        "text": "总部是位于德国的杜塞尔多夫"
+      },
+      {
+        "startMs": 15600,
+        "endMs": 17166,
+        "text": "差不多有200人左右"
+      },
+      {
+        "startMs": 17166,
+        "endMs": 19500,
+        "text": "其中呢德国人和华人各占一部分"
+      },
+      {
+        "startMs": 19500,
+        "endMs": 20666,
+        "text": "那公司规定呢"
+      },
+      {
+        "startMs": 20666,
+        "endMs": 21800,
+        "text": "早上8点半上班"
+      },
+      {
+        "startMs": 21800,
+        "endMs": 23700,
+        "text": "当然如果有事情可以晚一点来"
+      },
+      {
+        "startMs": 23700,
+        "endMs": 24666,
+        "text": "然后晚点走"
+      },
+      {
+        "startMs": 24666,
+        "endMs": 25600,
+        "text": "德国职场就是这样"
+      },
+      {
+        "startMs": 25600,
+        "endMs": 28600,
+        "text": "反正保证每天上够8个小时就可以了"
+      },
+      {
+        "startMs": 28600,
+        "endMs": 30266,
+        "text": "然后有意思的事情来了"
+      },
+      {
+        "startMs": 30333,
+        "endMs": 31700,
+        "text": "几乎所有的德国人每天"
+      },
+      {
+        "startMs": 31700,
+        "endMs": 33533,
+        "text": "都是早上8点半准时到"
+      },
+      {
+        "startMs": 33533,
+        "endMs": 35300,
+        "text": "可以用雷打不动来形容"
+      },
+      {
+        "startMs": 35300,
+        "endMs": 37700,
+        "text": "他们很少很少有迟到早退的现象"
+      },
+      {
+        "startMs": 37700,
+        "endMs": 39500,
+        "text": "反观我们华人同事"
+      },
+      {
+        "startMs": 39500,
+        "endMs": 41100,
+        "text": "才叫那个自由散漫的群体"
+      },
+      {
+        "startMs": 41100,
+        "endMs": 42400,
+        "text": "大部分都是拖拖拉拉"
+      },
+      {
+        "startMs": 42400,
+        "endMs": 43866,
+        "text": "差不多9点才到公司"
+      }
+    ],
+    "en": [
+      {
+        "startMs": 2000,
+        "endMs": 4066,
+        "text": "To be honest, Germans’ attitude toward work"
+      },
+      {
+        "startMs": 4066,
+        "endMs": 5700,
+        "text": "is not necessarily something you can learn to imitate."
+      },
+      {
+        "startMs": 5700,
+        "endMs": 7533,
+        "text": "This is not simply one of us criticizing our own people;"
+      },
+      {
+        "startMs": 7533,
+        "endMs": 9466,
+        "text": "perhaps the difference really does come from culture,"
+      },
+      {
+        "startMs": 9466,
+        "endMs": 11400,
+        "text": "leading to different ideas about working time."
+      },
+      {
+        "startMs": 11500,
+        "endMs": 13333,
+        "text": "Our company is in the education business."
+      },
+      {
+        "startMs": 13333,
+        "endMs": 15600,
+        "text": "Its headquarters are in Düsseldorf, Germany."
+      },
+      {
+        "startMs": 15600,
+        "endMs": 17166,
+        "text": "There are about two hundred employees."
+      },
+      {
+        "startMs": 17166,
+        "endMs": 19500,
+        "text": "Germans and Chinese make up part of the staff each."
+      },
+      {
+        "startMs": 19500,
+        "endMs": 20666,
+        "text": "The company rule is"
+      },
+      {
+        "startMs": 20666,
+        "endMs": 21800,
+        "text": "to start work at 8:30 in the morning."
+      },
+      {
+        "startMs": 21800,
+        "endMs": 23700,
+        "text": "Of course, if something comes up, you can arrive later"
+      },
+      {
+        "startMs": 23700,
+        "endMs": 24666,
+        "text": "and leave later as well."
+      },
+      {
+        "startMs": 24666,
+        "endMs": 25600,
+        "text": "That is how German workplaces operate."
+      },
+      {
+        "startMs": 25600,
+        "endMs": 28600,
+        "text": "You just need to work eight hours each day."
+      },
+      {
+        "startMs": 28600,
+        "endMs": 30266,
+        "text": "Then something interesting happened."
+      },
+      {
+        "startMs": 30333,
+        "endMs": 31700,
+        "text": "Almost all the German employees, every day,"
+      },
+      {
+        "startMs": 31700,
+        "endMs": 33533,
+        "text": "arrive punctually at 8:30 in the morning."
+      },
+      {
+        "startMs": 33533,
+        "endMs": 35300,
+        "text": "You could say they are as regular as clockwork."
+      },
+      {
+        "startMs": 35300,
+        "endMs": 37700,
+        "text": "They are very rarely late or leave early."
+      },
+      {
+        "startMs": 37700,
+        "endMs": 39500,
+        "text": "By contrast, our Chinese colleagues"
+      },
+      {
+        "startMs": 39500,
+        "endMs": 41100,
+        "text": "are the group that is much more relaxed."
+      },
+      {
+        "startMs": 41100,
+        "endMs": 42400,
+        "text": "Most of them take their time"
+      },
+      {
+        "startMs": 42400,
+        "endMs": 43866,
+        "text": "and arrive at the office around nine."
+      }
+    ],
+    "th": [
+      {
+        "startMs": 2000,
+        "endMs": 4066,
+        "text": "พูดตามตรง ทัศนคติในการทำงานของชาวเยอรมัน"
+      },
+      {
+        "startMs": 4066,
+        "endMs": 5700,
+        "text": "ไม่ใช่สิ่งที่จะเลียนแบบได้ง่าย ๆ"
+      },
+      {
+        "startMs": 5700,
+        "endMs": 7533,
+        "text": "นี่ไม่ใช่การตำหนิคนชาติเดียวกัน"
+      },
+      {
+        "startMs": 7533,
+        "endMs": 9466,
+        "text": "แต่อาจเป็นความแตกต่างทางวัฒนธรรมจริง ๆ"
+      },
+      {
+        "startMs": 9466,
+        "endMs": 11400,
+        "text": "ที่ทำให้มุมมองเรื่องเวลาทำงานต่างกัน"
+      },
+      {
+        "startMs": 11500,
+        "endMs": 13333,
+        "text": "บริษัทของเราทำธุรกิจด้านการศึกษา"
+      },
+      {
+        "startMs": 13333,
+        "endMs": 15600,
+        "text": "สำนักงานใหญ่ตั้งอยู่ที่เมืองดึสเซลดอร์ฟ ประเทศเยอรมนี"
+      },
+      {
+        "startMs": 15600,
+        "endMs": 17166,
+        "text": "มีพนักงานประมาณสองร้อยคน"
+      },
+      {
+        "startMs": 17166,
+        "endMs": 19500,
+        "text": "ชาวเยอรมันและชาวจีนมีอยู่กลุ่มละส่วน"
+      },
+      {
+        "startMs": 19500,
+        "endMs": 20666,
+        "text": "บริษัทกำหนดว่า"
+      },
+      {
+        "startMs": 20666,
+        "endMs": 21800,
+        "text": "เริ่มงานเวลาแปดโมงครึ่ง"
+      },
+      {
+        "startMs": 21800,
+        "endMs": 23700,
+        "text": "แน่นอน หากมีธุระก็สามารถมาช้ากว่าได้"
+      },
+      {
+        "startMs": 23700,
+        "endMs": 24666,
+        "text": "และเลิกงานช้ากว่าได้"
+      },
+      {
+        "startMs": 24666,
+        "endMs": 25600,
+        "text": "ที่ทำงานในเยอรมนีก็เป็นแบบนี้"
+      },
+      {
+        "startMs": 25600,
+        "endMs": 28600,
+        "text": "ขอเพียงทำงานให้ครบวันละแปดชั่วโมง"
+      },
+      {
+        "startMs": 28600,
+        "endMs": 30266,
+        "text": "แล้วก็มีเรื่องน่าสนใจเกิดขึ้น"
+      },
+      {
+        "startMs": 30333,
+        "endMs": 31700,
+        "text": "ชาวเยอรมันเกือบทั้งหมดในทุกวัน"
+      },
+      {
+        "startMs": 31700,
+        "endMs": 33533,
+        "text": "มาถึงตรงเวลาเวลาแปดโมงครึ่ง"
+      },
+      {
+        "startMs": 33533,
+        "endMs": 35300,
+        "text": "เรียกได้ว่าเที่ยงตรงเหมือนนาฬิกา"
+      },
+      {
+        "startMs": 35300,
+        "endMs": 37700,
+        "text": "แทบไม่มาสายหรือกลับก่อนเวลา"
+      },
+      {
+        "startMs": 37700,
+        "endMs": 39500,
+        "text": "เมื่อเทียบกันแล้ว เพื่อนร่วมงานชาวจีนของเรา"
+      },
+      {
+        "startMs": 39500,
+        "endMs": 41100,
+        "text": "ดูเป็นกลุ่มที่ยืดหยุ่นและสบาย ๆ กว่ามาก"
+      },
+      {
+        "startMs": 41100,
+        "endMs": 42400,
+        "text": "ส่วนใหญ่ค่อนข้างอืดอาด"
+      },
+      {
+        "startMs": 42400,
+        "endMs": 43866,
+        "text": "และมาถึงบริษัทประมาณเก้าโมง"
+      }
+    ],
+    "fr": [
+      {
+        "startMs": 2000,
+        "endMs": 4066,
+        "text": "Pour être honnête, l’attitude professionnelle des Allemands"
+      },
+      {
+        "startMs": 4066,
+        "endMs": 5700,
+        "text": "n’est pas forcément facile à imiter."
+      },
+      {
+        "startMs": 5700,
+        "endMs": 7533,
+        "text": "Ce n’est pas simplement une critique de nos compatriotes ;"
+      },
+      {
+        "startMs": 7533,
+        "endMs": 9466,
+        "text": "la différence vient peut-être réellement de la culture,"
+      },
+      {
+        "startMs": 9466,
+        "endMs": 11400,
+        "text": "et entraîne une conception différente du temps de travail."
+      },
+      {
+        "startMs": 11500,
+        "endMs": 13333,
+        "text": "Notre entreprise travaille dans le secteur de l’éducation."
+      },
+      {
+        "startMs": 13333,
+        "endMs": 15600,
+        "text": "Son siège se trouve à Düsseldorf, en Allemagne."
+      },
+      {
+        "startMs": 15600,
+        "endMs": 17166,
+        "text": "Elle compte environ deux cents personnes."
+      },
+      {
+        "startMs": 17166,
+        "endMs": 19500,
+        "text": "Les Allemands et les Chinois représentent chacun une partie des effectifs."
+      },
+      {
+        "startMs": 19500,
+        "endMs": 20666,
+        "text": "Le règlement de l’entreprise prévoit"
+      },
+      {
+        "startMs": 20666,
+        "endMs": 21800,
+        "text": "une prise de poste à huit heures et demie."
+      },
+      {
+        "startMs": 21800,
+        "endMs": 23700,
+        "text": "Bien sûr, en cas d’imprévu, on peut arriver plus tard"
+      },
+      {
+        "startMs": 23700,
+        "endMs": 24666,
+        "text": "et repartir plus tard également."
+      },
+      {
+        "startMs": 24666,
+        "endMs": 25600,
+        "text": "C’est ainsi que fonctionne le travail en Allemagne."
+      },
+      {
+        "startMs": 25600,
+        "endMs": 28600,
+        "text": "Il suffit d’effectuer huit heures de travail par jour."
+      },
+      {
+        "startMs": 28600,
+        "endMs": 30266,
+        "text": "Puis une chose intéressante s’est produite."
+      },
+      {
+        "startMs": 30333,
+        "endMs": 31700,
+        "text": "Presque tous les employés allemands, chaque jour,"
+      },
+      {
+        "startMs": 31700,
+        "endMs": 33533,
+        "text": "arrivent ponctuellement à huit heures et demie."
+      },
+      {
+        "startMs": 33533,
+        "endMs": 35300,
+        "text": "On pourrait dire qu’ils sont réglés comme une horloge."
+      },
+      {
+        "startMs": 35300,
+        "endMs": 37700,
+        "text": "Ils arrivent rarement en retard ou partent en avance."
+      },
+      {
+        "startMs": 37700,
+        "endMs": 39500,
+        "text": "En revanche, nos collègues chinois"
+      },
+      {
+        "startMs": 39500,
+        "endMs": 41100,
+        "text": "forment un groupe beaucoup plus décontracté."
+      },
+      {
+        "startMs": 41100,
+        "endMs": 42400,
+        "text": "La plupart prennent leur temps"
+      },
+      {
+        "startMs": 42400,
+        "endMs": 43866,
+        "text": "et arrivent au bureau vers neuf heures."
+      }
+    ],
+    "id": [
+      {
+        "startMs": 2000,
+        "endMs": 4066,
+        "text": "Sejujurnya, sikap kerja orang Jerman"
+      },
+      {
+        "startMs": 4066,
+        "endMs": 5700,
+        "text": "belum tentu mudah untuk ditiru."
+      },
+      {
+        "startMs": 5700,
+        "endMs": 7533,
+        "text": "Ini bukan sekadar merendahkan orang dari kelompok sendiri;"
+      },
+      {
+        "startMs": 7533,
+        "endMs": 9466,
+        "text": "mungkin memang ada perbedaan budaya"
+      },
+      {
+        "startMs": 9466,
+        "endMs": 11400,
+        "text": "yang membentuk cara pandang berbeda tentang waktu kerja."
+      },
+      {
+        "startMs": 11500,
+        "endMs": 13333,
+        "text": "Perusahaan kami bergerak di bidang pendidikan."
+      },
+      {
+        "startMs": 13333,
+        "endMs": 15600,
+        "text": "Kantor pusatnya berada di Düsseldorf, Jerman."
+      },
+      {
+        "startMs": 15600,
+        "endMs": 17166,
+        "text": "Jumlah karyawannya sekitar dua ratus orang."
+      },
+      {
+        "startMs": 17166,
+        "endMs": 19500,
+        "text": "Karyawan Jerman dan Tionghoa masing-masing merupakan sebagian dari staf."
+      },
+      {
+        "startMs": 19500,
+        "endMs": 20666,
+        "text": "Peraturan perusahaan menetapkan"
+      },
+      {
+        "startMs": 20666,
+        "endMs": 21800,
+        "text": "jam masuk pukul setengah sembilan pagi."
+      },
+      {
+        "startMs": 21800,
+        "endMs": 23700,
+        "text": "Tentu saja, jika ada keperluan, Anda boleh datang lebih lambat"
+      },
+      {
+        "startMs": 23700,
+        "endMs": 24666,
+        "text": "dan pulang lebih lambat."
+      },
+      {
+        "startMs": 24666,
+        "endMs": 25600,
+        "text": "Begitulah tempat kerja di Jerman."
+      },
+      {
+        "startMs": 25600,
+        "endMs": 28600,
+        "text": "Yang penting, bekerja delapan jam setiap hari."
+      },
+      {
+        "startMs": 28600,
+        "endMs": 30266,
+        "text": "Lalu ada hal menarik yang terjadi."
+      },
+      {
+        "startMs": 30333,
+        "endMs": 31700,
+        "text": "Hampir semua karyawan Jerman setiap hari"
+      },
+      {
+        "startMs": 31700,
+        "endMs": 33533,
+        "text": "tiba tepat pukul setengah sembilan pagi."
+      },
+      {
+        "startMs": 33533,
+        "endMs": 35300,
+        "text": "Mereka bisa dibilang sangat teratur."
+      },
+      {
+        "startMs": 35300,
+        "endMs": 37700,
+        "text": "Mereka sangat jarang terlambat atau pulang lebih awal."
+      },
+      {
+        "startMs": 37700,
+        "endMs": 39500,
+        "text": "Sebaliknya, rekan-rekan Tionghoa kami"
+      },
+      {
+        "startMs": 39500,
+        "endMs": 41100,
+        "text": "termasuk kelompok yang lebih santai."
+      },
+      {
+        "startMs": 41100,
+        "endMs": 42400,
+        "text": "Kebanyakan bergerak dengan agak lambat"
+      },
+      {
+        "startMs": 42400,
+        "endMs": 43866,
+        "text": "dan tiba di kantor sekitar pukul sembilan."
+      }
+    ],
+    "lo": [
+      {
+        "startMs": 2000,
+        "endMs": 4066,
+        "text": "ເວົ້າຕາມຄວາມຈິງ ທັດສະນະການເຮັດວຽກຂອງຄົນເຢຍລະມັນ"
+      },
+      {
+        "startMs": 4066,
+        "endMs": 5700,
+        "text": "ບໍ່ແມ່ນສິ່ງທີ່ຈະຮຽນແບບໄດ້ງ່າຍ."
+      },
+      {
+        "startMs": 5700,
+        "endMs": 7533,
+        "text": "ນີ້ບໍ່ແມ່ນການຕຳໜິຄົນກຸ່ມດຽວກັນ,"
+      },
+      {
+        "startMs": 7533,
+        "endMs": 9466,
+        "text": "ແຕ່ອາດເປັນຄວາມແຕກຕ່າງທາງວັດທະນະທຳ,"
+      },
+      {
+        "startMs": 9466,
+        "endMs": 11400,
+        "text": "ທີ່ເຮັດໃຫ້ມຸມມອງເລື່ອງເວລາເຮັດວຽກຕ່າງກັນ."
+      },
+      {
+        "startMs": 11500,
+        "endMs": 13333,
+        "text": "ບໍລິສັດຂອງພວກເຮົາເຮັດທຸລະກິດດ້ານການສຶກສາ."
+      },
+      {
+        "startMs": 13333,
+        "endMs": 15600,
+        "text": "ສຳນັກງານໃຫຍ່ຢູ່ເມືອງດຸສເຊວດອຟ ປະເທດເຢຍລະມັນ."
+      },
+      {
+        "startMs": 15600,
+        "endMs": 17166,
+        "text": "ມີພະນັກງານປະມານສອງຮ້ອຍຄົນ."
+      },
+      {
+        "startMs": 17166,
+        "endMs": 19500,
+        "text": "ພະນັກງານເຢຍລະມັນ ແລະຈີນມີຢູ່ກຸ່ມລະສ່ວນ."
+      },
+      {
+        "startMs": 19500,
+        "endMs": 20666,
+        "text": "ລະບຽບຂອງບໍລິສັດກຳນົດວ່າ"
+      },
+      {
+        "startMs": 20666,
+        "endMs": 21800,
+        "text": "ເລີ່ມວຽກເວລາແປດໂມງເຄິ່ງເຊົ້າ."
+      },
+      {
+        "startMs": 21800,
+        "endMs": 23700,
+        "text": "ແນ່ນອນ ຖ້າມີທຸລະ ກໍສາມາດມາຊ້າໄດ້"
+      },
+      {
+        "startMs": 23700,
+        "endMs": 24666,
+        "text": "ແລະກັບຊ້າຂຶ້ນໄດ້."
+      },
+      {
+        "startMs": 24666,
+        "endMs": 25600,
+        "text": "ບ່ອນເຮັດວຽກໃນເຢຍລະມັນກໍເປັນແບບນີ້."
+      },
+      {
+        "startMs": 25600,
+        "endMs": 28600,
+        "text": "ພຽງແຕ່ເຮັດວຽກໃຫ້ຄົບແປດຊົ່ວໂມງຕໍ່ມື້ກໍພໍ."
+      },
+      {
+        "startMs": 28600,
+        "endMs": 30266,
+        "text": "ຈາກນັ້ນກໍມີເລື່ອງໜ້າສົນໃຈເກີດຂຶ້ນ."
+      },
+      {
+        "startMs": 30333,
+        "endMs": 31700,
+        "text": "ພະນັກງານເຢຍລະມັນເກືອບທັງໝົດໃນທຸກມື້"
+      },
+      {
+        "startMs": 31700,
+        "endMs": 33533,
+        "text": "ມາຮອດຕົງເວລາແປດໂມງເຄິ່ງເຊົ້າ."
+      },
+      {
+        "startMs": 33533,
+        "endMs": 35300,
+        "text": "ອາດເວົ້າໄດ້ວ່າສະໝ່ຳສະເໝີຄືກັບໂມງ."
+      },
+      {
+        "startMs": 35300,
+        "endMs": 37700,
+        "text": "ພວກເຂົາມາຊ້າ ຫຼືກັບກ່ອນເວລາໜ້ອຍຫຼາຍ."
+      },
+      {
+        "startMs": 37700,
+        "endMs": 39500,
+        "text": "ສ່ວນເພື່ອນຮ່ວມງານຊາວຈີນຂອງພວກເຮົາ"
+      },
+      {
+        "startMs": 39500,
+        "endMs": 41100,
+        "text": "ເປັນກຸ່ມທີ່ສະບາຍໆກວ່າຫຼາຍ."
+      },
+      {
+        "startMs": 41100,
+        "endMs": 42400,
+        "text": "ສ່ວນໃຫຍ່ມັກຈະຊ້າໆ"
+      },
+      {
+        "startMs": 42400,
+        "endMs": 43866,
+        "text": "ແລະມາຮອດບໍລິສັດປະມານເກົ້າໂມງ."
+      }
+    ],
+    "ur": [
+      {
+        "startMs": 2000,
+        "endMs": 4066,
+        "text": "سچ کہوں تو جرمنوں کا کام کرنے کا انداز"
+      },
+      {
+        "startMs": 4066,
+        "endMs": 5700,
+        "text": "ایسی چیز نہیں جس کی نقل کرنا آسان ہو۔"
+      },
+      {
+        "startMs": 5700,
+        "endMs": 7533,
+        "text": "یہ اپنے لوگوں پر تنقید کرنے کی بات نہیں،"
+      },
+      {
+        "startMs": 7533,
+        "endMs": 9466,
+        "text": "بلکہ شاید واقعی ثقافتی فرق ہے،"
+      },
+      {
+        "startMs": 9466,
+        "endMs": 11400,
+        "text": "جس سے کام کے اوقات کے بارے میں سوچ مختلف ہوتی ہے۔"
+      },
+      {
+        "startMs": 11500,
+        "endMs": 13333,
+        "text": "ہماری کمپنی تعلیم کے شعبے میں کام کرتی ہے۔"
+      },
+      {
+        "startMs": 13333,
+        "endMs": 15600,
+        "text": "اس کا صدر دفتر جرمنی کے شہر ڈسلڈورف میں ہے۔"
+      },
+      {
+        "startMs": 15600,
+        "endMs": 17166,
+        "text": "وہاں تقریباً دو سو ملازمین ہیں۔"
+      },
+      {
+        "startMs": 17166,
+        "endMs": 19500,
+        "text": "جرمن اور چینی ملازمین دونوں ایک حصہ ہیں۔"
+      },
+      {
+        "startMs": 19500,
+        "endMs": 20666,
+        "text": "کمپنی کے ضابطے کے مطابق"
+      },
+      {
+        "startMs": 20666,
+        "endMs": 21800,
+        "text": "کام صبح ساڑھے آٹھ بجے شروع ہوتا ہے۔"
+      },
+      {
+        "startMs": 21800,
+        "endMs": 23700,
+        "text": "یقیناً، کوئی کام ہو تو دیر سے آ سکتے ہیں"
+      },
+      {
+        "startMs": 23700,
+        "endMs": 24666,
+        "text": "اور پھر دیر سے جا سکتے ہیں۔"
+      },
+      {
+        "startMs": 24666,
+        "endMs": 25600,
+        "text": "جرمنی کے دفاتر میں یہی طریقہ ہے۔"
+      },
+      {
+        "startMs": 25600,
+        "endMs": 28600,
+        "text": "بس روزانہ آٹھ گھنٹے کام پورا کرنا ہوتا ہے۔"
+      },
+      {
+        "startMs": 28600,
+        "endMs": 30266,
+        "text": "پھر ایک دلچسپ بات سامنے آئی۔"
+      },
+      {
+        "startMs": 30333,
+        "endMs": 31700,
+        "text": "تقریباً تمام جرمن ملازمین ہر روز"
+      },
+      {
+        "startMs": 31700,
+        "endMs": 33533,
+        "text": "صبح ساڑھے آٹھ بجے وقت پر پہنچتے ہیں۔"
+      },
+      {
+        "startMs": 33533,
+        "endMs": 35300,
+        "text": "انہیں گھڑی کی طرح باقاعدہ کہا جا سکتا ہے۔"
+      },
+      {
+        "startMs": 35300,
+        "endMs": 37700,
+        "text": "وہ بہت کم دیر سے آتے یا جلدی جاتے ہیں۔"
+      },
+      {
+        "startMs": 37700,
+        "endMs": 39500,
+        "text": "اس کے برعکس، ہمارے چینی ساتھی"
+      },
+      {
+        "startMs": 39500,
+        "endMs": 41100,
+        "text": "زیادہ آزاد اور بے تکلف گروہ ہیں۔"
+      },
+      {
+        "startMs": 41100,
+        "endMs": 42400,
+        "text": "ان میں سے زیادہ تر آہستہ آہستہ تیار ہوتے ہیں"
+      },
+      {
+        "startMs": 42400,
+        "endMs": 43866,
+        "text": "اور تقریباً نو بجے دفتر پہنچتے ہیں۔"
+      }
+    ]
+  },
+  "reviewStatus": {
+    "zh": "source",
+    "en": "draft-translation",
+    "th": "llm-reviewed-against-source-text",
+    "fr": "llm-reviewed-against-source-text",
+    "id": "llm-reviewed-against-source-text",
+    "lo": "llm-reviewed-against-source-text",
+    "ur": "llm-reviewed-against-source-text"
+  }
+}

@@ -1,0 +1,41 @@
+#chapter4-language{padding:.25rem .45rem;border:1px solid var(--c-line);border-radius:6px;background:#fff;color:var(--c-ink);font:inherit;min-inline-size:0;max-inline-size:100%}
+.ch4-localized,.ch4-svg-localized{display:none}
+:root[data-chapter4-language="th"] .ch4-source-zh[data-locales~="th"],
+:root[data-chapter4-language="fr"] .ch4-source-zh[data-locales~="fr"],
+:root[data-chapter4-language="id"] .ch4-source-zh[data-locales~="id"],
+:root[data-chapter4-language="lo"] .ch4-source-zh[data-locales~="lo"],
+:root[data-chapter4-language="ur"] .ch4-source-zh[data-locales~="ur"],
+:root:is([data-chapter4-language="th"],[data-chapter4-language="fr"],[data-chapter4-language="id"],[data-chapter4-language="lo"],[data-chapter4-language="ur"]) .ch4-svg-zh{display:none}
+:root[data-chapter4-language="th"] .ch4-localized[lang="th"],
+:root[data-chapter4-language="fr"] .ch4-localized[lang="fr"],
+:root[data-chapter4-language="id"] .ch4-localized[lang="id"],
+:root[data-chapter4-language="lo"] .ch4-localized[lang="lo"],
+:root[data-chapter4-language="ur"] .ch4-localized[lang="ur"]{display:block;min-inline-size:0;max-inline-size:100%;line-height:1.45;letter-spacing:normal;text-transform:none;overflow-wrap:anywhere;word-break:normal}
+.ch4-localized[lang="th"]{font-family:"Leelawadee UI","Noto Sans Thai",Tahoma,sans-serif}
+.ch4-localized:is([lang="fr"],[lang="id"]){hyphens:auto}
+:root[data-chapter4-language="th"] .ch4-svg-localized[lang="th"],
+:root[data-chapter4-language="fr"] .ch4-svg-localized[lang="fr"],
+:root[data-chapter4-language="id"] .ch4-svg-localized[lang="id"],
+:root[data-chapter4-language="lo"] .ch4-svg-localized[lang="lo"],
+:root[data-chapter4-language="ur"] .ch4-svg-localized[lang="ur"]{display:inline}
+.ch4-localized[data-localized]::after{content:attr(data-localized)}
+:root:is([data-chapter4-language="th"],[data-chapter4-language="fr"],[data-chapter4-language="id"],[data-chapter4-language="lo"],[data-chapter4-language="ur"]) #navLabel{min-inline-size:0;overflow-wrap:anywhere}
+@media(max-width:760px){
+  .topbar{flex-wrap:wrap;gap:.3rem;padding:.35rem .55rem}
+  #navLabel{min-width:0;flex:1 1 100%;overflow-wrap:anywhere}
+  #pageJump{min-width:0;flex:1 1 8rem}
+  #chapter4-language{max-width:min(100%,12rem)}
+  .topbar .mode-toggle{margin-left:0}
+}
+:root:is([data-chapter4-language="th"],[data-chapter4-language="fr"],[data-chapter4-language="id"],[data-chapter4-language="lo"],[data-chapter4-language="ur"]) .work5-title{display:block}
+:root:is([data-chapter4-language="th"],[data-chapter4-language="fr"],[data-chapter4-language="id"],[data-chapter4-language="lo"],[data-chapter4-language="ur"]) .bubble-row .avatar{flex-direction:column;gap:1px}
+:root:is([data-chapter4-language="th"],[data-chapter4-language="fr"],[data-chapter4-language="id"],[data-chapter4-language="lo"],[data-chapter4-language="ur"]) .bubble-row .avatar .ch4-english{font-size:.55rem;margin:0;line-height:1}
+.bubble-row .avatar .ch4-localized{font-size:.6rem;line-height:1;overflow-wrap:normal;white-space:nowrap}
+:root:is([data-chapter4-language="fr"],[data-chapter4-language="id"],[data-chapter4-language="lo"],[data-chapter4-language="ur"]) .bubble-row .avatar{width:3.25rem}
+
+
+.ch4-localized[lang="lo"]{font-family:"Lao UI","Leelawadee UI","Noto Sans Lao",Tahoma,sans-serif}
+
+.ch4-localized[lang="ur"]{font-family:"Noto Sans Arabic","Urdu Typesetting","Segoe UI",Tahoma,sans-serif;unicode-bidi:isolate;text-align:start}
+:root[data-chapter4-language="ur"] .ch4-localized[lang="ur"]{line-height:1.65}
+:root[data-chapter4-language="ur"] .bubble-row .avatar .ch4-localized[lang="ur"]{line-height:1.1;text-align:center}

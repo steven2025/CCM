@@ -1,0 +1,624 @@
+{
+  "videoId": "thai-time",
+  "source": "chapter3/SRT/泰国人的时间观念-cn.srt",
+  "tracks": {
+    "en": [
+      {
+        "startMs": 866,
+        "endMs": 3000,
+        "text": "If a Thai person tells you to wait five minutes,"
+      },
+      {
+        "startMs": 3000,
+        "endMs": 5533,
+        "text": "that may mean waiting for half an hour."
+      },
+      {
+        "startMs": 6366,
+        "endMs": 7900,
+        "text": "That is because Thai people are not very punctual."
+      },
+      {
+        "startMs": 8800,
+        "endMs": 9800,
+        "text": "If someone says, ‘Wait five minutes,’"
+      },
+      {
+        "startMs": 10066,
+        "endMs": 11333,
+        "text": "five minutes pass,"
+      },
+      {
+        "startMs": 11400,
+        "endMs": 12266,
+        "text": "and you have to wait another five minutes,"
+      },
+      {
+        "startMs": 12266,
+        "endMs": 13133,
+        "text": "then another five minutes."
+      },
+      {
+        "startMs": 15700,
+        "endMs": 16533,
+        "text": "They have said this several times already."
+      },
+      {
+        "startMs": 16533,
+        "endMs": 17700,
+        "text": "Perhaps many Thai people"
+      },
+      {
+        "startMs": 17766,
+        "endMs": 18966,
+        "text": "have a weaker sense of time."
+      },
+      {
+        "startMs": 18966,
+        "endMs": 20300,
+        "text": "What does being on time mean?"
+      },
+      {
+        "startMs": 20300,
+        "endMs": 21266,
+        "text": "We do not even know."
+      },
+      {
+        "startMs": 22466,
+        "endMs": 25366,
+        "text": "If you arrange to meet a Thai person at nine,"
+      },
+      {
+        "startMs": 25366,
+        "endMs": 27100,
+        "text": "you may need to tell them seven,"
+      },
+      {
+        "startMs": 27266,
+        "endMs": 28866,
+        "text": "understand?"
+      },
+      {
+        "startMs": 28866,
+        "endMs": 30000,
+        "text": "Then they will arrive right at nine."
+      },
+      {
+        "startMs": 30266,
+        "endMs": 32100,
+        "text": "That is how it is, ha ha."
+      }
+    ],
+    "zh": [
+      {
+        "startMs": 866,
+        "endMs": 3000,
+        "text": "如果泰国人叫你等五分钟"
+      },
+      {
+        "startMs": 3000,
+        "endMs": 5533,
+        "text": "那相当于等半个小时"
+      },
+      {
+        "startMs": 6366,
+        "endMs": 7900,
+        "text": "因为泰国人不是很守时"
+      },
+      {
+        "startMs": 8800,
+        "endMs": 9800,
+        "text": "你说等五分钟"
+      },
+      {
+        "startMs": 10066,
+        "endMs": 11333,
+        "text": "五分钟了"
+      },
+      {
+        "startMs": 11400,
+        "endMs": 12266,
+        "text": "还要再等五分钟"
+      },
+      {
+        "startMs": 12266,
+        "endMs": 13133,
+        "text": "还要再等5分钟"
+      },
+      {
+        "startMs": 15700,
+        "endMs": 16533,
+        "text": "说好几遍了"
+      },
+      {
+        "startMs": 16533,
+        "endMs": 17700,
+        "text": "因为可能很多泰国人"
+      },
+      {
+        "startMs": 17766,
+        "endMs": 18966,
+        "text": "有点缺乏时间观念"
+      },
+      {
+        "startMs": 18966,
+        "endMs": 20300,
+        "text": "准时什么意思"
+      },
+      {
+        "startMs": 20300,
+        "endMs": 21266,
+        "text": "我们都不知道"
+      },
+      {
+        "startMs": 22466,
+        "endMs": 25366,
+        "text": "你要约泰国人9点见面"
+      },
+      {
+        "startMs": 25366,
+        "endMs": 27100,
+        "text": "你可能要约他7点"
+      },
+      {
+        "startMs": 27266,
+        "endMs": 28866,
+        "text": "明白吗"
+      },
+      {
+        "startMs": 28866,
+        "endMs": 30000,
+        "text": "刚好9点到"
+      },
+      {
+        "startMs": 30266,
+        "endMs": 32100,
+        "text": "哈哈哈就这样"
+      }
+    ],
+    "th": [
+      {
+        "startMs": 866,
+        "endMs": 3000,
+        "text": "ถ้าคนไทยบอกให้คุณรอห้านาที"
+      },
+      {
+        "startMs": 3000,
+        "endMs": 5533,
+        "text": "นั่นอาจหมายถึงต้องรอครึ่งชั่วโมง"
+      },
+      {
+        "startMs": 6366,
+        "endMs": 7900,
+        "text": "เพราะคนไทยไม่ค่อยตรงต่อเวลา"
+      },
+      {
+        "startMs": 8800,
+        "endMs": 9800,
+        "text": "ถ้ามีคนบอกให้รอห้านาที"
+      },
+      {
+        "startMs": 10066,
+        "endMs": 11333,
+        "text": "เมื่อผ่านไปห้านาทีแล้ว"
+      },
+      {
+        "startMs": 11400,
+        "endMs": 12266,
+        "text": "ก็ต้องรออีกห้านาที"
+      },
+      {
+        "startMs": 12266,
+        "endMs": 13133,
+        "text": "แล้วก็รออีกห้านาที"
+      },
+      {
+        "startMs": 15700,
+        "endMs": 16533,
+        "text": "พูดแบบนี้มาหลายครั้งแล้ว"
+      },
+      {
+        "startMs": 16533,
+        "endMs": 17700,
+        "text": "เพราะคนไทยหลายคนอาจ"
+      },
+      {
+        "startMs": 17766,
+        "endMs": 18966,
+        "text": "ไม่ค่อยมีความรู้สึกเรื่องเวลา"
+      },
+      {
+        "startMs": 18966,
+        "endMs": 20300,
+        "text": "คำว่าตรงเวลาหมายถึงอะไร"
+      },
+      {
+        "startMs": 20300,
+        "endMs": 21266,
+        "text": "พวกเรายังไม่รู้เลย"
+      },
+      {
+        "startMs": 22466,
+        "endMs": 25366,
+        "text": "ถ้าคุณนัดคนไทยตอนเก้าโมง"
+      },
+      {
+        "startMs": 25366,
+        "endMs": 27100,
+        "text": "คุณอาจต้องนัดเขาตอนเจ็ดโมง"
+      },
+      {
+        "startMs": 27266,
+        "endMs": 28866,
+        "text": "เข้าใจไหม"
+      },
+      {
+        "startMs": 28866,
+        "endMs": 30000,
+        "text": "แล้วเขาจะมาถึงตอนเก้าโมงพอดี"
+      },
+      {
+        "startMs": 30266,
+        "endMs": 32100,
+        "text": "ฮ่า ๆ ก็ประมาณนี้"
+      }
+    ],
+    "fr": [
+      {
+        "startMs": 866,
+        "endMs": 3000,
+        "text": "Si une personne thaïlandaise vous dit d’attendre cinq minutes,"
+      },
+      {
+        "startMs": 3000,
+        "endMs": 5533,
+        "text": "cela peut vouloir dire attendre une demi-heure."
+      },
+      {
+        "startMs": 6366,
+        "endMs": 7900,
+        "text": "C’est parce que les Thaïlandais ne sont pas très ponctuels."
+      },
+      {
+        "startMs": 8800,
+        "endMs": 9800,
+        "text": "Quand on vous dit : « Attendez cinq minutes »,"
+      },
+      {
+        "startMs": 10066,
+        "endMs": 11333,
+        "text": "cinq minutes passent,"
+      },
+      {
+        "startMs": 11400,
+        "endMs": 12266,
+        "text": "puis il faut attendre encore cinq minutes,"
+      },
+      {
+        "startMs": 12266,
+        "endMs": 13133,
+        "text": "et encore cinq minutes."
+      },
+      {
+        "startMs": 15700,
+        "endMs": 16533,
+        "text": "On vous l’a déjà dit plusieurs fois."
+      },
+      {
+        "startMs": 16533,
+        "endMs": 17700,
+        "text": "Peut-être que beaucoup de Thaïlandais"
+      },
+      {
+        "startMs": 17766,
+        "endMs": 18966,
+        "text": "ont une notion du temps assez souple."
+      },
+      {
+        "startMs": 18966,
+        "endMs": 20300,
+        "text": "Que signifie être à l’heure ?"
+      },
+      {
+        "startMs": 20300,
+        "endMs": 21266,
+        "text": "Nous ne le savons même pas."
+      },
+      {
+        "startMs": 22466,
+        "endMs": 25366,
+        "text": "Si vous donnez rendez-vous à une personne thaïlandaise à neuf heures,"
+      },
+      {
+        "startMs": 25366,
+        "endMs": 27100,
+        "text": "il faudra peut-être lui dire sept heures,"
+      },
+      {
+        "startMs": 27266,
+        "endMs": 28866,
+        "text": "vous comprenez ?"
+      },
+      {
+        "startMs": 28866,
+        "endMs": 30000,
+        "text": "Elle arrivera alors juste à neuf heures."
+      },
+      {
+        "startMs": 30266,
+        "endMs": 32100,
+        "text": "Voilà, ha ha."
+      }
+    ],
+    "id": [
+      {
+        "startMs": 866,
+        "endMs": 3000,
+        "text": "Jika orang Thailand meminta Anda menunggu lima menit,"
+      },
+      {
+        "startMs": 3000,
+        "endMs": 5533,
+        "text": "itu bisa berarti Anda menunggu setengah jam."
+      },
+      {
+        "startMs": 6366,
+        "endMs": 7900,
+        "text": "Sebab, orang Thailand tidak terlalu tepat waktu."
+      },
+      {
+        "startMs": 8800,
+        "endMs": 9800,
+        "text": "Jika mereka berkata, ‘Tunggu lima menit,’"
+      },
+      {
+        "startMs": 10066,
+        "endMs": 11333,
+        "text": "lima menit pun berlalu,"
+      },
+      {
+        "startMs": 11400,
+        "endMs": 12266,
+        "text": "lalu Anda harus menunggu lima menit lagi,"
+      },
+      {
+        "startMs": 12266,
+        "endMs": 13133,
+        "text": "kemudian lima menit lagi."
+      },
+      {
+        "startMs": 15700,
+        "endMs": 16533,
+        "text": "Hal itu sudah dikatakan berkali-kali."
+      },
+      {
+        "startMs": 16533,
+        "endMs": 17700,
+        "text": "Mungkin banyak orang Thailand"
+      },
+      {
+        "startMs": 17766,
+        "endMs": 18966,
+        "text": "kurang memiliki kepekaan terhadap waktu."
+      },
+      {
+        "startMs": 18966,
+        "endMs": 20300,
+        "text": "Apa arti tepat waktu?"
+      },
+      {
+        "startMs": 20300,
+        "endMs": 21266,
+        "text": "Kami bahkan tidak tahu."
+      },
+      {
+        "startMs": 22466,
+        "endMs": 25366,
+        "text": "Jika Anda membuat janji dengan orang Thailand pukul sembilan,"
+      },
+      {
+        "startMs": 25366,
+        "endMs": 27100,
+        "text": "mungkin Anda perlu mengatakan pukul tujuh,"
+      },
+      {
+        "startMs": 27266,
+        "endMs": 28866,
+        "text": "mengerti?"
+      },
+      {
+        "startMs": 28866,
+        "endMs": 30000,
+        "text": "Mereka akan tiba tepat pukul sembilan."
+      },
+      {
+        "startMs": 30266,
+        "endMs": 32100,
+        "text": "Begitulah, ha ha."
+      }
+    ],
+    "lo": [
+      {
+        "startMs": 866,
+        "endMs": 3000,
+        "text": "ຖ້າຄົນໄທບອກໃຫ້ເຈົ້າລໍຖ້າຫ້ານາທີ,"
+      },
+      {
+        "startMs": 3000,
+        "endMs": 5533,
+        "text": "ນັ້ນອາດໝາຍເຖິງການລໍຖ້າເຄິ່ງຊົ່ວໂມງ."
+      },
+      {
+        "startMs": 6366,
+        "endMs": 7900,
+        "text": "ເພາະຄົນໄທບໍ່ຄ່ອຍກົງຕໍ່ເວລາ."
+      },
+      {
+        "startMs": 8800,
+        "endMs": 9800,
+        "text": "ຖ້າມີຄົນບອກວ່າ ລໍຖ້າຫ້ານາທີ,"
+      },
+      {
+        "startMs": 10066,
+        "endMs": 11333,
+        "text": "ຫ້ານາທີຜ່ານໄປ,"
+      },
+      {
+        "startMs": 11400,
+        "endMs": 12266,
+        "text": "ເຈົ້າກໍຕ້ອງລໍອີກຫ້ານາທີ,"
+      },
+      {
+        "startMs": 12266,
+        "endMs": 13133,
+        "text": "ແລ້ວກໍອີກຫ້ານາທີ."
+      },
+      {
+        "startMs": 15700,
+        "endMs": 16533,
+        "text": "ເວົ້າແບບນີ້ມາຫຼາຍເທື່ອແລ້ວ."
+      },
+      {
+        "startMs": 16533,
+        "endMs": 17700,
+        "text": "ບາງທີຄົນໄທຫຼາຍຄົນ"
+      },
+      {
+        "startMs": 17766,
+        "endMs": 18966,
+        "text": "ອາດຈະບໍ່ຄ່ອຍຮັບຮູ້ເລື່ອງເວລາ."
+      },
+      {
+        "startMs": 18966,
+        "endMs": 20300,
+        "text": "ຄຳວ່າກົງຕໍ່ເວລາໝາຍຄວາມວ່າແນວໃດ?"
+      },
+      {
+        "startMs": 20300,
+        "endMs": 21266,
+        "text": "ພວກເຮົາກໍບໍ່ຮູ້ເລີຍ."
+      },
+      {
+        "startMs": 22466,
+        "endMs": 25366,
+        "text": "ຖ້ານັດພົບຄົນໄທຕອນເກົ້າໂມງ,"
+      },
+      {
+        "startMs": 25366,
+        "endMs": 27100,
+        "text": "ເຈົ້າອາດຕ້ອງບອກວ່າເຈັດໂມງ,"
+      },
+      {
+        "startMs": 27266,
+        "endMs": 28866,
+        "text": "ເຂົ້າໃຈບໍ?"
+      },
+      {
+        "startMs": 28866,
+        "endMs": 30000,
+        "text": "ແລ້ວລາວຈະມາຮອດພໍດີເກົ້າໂມງ."
+      },
+      {
+        "startMs": 30266,
+        "endMs": 32100,
+        "text": "ກໍປະມານນັ້ນແຫຼະ, ຮ່າໆ."
+      }
+    ],
+    "ur": [
+      {
+        "startMs": 866,
+        "endMs": 3000,
+        "text": "اگر کوئی تھائی شخص آپ سے پانچ منٹ انتظار کرنے کو کہے،"
+      },
+      {
+        "startMs": 3000,
+        "endMs": 5533,
+        "text": "تو اس کا مطلب آدھا گھنٹہ انتظار بھی ہو سکتا ہے۔"
+      },
+      {
+        "startMs": 6366,
+        "endMs": 7900,
+        "text": "کیونکہ تھائی لوگ وقت کے بہت پابند نہیں ہوتے۔"
+      },
+      {
+        "startMs": 8800,
+        "endMs": 9800,
+        "text": "اگر کوئی کہے کہ پانچ منٹ انتظار کریں،"
+      },
+      {
+        "startMs": 10066,
+        "endMs": 11333,
+        "text": "پانچ منٹ گزر جائیں،"
+      },
+      {
+        "startMs": 11400,
+        "endMs": 12266,
+        "text": "تو پھر مزید پانچ منٹ انتظار کرنا پڑتا ہے،"
+      },
+      {
+        "startMs": 12266,
+        "endMs": 13133,
+        "text": "اور پھر مزید پانچ منٹ۔"
+      },
+      {
+        "startMs": 15700,
+        "endMs": 16533,
+        "text": "یہ بات کئی بار کہی جا چکی ہے۔"
+      },
+      {
+        "startMs": 16533,
+        "endMs": 17700,
+        "text": "شاید بہت سے تھائی لوگوں میں"
+      },
+      {
+        "startMs": 17766,
+        "endMs": 18966,
+        "text": "وقت کا احساس کچھ کم ہوتا ہے۔"
+      },
+      {
+        "startMs": 18966,
+        "endMs": 20300,
+        "text": "وقت پر ہونے کا مطلب کیا ہے؟"
+      },
+      {
+        "startMs": 20300,
+        "endMs": 21266,
+        "text": "ہمیں خود بھی نہیں معلوم۔"
+      },
+      {
+        "startMs": 22466,
+        "endMs": 25366,
+        "text": "اگر آپ کسی تھائی شخص سے نو بجے ملنے کا وقت طے کریں،"
+      },
+      {
+        "startMs": 25366,
+        "endMs": 27100,
+        "text": "تو شاید آپ کو اسے سات بجے بتانا پڑے،"
+      },
+      {
+        "startMs": 27266,
+        "endMs": 28866,
+        "text": "سمجھے؟"
+      },
+      {
+        "startMs": 28866,
+        "endMs": 30000,
+        "text": "پھر وہ ٹھیک نو بجے پہنچے گا۔"
+      },
+      {
+        "startMs": 30266,
+        "endMs": 32100,
+        "text": "بس ایسا ہی ہے، ہاہا۔"
+      }
+    ]
+  },
+  "reviewStatus": {
+    "zh": "source",
+    "en": "draft-translation",
+    "th": "llm-reviewed-against-source-text",
+    "fr": "llm-reviewed-against-source-text",
+    "id": "llm-reviewed-against-source-text",
+    "lo": "llm-reviewed-against-source-text",
+    "ur": "llm-reviewed-against-source-text"
+  }
+}

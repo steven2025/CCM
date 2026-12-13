@@ -1,0 +1,6822 @@
+{
+  "meta": {
+    "defaultLanguage": "NONE",
+    "languages": {
+      "EN": "English",
+      "ZH": "中文",
+      "TH": "ไทย",
+      "FR": "Français",
+      "ID": "Bahasa Indonesia",
+      "LAO": "ລາວ",
+      "UR": "اردو"
+    },
+    "sourceFile": "23-吕宾-EN.srt",
+    "translationStatus": "Draft translations aligned to EN cue times. Audio and language review pending."
+  },
+  "subtitles": {
+    "EN": [
+      {
+        "start": 0.233,
+        "end": 1.633,
+        "text": "Hello, my name is Lubin"
+      },
+      {
+        "start": 1.633,
+        "end": 3.1,
+        "text": "I come from Benin, Africa."
+      },
+      {
+        "start": 3.266,
+        "end": 4.6,
+        "text": "Benin is in West Africa."
+      },
+      {
+        "start": 4.933,
+        "end": 6.4,
+        "text": "You can go there to play when you have time."
+      },
+      {
+        "start": 6.666,
+        "end": 7.433,
+        "text": "Then,"
+      },
+      {
+        "start": 7.433,
+        "end": 10.933,
+        "text": "I am a graduate student of Chongqing Technology and Business University."
+      },
+      {
+        "start": 11.033,
+        "end": 12.7,
+        "text": "I graduated in 2017"
+      },
+      {
+        "start": 12.7,
+        "end": 15.733,
+        "text": "I studied business administration."
+      },
+      {
+        "start": 16.133,
+        "end": 20.133,
+        "text": "Currently, I work in a motorcycle export"
+      },
+      {
+        "start": 20.2,
+        "end": 21.7,
+        "text": "and motorcycle manufacturing."
+      },
+      {
+        "start": 22.033,
+        "end": 23.233,
+        "text": "I work in a motorcycle factory in Chongqing"
+      },
+      {
+        "start": 23.233,
+        "end": 24.6,
+        "text": "I work in the foreign trade department."
+      },
+      {
+        "start": 24.6,
+        "end": 25.433,
+        "text": "I work in the foreign trade department."
+      },
+      {
+        "start": 25.433,
+        "end": 26.933,
+        "text": "I am the foreign trade manager."
+      },
+      {
+        "start": 27.2,
+        "end": 28.466,
+        "text": "Are you the only foreign employee in your company?"
+      },
+      {
+        "start": 28.466,
+        "end": 29.833,
+        "text": "the only foreign employee?"
+      },
+      {
+        "start": 29.833,
+        "end": 30.8,
+        "text": "Yes."
+      },
+      {
+        "start": 30.866,
+        "end": 32.3,
+        "text": "So all the other employees are Chinese."
+      },
+      {
+        "start": 32.3,
+        "end": 33.433,
+        "text": "Yes, yes."
+      },
+      {
+        "start": 33.433,
+        "end": 35.333,
+        "text": "When you started working in this company,"
+      },
+      {
+        "start": 35.333,
+        "end": 36.266,
+        "text": "Mainly,"
+      },
+      {
+        "start": 36.266,
+        "end": 37.933,
+        "text": "what were the biggest difficulties you encountered?"
+      },
+      {
+        "start": 37.933,
+        "end": 38.3,
+        "text": "What are they?"
+      },
+      {
+        "start": 38.3,
+        "end": 39.266,
+        "text": "Can you tell us about them?"
+      },
+      {
+        "start": 39.433,
+        "end": 41.2,
+        "text": "The main difficulty is communication."
+      },
+      {
+        "start": 41.2,
+        "end": 43.833,
+        "text": "There are sometimes communication barriers."
+      },
+      {
+        "start": 44.1,
+        "end": 45.233,
+        "text": "There are communication barriers."
+      },
+      {
+        "start": 45.433,
+        "end": 46.266,
+        "text": "Because I am a foreigner,"
+      },
+      {
+        "start": 46.266,
+        "end": 47.133,
+        "text": "I am a foreigner."
+      },
+      {
+        "start": 47.233,
+        "end": 49.3,
+        "text": "and I can speak Chinese."
+      },
+      {
+        "start": 49.4,
+        "end": 50.7,
+        "text": "But even so,"
+      },
+      {
+        "start": 50.7,
+        "end": 52.666,
+        "text": "But in the workplace, um,"
+      },
+      {
+        "start": 52.666,
+        "end": 54.333,
+        "text": "communicating with Chinese people"
+      },
+      {
+        "start": 54.333,
+        "end": 56.233,
+        "text": "there are some obstacles."
+      },
+      {
+        "start": 56.233,
+        "end": 57.533,
+        "text": "There are obstacles."
+      },
+      {
+        "start": 57.533,
+        "end": 58.8,
+        "text": "Some words are not so accurate."
+      },
+      {
+        "start": 58.8,
+        "end": 59.833,
+        "text": "Maybe in terms of understanding,"
+      },
+      {
+        "start": 60.033,
+        "end": 60.6,
+        "text": "Yes, yes, yes."
+      },
+      {
+        "start": 60.6,
+        "end": 61.633,
+        "text": "I'm not very accurate in understanding."
+      },
+      {
+        "start": 61.633,
+        "end": 62.733,
+        "text": "I need to speak slower."
+      },
+      {
+        "start": 62.933,
+        "end": 64.7,
+        "text": "For Chinese colleagues,"
+      },
+      {
+        "start": 64.866,
+        "end": 65.5,
+        "text": "I need to speak slowly."
+      },
+      {
+        "start": 65.5,
+        "end": 66.833,
+        "text": "So I have to let them speak again."
+      },
+      {
+        "start": 66.833,
+        "end": 68.333,
+        "text": "Sometimes I will explain it to them again."
+      },
+      {
+        "start": 68.333,
+        "end": 68.6,
+        "text": "Uh, yes."
+      },
+      {
+        "start": 68.6,
+        "end": 69.633,
+        "text": "What does this mean?"
+      },
+      {
+        "start": 69.633,
+        "end": 70.066,
+        "text": "I have adapted."
+      },
+      {
+        "start": 70.066,
+        "end": 70.866,
+        "text": "These questions"
+      },
+      {
+        "start": 70.9,
+        "end": 71.866,
+        "text": "There are no other."
+      },
+      {
+        "start": 71.866,
+        "end": 72.633,
+        "text": "There are no others."
+      },
+      {
+        "start": 72.633,
+        "end": 73.4,
+        "text": "There are no others."
+      },
+      {
+        "start": 73.4,
+        "end": 74.2,
+        "text": "The working environment."
+      },
+      {
+        "start": 74.2,
+        "end": 75.0,
+        "text": "I have already"
+      },
+      {
+        "start": 75.033,
+        "end": 75.7,
+        "text": "I've already adapted."
+      },
+      {
+        "start": 75.7,
+        "end": 77.333,
+        "text": "I'm adaptable."
+      },
+      {
+        "start": 77.4,
+        "end": 78.4,
+        "text": "I can adapt."
+      },
+      {
+        "start": 78.4,
+        "end": 79.666,
+        "text": "And then other things,"
+      },
+      {
+        "start": 79.666,
+        "end": 80.333,
+        "text": "In terms of diet,"
+      },
+      {
+        "start": 80.333,
+        "end": 81.033,
+        "text": "those are not a problem."
+      },
+      {
+        "start": 81.033,
+        "end": 82.033,
+        "text": "there are no major problems."
+      },
+      {
+        "start": 82.066,
+        "end": 84.533,
+        "text": "From the leader to the colleagues around you,"
+      },
+      {
+        "start": 84.533,
+        "end": 86.0,
+        "text": "your colleagues around you,"
+      },
+      {
+        "start": 86.0,
+        "end": 87.6,
+        "text": "have they said"
+      },
+      {
+        "start": 87.6,
+        "end": 89.4,
+        "text": "that they take special care of you?"
+      },
+      {
+        "start": 89.4,
+        "end": 90.3,
+        "text": "Yes, yes, yes."
+      },
+      {
+        "start": 90.3,
+        "end": 91.1,
+        "text": "They also know that"
+      },
+      {
+        "start": 91.1,
+        "end": 92.633,
+        "text": "I am a foreigner,"
+      },
+      {
+        "start": 92.633,
+        "end": 94.4,
+        "text": "and I'm a foreign colleague,"
+      },
+      {
+        "start": 94.4,
+        "end": 95.2,
+        "text": "They also know that"
+      },
+      {
+        "start": 95.2,
+        "end": 97.333,
+        "text": "They also take special care of me."
+      },
+      {
+        "start": 97.333,
+        "end": 98.933,
+        "text": "For example, in terms of communication,"
+      },
+      {
+        "start": 99.033,
+        "end": 100.333,
+        "text": "They, um,"
+      },
+      {
+        "start": 100.333,
+        "end": 103.066,
+        "text": "First, they will speak Mandarin to me."
+      },
+      {
+        "start": 103.433,
+        "end": 104.833,
+        "text": "They usually speak Chongqing dialect among themselves."
+      },
+      {
+        "start": 104.833,
+        "end": 106.5,
+        "text": "Ha ha, then, for me,"
+      },
+      {
+        "start": 106.5,
+        "end": 107.8,
+        "text": "If they want to talk to me,"
+      },
+      {
+        "start": 107.8,
+        "end": 109.066,
+        "text": "I would speak Mandarin to me."
+      },
+      {
+        "start": 109.066,
+        "end": 111.4,
+        "text": "Second, they will speak a little slower to me"
+      },
+      {
+        "start": 111.6,
+        "end": 113.366,
+        "text": "and then, um, let me keep up with the pace."
+      },
+      {
+        "start": 113.366,
+        "end": 114.6,
+        "text": "Thirdly, they will"
+      },
+      {
+        "start": 114.933,
+        "end": 116.233,
+        "text": "They will also be patient to"
+      },
+      {
+        "start": 116.233,
+        "end": 117.066,
+        "text": "explain patiently."
+      },
+      {
+        "start": 117.066,
+        "end": 118.033,
+        "text": "Okay, I have another question."
+      },
+      {
+        "start": 118.033,
+        "end": 120.0,
+        "text": "because of your"
+      },
+      {
+        "start": 120.0,
+        "end": 121.233,
+        "text": "one is your foreigner identity,"
+      },
+      {
+        "start": 121.233,
+        "end": 122.3,
+        "text": "and your language,"
+      },
+      {
+        "start": 122.3,
+        "end": 123.033,
+        "text": "and several languages."
+      },
+      {
+        "start": 123.033,
+        "end": 123.866,
+        "text": "I'll introduce them to you later."
+      },
+      {
+        "start": 123.866,
+        "end": 125.0,
+        "text": "Then, um,"
+      },
+      {
+        "start": 125.0,
+        "end": 127.266,
+        "text": "What advantages do these things give you?"
+      },
+      {
+        "start": 127.266,
+        "end": 128.633,
+        "text": "Do you think in this job,"
+      },
+      {
+        "start": 128.633,
+        "end": 131.4,
+        "text": "Well, there are two major advantages."
+      },
+      {
+        "start": 131.4,
+        "end": 132.466,
+        "text": "there are two major advantages."
+      },
+      {
+        "start": 132.466,
+        "end": 133.733,
+        "text": "The first is that I am a foreigner."
+      },
+      {
+        "start": 133.8,
+        "end": 134.466,
+        "text": "And because we"
+      },
+      {
+        "start": 134.466,
+        "end": 136.333,
+        "text": "And our main business is also export."
+      },
+      {
+        "start": 136.333,
+        "end": 138.033,
+        "text": "Our products are for foreigners."
+      },
+      {
+        "start": 138.133,
+        "end": 139.7,
+        "text": "Overseas, our products are mainly for foreigners."
+      },
+      {
+        "start": 139.7,
+        "end": 141.133,
+        "text": "In China,"
+      },
+      {
+        "start": 141.133,
+        "end": 143.333,
+        "text": "We only have one model sold in China."
+      },
+      {
+        "start": 143.333,
+        "end": 145.2,
+        "text": "Our main products are still for foreigners."
+      },
+      {
+        "start": 145.2,
+        "end": 148.066,
+        "text": "The first advantage is that if foreign buyers"
+      },
+      {
+        "start": 148.066,
+        "end": 148.866,
+        "text": "if they see me,"
+      },
+      {
+        "start": 148.866,
+        "end": 150.266,
+        "text": "they will trust me very much."
+      },
+      {
+        "start": 150.266,
+        "end": 151.866,
+        "text": "and they will feel more comfortable."
+      },
+      {
+        "start": 151.933,
+        "end": 152.733,
+        "text": "They will be more comfortable."
+      },
+      {
+        "start": 152.733,
+        "end": 154.333,
+        "text": "They will feel more comfortable."
+      },
+      {
+        "start": 154.333,
+        "end": 155.133,
+        "text": "They won't have any"
+      },
+      {
+        "start": 155.133,
+        "end": 156.1,
+        "text": "They won't be nervous."
+      },
+      {
+        "start": 156.133,
+        "end": 156.933,
+        "text": "They won't be nervous."
+      },
+      {
+        "start": 157.1,
+        "end": 158.233,
+        "text": "They won't worry about"
+      },
+      {
+        "start": 158.233,
+        "end": 159.4,
+        "text": "Because of communication,"
+      },
+      {
+        "start": 160.533,
+        "end": 162.2,
+        "text": "Chinese, they don't speak Chinese either."
+      },
+      {
+        "start": 162.2,
+        "end": 163.633,
+        "text": "And then they, um, English."
+      },
+      {
+        "start": 163.633,
+        "end": 165.5,
+        "text": "Some people in some countries still can't speak English."
+      },
+      {
+        "start": 165.666,
+        "end": 167.466,
+        "text": "So if you see me here,"
+      },
+      {
+        "start": 167.466,
+        "end": 168.1,
+        "text": "I can speak English,"
+      },
+      {
+        "start": 168.1,
+        "end": 170.033,
+        "text": "French, Spanish, and Chinese."
+      },
+      {
+        "start": 170.266,
+        "end": 171.6,
+        "text": "I can speak a sentence."
+      },
+      {
+        "start": 171.6,
+        "end": 172.633,
+        "text": "I can speak Chinese."
+      },
+      {
+        "start": 172.633,
+        "end": 173.0,
+        "text": "\"Chi Fan Mei De?\"(Chonqqing Hua)"
+      },
+      {
+        "start": 173.0,
+        "end": 174.733,
+        "text": "Ha ha ha."
+      },
+      {
+        "start": 174.733,
+        "end": 176.7,
+        "text": "So the first one is that they will be more comfortable,"
+      },
+      {
+        "start": 176.7,
+        "end": 179.3,
+        "text": "and they can talk freely."
+      },
+      {
+        "start": 179.3,
+        "end": 180.666,
+        "text": "There is no communication barrier."
+      },
+      {
+        "start": 180.833,
+        "end": 181.633,
+        "text": "The second one is that"
+      },
+      {
+        "start": 181.633,
+        "end": 183.5,
+        "text": "As I just said,"
+      },
+      {
+        "start": 183.5,
+        "end": 184.6,
+        "text": "I can speak English, French,"
+      },
+      {
+        "start": 184.6,
+        "end": 186.933,
+        "text": "Spanish, and Chinese."
+      },
+      {
+        "start": 187.066,
+        "end": 190.4,
+        "text": "For my work,"
+      },
+      {
+        "start": 190.4,
+        "end": 192.0,
+        "text": "it's a great advantage."
+      },
+      {
+        "start": 192.133,
+        "end": 193.2,
+        "text": "As for my colleagues,"
+      },
+      {
+        "start": 193.2,
+        "end": 195.333,
+        "text": "they can basically speak Chinese and English."
+      },
+      {
+        "start": 195.333,
+        "end": 196.533,
+        "text": "and not very good at English."
+      },
+      {
+        "start": 196.533,
+        "end": 198.7,
+        "text": "If we meet customers in Europe,"
+      },
+      {
+        "start": 198.7,
+        "end": 200.7,
+        "text": "more people speak French and Spanish in Europe."
+      },
+      {
+        "start": 200.7,
+        "end": 201.4,
+        "text": "Like Europe"
+      },
+      {
+        "start": 201.4,
+        "end": 205.1,
+        "text": "And Africa is also largely Francophone."
+      },
+      {
+        "start": 205.3,
+        "end": 207.2,
+        "text": "If we meet such customers,"
+      },
+      {
+        "start": 207.2,
+        "end": 210.2,
+        "text": "I will, um, introduce our products to them well."
+      },
+      {
+        "start": 210.2,
+        "end": 212.3,
+        "text": "and recommend our company and so on."
+      },
+      {
+        "start": 213.066,
+        "end": 214.233,
+        "text": "In the long run,"
+      },
+      {
+        "start": 214.233,
+        "end": 217.933,
+        "text": "First, I want to continue to do this."
+      },
+      {
+        "start": 217.933,
+        "end": 220.033,
+        "text": "I will find more experience."
+      },
+      {
+        "start": 220.033,
+        "end": 223.9,
+        "text": "The second is to prepare my own resources."
+      },
+      {
+        "start": 223.9,
+        "end": 224.6,
+        "text": "With some resources,"
+      },
+      {
+        "start": 224.6,
+        "end": 226.066,
+        "text": "I will start my own company."
+      },
+      {
+        "start": 226.066,
+        "end": 227.433,
+        "text": "This is my short-term plan."
+      },
+      {
+        "start": 227.466,
+        "end": 229.7,
+        "text": "Okay, you, because today we have many international students"
+      },
+      {
+        "start": 229.7,
+        "end": 231.233,
+        "text": "and Chinese students in my class."
+      },
+      {
+        "start": 231.233,
+        "end": 234.533,
+        "text": "You can give them, for example,"
+      },
+      {
+        "start": 234.533,
+        "end": 235.5,
+        "text": "can you give them some advice?"
+      },
+      {
+        "start": 235.5,
+        "end": 237.633,
+        "text": "For example, when they are studying at Chongqing Technology and Business University,"
+      },
+      {
+        "start": 237.633,
+        "end": 239.266,
+        "text": "at CTBU,"
+      },
+      {
+        "start": 239.266,
+        "end": 241.233,
+        "text": "or give them some advice."
+      },
+      {
+        "start": 241.233,
+        "end": 242.433,
+        "text": "Thank you."
+      },
+      {
+        "start": 242.433,
+        "end": 245.533,
+        "text": "The first suggestion is to attend classes well."
+      },
+      {
+        "start": 245.533,
+        "end": 246.6,
+        "text": "which is very important."
+      },
+      {
+        "start": 246.6,
+        "end": 247.533,
+        "text": "Yes, just attend class."
+      },
+      {
+        "start": 247.533,
+        "end": 249.033,
+        "text": "It will also be useful in the workplace."
+      },
+      {
+        "start": 249.033,
+        "end": 250.0,
+        "text": "It will be useful in the workplace."
+      },
+      {
+        "start": 250.033,
+        "end": 251.3,
+        "text": "Sometimes I"
+      },
+      {
+        "start": 251.3,
+        "end": 253.6,
+        "text": "when I communicate with my colleagues,"
+      },
+      {
+        "start": 253.6,
+        "end": 254.2,
+        "text": "and in the process of contact,"
+      },
+      {
+        "start": 254.2,
+        "end": 256.066,
+        "text": "I will think of many teachers."
+      },
+      {
+        "start": 256.066,
+        "end": 258.3,
+        "text": "the things that teachers taught us in class."
+      },
+      {
+        "start": 258.7,
+        "end": 260.0,
+        "text": "which is very helpful."
+      },
+      {
+        "start": 260.0,
+        "end": 261.0,
+        "text": "which is very helpful."
+      },
+      {
+        "start": 261.066,
+        "end": 263.133,
+        "text": "The second is to learn Chinese."
+      },
+      {
+        "start": 263.133,
+        "end": 264.633,
+        "text": "Chinese is the most important."
+      },
+      {
+        "start": 264.633,
+        "end": 265.533,
+        "text": "If they choose"
+      },
+      {
+        "start": 265.533,
+        "end": 267.3,
+        "text": "to choose to stay in China like me,"
+      },
+      {
+        "start": 267.3,
+        "end": 269.333,
+        "text": "they need to learn Chinese well."
+      },
+      {
+        "start": 270.0,
+        "end": 270.866,
+        "text": "Yes, it's necessary."
+      },
+      {
+        "start": 270.866,
+        "end": 272.0,
+        "text": "In my workplace,"
+      },
+      {
+        "start": 272.0,
+        "end": 272.933,
+        "text": "I know an American."
+      },
+      {
+        "start": 272.933,
+        "end": 274.5,
+        "text": "an American who stayed in China."
+      },
+      {
+        "start": 274.5,
+        "end": 275.466,
+        "text": "Although he has been in China"
+      },
+      {
+        "start": 275.466,
+        "end": 276.7,
+        "text": "for nearly ten years."
+      },
+      {
+        "start": 276.7,
+        "end": 277.533,
+        "text": "an American has been here for nearly ten years,"
+      },
+      {
+        "start": 277.533,
+        "end": 279.033,
+        "text": "and an African from Ghana"
+      },
+      {
+        "start": 279.033,
+        "end": 280.2,
+        "text": "and twenty years."
+      },
+      {
+        "start": 280.2,
+        "end": 282.4,
+        "text": "But their Chinese is not as good as mine."
+      },
+      {
+        "start": 282.6,
+        "end": 283.433,
+        "text": "not as good as mine."
+      },
+      {
+        "start": 283.433,
+        "end": 284.8,
+        "text": "Later, they couldn't"
+      },
+      {
+        "start": 284.8,
+        "end": 285.933,
+        "text": "they couldn't adapt to China."
+      },
+      {
+        "start": 285.933,
+        "end": 287.5,
+        "text": "so they went back to their countries."
+      },
+      {
+        "start": 287.733,
+        "end": 288.533,
+        "text": "They took them back."
+      },
+      {
+        "start": 288.533,
+        "end": 290.666,
+        "text": "So if the first and second suggestions are"
+      },
+      {
+        "start": 290.666,
+        "end": 292.266,
+        "text": "if they choose to stay in China,"
+      },
+      {
+        "start": 292.266,
+        "end": 295.833,
+        "text": "it's necessary to learn Mandarin well."
+      },
+      {
+        "start": 295.933,
+        "end": 297.933,
+        "text": "The third one is that"
+      },
+      {
+        "start": 297.933,
+        "end": 299.1,
+        "text": "Of course, they should obey the law."
+      },
+      {
+        "start": 299.1,
+        "end": 299.833,
+        "text": "Chinese laws."
+      }
+    ],
+    "ZH": [
+      {
+        "start": 0.233,
+        "end": 1.633,
+        "text": "大家好，我叫吕宾。"
+      },
+      {
+        "start": 1.633,
+        "end": 3.1,
+        "text": "我来自非洲的贝宁。"
+      },
+      {
+        "start": 3.266,
+        "end": 4.6,
+        "text": "贝宁位于西非。"
+      },
+      {
+        "start": 4.933,
+        "end": 6.4,
+        "text": "有空欢迎大家来玩。"
+      },
+      {
+        "start": 6.666,
+        "end": 7.433,
+        "text": "然后，"
+      },
+      {
+        "start": 7.433,
+        "end": 10.933,
+        "text": "我在重庆工商大学读的研究生。"
+      },
+      {
+        "start": 11.033,
+        "end": 12.7,
+        "text": "我2017年毕业。"
+      },
+      {
+        "start": 12.7,
+        "end": 15.733,
+        "text": "学的是工商管理。"
+      },
+      {
+        "start": 16.133,
+        "end": 20.133,
+        "text": "现在我从事摩托车出口"
+      },
+      {
+        "start": 20.2,
+        "end": 21.7,
+        "text": "和生产制造方面的工作。"
+      },
+      {
+        "start": 22.033,
+        "end": 23.233,
+        "text": "我在重庆的一个摩托车工厂工作"
+      },
+      {
+        "start": 23.233,
+        "end": 24.6,
+        "text": "我在外贸部工作。"
+      },
+      {
+        "start": 24.6,
+        "end": 25.433,
+        "text": "我在外贸部工作。"
+      },
+      {
+        "start": 25.433,
+        "end": 26.933,
+        "text": "我是外贸经理。"
+      },
+      {
+        "start": 27.2,
+        "end": 28.466,
+        "text": "你是公司唯一的外国员工吗？"
+      },
+      {
+        "start": 28.466,
+        "end": 29.833,
+        "text": "唯一的外国员工？"
+      },
+      {
+        "start": 29.833,
+        "end": 30.8,
+        "text": "是的。"
+      },
+      {
+        "start": 30.866,
+        "end": 32.3,
+        "text": "所以所有其他员工都是中国人。"
+      },
+      {
+        "start": 32.3,
+        "end": 33.433,
+        "text": "是的，是的"
+      },
+      {
+        "start": 33.433,
+        "end": 35.333,
+        "text": "当你开始在这个公司工作时，"
+      },
+      {
+        "start": 35.333,
+        "end": 36.266,
+        "text": "基本上，"
+      },
+      {
+        "start": 36.266,
+        "end": 37.933,
+        "text": "你遇到的最大困难是什么？"
+      },
+      {
+        "start": 37.933,
+        "end": 38.3,
+        "text": "具体有哪些？"
+      },
+      {
+        "start": 38.3,
+        "end": 39.266,
+        "text": "你能告诉我们吗？"
+      },
+      {
+        "start": 39.433,
+        "end": 41.2,
+        "text": "主要的困难是沟通。"
+      },
+      {
+        "start": 41.2,
+        "end": 43.833,
+        "text": "有时有沟通障碍。"
+      },
+      {
+        "start": 44.1,
+        "end": 45.233,
+        "text": "有沟通障碍。"
+      },
+      {
+        "start": 45.433,
+        "end": 46.266,
+        "text": "因为我是外国人，"
+      },
+      {
+        "start": 46.266,
+        "end": 47.133,
+        "text": "我是一个外国人。"
+      },
+      {
+        "start": 47.233,
+        "end": 49.3,
+        "text": "我可以说中文。"
+      },
+      {
+        "start": 49.4,
+        "end": 50.7,
+        "text": "尽管如此，"
+      },
+      {
+        "start": 50.7,
+        "end": 52.666,
+        "text": "但在工作场所，"
+      },
+      {
+        "start": 52.666,
+        "end": 54.333,
+        "text": "与中国人交流"
+      },
+      {
+        "start": 54.333,
+        "end": 56.233,
+        "text": "有一些障碍。"
+      },
+      {
+        "start": 56.233,
+        "end": 57.533,
+        "text": "有障碍。"
+      },
+      {
+        "start": 57.533,
+        "end": 58.8,
+        "text": "有些词用得不太准确。"
+      },
+      {
+        "start": 58.8,
+        "end": 59.833,
+        "text": "也许在理解方面，"
+      },
+      {
+        "start": 60.033,
+        "end": 60.6,
+        "text": "是的，是的。"
+      },
+      {
+        "start": 60.6,
+        "end": 61.633,
+        "text": "有时我理解得不够准确。"
+      },
+      {
+        "start": 61.633,
+        "end": 62.733,
+        "text": "我需要慢慢说话。"
+      },
+      {
+        "start": 62.933,
+        "end": 64.7,
+        "text": "和中国同事交流时，"
+      },
+      {
+        "start": 64.866,
+        "end": 65.5,
+        "text": "我需要慢慢说话。"
+      },
+      {
+        "start": 65.5,
+        "end": 66.833,
+        "text": "所以有时得请同事再说一遍。"
+      },
+      {
+        "start": 66.833,
+        "end": 68.333,
+        "text": "有时我会再次向他们解释。"
+      },
+      {
+        "start": 68.333,
+        "end": 68.6,
+        "text": "嗯，对。"
+      },
+      {
+        "start": 68.6,
+        "end": 69.633,
+        "text": "这意味着什么？"
+      },
+      {
+        "start": 69.633,
+        "end": 70.066,
+        "text": "我已经适应了。"
+      },
+      {
+        "start": 70.066,
+        "end": 70.866,
+        "text": "这些问题"
+      },
+      {
+        "start": 70.9,
+        "end": 71.866,
+        "text": "没有别的了。"
+      },
+      {
+        "start": 71.866,
+        "end": 72.633,
+        "text": "没其他问题。"
+      },
+      {
+        "start": 72.633,
+        "end": 73.4,
+        "text": "没有。"
+      },
+      {
+        "start": 73.4,
+        "end": 74.2,
+        "text": "工作环境。"
+      },
+      {
+        "start": 74.2,
+        "end": 75.0,
+        "text": "我已经……"
+      },
+      {
+        "start": 75.033,
+        "end": 75.7,
+        "text": "我已经适应了。"
+      },
+      {
+        "start": 75.7,
+        "end": 77.333,
+        "text": "我的适应能力比较强。"
+      },
+      {
+        "start": 77.4,
+        "end": 78.4,
+        "text": "我可以适应。"
+      },
+      {
+        "start": 78.4,
+        "end": 79.666,
+        "text": "然后其他事情，"
+      },
+      {
+        "start": 79.666,
+        "end": 80.333,
+        "text": "在饮食方面，"
+      },
+      {
+        "start": 80.333,
+        "end": 81.033,
+        "text": "这并不是问题。"
+      },
+      {
+        "start": 81.033,
+        "end": 82.033,
+        "text": "没有任何重大问题。"
+      },
+      {
+        "start": 82.066,
+        "end": 84.533,
+        "text": "从领导到身边的同事，"
+      },
+      {
+        "start": 84.533,
+        "end": 86.0,
+        "text": "特别是经常跟你共事的人，"
+      },
+      {
+        "start": 86.0,
+        "end": 87.6,
+        "text": "他们有没有"
+      },
+      {
+        "start": 87.6,
+        "end": 89.4,
+        "text": "给你一些特别的照顾？"
+      },
+      {
+        "start": 89.4,
+        "end": 90.3,
+        "text": "是的，是的。"
+      },
+      {
+        "start": 90.3,
+        "end": 91.1,
+        "text": "他们也知道"
+      },
+      {
+        "start": 91.1,
+        "end": 92.633,
+        "text": "我是一个外国人。"
+      },
+      {
+        "start": 92.633,
+        "end": 94.4,
+        "text": "我是一个外国同事，"
+      },
+      {
+        "start": 94.4,
+        "end": 95.2,
+        "text": "他们也知道"
+      },
+      {
+        "start": 95.2,
+        "end": 97.333,
+        "text": "他们也特别照顾我。"
+      },
+      {
+        "start": 97.333,
+        "end": 98.933,
+        "text": "例如，在沟通方面，"
+      },
+      {
+        "start": 99.033,
+        "end": 100.333,
+        "text": "他们会……"
+      },
+      {
+        "start": 100.333,
+        "end": 103.066,
+        "text": "首先，他们会跟我说普通话。"
+      },
+      {
+        "start": 103.433,
+        "end": 104.833,
+        "text": "他们通常彼此之间说重庆方言。"
+      },
+      {
+        "start": 104.833,
+        "end": 106.5,
+        "text": "哈哈，那么，对我来说，"
+      },
+      {
+        "start": 106.5,
+        "end": 107.8,
+        "text": "如果他们想和我说话，"
+      },
+      {
+        "start": 107.8,
+        "end": 109.066,
+        "text": "他们对我说普通话。"
+      },
+      {
+        "start": 109.066,
+        "end": 111.4,
+        "text": "其次，他们会对我说话慢一些。"
+      },
+      {
+        "start": 111.6,
+        "end": 113.366,
+        "text": "这样我就能跟上。"
+      },
+      {
+        "start": 113.366,
+        "end": 114.6,
+        "text": "第三，他们会"
+      },
+      {
+        "start": 114.933,
+        "end": 116.233,
+        "text": "他们也会耐心地"
+      },
+      {
+        "start": 116.233,
+        "end": 117.066,
+        "text": "耐心地解释。"
+      },
+      {
+        "start": 117.066,
+        "end": 118.033,
+        "text": "好吧，我还有一个问题。"
+      },
+      {
+        "start": 118.033,
+        "end": 120.0,
+        "text": "由于你的"
+      },
+      {
+        "start": 120.0,
+        "end": 121.233,
+        "text": "一个是你的外国人身份，"
+      },
+      {
+        "start": 121.233,
+        "end": 122.3,
+        "text": "再加上你的语言能力，"
+      },
+      {
+        "start": 122.3,
+        "end": 123.033,
+        "text": "你会好几种语言。"
+      },
+      {
+        "start": 123.033,
+        "end": 123.866,
+        "text": "我稍后会介绍给你。"
+      },
+      {
+        "start": 123.866,
+        "end": 125.0,
+        "text": "那么，"
+      },
+      {
+        "start": 125.0,
+        "end": 127.266,
+        "text": "你觉得这些条件"
+      },
+      {
+        "start": 127.266,
+        "end": 128.633,
+        "text": "在工作中给你带来哪些优势？"
+      },
+      {
+        "start": 128.633,
+        "end": 131.4,
+        "text": "两大优势。"
+      },
+      {
+        "start": 131.4,
+        "end": 132.466,
+        "text": "有两大优势。"
+      },
+      {
+        "start": 132.466,
+        "end": 133.733,
+        "text": "首先，我是一个外国人。"
+      },
+      {
+        "start": 133.8,
+        "end": 134.466,
+        "text": "因为我们"
+      },
+      {
+        "start": 134.466,
+        "end": 136.333,
+        "text": "我们的主要业务也是出口。"
+      },
+      {
+        "start": 136.333,
+        "end": 138.033,
+        "text": "产品主要面向国外客户。"
+      },
+      {
+        "start": 138.133,
+        "end": 139.7,
+        "text": "主要销往海外。"
+      },
+      {
+        "start": 139.7,
+        "end": 141.133,
+        "text": "在中国，"
+      },
+      {
+        "start": 141.133,
+        "end": 143.333,
+        "text": "我们在中国只有一款车型。"
+      },
+      {
+        "start": 143.333,
+        "end": 145.2,
+        "text": "我们的产品主要还是卖给海外客户。"
+      },
+      {
+        "start": 145.2,
+        "end": 148.066,
+        "text": "首个优势是，如果外国买家"
+      },
+      {
+        "start": 148.066,
+        "end": 148.866,
+        "text": "如果他们看到我，"
+      },
+      {
+        "start": 148.866,
+        "end": 150.266,
+        "text": "他们会非常信任我。"
+      },
+      {
+        "start": 150.266,
+        "end": 151.866,
+        "text": "也更放松。"
+      },
+      {
+        "start": 151.933,
+        "end": 152.733,
+        "text": "更自在。"
+      },
+      {
+        "start": 152.733,
+        "end": 154.333,
+        "text": "跟我交流起来更自在。"
+      },
+      {
+        "start": 154.333,
+        "end": 155.133,
+        "text": "他们不会有顾虑，"
+      },
+      {
+        "start": 155.133,
+        "end": 156.1,
+        "text": "他们不会紧张。"
+      },
+      {
+        "start": 156.133,
+        "end": 156.933,
+        "text": "他们不会紧张。"
+      },
+      {
+        "start": 157.1,
+        "end": 158.233,
+        "text": "他们不会担心"
+      },
+      {
+        "start": 158.233,
+        "end": 159.4,
+        "text": "沟通方面的问题，"
+      },
+      {
+        "start": 160.533,
+        "end": 162.2,
+        "text": "他们也不会说中文。"
+      },
+      {
+        "start": 162.2,
+        "end": 163.633,
+        "text": "至于英语，"
+      },
+      {
+        "start": 163.633,
+        "end": 165.5,
+        "text": "在一些国家，有些人仍然不能说英语。"
+      },
+      {
+        "start": 165.666,
+        "end": 167.466,
+        "text": "所以如果你看到我在这里，"
+      },
+      {
+        "start": 167.466,
+        "end": 168.1,
+        "text": "我可以说英语。"
+      },
+      {
+        "start": 168.1,
+        "end": 170.033,
+        "text": "法语、西班牙语和中文。"
+      },
+      {
+        "start": 170.266,
+        "end": 171.6,
+        "text": "我还会说一句，"
+      },
+      {
+        "start": 171.6,
+        "end": 172.633,
+        "text": "我可以说中文。"
+      },
+      {
+        "start": 172.633,
+        "end": 173.0,
+        "text": "“吃饭没得？”（重庆话）"
+      },
+      {
+        "start": 173.0,
+        "end": 174.733,
+        "text": "哈哈哈"
+      },
+      {
+        "start": 174.733,
+        "end": 176.7,
+        "text": "首先，他们会更舒服，"
+      },
+      {
+        "start": 176.7,
+        "end": 179.3,
+        "text": "他们可以自由地说话。"
+      },
+      {
+        "start": 179.3,
+        "end": 180.666,
+        "text": "没有任何沟通障碍。"
+      },
+      {
+        "start": 180.833,
+        "end": 181.633,
+        "text": "第二个是:"
+      },
+      {
+        "start": 181.633,
+        "end": 183.5,
+        "text": "正如我刚刚说的，"
+      },
+      {
+        "start": 183.5,
+        "end": 184.6,
+        "text": "我可以说英语，法语，"
+      },
+      {
+        "start": 184.6,
+        "end": 186.933,
+        "text": "西班牙语和中文。"
+      },
+      {
+        "start": 187.066,
+        "end": 190.4,
+        "text": "这对我的工作来说，"
+      },
+      {
+        "start": 190.4,
+        "end": 192.0,
+        "text": "这是一个很大的优势。"
+      },
+      {
+        "start": 192.133,
+        "end": 193.2,
+        "text": "对于我的同事来说，"
+      },
+      {
+        "start": 193.2,
+        "end": 195.333,
+        "text": "他们基本上可以说中文和英语。"
+      },
+      {
+        "start": 195.333,
+        "end": 196.533,
+        "text": "不过有的同事英语不太好。"
+      },
+      {
+        "start": 196.533,
+        "end": 198.7,
+        "text": "如果我们在欧洲遇到客户，"
+      },
+      {
+        "start": 198.7,
+        "end": 200.7,
+        "text": "欧洲讲法语和西班牙语的人比较多。"
+      },
+      {
+        "start": 200.7,
+        "end": 201.4,
+        "text": "像欧洲一样"
+      },
+      {
+        "start": 201.4,
+        "end": 205.1,
+        "text": "非洲也有很多地区讲法语。"
+      },
+      {
+        "start": 205.3,
+        "end": 207.2,
+        "text": "如果我们遇到这样的客户，"
+      },
+      {
+        "start": 207.2,
+        "end": 210.2,
+        "text": "我会把我们的产品介绍给他们。"
+      },
+      {
+        "start": 210.2,
+        "end": 212.3,
+        "text": "也会向他们推荐我们公司。"
+      },
+      {
+        "start": 213.066,
+        "end": 214.233,
+        "text": "长期来看，"
+      },
+      {
+        "start": 214.233,
+        "end": 217.933,
+        "text": "首先，我想继续这样做。"
+      },
+      {
+        "start": 217.933,
+        "end": 220.033,
+        "text": "多积累一些经验。"
+      },
+      {
+        "start": 220.033,
+        "end": 223.9,
+        "text": "其次，积累自己的人脉和资源。"
+      },
+      {
+        "start": 223.9,
+        "end": 224.6,
+        "text": "有了一些资源，"
+      },
+      {
+        "start": 224.6,
+        "end": 226.066,
+        "text": "我会创办自己的公司。"
+      },
+      {
+        "start": 226.066,
+        "end": 227.433,
+        "text": "这是我的短期计划。"
+      },
+      {
+        "start": 227.466,
+        "end": 229.7,
+        "text": "今天班上有很多留学生，"
+      },
+      {
+        "start": 229.7,
+        "end": 231.233,
+        "text": "也有中国学生。"
+      },
+      {
+        "start": 231.233,
+        "end": 234.533,
+        "text": "比如说，"
+      },
+      {
+        "start": 234.533,
+        "end": 235.5,
+        "text": "你能给他们一些建议吗？"
+      },
+      {
+        "start": 235.5,
+        "end": 237.633,
+        "text": "比如在重庆工商大学就读期间，"
+      },
+      {
+        "start": 237.633,
+        "end": 239.266,
+        "text": "在我们学校，"
+      },
+      {
+        "start": 239.266,
+        "end": 241.233,
+        "text": "或者给他们一些建议。"
+      },
+      {
+        "start": 241.233,
+        "end": 242.433,
+        "text": "谢谢你。"
+      },
+      {
+        "start": 242.433,
+        "end": 245.533,
+        "text": "第一条建议是认真上课。"
+      },
+      {
+        "start": 245.533,
+        "end": 246.6,
+        "text": "这非常重要。"
+      },
+      {
+        "start": 246.6,
+        "end": 247.533,
+        "text": "对，认真听课。"
+      },
+      {
+        "start": 247.533,
+        "end": 249.033,
+        "text": "在工作场所也会有所帮助。"
+      },
+      {
+        "start": 249.033,
+        "end": 250.0,
+        "text": "在工作场所，它将是有用的。"
+      },
+      {
+        "start": 250.033,
+        "end": 251.3,
+        "text": "有时我"
+      },
+      {
+        "start": 251.3,
+        "end": 253.6,
+        "text": "当我与我的同事沟通时，"
+      },
+      {
+        "start": 253.6,
+        "end": 254.2,
+        "text": "在接触过程中，"
+      },
+      {
+        "start": 254.2,
+        "end": 256.066,
+        "text": "我会想起很多老师"
+      },
+      {
+        "start": 256.066,
+        "end": 258.3,
+        "text": "在课堂上教过我们的东西。"
+      },
+      {
+        "start": 258.7,
+        "end": 260.0,
+        "text": "这很有帮助。"
+      },
+      {
+        "start": 260.0,
+        "end": 261.0,
+        "text": "这很有帮助。"
+      },
+      {
+        "start": 261.066,
+        "end": 263.133,
+        "text": "第二个是学习中文。"
+      },
+      {
+        "start": 263.133,
+        "end": 264.633,
+        "text": "学好中文最重要。"
+      },
+      {
+        "start": 264.633,
+        "end": 265.533,
+        "text": "如果他们选择"
+      },
+      {
+        "start": 265.533,
+        "end": 267.3,
+        "text": "选择像我一样留在中国，"
+      },
+      {
+        "start": 267.3,
+        "end": 269.333,
+        "text": "就需要学好中文。"
+      },
+      {
+        "start": 270.0,
+        "end": 270.866,
+        "text": "是的，这是必要的。"
+      },
+      {
+        "start": 270.866,
+        "end": 272.0,
+        "text": "在我的工作场所，"
+      },
+      {
+        "start": 272.0,
+        "end": 272.933,
+        "text": "我认识一个美国人。"
+      },
+      {
+        "start": 272.933,
+        "end": 274.5,
+        "text": "一个美国人住在中国。"
+      },
+      {
+        "start": 274.5,
+        "end": 275.466,
+        "text": "虽然他已经在中国"
+      },
+      {
+        "start": 275.466,
+        "end": 276.7,
+        "text": "快十年了。"
+      },
+      {
+        "start": 276.7,
+        "end": 277.533,
+        "text": "一个美国人已经在这里了近十年，"
+      },
+      {
+        "start": 277.533,
+        "end": 279.033,
+        "text": "一个来自加纳的非洲人"
+      },
+      {
+        "start": 279.033,
+        "end": 280.2,
+        "text": "在这里生活了二十年。"
+      },
+      {
+        "start": 280.2,
+        "end": 282.4,
+        "text": "但他们的中文都没有我好。"
+      },
+      {
+        "start": 282.6,
+        "end": 283.433,
+        "text": "没我说得好。"
+      },
+      {
+        "start": 283.433,
+        "end": 284.8,
+        "text": "后来，他们不能"
+      },
+      {
+        "start": 284.8,
+        "end": 285.933,
+        "text": "他们无法适应中国。"
+      },
+      {
+        "start": 285.933,
+        "end": 287.5,
+        "text": "所以他们回到自己的国家。"
+      },
+      {
+        "start": 287.733,
+        "end": 288.533,
+        "text": "他们就回国了。"
+      },
+      {
+        "start": 288.533,
+        "end": 290.666,
+        "text": "所以，关于前两条建议，"
+      },
+      {
+        "start": 290.666,
+        "end": 292.266,
+        "text": "如果他们选择留在中国，"
+      },
+      {
+        "start": 292.266,
+        "end": 295.833,
+        "text": "一定要学好普通话。"
+      },
+      {
+        "start": 295.933,
+        "end": 297.933,
+        "text": "第三个是，"
+      },
+      {
+        "start": 297.933,
+        "end": 299.1,
+        "text": "当然，他们应该遵守法律。"
+      },
+      {
+        "start": 299.1,
+        "end": 299.833,
+        "text": "中国法律。"
+      }
+    ],
+    "TH": [
+      {
+        "start": 0.233,
+        "end": 1.633,
+        "text": "สวัสดีครับ ผมชื่อลวี่ปิน"
+      },
+      {
+        "start": 1.633,
+        "end": 3.1,
+        "text": "ผมมาจากประเทศเบนินในทวีปแอฟริกา"
+      },
+      {
+        "start": 3.266,
+        "end": 4.6,
+        "text": "เบนินอยู่ในแอฟริกาตะวันตก"
+      },
+      {
+        "start": 4.933,
+        "end": 6.4,
+        "text": "ถ้ามีเวลา แวะไปเที่ยวได้นะครับ"
+      },
+      {
+        "start": 6.666,
+        "end": 7.433,
+        "text": "แล้ว"
+      },
+      {
+        "start": 7.433,
+        "end": 10.933,
+        "text": "ผมเรียนปริญญาโทที่มหาวิทยาลัยเทคโนโลยีและธุรกิจฉงชิ่ง"
+      },
+      {
+        "start": 11.033,
+        "end": 12.7,
+        "text": "ผมเรียนจบปี 2017"
+      },
+      {
+        "start": 12.7,
+        "end": 15.733,
+        "text": "ผมเรียนบริหารธุรกิจ"
+      },
+      {
+        "start": 16.133,
+        "end": 20.133,
+        "text": "ตอนนี้ผมทำงานด้านส่งออก"
+      },
+      {
+        "start": 20.2,
+        "end": 21.7,
+        "text": "และผลิตรถจักรยานยนต์"
+      },
+      {
+        "start": 22.033,
+        "end": 23.233,
+        "text": "ผมทำงานที่โรงงานรถจักรยานยนต์ในฉงชิ่ง"
+      },
+      {
+        "start": 23.233,
+        "end": 24.6,
+        "text": "อยู่ฝ่ายการค้าต่างประเทศ"
+      },
+      {
+        "start": 24.6,
+        "end": 25.433,
+        "text": "ครับ ฝ่ายการค้าต่างประเทศ"
+      },
+      {
+        "start": 25.433,
+        "end": 26.933,
+        "text": "ผมเป็นผู้จัดการฝ่ายการค้าต่างประเทศ"
+      },
+      {
+        "start": 27.2,
+        "end": 28.466,
+        "text": "คุณเป็นพนักงานต่างประเทศคนเดียวในบริษัทของคุณเหรอ?"
+      },
+      {
+        "start": 28.466,
+        "end": 29.833,
+        "text": "พนักงานต่างชาติคนเดียวเหรอ"
+      },
+      {
+        "start": 29.833,
+        "end": 30.8,
+        "text": "ใช่แล้ว"
+      },
+      {
+        "start": 30.866,
+        "end": 32.3,
+        "text": "ดังนั้นพนักงานคนอื่น ๆ ก็เป็นชาวจีน"
+      },
+      {
+        "start": 32.3,
+        "end": 33.433,
+        "text": "ใช่ ใช่ ใช่"
+      },
+      {
+        "start": 33.433,
+        "end": 35.333,
+        "text": "ตอนที่คุณเริ่มทํางานในบริษัทนี้"
+      },
+      {
+        "start": 35.333,
+        "end": 36.266,
+        "text": "ส่วนใหญ่"
+      },
+      {
+        "start": 36.266,
+        "end": 37.933,
+        "text": "ความยากลําบากที่ใหญ่ที่สุดที่คุณเจอ คืออะไร?"
+      },
+      {
+        "start": 37.933,
+        "end": 38.3,
+        "text": "มันคืออะไร?"
+      },
+      {
+        "start": 38.3,
+        "end": 39.266,
+        "text": "เล่าให้พวกเราฟังหน่อยได้ไหมครับ"
+      },
+      {
+        "start": 39.433,
+        "end": 41.2,
+        "text": "ปัญหาหลักคือ การสื่อสาร"
+      },
+      {
+        "start": 41.2,
+        "end": 43.833,
+        "text": "บางครั้งมีอุปสรรคการสื่อสาร"
+      },
+      {
+        "start": 44.1,
+        "end": 45.233,
+        "text": "มีอุปสรรคการสื่อสาร"
+      },
+      {
+        "start": 45.433,
+        "end": 46.266,
+        "text": "เพราะผมเป็นชาวต่างชาติ"
+      },
+      {
+        "start": 46.266,
+        "end": 47.133,
+        "text": "ใช่ครับ ผมเป็นคนต่างชาติ"
+      },
+      {
+        "start": 47.233,
+        "end": 49.3,
+        "text": "แม้ผมจะพูดภาษาจีนได้"
+      },
+      {
+        "start": 49.4,
+        "end": 50.7,
+        "text": "แต่ถึงอย่างนั้น"
+      },
+      {
+        "start": 50.7,
+        "end": 52.666,
+        "text": "เวลาทำงาน"
+      },
+      {
+        "start": 52.666,
+        "end": 54.333,
+        "text": "การสื่อสารกับเพื่อนร่วมงานชาวจีน"
+      },
+      {
+        "start": 54.333,
+        "end": 56.233,
+        "text": "ก็ยังติดขัดบ้าง"
+      },
+      {
+        "start": 56.233,
+        "end": 57.533,
+        "text": "มีอุปสรรค"
+      },
+      {
+        "start": 57.533,
+        "end": 58.8,
+        "text": "บางครั้งใช้คำไม่ตรงความหมาย"
+      },
+      {
+        "start": 58.8,
+        "end": 59.833,
+        "text": "หมายถึงอาจเข้าใจคลาดเคลื่อนใช่ไหม"
+      },
+      {
+        "start": 60.033,
+        "end": 60.6,
+        "text": "ใช่ ใช่ ใช่ ใช่"
+      },
+      {
+        "start": 60.6,
+        "end": 61.633,
+        "text": "บางครั้งผมเข้าใจไม่ตรงกับที่เขาหมายถึง"
+      },
+      {
+        "start": 61.633,
+        "end": 62.733,
+        "text": "ผมต้องพูดให้ช้าลง"
+      },
+      {
+        "start": 62.933,
+        "end": 64.7,
+        "text": "เวลาคุยกับเพื่อนร่วมงานชาวจีน"
+      },
+      {
+        "start": 64.866,
+        "end": 65.5,
+        "text": "ผมต้องค่อย ๆ พูด"
+      },
+      {
+        "start": 65.5,
+        "end": 66.833,
+        "text": "บางครั้งผมต้องขอให้เขาพูดซ้ำ"
+      },
+      {
+        "start": 66.833,
+        "end": 68.333,
+        "text": "บางครั้งผมจะอธิบายมันให้พวกเขาอีกครั้ง"
+      },
+      {
+        "start": 68.333,
+        "end": 68.6,
+        "text": "อืม ใช่"
+      },
+      {
+        "start": 68.6,
+        "end": 69.633,
+        "text": "นั่นหมายความว่าไง?"
+      },
+      {
+        "start": 69.633,
+        "end": 70.066,
+        "text": "ตอนนี้ผมปรับตัวได้แล้ว"
+      },
+      {
+        "start": 70.066,
+        "end": 70.866,
+        "text": "นอกจากเรื่องนี้"
+      },
+      {
+        "start": 70.9,
+        "end": 71.866,
+        "text": "ก็ไม่มีปัญหาอื่น"
+      },
+      {
+        "start": 71.866,
+        "end": 72.633,
+        "text": "ไม่มีครับ"
+      },
+      {
+        "start": 72.633,
+        "end": 73.4,
+        "text": "ไม่มีเลย"
+      },
+      {
+        "start": 73.4,
+        "end": 74.2,
+        "text": "ส่วนสภาพแวดล้อมในการทำงาน"
+      },
+      {
+        "start": 74.2,
+        "end": 75.0,
+        "text": "ผมก็…"
+      },
+      {
+        "start": 75.033,
+        "end": 75.7,
+        "text": "ผมปรับตัวได้แล้ว"
+      },
+      {
+        "start": 75.7,
+        "end": 77.333,
+        "text": "ผมปรับตัวเก่ง"
+      },
+      {
+        "start": 77.4,
+        "end": 78.4,
+        "text": "ปรับตัวได้ครับ"
+      },
+      {
+        "start": 78.4,
+        "end": 79.666,
+        "text": "แล้วเรื่องอื่นๆ"
+      },
+      {
+        "start": 79.666,
+        "end": 80.333,
+        "text": "ในส่วนของอาหาร"
+      },
+      {
+        "start": 80.333,
+        "end": 81.033,
+        "text": "นั่นไม่ใช่ปัญหา"
+      },
+      {
+        "start": 81.033,
+        "end": 82.033,
+        "text": "ไม่มีปัญหาใหญ่"
+      },
+      {
+        "start": 82.066,
+        "end": 84.533,
+        "text": "ตั้งแต่หัวหน้าไปจนถึงเพื่อนร่วมงาน"
+      },
+      {
+        "start": 84.533,
+        "end": 86.0,
+        "text": "ที่ทำงานใกล้ชิดกับคุณ"
+      },
+      {
+        "start": 86.0,
+        "end": 87.6,
+        "text": "พวกเขาได้ช่วยดูแลคุณ"
+      },
+      {
+        "start": 87.6,
+        "end": 89.4,
+        "text": "เป็นพิเศษบ้างไหม"
+      },
+      {
+        "start": 89.4,
+        "end": 90.3,
+        "text": "ใช่ ใช่ ใช่ ใช่"
+      },
+      {
+        "start": 90.3,
+        "end": 91.1,
+        "text": "พวกเขายังรู้ว่า"
+      },
+      {
+        "start": 91.1,
+        "end": 92.633,
+        "text": "ผมเป็นชาวต่างชาติ"
+      },
+      {
+        "start": 92.633,
+        "end": 94.4,
+        "text": "ในฐานะเพื่อนร่วมงานจากต่างประเทศ"
+      },
+      {
+        "start": 94.4,
+        "end": 95.2,
+        "text": "พวกเขาเข้าใจสถานการณ์ของผม"
+      },
+      {
+        "start": 95.2,
+        "end": 97.333,
+        "text": "จึงดูแลผมเป็นพิเศษ"
+      },
+      {
+        "start": 97.333,
+        "end": 98.933,
+        "text": "ตัวอย่างเช่น ในด้านการสื่อสาร"
+      },
+      {
+        "start": 99.033,
+        "end": 100.333,
+        "text": "พวกเขา..."
+      },
+      {
+        "start": 100.333,
+        "end": 103.066,
+        "text": "อย่างแรก พวกเขาพูดภาษาจีนกลางกับผม"
+      },
+      {
+        "start": 103.433,
+        "end": 104.833,
+        "text": "ปกติเวลาคุยกันเองจะใช้ภาษาถิ่นฉงชิ่ง"
+      },
+      {
+        "start": 104.833,
+        "end": 106.5,
+        "text": "แต่กับผม"
+      },
+      {
+        "start": 106.5,
+        "end": 107.8,
+        "text": "เวลาจะคุยกับผม"
+      },
+      {
+        "start": 107.8,
+        "end": 109.066,
+        "text": "พวกเขาจะเปลี่ยนมาพูดภาษาจีนกลาง"
+      },
+      {
+        "start": 109.066,
+        "end": 111.4,
+        "text": "อย่างที่สอง พวกเขาพูดช้าลงหน่อย"
+      },
+      {
+        "start": 111.6,
+        "end": 113.366,
+        "text": "เพื่อให้ผมฟังทัน"
+      },
+      {
+        "start": 113.366,
+        "end": 114.6,
+        "text": "อย่างที่สาม"
+      },
+      {
+        "start": 114.933,
+        "end": 116.233,
+        "text": "พวกเขาใช้เวลาอธิบาย"
+      },
+      {
+        "start": 116.233,
+        "end": 117.066,
+        "text": "อย่างใจเย็น"
+      },
+      {
+        "start": 117.066,
+        "end": 118.033,
+        "text": "ผมมีอีกคำถามครับ"
+      },
+      {
+        "start": 118.033,
+        "end": 120.0,
+        "text": "ทั้งเรื่องที่ว่า"
+      },
+      {
+        "start": 120.0,
+        "end": 121.233,
+        "text": "คุณเป็นชาวต่างชาติ"
+      },
+      {
+        "start": 121.233,
+        "end": 122.3,
+        "text": "และเรื่องภาษา"
+      },
+      {
+        "start": 122.3,
+        "end": 123.033,
+        "text": "คุณพูดได้หลายภาษา"
+      },
+      {
+        "start": 123.033,
+        "end": 123.866,
+        "text": "เดี๋ยวเราจะคุยกันว่ามีภาษาอะไรบ้าง"
+      },
+      {
+        "start": 123.866,
+        "end": 125.0,
+        "text": "ถ้าอย่างนั้น"
+      },
+      {
+        "start": 125.0,
+        "end": 127.266,
+        "text": "คุณคิดว่าสิ่งเหล่านี้ช่วยคุณอย่างไรบ้าง"
+      },
+      {
+        "start": 127.266,
+        "end": 128.633,
+        "text": "ในการทำงานนี้"
+      },
+      {
+        "start": 128.633,
+        "end": 131.4,
+        "text": "มีสองข้อดีหลัก"
+      },
+      {
+        "start": 131.4,
+        "end": 132.466,
+        "text": "มีสองข้อดีหลัก"
+      },
+      {
+        "start": 132.466,
+        "end": 133.733,
+        "text": "ข้อแรกคือผมเป็นชาวต่างชาติ"
+      },
+      {
+        "start": 133.8,
+        "end": 134.466,
+        "text": "ส่วนบริษัทของเรา"
+      },
+      {
+        "start": 134.466,
+        "end": 136.333,
+        "text": "ทำธุรกิจส่งออกเป็นหลัก"
+      },
+      {
+        "start": 136.333,
+        "end": 138.033,
+        "text": "ลูกค้าของเราเป็นชาวต่างชาติ"
+      },
+      {
+        "start": 138.133,
+        "end": 139.7,
+        "text": "สินค้าส่วนใหญ่จึงขายในต่างประเทศ"
+      },
+      {
+        "start": 139.7,
+        "end": 141.133,
+        "text": "ในจีน"
+      },
+      {
+        "start": 141.133,
+        "end": 143.333,
+        "text": "เราขายรถจักรยานยนต์ในจีนเพียงรุ่นเดียว"
+      },
+      {
+        "start": 143.333,
+        "end": 145.2,
+        "text": "ผลิตภัณฑ์ส่วนใหญ่ของเราขายให้ลูกค้าต่างประเทศ"
+      },
+      {
+        "start": 145.2,
+        "end": 148.066,
+        "text": "ข้อดีข้อแรกคือเมื่อผู้ซื้อจากต่างประเทศ"
+      },
+      {
+        "start": 148.066,
+        "end": 148.866,
+        "text": "พบผม"
+      },
+      {
+        "start": 148.866,
+        "end": 150.266,
+        "text": "พวกเขาจะไว้วางใจผมมาก"
+      },
+      {
+        "start": 150.266,
+        "end": 151.866,
+        "text": "และพวกเขาจะรู้สึกสบายขึ้น"
+      },
+      {
+        "start": 151.933,
+        "end": 152.733,
+        "text": "พวกเขาจะสบายขึ้น"
+      },
+      {
+        "start": 152.733,
+        "end": 154.333,
+        "text": "พวกเขาจะรู้สึกสบายขึ้น"
+      },
+      {
+        "start": 154.333,
+        "end": 155.133,
+        "text": "พวกเขาไม่มีอะไรต้องกังวล"
+      },
+      {
+        "start": 155.133,
+        "end": 156.1,
+        "text": "ไม่รู้สึกเกร็ง"
+      },
+      {
+        "start": 156.133,
+        "end": 156.933,
+        "text": "ไม่ประหม่าครับ"
+      },
+      {
+        "start": 157.1,
+        "end": 158.233,
+        "text": "ไม่ต้องกังวล"
+      },
+      {
+        "start": 158.233,
+        "end": 159.4,
+        "text": "ว่าจะสื่อสารกันไม่ได้"
+      },
+      {
+        "start": 160.533,
+        "end": 162.2,
+        "text": "เพราะพวกเขาก็พูดภาษาจีนไม่ได้"
+      },
+      {
+        "start": 162.2,
+        "end": 163.633,
+        "text": "ส่วนภาษาอังกฤษนั้น"
+      },
+      {
+        "start": 163.633,
+        "end": 165.5,
+        "text": "ลูกค้าบางประเทศก็พูดไม่ได้เช่นกัน"
+      },
+      {
+        "start": 165.666,
+        "end": 167.466,
+        "text": "ดังนั้นเมื่อมาพบผมที่นี่"
+      },
+      {
+        "start": 167.466,
+        "end": 168.1,
+        "text": "ผมพูดภาษาอังกฤษ"
+      },
+      {
+        "start": 168.1,
+        "end": 170.033,
+        "text": "ฝรั่งเศส สเปน และจีนได้"
+      },
+      {
+        "start": 170.266,
+        "end": 171.6,
+        "text": "ผมพูดให้ฟังสักประโยคนะครับ"
+      },
+      {
+        "start": 171.6,
+        "end": 172.633,
+        "text": "เป็นภาษาจีน"
+      },
+      {
+        "start": 172.633,
+        "end": 173.0,
+        "text": "ภาษาถิ่นฉงชิ่งพูดว่า «กินข้าวหรือยัง»"
+      },
+      {
+        "start": 173.0,
+        "end": 174.733,
+        "text": "ฮาฮาฮา"
+      },
+      {
+        "start": 174.733,
+        "end": 176.7,
+        "text": "อย่างแรกคือ พวกเขาจะสบายขึ้น"
+      },
+      {
+        "start": 176.7,
+        "end": 179.3,
+        "text": "และพวกเขาสามารถพูดได้อย่างอิสระ"
+      },
+      {
+        "start": 179.3,
+        "end": 180.666,
+        "text": "ไม่มีข้อขัดขวางในการสื่อสาร"
+      },
+      {
+        "start": 180.833,
+        "end": 181.633,
+        "text": "อันที่สองคือ"
+      },
+      {
+        "start": 181.633,
+        "end": 183.5,
+        "text": "อย่างที่ผมเพิ่งบอก"
+      },
+      {
+        "start": 183.5,
+        "end": 184.6,
+        "text": "ผมพูดภาษาอังกฤษ ฝรั่งเศส"
+      },
+      {
+        "start": 184.6,
+        "end": 186.933,
+        "text": "สเปน และจีนได้"
+      },
+      {
+        "start": 187.066,
+        "end": 190.4,
+        "text": "สำหรับงานของผม"
+      },
+      {
+        "start": 190.4,
+        "end": 192.0,
+        "text": "นี่เป็นข้อได้เปรียบมาก"
+      },
+      {
+        "start": 192.133,
+        "end": 193.2,
+        "text": "ส่วนเพื่อนร่วมงานของผม"
+      },
+      {
+        "start": 193.2,
+        "end": 195.333,
+        "text": "พวกเขาสามารถพูดภาษาจีนและภาษาอังกฤษได้"
+      },
+      {
+        "start": 195.333,
+        "end": 196.533,
+        "text": "และไม่ค่อยเก่งในภาษาอังกฤษ"
+      },
+      {
+        "start": 196.533,
+        "end": 198.7,
+        "text": "ถ้าเราพบลูกค้าในยุโรป"
+      },
+      {
+        "start": 198.7,
+        "end": 200.7,
+        "text": "ในยุโรปมีคนพูดภาษาฝรั่งเศสและสเปนมาก"
+      },
+      {
+        "start": 200.7,
+        "end": 201.4,
+        "text": "อย่างในยุโรปที่พูดถึง"
+      },
+      {
+        "start": 201.4,
+        "end": 205.1,
+        "text": "ในแอฟริกาหลายพื้นที่ก็ใช้ภาษาฝรั่งเศสเช่นกัน"
+      },
+      {
+        "start": 205.3,
+        "end": 207.2,
+        "text": "ถ้าเราเจอลูกค้าแบบนี้"
+      },
+      {
+        "start": 207.2,
+        "end": 210.2,
+        "text": "ผมสามารถอธิบายผลิตภัณฑ์ของเราได้ชัดเจน"
+      },
+      {
+        "start": 210.2,
+        "end": 212.3,
+        "text": "และแนะนําบริษัทของเรา เป็นต้น"
+      },
+      {
+        "start": 213.066,
+        "end": 214.233,
+        "text": "ในระยะยาว"
+      },
+      {
+        "start": 214.233,
+        "end": 217.933,
+        "text": "อย่างแรก ผมอยากทําต่อไป"
+      },
+      {
+        "start": 217.933,
+        "end": 220.033,
+        "text": "เพื่อเก็บเกี่ยวประสบการณ์เพิ่ม"
+      },
+      {
+        "start": 220.033,
+        "end": 223.9,
+        "text": "อย่างที่สอง ผมจะสร้างเครือข่ายและสะสมทรัพยากร"
+      },
+      {
+        "start": 223.9,
+        "end": 224.6,
+        "text": "เมื่อพร้อมแล้ว"
+      },
+      {
+        "start": 224.6,
+        "end": 226.066,
+        "text": "ผมจะเปิดบริษัทของตัวเอง"
+      },
+      {
+        "start": 226.066,
+        "end": 227.433,
+        "text": "นี่คือแผนระยะสั้นของผม"
+      },
+      {
+        "start": 227.466,
+        "end": 229.7,
+        "text": "วันนี้ในชั้นเรียนของผมมีทั้งนักศึกษาต่างชาติ"
+      },
+      {
+        "start": 229.7,
+        "end": 231.233,
+        "text": "และนักศึกษาจีนจำนวนมาก"
+      },
+      {
+        "start": 231.233,
+        "end": 234.533,
+        "text": "ยกตัวอย่างเช่น"
+      },
+      {
+        "start": 234.533,
+        "end": 235.5,
+        "text": "คุณมีคำแนะนำอะไรให้พวกเขาบ้าง"
+      },
+      {
+        "start": 235.5,
+        "end": 237.633,
+        "text": "ระหว่างเรียนที่มหาวิทยาลัยเทคโนโลยีและธุรกิจฉงชิ่ง"
+      },
+      {
+        "start": 237.633,
+        "end": 239.266,
+        "text": "หรือ CTBU"
+      },
+      {
+        "start": 239.266,
+        "end": 241.233,
+        "text": "อยากฝากอะไรถึงพวกเขาบ้างครับ"
+      },
+      {
+        "start": 241.233,
+        "end": 242.433,
+        "text": "ขอบคุณครับ"
+      },
+      {
+        "start": 242.433,
+        "end": 245.533,
+        "text": "ข้อแรก ตั้งใจเรียนในชั้นเรียนครับ"
+      },
+      {
+        "start": 245.533,
+        "end": 246.6,
+        "text": "เรื่องนี้สำคัญมาก"
+      },
+      {
+        "start": 246.6,
+        "end": 247.533,
+        "text": "ใช่ครับ ตั้งใจฟังอาจารย์"
+      },
+      {
+        "start": 247.533,
+        "end": 249.033,
+        "text": "มันจะเป็นประโยชน์ในสถานที่ทํางานเช่นกัน"
+      },
+      {
+        "start": 249.033,
+        "end": 250.0,
+        "text": "มันจะเป็นประโยชน์ในที่ทํางาน"
+      },
+      {
+        "start": 250.033,
+        "end": 251.3,
+        "text": "บางครั้ง"
+      },
+      {
+        "start": 251.3,
+        "end": 253.6,
+        "text": "เวลาผมคุยกับเพื่อนร่วมงาน"
+      },
+      {
+        "start": 253.6,
+        "end": 254.2,
+        "text": "หรือทำงานร่วมกัน"
+      },
+      {
+        "start": 254.2,
+        "end": 256.066,
+        "text": "ผมก็นึกถึงหลายเรื่อง"
+      },
+      {
+        "start": 256.066,
+        "end": 258.3,
+        "text": "ที่อาจารย์สอนเราในห้องเรียน"
+      },
+      {
+        "start": 258.7,
+        "end": 260.0,
+        "text": "ซึ่งช่วยมาก"
+      },
+      {
+        "start": 260.0,
+        "end": 261.0,
+        "text": "ซึ่งช่วยมาก"
+      },
+      {
+        "start": 261.066,
+        "end": 263.133,
+        "text": "อันที่สองคือการเรียนภาษาจีน"
+      },
+      {
+        "start": 263.133,
+        "end": 264.633,
+        "text": "สิ่งสำคัญที่สุดคือเรียนภาษาจีนให้ดี"
+      },
+      {
+        "start": 264.633,
+        "end": 265.533,
+        "text": "ถ้าพวกเขาเลือก"
+      },
+      {
+        "start": 265.533,
+        "end": 267.3,
+        "text": "ที่จะอยู่ในจีนต่อเหมือนผม"
+      },
+      {
+        "start": 267.3,
+        "end": 269.333,
+        "text": "ก็ต้องเรียนภาษาจีนให้ดี"
+      },
+      {
+        "start": 270.0,
+        "end": 270.866,
+        "text": "ใช่ มันจําเป็น"
+      },
+      {
+        "start": 270.866,
+        "end": 272.0,
+        "text": "ที่ทำงานของผม"
+      },
+      {
+        "start": 272.0,
+        "end": 272.933,
+        "text": "ผมรู้จักชาวอเมริกันคนหนึ่ง"
+      },
+      {
+        "start": 272.933,
+        "end": 274.5,
+        "text": "ที่อาศัยอยู่ในจีน"
+      },
+      {
+        "start": 274.5,
+        "end": 275.466,
+        "text": "เขาอยู่ในจีนมา"
+      },
+      {
+        "start": 275.466,
+        "end": 276.7,
+        "text": "เกือบสิบปี"
+      },
+      {
+        "start": 276.7,
+        "end": 277.533,
+        "text": "คนอเมริกันอยู่ที่นี่มาเกือบ 10 ปี"
+      },
+      {
+        "start": 277.533,
+        "end": 279.033,
+        "text": "ส่วนอีกคนเป็นชาวกานา"
+      },
+      {
+        "start": 279.033,
+        "end": 280.2,
+        "text": "อยู่ที่นี่มายี่สิบปี"
+      },
+      {
+        "start": 280.2,
+        "end": 282.4,
+        "text": "แต่ภาษาจีนของพวกเขาไม่ดีเท่าของผม"
+      },
+      {
+        "start": 282.6,
+        "end": 283.433,
+        "text": "ยังพูดได้ไม่คล่องเท่าผม"
+      },
+      {
+        "start": 283.433,
+        "end": 284.8,
+        "text": "ภายหลัง พวกเขาไม่สามารถ"
+      },
+      {
+        "start": 284.8,
+        "end": 285.933,
+        "text": "พวกเขาไม่สามารถปรับตัวกับจีนได้"
+      },
+      {
+        "start": 285.933,
+        "end": 287.5,
+        "text": "ดังนั้นพวกเขาจึงกลับไปที่ประเทศของพวกเขา"
+      },
+      {
+        "start": 287.733,
+        "end": 288.533,
+        "text": "กลับบ้านเกิดกันไปครับ"
+      },
+      {
+        "start": 288.533,
+        "end": 290.666,
+        "text": "กลับมาที่คำแนะนำสองข้อแรก"
+      },
+      {
+        "start": 290.666,
+        "end": 292.266,
+        "text": "ถ้าพวกเขาเลือกที่จะอยู่ในจีน"
+      },
+      {
+        "start": 292.266,
+        "end": 295.833,
+        "text": "ต้องเรียนภาษาจีนกลางให้ดี"
+      },
+      {
+        "start": 295.933,
+        "end": 297.933,
+        "text": "อันที่สามคือ"
+      },
+      {
+        "start": 297.933,
+        "end": 299.1,
+        "text": "แน่นอนว่า พวกเขาควรเชื่อฟังกฎหมาย"
+      },
+      {
+        "start": 299.1,
+        "end": 299.833,
+        "text": "กฎหมายจีน"
+      }
+    ],
+    "FR": [
+      {
+        "start": 0.233,
+        "end": 1.633,
+        "text": "Bonjour, je m’appelle Lü Bin."
+      },
+      {
+        "start": 1.633,
+        "end": 3.1,
+        "text": "Je viens du Bénin, en Afrique."
+      },
+      {
+        "start": 3.266,
+        "end": 4.6,
+        "text": "Le Bénin est en Afrique de l'Ouest."
+      },
+      {
+        "start": 4.933,
+        "end": 6.4,
+        "text": "Venez y faire un tour à l’occasion !"
+      },
+      {
+        "start": 6.666,
+        "end": 7.433,
+        "text": "Alors..."
+      },
+      {
+        "start": 7.433,
+        "end": 10.933,
+        "text": "J’ai fait mon master à l’Université de technologie et de commerce de Chongqing."
+      },
+      {
+        "start": 11.033,
+        "end": 12.7,
+        "text": "J’ai obtenu mon diplôme en 2017."
+      },
+      {
+        "start": 12.7,
+        "end": 15.733,
+        "text": "J'ai étudié l'administration des affaires."
+      },
+      {
+        "start": 16.133,
+        "end": 20.133,
+        "text": "Aujourd’hui, je travaille dans l’exportation"
+      },
+      {
+        "start": 20.2,
+        "end": 21.7,
+        "text": "et la fabrication de motos."
+      },
+      {
+        "start": 22.033,
+        "end": 23.233,
+        "text": "Je travaille dans une usine de motos à Chongqing."
+      },
+      {
+        "start": 23.233,
+        "end": 24.6,
+        "text": "Je travaille au département du commerce extérieur."
+      },
+      {
+        "start": 24.6,
+        "end": 25.433,
+        "text": "Je travaille au département du commerce extérieur."
+      },
+      {
+        "start": 25.433,
+        "end": 26.933,
+        "text": "Je suis responsable du commerce extérieur."
+      },
+      {
+        "start": 27.2,
+        "end": 28.466,
+        "text": "Êtes-vous le seul employé étranger dans votre entreprise ?"
+      },
+      {
+        "start": 28.466,
+        "end": 29.833,
+        "text": "Le seul employé étranger ?"
+      },
+      {
+        "start": 29.833,
+        "end": 30.8,
+        "text": "Oui, tout à fait."
+      },
+      {
+        "start": 30.866,
+        "end": 32.3,
+        "text": "Donc tous les autres employés sont chinois."
+      },
+      {
+        "start": 32.3,
+        "end": 33.433,
+        "text": "Oui, tout à fait."
+      },
+      {
+        "start": 33.433,
+        "end": 35.333,
+        "text": "Quand vous avez commencé à travailler dans cette entreprise,"
+      },
+      {
+        "start": 35.333,
+        "end": 36.266,
+        "text": "en particulier,"
+      },
+      {
+        "start": 36.266,
+        "end": 37.933,
+        "text": "quelles difficultés avez-vous rencontrées ?"
+      },
+      {
+        "start": 37.933,
+        "end": 38.3,
+        "text": "Lesquelles ont été les plus importantes ?"
+      },
+      {
+        "start": 38.3,
+        "end": 39.266,
+        "text": "Pouvez-vous nous en parler ?"
+      },
+      {
+        "start": 39.433,
+        "end": 41.2,
+        "text": "La principale difficulté est la communication."
+      },
+      {
+        "start": 41.2,
+        "end": 43.833,
+        "text": "Il y a parfois des obstacles à la communication."
+      },
+      {
+        "start": 44.1,
+        "end": 45.233,
+        "text": "Il y a des barrières de communication."
+      },
+      {
+        "start": 45.433,
+        "end": 46.266,
+        "text": "Parce que je suis un étranger,"
+      },
+      {
+        "start": 46.266,
+        "end": 47.133,
+        "text": "Je suis un étranger."
+      },
+      {
+        "start": 47.233,
+        "end": 49.3,
+        "text": "Je parle chinois."
+      },
+      {
+        "start": 49.4,
+        "end": 50.7,
+        "text": "Malgré cela,"
+      },
+      {
+        "start": 50.7,
+        "end": 52.666,
+        "text": "au travail,"
+      },
+      {
+        "start": 52.666,
+        "end": 54.333,
+        "text": "quand je parle avec mes collègues chinois,"
+      },
+      {
+        "start": 54.333,
+        "end": 56.233,
+        "text": "il y a parfois des malentendus."
+      },
+      {
+        "start": 56.233,
+        "end": 57.533,
+        "text": "Il y a des obstacles."
+      },
+      {
+        "start": 57.533,
+        "end": 58.8,
+        "text": "Certains mots ne sont pas si précis."
+      },
+      {
+        "start": 58.8,
+        "end": 59.833,
+        "text": "Vous voulez dire que vous avez parfois du mal à comprendre ?"
+      },
+      {
+        "start": 60.033,
+        "end": 60.6,
+        "text": "Oui, tout à fait."
+      },
+      {
+        "start": 60.6,
+        "end": 61.633,
+        "text": "Je ne saisis pas toujours les nuances."
+      },
+      {
+        "start": 61.633,
+        "end": 62.733,
+        "text": "Je dois parler plus lentement."
+      },
+      {
+        "start": 62.933,
+        "end": 64.7,
+        "text": "Pour mes collègues chinois,"
+      },
+      {
+        "start": 64.866,
+        "end": 65.5,
+        "text": "Je dois parler lentement."
+      },
+      {
+        "start": 65.5,
+        "end": 66.833,
+        "text": "Il faut donc parfois que je leur demande de répéter."
+      },
+      {
+        "start": 66.833,
+        "end": 68.333,
+        "text": "Et parfois, je leur réexplique les choses."
+      },
+      {
+        "start": 68.333,
+        "end": 68.6,
+        "text": "Oui, tout à fait."
+      },
+      {
+        "start": 68.6,
+        "end": 69.633,
+        "text": "Qu’est-ce que cela veut dire ?"
+      },
+      {
+        "start": 69.633,
+        "end": 70.066,
+        "text": "Je me suis adapté."
+      },
+      {
+        "start": 70.066,
+        "end": 70.866,
+        "text": "À part ça,"
+      },
+      {
+        "start": 70.9,
+        "end": 71.866,
+        "text": "je n’ai pas eu d’autres difficultés."
+      },
+      {
+        "start": 71.866,
+        "end": 72.633,
+        "text": "Il n'y en a pas d'autres."
+      },
+      {
+        "start": 72.633,
+        "end": 73.4,
+        "text": "Il n'y en a pas d'autres."
+      },
+      {
+        "start": 73.4,
+        "end": 74.2,
+        "text": "L'environnement de travail."
+      },
+      {
+        "start": 74.2,
+        "end": 75.0,
+        "text": "Je m’y suis…"
+      },
+      {
+        "start": 75.033,
+        "end": 75.7,
+        "text": "Je m’y suis déjà habitué."
+      },
+      {
+        "start": 75.7,
+        "end": 77.333,
+        "text": "Je suis adaptable."
+      },
+      {
+        "start": 77.4,
+        "end": 78.4,
+        "text": "Je peux m'adapter."
+      },
+      {
+        "start": 78.4,
+        "end": 79.666,
+        "text": "Et puis d'autres choses,"
+      },
+      {
+        "start": 79.666,
+        "end": 80.333,
+        "text": "En termes de régime alimentaire,"
+      },
+      {
+        "start": 80.333,
+        "end": 81.033,
+        "text": "Ce n'est pas un problème."
+      },
+      {
+        "start": 81.033,
+        "end": 82.033,
+        "text": "Il n'y a pas de problèmes majeurs."
+      },
+      {
+        "start": 82.066,
+        "end": 84.533,
+        "text": "Vos responsables et vos collègues,"
+      },
+      {
+        "start": 84.533,
+        "end": 86.0,
+        "text": "ceux que vous côtoyez au quotidien,"
+      },
+      {
+        "start": 86.0,
+        "end": 87.6,
+        "text": "ont-ils fait quelque chose"
+      },
+      {
+        "start": 87.6,
+        "end": 89.4,
+        "text": "pour faciliter votre intégration ?"
+      },
+      {
+        "start": 89.4,
+        "end": 90.3,
+        "text": "Oui, tout à fait."
+      },
+      {
+        "start": 90.3,
+        "end": 91.1,
+        "text": "Ils savent"
+      },
+      {
+        "start": 91.1,
+        "end": 92.633,
+        "text": "que je viens de l’étranger."
+      },
+      {
+        "start": 92.633,
+        "end": 94.4,
+        "text": "Comme je suis leur collègue étranger,"
+      },
+      {
+        "start": 94.4,
+        "end": 95.2,
+        "text": "ils en tiennent compte"
+      },
+      {
+        "start": 95.2,
+        "end": 97.333,
+        "text": "et font particulièrement attention à moi."
+      },
+      {
+        "start": 97.333,
+        "end": 98.933,
+        "text": "Par exemple, en termes de communication,"
+      },
+      {
+        "start": 99.033,
+        "end": 100.333,
+        "text": "Ils..."
+      },
+      {
+        "start": 100.333,
+        "end": 103.066,
+        "text": "D’abord, ils me parlent en mandarin."
+      },
+      {
+        "start": 103.433,
+        "end": 104.833,
+        "text": "Ils parlent généralement le dialecte de Chongqing entre eux."
+      },
+      {
+        "start": 104.833,
+        "end": 106.5,
+        "text": "Alors, pour moi,"
+      },
+      {
+        "start": 106.5,
+        "end": 107.8,
+        "text": "S'ils veulent me parler,"
+      },
+      {
+        "start": 107.8,
+        "end": 109.066,
+        "text": "Ils me parlent mandarin."
+      },
+      {
+        "start": 109.066,
+        "end": 111.4,
+        "text": "Ensuite, ils parlent un peu plus lentement"
+      },
+      {
+        "start": 111.6,
+        "end": 113.366,
+        "text": "pour que je puisse suivre."
+      },
+      {
+        "start": 113.366,
+        "end": 114.6,
+        "text": "Enfin, ils prennent le temps"
+      },
+      {
+        "start": 114.933,
+        "end": 116.233,
+        "text": "de m’expliquer les choses"
+      },
+      {
+        "start": 116.233,
+        "end": 117.066,
+        "text": "avec patience."
+      },
+      {
+        "start": 117.066,
+        "end": 118.033,
+        "text": "J'ai une autre question."
+      },
+      {
+        "start": 118.033,
+        "end": 120.0,
+        "text": "D’un côté,"
+      },
+      {
+        "start": 120.0,
+        "end": 121.233,
+        "text": "vous venez de l’étranger."
+      },
+      {
+        "start": 121.233,
+        "end": 122.3,
+        "text": "De l’autre, vous parlez"
+      },
+      {
+        "start": 122.3,
+        "end": 123.033,
+        "text": "plusieurs langues."
+      },
+      {
+        "start": 123.033,
+        "end": 123.866,
+        "text": "Nous y reviendrons tout à l’heure."
+      },
+      {
+        "start": 123.866,
+        "end": 125.0,
+        "text": "Alors,"
+      },
+      {
+        "start": 125.0,
+        "end": 127.266,
+        "text": "quels avantages cela vous donne-t-il"
+      },
+      {
+        "start": 127.266,
+        "end": 128.633,
+        "text": "dans votre travail, selon vous ?"
+      },
+      {
+        "start": 128.633,
+        "end": 131.4,
+        "text": "Il y a deux avantages majeurs."
+      },
+      {
+        "start": 131.4,
+        "end": 132.466,
+        "text": "Il y a deux avantages majeurs."
+      },
+      {
+        "start": 132.466,
+        "end": 133.733,
+        "text": "Le premier, c’est que je viens de l’étranger."
+      },
+      {
+        "start": 133.8,
+        "end": 134.466,
+        "text": "Dans notre entreprise,"
+      },
+      {
+        "start": 134.466,
+        "end": 136.333,
+        "text": "l’activité principale est l’exportation."
+      },
+      {
+        "start": 136.333,
+        "end": 138.033,
+        "text": "Nous visons une clientèle étrangère."
+      },
+      {
+        "start": 138.133,
+        "end": 139.7,
+        "text": "La plupart de nos produits sont vendus à l’étranger."
+      },
+      {
+        "start": 139.7,
+        "end": 141.133,
+        "text": "En Chine,"
+      },
+      {
+        "start": 141.133,
+        "end": 143.333,
+        "text": "nous ne commercialisons qu’un seul modèle."
+      },
+      {
+        "start": 143.333,
+        "end": 145.2,
+        "text": "Nos produits sont surtout destinés aux clients étrangers."
+      },
+      {
+        "start": 145.2,
+        "end": 148.066,
+        "text": "Le premier avantage, c’est que les acheteurs étrangers,"
+      },
+      {
+        "start": 148.066,
+        "end": 148.866,
+        "text": "quand ils me voient,"
+      },
+      {
+        "start": 148.866,
+        "end": 150.266,
+        "text": "me font facilement confiance."
+      },
+      {
+        "start": 150.266,
+        "end": 151.866,
+        "text": "Et ils se sentiront plus à l'aise."
+      },
+      {
+        "start": 151.933,
+        "end": 152.733,
+        "text": "Ils seront plus à l'aise."
+      },
+      {
+        "start": 152.733,
+        "end": 154.333,
+        "text": "Ils se sentiront plus à l'aise."
+      },
+      {
+        "start": 154.333,
+        "end": 155.133,
+        "text": "Ils n’ont pas d’appréhension."
+      },
+      {
+        "start": 155.133,
+        "end": 156.1,
+        "text": "Ils ne seront pas nerveux."
+      },
+      {
+        "start": 156.133,
+        "end": 156.933,
+        "text": "Ils ne seront pas nerveux."
+      },
+      {
+        "start": 157.1,
+        "end": 158.233,
+        "text": "Ils ne craignent pas"
+      },
+      {
+        "start": 158.233,
+        "end": 159.4,
+        "text": "de ne pas pouvoir communiquer."
+      },
+      {
+        "start": 160.533,
+        "end": 162.2,
+        "text": "Souvent, ils ne parlent pas chinois."
+      },
+      {
+        "start": 162.2,
+        "end": 163.633,
+        "text": "Quant à l’anglais,"
+      },
+      {
+        "start": 163.633,
+        "end": 165.5,
+        "text": "certains clients ne le parlent pas non plus."
+      },
+      {
+        "start": 165.666,
+        "end": 167.466,
+        "text": "Quand ils me rencontrent,"
+      },
+      {
+        "start": 167.466,
+        "end": 168.1,
+        "text": "je peux leur parler en anglais,"
+      },
+      {
+        "start": 168.1,
+        "end": 170.033,
+        "text": "en français, en espagnol ou en chinois."
+      },
+      {
+        "start": 170.266,
+        "end": 171.6,
+        "text": "Je peux même vous dire une phrase"
+      },
+      {
+        "start": 171.6,
+        "end": 172.633,
+        "text": "en chinois."
+      },
+      {
+        "start": 172.633,
+        "end": 173.0,
+        "text": "« Tu as mangé ? » en dialecte de Chongqing."
+      },
+      {
+        "start": 173.0,
+        "end": 174.733,
+        "text": "Ha ha ha !"
+      },
+      {
+        "start": 174.733,
+        "end": 176.7,
+        "text": "Le premier avantage, c’est qu’ils sont plus à l’aise"
+      },
+      {
+        "start": 176.7,
+        "end": 179.3,
+        "text": "Et ils peuvent parler librement."
+      },
+      {
+        "start": 179.3,
+        "end": 180.666,
+        "text": "Il n'y a pas de barrière de communication."
+      },
+      {
+        "start": 180.833,
+        "end": 181.633,
+        "text": "Le deuxième avantage, c’est que,"
+      },
+      {
+        "start": 181.633,
+        "end": 183.5,
+        "text": "comme je viens de le dire,"
+      },
+      {
+        "start": 183.5,
+        "end": 184.6,
+        "text": "je parle anglais, français,"
+      },
+      {
+        "start": 184.6,
+        "end": 186.933,
+        "text": "espagnol et chinois."
+      },
+      {
+        "start": 187.066,
+        "end": 190.4,
+        "text": "Pour mon travail,"
+      },
+      {
+        "start": 190.4,
+        "end": 192.0,
+        "text": "C'est un grand avantage."
+      },
+      {
+        "start": 192.133,
+        "end": 193.2,
+        "text": "En ce qui concerne mes collègues,"
+      },
+      {
+        "start": 193.2,
+        "end": 195.333,
+        "text": "ils parlent surtout chinois et anglais,"
+      },
+      {
+        "start": 195.333,
+        "end": 196.533,
+        "text": "mais ne maîtrisent pas tous bien l’anglais."
+      },
+      {
+        "start": 196.533,
+        "end": 198.7,
+        "text": "Nous avons des clients en Europe,"
+      },
+      {
+        "start": 198.7,
+        "end": 200.7,
+        "text": "où beaucoup de gens parlent français ou espagnol."
+      },
+      {
+        "start": 200.7,
+        "end": 201.4,
+        "text": "Prenons l’Europe, par exemple."
+      },
+      {
+        "start": 201.4,
+        "end": 205.1,
+        "text": "Le français est aussi très répandu en Afrique."
+      },
+      {
+        "start": 205.3,
+        "end": 207.2,
+        "text": "Si nous rencontrons de tels clients,"
+      },
+      {
+        "start": 207.2,
+        "end": 210.2,
+        "text": "je peux bien leur présenter nos produits"
+      },
+      {
+        "start": 210.2,
+        "end": 212.3,
+        "text": "et leur faire connaître notre entreprise."
+      },
+      {
+        "start": 213.066,
+        "end": 214.233,
+        "text": "À long terme,"
+      },
+      {
+        "start": 214.233,
+        "end": 217.933,
+        "text": "je souhaite d’abord poursuivre ce métier"
+      },
+      {
+        "start": 217.933,
+        "end": 220.033,
+        "text": "pour acquérir de l’expérience."
+      },
+      {
+        "start": 220.033,
+        "end": 223.9,
+        "text": "Ensuite, je veux constituer mon propre réseau."
+      },
+      {
+        "start": 223.9,
+        "end": 224.6,
+        "text": "Quand j’aurai les ressources nécessaires,"
+      },
+      {
+        "start": 224.6,
+        "end": 226.066,
+        "text": "je créerai ma propre entreprise."
+      },
+      {
+        "start": 226.066,
+        "end": 227.433,
+        "text": "C'est mon plan à court terme."
+      },
+      {
+        "start": 227.466,
+        "end": 229.7,
+        "text": "Aujourd’hui, il y a beaucoup d’étudiants internationaux"
+      },
+      {
+        "start": 229.7,
+        "end": 231.233,
+        "text": "et chinois dans mon cours."
+      },
+      {
+        "start": 231.233,
+        "end": 234.533,
+        "text": "Par exemple,"
+      },
+      {
+        "start": 234.533,
+        "end": 235.5,
+        "text": "quels conseils leur donneriez-vous"
+      },
+      {
+        "start": 235.5,
+        "end": 237.633,
+        "text": "pour leurs études à l’Université de technologie et de commerce de Chongqing,"
+      },
+      {
+        "start": 237.633,
+        "end": 239.266,
+        "text": "à la CTBU ?"
+      },
+      {
+        "start": 239.266,
+        "end": 241.233,
+        "text": "Que leur recommandez-vous ?"
+      },
+      {
+        "start": 241.233,
+        "end": 242.433,
+        "text": "- Je vous remercie."
+      },
+      {
+        "start": 242.433,
+        "end": 245.533,
+        "text": "Mon premier conseil, c’est de suivre les cours attentivement."
+      },
+      {
+        "start": 245.533,
+        "end": 246.6,
+        "text": "C’est très important."
+      },
+      {
+        "start": 246.6,
+        "end": 247.533,
+        "text": "Oui, soyez attentifs en cours."
+      },
+      {
+        "start": 247.533,
+        "end": 249.033,
+        "text": "Ce que vous apprenez vous servira au travail."
+      },
+      {
+        "start": 249.033,
+        "end": 250.0,
+        "text": "C’est vraiment utile dans la vie professionnelle."
+      },
+      {
+        "start": 250.033,
+        "end": 251.3,
+        "text": "Il m’arrive,"
+      },
+      {
+        "start": 251.3,
+        "end": 253.6,
+        "text": "quand je parle avec mes collègues"
+      },
+      {
+        "start": 253.6,
+        "end": 254.2,
+        "text": "ou que nous travaillons ensemble,"
+      },
+      {
+        "start": 254.2,
+        "end": 256.066,
+        "text": "de repenser à ce que nos professeurs"
+      },
+      {
+        "start": 256.066,
+        "end": 258.3,
+        "text": "nous ont enseigné en cours."
+      },
+      {
+        "start": 258.7,
+        "end": 260.0,
+        "text": "Cela m’aide beaucoup."
+      },
+      {
+        "start": 260.0,
+        "end": 261.0,
+        "text": "Vraiment beaucoup."
+      },
+      {
+        "start": 261.066,
+        "end": 263.133,
+        "text": "Mon deuxième conseil, c’est d’apprendre le chinois."
+      },
+      {
+        "start": 263.133,
+        "end": 264.633,
+        "text": "Le plus important est de bien apprendre le chinois."
+      },
+      {
+        "start": 264.633,
+        "end": 265.533,
+        "text": "S’ils décident"
+      },
+      {
+        "start": 265.533,
+        "end": 267.3,
+        "text": "de rester en Chine comme moi,"
+      },
+      {
+        "start": 267.3,
+        "end": 269.333,
+        "text": "ils doivent bien maîtriser le chinois."
+      },
+      {
+        "start": 270.0,
+        "end": 270.866,
+        "text": "Oui, c'est nécessaire."
+      },
+      {
+        "start": 270.866,
+        "end": 272.0,
+        "text": "Au travail,"
+      },
+      {
+        "start": 272.0,
+        "end": 272.933,
+        "text": "Je connais un Américain."
+      },
+      {
+        "start": 272.933,
+        "end": 274.5,
+        "text": "Un Américain resté en Chine."
+      },
+      {
+        "start": 274.5,
+        "end": 275.466,
+        "text": "Il avait vécu en Chine"
+      },
+      {
+        "start": 275.466,
+        "end": 276.7,
+        "text": "près de dix ans."
+      },
+      {
+        "start": 276.7,
+        "end": 277.533,
+        "text": "Lui, cela faisait presque dix ans,"
+      },
+      {
+        "start": 277.533,
+        "end": 279.033,
+        "text": "et un collègue ghanéen"
+      },
+      {
+        "start": 279.033,
+        "end": 280.2,
+        "text": "y avait vécu vingt ans."
+      },
+      {
+        "start": 280.2,
+        "end": 282.4,
+        "text": "Mais leur chinois n'est pas aussi bon que le mien."
+      },
+      {
+        "start": 282.6,
+        "end": 283.433,
+        "text": "Pas aussi bon que le mien."
+      },
+      {
+        "start": 283.433,
+        "end": 284.8,
+        "text": "Finalement, ils ont eu du mal"
+      },
+      {
+        "start": 284.8,
+        "end": 285.933,
+        "text": "à s’adapter à la vie en Chine."
+      },
+      {
+        "start": 285.933,
+        "end": 287.5,
+        "text": "Ils sont donc rentrés dans leurs pays respectifs."
+      },
+      {
+        "start": 287.733,
+        "end": 288.533,
+        "text": "Ils sont repartis."
+      },
+      {
+        "start": 288.533,
+        "end": 290.666,
+        "text": "Pour reprendre mes deux premiers conseils,"
+      },
+      {
+        "start": 290.666,
+        "end": 292.266,
+        "text": "si vous choisissez de rester en Chine,"
+      },
+      {
+        "start": 292.266,
+        "end": 295.833,
+        "text": "il faut bien maîtriser le mandarin."
+      },
+      {
+        "start": 295.933,
+        "end": 297.933,
+        "text": "Mon troisième conseil,"
+      },
+      {
+        "start": 297.933,
+        "end": 299.1,
+        "text": "c’est bien sûr de respecter la loi,"
+      },
+      {
+        "start": 299.1,
+        "end": 299.833,
+        "text": "la législation chinoise."
+      }
+    ],
+    "ID": [
+      {
+        "start": 0.233,
+        "end": 1.633,
+        "text": "Halo, nama saya Lü Bin."
+      },
+      {
+        "start": 1.633,
+        "end": 3.1,
+        "text": "Saya berasal dari Benin, Afrika."
+      },
+      {
+        "start": 3.266,
+        "end": 4.6,
+        "text": "Benin berada di Afrika Barat."
+      },
+      {
+        "start": 4.933,
+        "end": 6.4,
+        "text": "Silakan berkunjung kalau ada waktu."
+      },
+      {
+        "start": 6.666,
+        "end": 7.433,
+        "text": "Lalu,"
+      },
+      {
+        "start": 7.433,
+        "end": 10.933,
+        "text": "Saya menempuh studi magister di Universitas Teknologi dan Bisnis Chongqing."
+      },
+      {
+        "start": 11.033,
+        "end": 12.7,
+        "text": "Saya lulus pada 2017."
+      },
+      {
+        "start": 12.7,
+        "end": 15.733,
+        "text": "Saya belajar administrasi bisnis."
+      },
+      {
+        "start": 16.133,
+        "end": 20.133,
+        "text": "Sekarang saya bekerja di bidang ekspor"
+      },
+      {
+        "start": 20.2,
+        "end": 21.7,
+        "text": "dan produksi sepeda motor."
+      },
+      {
+        "start": 22.033,
+        "end": 23.233,
+        "text": "Saya bekerja di pabrik sepeda motor di Chongqing,"
+      },
+      {
+        "start": 23.233,
+        "end": 24.6,
+        "text": "di bagian perdagangan luar negeri."
+      },
+      {
+        "start": 24.6,
+        "end": 25.433,
+        "text": "Ya, di bagian perdagangan luar negeri."
+      },
+      {
+        "start": 25.433,
+        "end": 26.933,
+        "text": "Saya manajer perdagangan luar negeri."
+      },
+      {
+        "start": 27.2,
+        "end": 28.466,
+        "text": "Apakah Anda satu-satunya karyawan asing di perusahaan Anda?"
+      },
+      {
+        "start": 28.466,
+        "end": 29.833,
+        "text": "Satu-satunya karyawan asing?"
+      },
+      {
+        "start": 29.833,
+        "end": 30.8,
+        "text": "Ya."
+      },
+      {
+        "start": 30.866,
+        "end": 32.3,
+        "text": "Jadi semua karyawan lainnya adalah orang Cina."
+      },
+      {
+        "start": 32.3,
+        "end": 33.433,
+        "text": "Ya, ya, ya."
+      },
+      {
+        "start": 33.433,
+        "end": 35.333,
+        "text": "Saat Anda mulai bekerja di perusahaan ini,"
+      },
+      {
+        "start": 35.333,
+        "end": 36.266,
+        "text": "Terutama,"
+      },
+      {
+        "start": 36.266,
+        "end": 37.933,
+        "text": "Apa kesulitan terbesar yang Anda hadapi?"
+      },
+      {
+        "start": 37.933,
+        "end": 38.3,
+        "text": "Apa itu?"
+      },
+      {
+        "start": 38.3,
+        "end": 39.266,
+        "text": "Bisa Anda ceritakan kepada kami?"
+      },
+      {
+        "start": 39.433,
+        "end": 41.2,
+        "text": "Masalah utama adalah komunikasi."
+      },
+      {
+        "start": 41.2,
+        "end": 43.833,
+        "text": "Terkadang ada hambatan komunikasi."
+      },
+      {
+        "start": 44.1,
+        "end": 45.233,
+        "text": "Ada hambatan komunikasi."
+      },
+      {
+        "start": 45.433,
+        "end": 46.266,
+        "text": "Sebagai orang asing,"
+      },
+      {
+        "start": 46.266,
+        "end": 47.133,
+        "text": "ya, saya orang asing,"
+      },
+      {
+        "start": 47.233,
+        "end": 49.3,
+        "text": "saya bisa berbahasa Mandarin."
+      },
+      {
+        "start": 49.4,
+        "end": 50.7,
+        "text": "Meski begitu,"
+      },
+      {
+        "start": 50.7,
+        "end": 52.666,
+        "text": "di tempat kerja,"
+      },
+      {
+        "start": 52.666,
+        "end": 54.333,
+        "text": "saat berbicara dengan rekan dari Tiongkok,"
+      },
+      {
+        "start": 54.333,
+        "end": 56.233,
+        "text": "Ada beberapa rintangan."
+      },
+      {
+        "start": 56.233,
+        "end": 57.533,
+        "text": "Ada hambatan."
+      },
+      {
+        "start": 57.533,
+        "end": 58.8,
+        "text": "Beberapa kata tidak begitu akurat."
+      },
+      {
+        "start": 58.8,
+        "end": 59.833,
+        "text": "Mungkin dalam hal pemahaman,"
+      },
+      {
+        "start": 60.033,
+        "end": 60.6,
+        "text": "Ya, ya, ya."
+      },
+      {
+        "start": 60.6,
+        "end": 61.633,
+        "text": "Kadang saya kurang tepat menangkap maksudnya."
+      },
+      {
+        "start": 61.633,
+        "end": 62.733,
+        "text": "Saya perlu berbicara lebih pelan."
+      },
+      {
+        "start": 62.933,
+        "end": 64.7,
+        "text": "Saat berbicara dengan rekan dari Tiongkok,"
+      },
+      {
+        "start": 64.866,
+        "end": 65.5,
+        "text": "saya perlu memperlambat tempo bicara."
+      },
+      {
+        "start": 65.5,
+        "end": 66.833,
+        "text": "Kadang saya minta mereka mengulanginya."
+      },
+      {
+        "start": 66.833,
+        "end": 68.333,
+        "text": "Kadang saya juga perlu menjelaskan ulang."
+      },
+      {
+        "start": 68.333,
+        "end": 68.6,
+        "text": "Uh, ya."
+      },
+      {
+        "start": 68.6,
+        "end": 69.633,
+        "text": "Apa artinya?"
+      },
+      {
+        "start": 69.633,
+        "end": 70.066,
+        "text": "Saya sudah menyesuaikan diri."
+      },
+      {
+        "start": 70.066,
+        "end": 70.866,
+        "text": "Selain itu,"
+      },
+      {
+        "start": 70.9,
+        "end": 71.866,
+        "text": "tidak ada masalah lain."
+      },
+      {
+        "start": 71.866,
+        "end": 72.633,
+        "text": "Tidak ada yang lain."
+      },
+      {
+        "start": 72.633,
+        "end": 73.4,
+        "text": "Tidak ada yang lain."
+      },
+      {
+        "start": 73.4,
+        "end": 74.2,
+        "text": "Lingkungan kerja."
+      },
+      {
+        "start": 74.2,
+        "end": 75.0,
+        "text": "Saya sudah…"
+      },
+      {
+        "start": 75.033,
+        "end": 75.7,
+        "text": "Saya sudah terbiasa."
+      },
+      {
+        "start": 75.7,
+        "end": 77.333,
+        "text": "Saya mudah menyesuaikan diri."
+      },
+      {
+        "start": 77.4,
+        "end": 78.4,
+        "text": "Saya bisa beradaptasi."
+      },
+      {
+        "start": 78.4,
+        "end": 79.666,
+        "text": "Dan kemudian hal-hal lain,"
+      },
+      {
+        "start": 79.666,
+        "end": 80.333,
+        "text": "misalnya soal makanan,"
+      },
+      {
+        "start": 80.333,
+        "end": 81.033,
+        "text": "Itu bukan masalah."
+      },
+      {
+        "start": 81.033,
+        "end": 82.033,
+        "text": "Tidak ada masalah besar."
+      },
+      {
+        "start": 82.066,
+        "end": 84.533,
+        "text": "Dari atasan hingga rekan kerja,"
+      },
+      {
+        "start": 84.533,
+        "end": 86.0,
+        "text": "terutama yang sering berinteraksi dengan Anda,"
+      },
+      {
+        "start": 86.0,
+        "end": 87.6,
+        "text": "apakah mereka memberi Anda"
+      },
+      {
+        "start": 87.6,
+        "end": 89.4,
+        "text": "perhatian khusus?"
+      },
+      {
+        "start": 89.4,
+        "end": 90.3,
+        "text": "Ya, ya, ya."
+      },
+      {
+        "start": 90.3,
+        "end": 91.1,
+        "text": "Mereka juga tahu bahwa"
+      },
+      {
+        "start": 91.1,
+        "end": 92.633,
+        "text": "saya orang asing."
+      },
+      {
+        "start": 92.633,
+        "end": 94.4,
+        "text": "Sebagai rekan dari luar negeri,"
+      },
+      {
+        "start": 94.4,
+        "end": 95.2,
+        "text": "mereka memahami situasi saya"
+      },
+      {
+        "start": 95.2,
+        "end": 97.333,
+        "text": "dan memberi saya perhatian khusus."
+      },
+      {
+        "start": 97.333,
+        "end": 98.933,
+        "text": "Sebagai contoh, dalam hal komunikasi,"
+      },
+      {
+        "start": 99.033,
+        "end": 100.333,
+        "text": "Mereka, um,"
+      },
+      {
+        "start": 100.333,
+        "end": 103.066,
+        "text": "Pertama, mereka akan berbicara bahasa Mandarin dengan saya."
+      },
+      {
+        "start": 103.433,
+        "end": 104.833,
+        "text": "Mereka biasanya berbicara dialek Chongqing di antara mereka."
+      },
+      {
+        "start": 104.833,
+        "end": 106.5,
+        "text": "Ha ha, tetapi kalau dengan saya,"
+      },
+      {
+        "start": 106.5,
+        "end": 107.8,
+        "text": "saat berbicara dengan saya,"
+      },
+      {
+        "start": 107.8,
+        "end": 109.066,
+        "text": "mereka memakai bahasa Mandarin."
+      },
+      {
+        "start": 109.066,
+        "end": 111.4,
+        "text": "Kedua, mereka bicara agak lambat"
+      },
+      {
+        "start": 111.6,
+        "end": 113.366,
+        "text": "agar saya bisa mengikuti."
+      },
+      {
+        "start": 113.366,
+        "end": 114.6,
+        "text": "Ketiga, mereka juga"
+      },
+      {
+        "start": 114.933,
+        "end": 116.233,
+        "text": "mau menjelaskan sesuatu"
+      },
+      {
+        "start": 116.233,
+        "end": 117.066,
+        "text": "dengan sabar."
+      },
+      {
+        "start": 117.066,
+        "end": 118.033,
+        "text": "Baik, saya punya pertanyaan lain."
+      },
+      {
+        "start": 118.033,
+        "end": 120.0,
+        "text": "Di satu sisi,"
+      },
+      {
+        "start": 120.0,
+        "end": 121.233,
+        "text": "Anda berasal dari luar negeri."
+      },
+      {
+        "start": 121.233,
+        "end": 122.3,
+        "text": "Di sisi lain, Anda menguasai"
+      },
+      {
+        "start": 122.3,
+        "end": 123.033,
+        "text": "beberapa bahasa."
+      },
+      {
+        "start": 123.033,
+        "end": 123.866,
+        "text": "Nanti kita bahas bahasa apa saja."
+      },
+      {
+        "start": 123.866,
+        "end": 125.0,
+        "text": "Nah,"
+      },
+      {
+        "start": 125.0,
+        "end": 127.266,
+        "text": "menurut Anda, apa manfaatnya"
+      },
+      {
+        "start": 127.266,
+        "end": 128.633,
+        "text": "dalam pekerjaan ini?"
+      },
+      {
+        "start": 128.633,
+        "end": 131.4,
+        "text": "Ada dua keuntungan utama."
+      },
+      {
+        "start": 131.4,
+        "end": 132.466,
+        "text": "Ada dua keuntungan utama."
+      },
+      {
+        "start": 132.466,
+        "end": 133.733,
+        "text": "Yang pertama adalah bahwa saya adalah orang asing."
+      },
+      {
+        "start": 133.8,
+        "end": 134.466,
+        "text": "Perusahaan kami"
+      },
+      {
+        "start": 134.466,
+        "end": 136.333,
+        "text": "terutama bergerak di bidang ekspor."
+      },
+      {
+        "start": 136.333,
+        "end": 138.033,
+        "text": "Produk kami adalah untuk orang asing."
+      },
+      {
+        "start": 138.133,
+        "end": 139.7,
+        "text": "Di luar negeri, produk kami terutama untuk orang asing."
+      },
+      {
+        "start": 139.7,
+        "end": 141.133,
+        "text": "Di China,"
+      },
+      {
+        "start": 141.133,
+        "end": 143.333,
+        "text": "Kami hanya memiliki satu model yang dijual di Cina."
+      },
+      {
+        "start": 143.333,
+        "end": 145.2,
+        "text": "Produk kami terutama ditujukan kepada pelanggan luar negeri."
+      },
+      {
+        "start": 145.2,
+        "end": 148.066,
+        "text": "Keuntungan pertama, pembeli asing"
+      },
+      {
+        "start": 148.066,
+        "end": 148.866,
+        "text": "yang bertemu saya"
+      },
+      {
+        "start": 148.866,
+        "end": 150.266,
+        "text": "biasanya langsung memercayai saya."
+      },
+      {
+        "start": 150.266,
+        "end": 151.866,
+        "text": "Dan mereka akan merasa lebih nyaman."
+      },
+      {
+        "start": 151.933,
+        "end": 152.733,
+        "text": "Mereka akan lebih nyaman."
+      },
+      {
+        "start": 152.733,
+        "end": 154.333,
+        "text": "Mereka akan merasa lebih nyaman."
+      },
+      {
+        "start": 154.333,
+        "end": 155.133,
+        "text": "Mereka tidak merasa cemas."
+      },
+      {
+        "start": 155.133,
+        "end": 156.1,
+        "text": "Mereka tidak akan gugup."
+      },
+      {
+        "start": 156.133,
+        "end": 156.933,
+        "text": "Mereka tidak akan gugup."
+      },
+      {
+        "start": 157.1,
+        "end": 158.233,
+        "text": "Mereka tidak khawatir"
+      },
+      {
+        "start": 158.233,
+        "end": 159.4,
+        "text": "akan kesulitan berkomunikasi."
+      },
+      {
+        "start": 160.533,
+        "end": 162.2,
+        "text": "Mereka juga tidak bisa berbahasa Mandarin."
+      },
+      {
+        "start": 162.2,
+        "end": 163.633,
+        "text": "Kalau soal bahasa Inggris,"
+      },
+      {
+        "start": 163.633,
+        "end": 165.5,
+        "text": "sebagian pelanggan pun tidak menguasainya."
+      },
+      {
+        "start": 165.666,
+        "end": 167.466,
+        "text": "Jadi, saat bertemu saya,"
+      },
+      {
+        "start": 167.466,
+        "end": 168.1,
+        "text": "saya bisa berbicara dalam bahasa Inggris,"
+      },
+      {
+        "start": 168.1,
+        "end": 170.033,
+        "text": "Prancis, Spanyol, dan Mandarin."
+      },
+      {
+        "start": 170.266,
+        "end": 171.6,
+        "text": "Saya bisa mengucapkan satu kalimat"
+      },
+      {
+        "start": 171.6,
+        "end": 172.633,
+        "text": "dalam bahasa Mandarin."
+      },
+      {
+        "start": 172.633,
+        "end": 173.0,
+        "text": "«Sudah makan?» dalam dialek Chongqing."
+      },
+      {
+        "start": 173.0,
+        "end": 174.733,
+        "text": "Ha ha ha."
+      },
+      {
+        "start": 174.733,
+        "end": 176.7,
+        "text": "Jadi yang pertama adalah bahwa mereka akan lebih nyaman,"
+      },
+      {
+        "start": 176.7,
+        "end": 179.3,
+        "text": "Dan mereka bisa berbicara bebas."
+      },
+      {
+        "start": 179.3,
+        "end": 180.666,
+        "text": "Tidak ada hambatan komunikasi."
+      },
+      {
+        "start": 180.833,
+        "end": 181.633,
+        "text": "Yang kedua adalah bahwa"
+      },
+      {
+        "start": 181.633,
+        "end": 183.5,
+        "text": "Seperti yang saya katakan,"
+      },
+      {
+        "start": 183.5,
+        "end": 184.6,
+        "text": "Saya menguasai bahasa Inggris, Prancis,"
+      },
+      {
+        "start": 184.6,
+        "end": 186.933,
+        "text": "Spanyol, dan Mandarin."
+      },
+      {
+        "start": 187.066,
+        "end": 190.4,
+        "text": "Dalam pekerjaan saya,"
+      },
+      {
+        "start": 190.4,
+        "end": 192.0,
+        "text": "Itu keuntungan besar."
+      },
+      {
+        "start": 192.133,
+        "end": 193.2,
+        "text": "Adapun rekan-rekan saya,"
+      },
+      {
+        "start": 193.2,
+        "end": 195.333,
+        "text": "kebanyakan menguasai bahasa Mandarin dan Inggris,"
+      },
+      {
+        "start": 195.333,
+        "end": 196.533,
+        "text": "tetapi sebagian kurang lancar berbahasa Inggris."
+      },
+      {
+        "start": 196.533,
+        "end": 198.7,
+        "text": "Jika kita bertemu pelanggan di Eropa,"
+      },
+      {
+        "start": 198.7,
+        "end": 200.7,
+        "text": "Lebih banyak orang berbicara bahasa Prancis dan Spanyol di Eropa."
+      },
+      {
+        "start": 200.7,
+        "end": 201.4,
+        "text": "Seperti Eropa"
+      },
+      {
+        "start": 201.4,
+        "end": 205.1,
+        "text": "Dan Afrika juga sebagian besar berbahasa Prancis."
+      },
+      {
+        "start": 205.3,
+        "end": 207.2,
+        "text": "Jika kita bertemu pelanggan seperti itu,"
+      },
+      {
+        "start": 207.2,
+        "end": 210.2,
+        "text": "saya bisa menjelaskan produk kami dengan baik"
+      },
+      {
+        "start": 210.2,
+        "end": 212.3,
+        "text": "dan memperkenalkan perusahaan kami."
+      },
+      {
+        "start": 213.066,
+        "end": 214.233,
+        "text": "Dalam jangka panjang,"
+      },
+      {
+        "start": 214.233,
+        "end": 217.933,
+        "text": "pertama, saya ingin terus bekerja di bidang ini"
+      },
+      {
+        "start": 217.933,
+        "end": 220.033,
+        "text": "untuk menambah pengalaman."
+      },
+      {
+        "start": 220.033,
+        "end": 223.9,
+        "text": "Kedua, saya ingin membangun jaringan sendiri."
+      },
+      {
+        "start": 223.9,
+        "end": 224.6,
+        "text": "Setelah memiliki cukup sumber daya,"
+      },
+      {
+        "start": 224.6,
+        "end": 226.066,
+        "text": "saya akan mendirikan perusahaan sendiri."
+      },
+      {
+        "start": 226.066,
+        "end": 227.433,
+        "text": "Itu rencana jangka pendek saya."
+      },
+      {
+        "start": 227.466,
+        "end": 229.7,
+        "text": "Hari ini ada banyak mahasiswa internasional"
+      },
+      {
+        "start": 229.7,
+        "end": 231.233,
+        "text": "dan mahasiswa Tiongkok di kelas saya."
+      },
+      {
+        "start": 231.233,
+        "end": 234.533,
+        "text": "Misalnya,"
+      },
+      {
+        "start": 234.533,
+        "end": 235.5,
+        "text": "apa saran Anda bagi mereka"
+      },
+      {
+        "start": 235.5,
+        "end": 237.633,
+        "text": "selama belajar di Universitas Teknologi dan Bisnis Chongqing,"
+      },
+      {
+        "start": 237.633,
+        "end": 239.266,
+        "text": "atau CTBU?"
+      },
+      {
+        "start": 239.266,
+        "end": 241.233,
+        "text": "Apa yang sebaiknya mereka lakukan?"
+      },
+      {
+        "start": 241.233,
+        "end": 242.433,
+        "text": "Terima kasih banyak."
+      },
+      {
+        "start": 242.433,
+        "end": 245.533,
+        "text": "Saran pertama, perhatikan pelajaran di kelas."
+      },
+      {
+        "start": 245.533,
+        "end": 246.6,
+        "text": "Itu sangat penting."
+      },
+      {
+        "start": 246.6,
+        "end": 247.533,
+        "text": "Ya, ikuti kuliah dengan sungguh-sungguh."
+      },
+      {
+        "start": 247.533,
+        "end": 249.033,
+        "text": "Hal ini juga akan berguna di tempat kerja."
+      },
+      {
+        "start": 249.033,
+        "end": 250.0,
+        "text": "Ini akan berguna di tempat kerja."
+      },
+      {
+        "start": 250.033,
+        "end": 251.3,
+        "text": "Kadang,"
+      },
+      {
+        "start": 251.3,
+        "end": 253.6,
+        "text": "saat berbincang dengan rekan kerja"
+      },
+      {
+        "start": 253.6,
+        "end": 254.2,
+        "text": "atau bekerja bersama mereka,"
+      },
+      {
+        "start": 254.2,
+        "end": 256.066,
+        "text": "saya teringat banyak hal"
+      },
+      {
+        "start": 256.066,
+        "end": 258.3,
+        "text": "yang diajarkan dosen di kelas."
+      },
+      {
+        "start": 258.7,
+        "end": 260.0,
+        "text": "Itu sangat membantu."
+      },
+      {
+        "start": 260.0,
+        "end": 261.0,
+        "text": "Benar-benar membantu."
+      },
+      {
+        "start": 261.066,
+        "end": 263.133,
+        "text": "Kedua, pelajari bahasa Mandarin."
+      },
+      {
+        "start": 263.133,
+        "end": 264.633,
+        "text": "Yang terpenting adalah menguasai bahasa Mandarin."
+      },
+      {
+        "start": 264.633,
+        "end": 265.533,
+        "text": "Jika mereka memilih"
+      },
+      {
+        "start": 265.533,
+        "end": 267.3,
+        "text": "untuk tetap tinggal di Tiongkok seperti saya,"
+      },
+      {
+        "start": 267.3,
+        "end": 269.333,
+        "text": "mereka perlu menguasai bahasa Mandarin."
+      },
+      {
+        "start": 270.0,
+        "end": 270.866,
+        "text": "Ya, itu diperlukan."
+      },
+      {
+        "start": 270.866,
+        "end": 272.0,
+        "text": "Di tempat kerja saya,"
+      },
+      {
+        "start": 272.0,
+        "end": 272.933,
+        "text": "Saya mengenal seorang warga Amerika"
+      },
+      {
+        "start": 272.933,
+        "end": 274.5,
+        "text": "yang tinggal di Tiongkok."
+      },
+      {
+        "start": 274.5,
+        "end": 275.466,
+        "text": "Meskipun dia telah di Cina"
+      },
+      {
+        "start": 275.466,
+        "end": 276.7,
+        "text": "Selama hampir sepuluh tahun."
+      },
+      {
+        "start": 276.7,
+        "end": 277.533,
+        "text": "Seorang Amerika telah berada di sini selama hampir sepuluh tahun,"
+      },
+      {
+        "start": 277.533,
+        "end": 279.033,
+        "text": "Dan seorang Afrika dari Ghana"
+      },
+      {
+        "start": 279.033,
+        "end": 280.2,
+        "text": "sudah tinggal di sana selama 20 tahun."
+      },
+      {
+        "start": 280.2,
+        "end": 282.4,
+        "text": "Namun, bahasa Mandarin mereka tidak sebaik saya."
+      },
+      {
+        "start": 282.6,
+        "end": 283.433,
+        "text": "Belum selancar saya."
+      },
+      {
+        "start": 283.433,
+        "end": 284.8,
+        "text": "Kemudian, mereka tidak bisa"
+      },
+      {
+        "start": 284.8,
+        "end": 285.933,
+        "text": "Mereka tidak bisa beradaptasi dengan China."
+      },
+      {
+        "start": 285.933,
+        "end": 287.5,
+        "text": "Jadi mereka kembali ke negaranya."
+      },
+      {
+        "start": 287.733,
+        "end": 288.533,
+        "text": "Mereka akhirnya pulang."
+      },
+      {
+        "start": 288.533,
+        "end": 290.666,
+        "text": "Kembali ke dua saran tadi,"
+      },
+      {
+        "start": 290.666,
+        "end": 292.266,
+        "text": "jika ingin tinggal di Tiongkok,"
+      },
+      {
+        "start": 292.266,
+        "end": 295.833,
+        "text": "Anda perlu menguasai bahasa Mandarin."
+      },
+      {
+        "start": 295.933,
+        "end": 297.933,
+        "text": "Saran ketiga,"
+      },
+      {
+        "start": 297.933,
+        "end": 299.1,
+        "text": "tentu saja patuhi hukum"
+      },
+      {
+        "start": 299.1,
+        "end": 299.833,
+        "text": "yang berlaku di Tiongkok."
+      }
+    ],
+    "LAO": [
+      {
+        "start": 0.233,
+        "end": 1.633,
+        "text": "ສະບາຍດີ ຂ້ອຍຊື່ ຫຼືປິນ"
+      },
+      {
+        "start": 1.633,
+        "end": 3.1,
+        "text": "ຂ້ອຍມາຈາກເບນິນໃນທະວີບອາຟຣິກາ"
+      },
+      {
+        "start": 3.266,
+        "end": 4.6,
+        "text": "ເບນິນຢູ່ອາຟຣິກາຕາເວັນຕົກ"
+      },
+      {
+        "start": 4.933,
+        "end": 6.4,
+        "text": "ຖ້າມີເວລາ ເຊີນໄປທ່ຽວໄດ້"
+      },
+      {
+        "start": 6.666,
+        "end": 7.433,
+        "text": "ຫຼັງຈາກນັ້ນ,"
+      },
+      {
+        "start": 7.433,
+        "end": 10.933,
+        "text": "ຂ້ອຍຮຽນປະລິນຍາໂທຢູ່ມະຫາວິທະຍາໄລເຕັກໂນໂລຊີແລະທຸລະກິດສົງຊິ່ງ"
+      },
+      {
+        "start": 11.033,
+        "end": 12.7,
+        "text": "ຂ້ອຍຮຽນຈົບໃນປີ 2017"
+      },
+      {
+        "start": 12.7,
+        "end": 15.733,
+        "text": "ຂ້ອຍຮຽນການບໍລິຫານທຸລະກິດ."
+      },
+      {
+        "start": 16.133,
+        "end": 20.133,
+        "text": "ປັດຈຸບັນ, ຂ້ອຍເຮັດວຽກໃນການສົ່ງອອກລົດຈັກ"
+      },
+      {
+        "start": 20.2,
+        "end": 21.7,
+        "text": "ແລະການຜະລິດລົດຈັກ."
+      },
+      {
+        "start": 22.033,
+        "end": 23.233,
+        "text": "ຂ້ອຍເຮັດວຽກຢູ່ໂຮງງານລົດຈັກໃນນະຄອນສົງຊິ່ງ"
+      },
+      {
+        "start": 23.233,
+        "end": 24.6,
+        "text": "ຢູ່ພະແນກການຄ້າຕ່າງປະເທດ"
+      },
+      {
+        "start": 24.6,
+        "end": 25.433,
+        "text": "ແມ່ນ ພະແນກການຄ້າຕ່າງປະເທດ"
+      },
+      {
+        "start": 25.433,
+        "end": 26.933,
+        "text": "ຂ້ອຍເປັນຜູ້ຈັດການພະແນກນີ້"
+      },
+      {
+        "start": 27.2,
+        "end": 28.466,
+        "text": "ທ່ານເປັນພະນັກງານຕ່າງປະເທດຄົນດຽວໃນບໍລິສັດຂອງທ່ານບໍ?"
+      },
+      {
+        "start": 28.466,
+        "end": 29.833,
+        "text": "ພະນັກງານຕ່າງປະເທດຄົນດຽວ?"
+      },
+      {
+        "start": 29.833,
+        "end": 30.8,
+        "text": "- ແມ່ນແລ້ວ."
+      },
+      {
+        "start": 30.866,
+        "end": 32.3,
+        "text": "ສະນັ້ນ ພະນັກງານຄົນອື່ນທັງໝົດເປັນຄົນຈີນ"
+      },
+      {
+        "start": 32.3,
+        "end": 33.433,
+        "text": "ແມ່ນແລ້ວ, ແມ່ນແລ້ວ."
+      },
+      {
+        "start": 33.433,
+        "end": 35.333,
+        "text": "ເມື່ອທ່ານເລີ່ມເຮັດວຽກໃນບໍລິສັດນີ້,"
+      },
+      {
+        "start": 35.333,
+        "end": 36.266,
+        "text": "ສ່ວນໃຫຍ່,"
+      },
+      {
+        "start": 36.266,
+        "end": 37.933,
+        "text": "ຄວາມຫຍຸ້ງຍາກທີ່ໃຫຍ່ທີ່ສຸດທີ່ທ່ານພົບເຫັນແມ່ນຫຍັງ?"
+      },
+      {
+        "start": 37.933,
+        "end": 38.3,
+        "text": "ມີບັນຫາຫຍັງແດ່?"
+      },
+      {
+        "start": 38.3,
+        "end": 39.266,
+        "text": "ຊ່ວຍເລົ່າໃຫ້ພວກເຮົາຟັງໄດ້ບໍ?"
+      },
+      {
+        "start": 39.433,
+        "end": 41.2,
+        "text": "ຄວາມຫຍຸ້ງຍາກຕົ້ນຕໍແມ່ນການສື່ສານ."
+      },
+      {
+        "start": 41.2,
+        "end": 43.833,
+        "text": "ບາງຄັ້ງມີອຸປະສັກໃນການສື່ສານ."
+      },
+      {
+        "start": 44.1,
+        "end": 45.233,
+        "text": "ມີອຸປະສັກໃນການສື່ສານ."
+      },
+      {
+        "start": 45.433,
+        "end": 46.266,
+        "text": "ເພາະວ່າຂ້ອຍເປັນຄົນຕ່າງປະເທດ,"
+      },
+      {
+        "start": 46.266,
+        "end": 47.133,
+        "text": "ຂ້ອຍເປັນຄົນຕ່າງປະເທດ."
+      },
+      {
+        "start": 47.233,
+        "end": 49.3,
+        "text": "ແລະຂ້ອຍສາມາດເວົ້າພາສາຈີນໄດ້."
+      },
+      {
+        "start": 49.4,
+        "end": 50.7,
+        "text": "ແຕ່ເຖິງຢ່າງໃດກໍ່ຕາມ,"
+      },
+      {
+        "start": 50.7,
+        "end": 52.666,
+        "text": "ແຕ່ໃນບ່ອນເຮັດວຽກ,"
+      },
+      {
+        "start": 52.666,
+        "end": 54.333,
+        "text": "ເວລາລົມກັບເພື່ອນຮ່ວມງານຊາວຈີນ"
+      },
+      {
+        "start": 54.333,
+        "end": 56.233,
+        "text": "ມີອຸປະສັກບາງຢ່າງ."
+      },
+      {
+        "start": 56.233,
+        "end": 57.533,
+        "text": "ມີອຸປະສັກ."
+      },
+      {
+        "start": 57.533,
+        "end": 58.8,
+        "text": "ບາງຄັ້ງໃຊ້ຄຳບໍ່ກົງກັບຄວາມໝາຍ"
+      },
+      {
+        "start": 58.8,
+        "end": 59.833,
+        "text": "ບາງທີໃນດ້ານຄວາມເຂົ້າໃຈ,"
+      },
+      {
+        "start": 60.033,
+        "end": 60.6,
+        "text": "ແມ່ນແລ້ວ, ແມ່ນແລ້ວ."
+      },
+      {
+        "start": 60.6,
+        "end": 61.633,
+        "text": "ບາງຄັ້ງຂ້ອຍເຂົ້າໃຈຄາດເຄື່ອນ"
+      },
+      {
+        "start": 61.633,
+        "end": 62.733,
+        "text": "ຂ້ອຍຕ້ອງເວົ້າຊ້າຂຶ້ນ."
+      },
+      {
+        "start": 62.933,
+        "end": 64.7,
+        "text": "ສໍາລັບເພື່ອນຮ່ວມງານຈີນ,"
+      },
+      {
+        "start": 64.866,
+        "end": 65.5,
+        "text": "ຂ້ອຍຕ້ອງເວົ້າຊ້າໆ."
+      },
+      {
+        "start": 65.5,
+        "end": 66.833,
+        "text": "ຂ້ອຍຈຶ່ງຂໍໃຫ້ເຂົາເຈົ້າເວົ້າອີກເທື່ອໜຶ່ງ"
+      },
+      {
+        "start": 66.833,
+        "end": 68.333,
+        "text": "ບາງຄັ້ງຂ້ອຍຈະອະທິບາຍມັນໃຫ້ພວກເຂົາອີກຄັ້ງ."
+      },
+      {
+        "start": 68.333,
+        "end": 68.6,
+        "text": "ແມ່ນແລ້ວ."
+      },
+      {
+        "start": 68.6,
+        "end": 69.633,
+        "text": "ໝາຍຄວາມວ່າແນວໃດ?"
+      },
+      {
+        "start": 69.633,
+        "end": 70.066,
+        "text": "ຂ້ອຍປັບຕົວໄດ້ແລ້ວ"
+      },
+      {
+        "start": 70.066,
+        "end": 70.866,
+        "text": "ນອກຈາກເລື່ອງນີ້"
+      },
+      {
+        "start": 70.9,
+        "end": 71.866,
+        "text": "ກໍບໍ່ມີບັນຫາອື່ນ"
+      },
+      {
+        "start": 71.866,
+        "end": 72.633,
+        "text": "ບໍ່ມີບັນຫາອື່ນແລ້ວ"
+      },
+      {
+        "start": 72.633,
+        "end": 73.4,
+        "text": "ບໍ່ມີແລ້ວ"
+      },
+      {
+        "start": 73.4,
+        "end": 74.2,
+        "text": "ສ່ວນສະພາບແວດລ້ອມການເຮັດວຽກ"
+      },
+      {
+        "start": 74.2,
+        "end": 75.0,
+        "text": "ຂ້ອຍກໍ…"
+      },
+      {
+        "start": 75.033,
+        "end": 75.7,
+        "text": "ຂ້ອຍປັບຕົວໄດ້ແລ້ວ"
+      },
+      {
+        "start": 75.7,
+        "end": 77.333,
+        "text": "ຂ້ອຍສາມາດປັບຕົວໄດ້."
+      },
+      {
+        "start": 77.4,
+        "end": 78.4,
+        "text": "ຂ້ອຍສາມາດປັບຕົວໄດ້."
+      },
+      {
+        "start": 78.4,
+        "end": 79.666,
+        "text": "ແລະຫຼັງຈາກນັ້ນສິ່ງອື່ນໆ,"
+      },
+      {
+        "start": 79.666,
+        "end": 80.333,
+        "text": "ໃນແງ່ດ້ານອາຫານ,"
+      },
+      {
+        "start": 80.333,
+        "end": 81.033,
+        "text": "ນັ້ນບໍ່ແມ່ນບັນຫາ."
+      },
+      {
+        "start": 81.033,
+        "end": 82.033,
+        "text": "ບໍ່ມີບັນຫາໃຫຍ່ໆ."
+      },
+      {
+        "start": 82.066,
+        "end": 84.533,
+        "text": "ຕັ້ງແຕ່ຫົວໜ້າຈົນຮອດເພື່ອນຮ່ວມງານ"
+      },
+      {
+        "start": 84.533,
+        "end": 86.0,
+        "text": "ທີ່ເຮັດວຽກໃກ້ຊິດກັບທ່ານ"
+      },
+      {
+        "start": 86.0,
+        "end": 87.6,
+        "text": "ເຂົາເຈົ້າໄດ້ຊ່ວຍດູແລທ່ານ"
+      },
+      {
+        "start": 87.6,
+        "end": 89.4,
+        "text": "ເປັນພິເສດແດ່ບໍ?"
+      },
+      {
+        "start": 89.4,
+        "end": 90.3,
+        "text": "ແມ່ນແລ້ວ, ແມ່ນແລ້ວ."
+      },
+      {
+        "start": 90.3,
+        "end": 91.1,
+        "text": "ເຂົາເຈົ້າຮູ້ວ່າ"
+      },
+      {
+        "start": 91.1,
+        "end": 92.633,
+        "text": "ຂ້ອຍເປັນຄົນຕ່າງປະເທດ"
+      },
+      {
+        "start": 92.633,
+        "end": 94.4,
+        "text": "ເປັນເພື່ອນຮ່ວມງານຈາກຕ່າງແດນ"
+      },
+      {
+        "start": 94.4,
+        "end": 95.2,
+        "text": "ເຂົາເຈົ້າເຂົ້າໃຈດີ"
+      },
+      {
+        "start": 95.2,
+        "end": 97.333,
+        "text": "ຈຶ່ງເອົາໃຈໃສ່ຂ້ອຍເປັນພິເສດ"
+      },
+      {
+        "start": 97.333,
+        "end": 98.933,
+        "text": "ຍົກຕົວຢ່າງ, ໃນດ້ານການສື່ສານ,"
+      },
+      {
+        "start": 99.033,
+        "end": 100.333,
+        "text": "ເຂົາເຈົ້າ…"
+      },
+      {
+        "start": 100.333,
+        "end": 103.066,
+        "text": "ທຳອິດ ເຂົາເຈົ້າເວົ້າພາສາຈີນກາງກັບຂ້ອຍ"
+      },
+      {
+        "start": 103.433,
+        "end": 104.833,
+        "text": "ປົກກະຕິເຂົາເຈົ້າໃຊ້ພາສາຖິ່ນສົງຊິ່ງລົມກັນ"
+      },
+      {
+        "start": 104.833,
+        "end": 106.5,
+        "text": "ແຕ່ສຳລັບຂ້ອຍ"
+      },
+      {
+        "start": 106.5,
+        "end": 107.8,
+        "text": "ເວລາລົມກັບຂ້ອຍ"
+      },
+      {
+        "start": 107.8,
+        "end": 109.066,
+        "text": "ເຂົາເຈົ້າປ່ຽນມາໃຊ້ພາສາຈີນກາງ"
+      },
+      {
+        "start": 109.066,
+        "end": 111.4,
+        "text": "ທີສອງ ເຂົາເຈົ້າເວົ້າຊ້າລົງໜ້ອຍໜຶ່ງ"
+      },
+      {
+        "start": 111.6,
+        "end": 113.366,
+        "text": "ເພື່ອໃຫ້ຂ້ອຍຟັງທັນ"
+      },
+      {
+        "start": 113.366,
+        "end": 114.6,
+        "text": "ທີສາມ"
+      },
+      {
+        "start": 114.933,
+        "end": 116.233,
+        "text": "ເຂົາເຈົ້າຍິນດີສະຫຼະເວລາ"
+      },
+      {
+        "start": 116.233,
+        "end": 117.066,
+        "text": "ອະທິບາຍໃຫ້ຟັງຢ່າງໃຈເຢັນ"
+      },
+      {
+        "start": 117.066,
+        "end": 118.033,
+        "text": "ດີ, ຂ້ອຍມີຄໍາຖາມອີກ."
+      },
+      {
+        "start": 118.033,
+        "end": 120.0,
+        "text": "ດ້ານໜຶ່ງ"
+      },
+      {
+        "start": 120.0,
+        "end": 121.233,
+        "text": "ທ່ານເປັນຄົນຕ່າງປະເທດ"
+      },
+      {
+        "start": 121.233,
+        "end": 122.3,
+        "text": "ອີກດ້ານໜຶ່ງ"
+      },
+      {
+        "start": 122.3,
+        "end": 123.033,
+        "text": "ທ່ານເວົ້າໄດ້ຫຼາຍພາສາ"
+      },
+      {
+        "start": 123.033,
+        "end": 123.866,
+        "text": "ເຮົາຈະລົມກັນເລື່ອງນີ້ຕໍ່ໄປ"
+      },
+      {
+        "start": 123.866,
+        "end": 125.0,
+        "text": "ແລ້ວ"
+      },
+      {
+        "start": 125.0,
+        "end": 127.266,
+        "text": "ທ່ານຄິດວ່າສອງຢ່າງນີ້ຊ່ວຍທ່ານແນວໃດ"
+      },
+      {
+        "start": 127.266,
+        "end": 128.633,
+        "text": "ໃນວຽກນີ້?"
+      },
+      {
+        "start": 128.633,
+        "end": 131.4,
+        "text": "ດີ, ມີສອງຂໍ້ດີສໍາຄັນ."
+      },
+      {
+        "start": 131.4,
+        "end": 132.466,
+        "text": "ມີສອງຂໍ້ດີທີ່ສໍາຄັນ."
+      },
+      {
+        "start": 132.466,
+        "end": 133.733,
+        "text": "ທຳອິດ ຂ້ອຍເປັນຄົນຕ່າງປະເທດ"
+      },
+      {
+        "start": 133.8,
+        "end": 134.466,
+        "text": "ສ່ວນບໍລິສັດຂອງເຮົາ"
+      },
+      {
+        "start": 134.466,
+        "end": 136.333,
+        "text": "ເນັ້ນການສົ່ງອອກເປັນຫຼັກ"
+      },
+      {
+        "start": 136.333,
+        "end": 138.033,
+        "text": "ສິນຄ້າເຮົາເນັ້ນລູກຄ້າຕ່າງປະເທດ"
+      },
+      {
+        "start": 138.133,
+        "end": 139.7,
+        "text": "ສ່ວນໃຫຍ່ຂາຍຢູ່ຕ່າງປະເທດ"
+      },
+      {
+        "start": 139.7,
+        "end": 141.133,
+        "text": "ສ່ວນໃນຈີນ"
+      },
+      {
+        "start": 141.133,
+        "end": 143.333,
+        "text": "ເຮົາຂາຍລົດຈັກພຽງຮຸ່ນດຽວ"
+      },
+      {
+        "start": 143.333,
+        "end": 145.2,
+        "text": "ສິນຄ້າຂອງເຮົາສ່ວນໃຫຍ່ຂາຍໃຫ້ລູກຄ້າຕ່າງປະເທດ"
+      },
+      {
+        "start": 145.2,
+        "end": 148.066,
+        "text": "ຂໍ້ດີທຳອິດຄື ເມື່ອລູກຄ້າຕ່າງປະເທດ"
+      },
+      {
+        "start": 148.066,
+        "end": 148.866,
+        "text": "ໄດ້ພົບຂ້ອຍ"
+      },
+      {
+        "start": 148.866,
+        "end": 150.266,
+        "text": "ເຂົາເຈົ້າຈະໄວ້ໃຈຂ້ອຍຫຼາຍ"
+      },
+      {
+        "start": 150.266,
+        "end": 151.866,
+        "text": "ແລະພວກເຂົາຈະຮູ້ສຶກສະດວກສະບາຍກວ່າ."
+      },
+      {
+        "start": 151.933,
+        "end": 152.733,
+        "text": "ພວກເຂົາຈະມີຄວາມສະບາຍກວ່າ."
+      },
+      {
+        "start": 152.733,
+        "end": 154.333,
+        "text": "ພວກເຂົາຈະຮູ້ສຶກສະບາຍກວ່າ."
+      },
+      {
+        "start": 154.333,
+        "end": 155.133,
+        "text": "ເຂົາເຈົ້າບໍ່ຕ້ອງກັງວົນ"
+      },
+      {
+        "start": 155.133,
+        "end": 156.1,
+        "text": "ພວກເຂົາຈະບໍ່ເຄັ່ງຕຶງ."
+      },
+      {
+        "start": 156.133,
+        "end": 156.933,
+        "text": "ພວກເຂົາຈະບໍ່ເຄັ່ງຕຶງ."
+      },
+      {
+        "start": 157.1,
+        "end": 158.233,
+        "text": "ເຂົາເຈົ້າບໍ່ກັງວົນ"
+      },
+      {
+        "start": 158.233,
+        "end": 159.4,
+        "text": "ວ່າຈະສື່ສານກັນບໍ່ໄດ້"
+      },
+      {
+        "start": 160.533,
+        "end": 162.2,
+        "text": "ເພາະເຂົາເຈົ້າກໍເວົ້າພາສາຈີນບໍ່ໄດ້"
+      },
+      {
+        "start": 162.2,
+        "end": 163.633,
+        "text": "ສ່ວນພາສາອັງກິດ"
+      },
+      {
+        "start": 163.633,
+        "end": 165.5,
+        "text": "ບາງຄົນໃນບາງປະເທດຍັງບໍ່ສາມາດເວົ້າພາສາອັງກິດໄດ້."
+      },
+      {
+        "start": 165.666,
+        "end": 167.466,
+        "text": "ສະນັ້ນຖ້າທ່ານເຫັນຂ້ອຍຢູ່ທີ່ນີ້,"
+      },
+      {
+        "start": 167.466,
+        "end": 168.1,
+        "text": "ຂ້ອຍສາມາດເວົ້າພາສາອັງກິດໄດ້"
+      },
+      {
+        "start": 168.1,
+        "end": 170.033,
+        "text": "ຝຣັ່ງ, ສະເປນ ແລະຈີນ."
+      },
+      {
+        "start": 170.266,
+        "end": 171.6,
+        "text": "ຂ້ອຍສາມາດເວົ້າປະໂຫຍກໄດ້."
+      },
+      {
+        "start": 171.6,
+        "end": 172.633,
+        "text": "ຂ້ອຍສາມາດເວົ້າພາສາຈີນໄດ້."
+      },
+      {
+        "start": 172.633,
+        "end": 173.0,
+        "text": "«ກິນເຂົ້າແລ້ວບໍ?» ໃນພາສາຖິ່ນສົງຊິ່ງ"
+      },
+      {
+        "start": 173.0,
+        "end": 174.733,
+        "text": "ຮາຮາຮາ"
+      },
+      {
+        "start": 174.733,
+        "end": 176.7,
+        "text": "ອັນທໍາອິດກໍຄື ພວກເຂົາຈະມີຄວາມສະບາຍຂຶ້ນ"
+      },
+      {
+        "start": 176.7,
+        "end": 179.3,
+        "text": "ແລະພວກເຂົາສາມາດເວົ້າໄດ້ຢ່າງເສລີ."
+      },
+      {
+        "start": 179.3,
+        "end": 180.666,
+        "text": "ບໍ່ມີຂໍ້ຂັດຂວາງໃນການສື່ສານ."
+      },
+      {
+        "start": 180.833,
+        "end": 181.633,
+        "text": "ອັນທີສອງແມ່ນວ່າ"
+      },
+      {
+        "start": 181.633,
+        "end": 183.5,
+        "text": "ດັ່ງທີ່ຂ້ອຍເວົ້າ,"
+      },
+      {
+        "start": 183.5,
+        "end": 184.6,
+        "text": "ຂ້ອຍສາມາດເວົ້າພາສາອັງກິດ, ຝຣັ່ງ,"
+      },
+      {
+        "start": 184.6,
+        "end": 186.933,
+        "text": "ພາສາສະເປນ ແລະ ພາສາຈີນ."
+      },
+      {
+        "start": 187.066,
+        "end": 190.4,
+        "text": "ສໍາ ລັບວຽກຂອງຂ້ອຍ,"
+      },
+      {
+        "start": 190.4,
+        "end": 192.0,
+        "text": "ມັນເປັນຂໍ້ດີອັນຍິ່ງໃຫຍ່."
+      },
+      {
+        "start": 192.133,
+        "end": 193.2,
+        "text": "ສ່ວນເພື່ອນຮ່ວມງານຂອງຂ້ອຍ,"
+      },
+      {
+        "start": 193.2,
+        "end": 195.333,
+        "text": "ພວກເຂົາສາມາດເວົ້າພາສາຈີນແລະອັງກິດໄດ້."
+      },
+      {
+        "start": 195.333,
+        "end": 196.533,
+        "text": "ແຕ່ບາງຄົນກໍບໍ່ຄ່ອຍຄ່ອງພາສາອັງກິດ"
+      },
+      {
+        "start": 196.533,
+        "end": 198.7,
+        "text": "ຖ້າພວກເຮົາພົບກັບລູກຄ້າໃນເອີຣົບ,"
+      },
+      {
+        "start": 198.7,
+        "end": 200.7,
+        "text": "ປະຊາຊົນຫຼາຍຄົນເວົ້າຝຣັ່ງແລະສະເປນໃນເອີຣົບ."
+      },
+      {
+        "start": 200.7,
+        "end": 201.4,
+        "text": "ເຊັ່ນເອີຣົບ"
+      },
+      {
+        "start": 201.4,
+        "end": 205.1,
+        "text": "ຢູ່ອາຟຣິກາຫຼາຍເຂດກໍໃຊ້ພາສາຝຣັ່ງ"
+      },
+      {
+        "start": 205.3,
+        "end": 207.2,
+        "text": "ຖ້າພວກເຮົາພົບກັບລູກຄ້າດັ່ງກ່າວ,"
+      },
+      {
+        "start": 207.2,
+        "end": 210.2,
+        "text": "ຂ້ອຍອະທິບາຍສິນຄ້າໃຫ້ລູກຄ້າເຂົ້າໃຈໄດ້ດີ"
+      },
+      {
+        "start": 210.2,
+        "end": 212.3,
+        "text": "ແລະແນະນຳບໍລິສັດຂອງເຮົາ"
+      },
+      {
+        "start": 213.066,
+        "end": 214.233,
+        "text": "ໃນໄລຍະຍາວ,"
+      },
+      {
+        "start": 214.233,
+        "end": 217.933,
+        "text": "ກ່ອນອື່ນ, ຂ້ອຍຢາກສືບຕໍ່ເຮັດສິ່ງນີ້."
+      },
+      {
+        "start": 217.933,
+        "end": 220.033,
+        "text": "ເພື່ອສະສົມປະສົບການເພີ່ມ"
+      },
+      {
+        "start": 220.033,
+        "end": 223.9,
+        "text": "ອັນທີສອງແມ່ນການກະກຽມຊັບພະຍາກອນຂອງຂ້ອຍເອງ."
+      },
+      {
+        "start": 223.9,
+        "end": 224.6,
+        "text": "ດ້ວຍແຫຼ່ງຊັບພະຍາກອນ,"
+      },
+      {
+        "start": 224.6,
+        "end": 226.066,
+        "text": "ຂ້ອຍຈະເລີ່ມຕົ້ນບໍລິສັດຂອງຂ້ອຍເອງ."
+      },
+      {
+        "start": 226.066,
+        "end": 227.433,
+        "text": "ນີ້ແມ່ນແຜນການໄລຍະສັ້ນຂອງຂ້ອຍ."
+      },
+      {
+        "start": 227.466,
+        "end": 229.7,
+        "text": "ມື້ນີ້ໃນຫ້ອງຮຽນມີນັກສຶກສາຕ່າງປະເທດຫຼາຍຄົນ"
+      },
+      {
+        "start": 229.7,
+        "end": 231.233,
+        "text": "ແລະມີນັກສຶກສາຈີນດ້ວຍ"
+      },
+      {
+        "start": 231.233,
+        "end": 234.533,
+        "text": "ຕົວຢ່າງເຊັ່ນ"
+      },
+      {
+        "start": 234.533,
+        "end": 235.5,
+        "text": "ທ່ານມີຄຳແນະນຳຫຍັງໃຫ້ເຂົາເຈົ້າແດ່"
+      },
+      {
+        "start": 235.5,
+        "end": 237.633,
+        "text": "ໃນຊ່ວງທີ່ຮຽນຢູ່ມະຫາວິທະຍາໄລເຕັກໂນໂລຊີແລະທຸລະກິດສົງຊິ່ງ"
+      },
+      {
+        "start": 237.633,
+        "end": 239.266,
+        "text": "ຢູ່ CTBU,"
+      },
+      {
+        "start": 239.266,
+        "end": 241.233,
+        "text": "ຫຼື ໃຫ້ຄໍາແນະນໍາບາງຢ່າງ."
+      },
+      {
+        "start": 241.233,
+        "end": 242.433,
+        "text": "- ຂອບໃຈ."
+      },
+      {
+        "start": 242.433,
+        "end": 245.533,
+        "text": "ຂໍ້ທຳອິດ ຕັ້ງໃຈຮຽນໃນຫ້ອງ"
+      },
+      {
+        "start": 245.533,
+        "end": 246.6,
+        "text": "ຂໍ້ນີ້ສຳຄັນຫຼາຍ"
+      },
+      {
+        "start": 246.6,
+        "end": 247.533,
+        "text": "ແມ່ນແລ້ວ ຕັ້ງໃຈຟັງອາຈານ"
+      },
+      {
+        "start": 247.533,
+        "end": 249.033,
+        "text": "ມັນຍັງຈະເປັນປະໂຫຍດໃນບ່ອນເຮັດວຽກ."
+      },
+      {
+        "start": 249.033,
+        "end": 250.0,
+        "text": "ມັນຈະເປັນປະໂຫຍດໃນບ່ອນເຮັດວຽກ."
+      },
+      {
+        "start": 250.033,
+        "end": 251.3,
+        "text": "ບາງຄັ້ງຂ້ອຍ"
+      },
+      {
+        "start": 251.3,
+        "end": 253.6,
+        "text": "ເມື່ອຂ້ອຍສື່ສານກັບເພື່ອນຮ່ວມງານຂອງຂ້ອຍ,"
+      },
+      {
+        "start": 253.6,
+        "end": 254.2,
+        "text": "ຫຼືເຮັດວຽກຮ່ວມກັນ"
+      },
+      {
+        "start": 254.2,
+        "end": 256.066,
+        "text": "ຂ້ອຍມັກນຶກເຖິງຫຼາຍເລື່ອງ"
+      },
+      {
+        "start": 256.066,
+        "end": 258.3,
+        "text": "ທີ່ອາຈານສອນໃນຫ້ອງຮຽນ"
+      },
+      {
+        "start": 258.7,
+        "end": 260.0,
+        "text": "ຊຶ່ງເປັນການຊ່ວຍຫຼາຍ."
+      },
+      {
+        "start": 260.0,
+        "end": 261.0,
+        "text": "ຊຶ່ງເປັນການຊ່ວຍຫຼາຍ."
+      },
+      {
+        "start": 261.066,
+        "end": 263.133,
+        "text": "ອັນທີສອງແມ່ນຮຽນພາສາຈີນ."
+      },
+      {
+        "start": 263.133,
+        "end": 264.633,
+        "text": "ສິ່ງສຳຄັນທີ່ສຸດຄືຮຽນພາສາຈີນໃຫ້ດີ"
+      },
+      {
+        "start": 264.633,
+        "end": 265.533,
+        "text": "ຖ້າພວກເຂົາເລືອກ"
+      },
+      {
+        "start": 265.533,
+        "end": 267.3,
+        "text": "ຢູ່ຈີນຕໍ່ຄືຂ້ອຍ"
+      },
+      {
+        "start": 267.3,
+        "end": 269.333,
+        "text": "ພວກເຂົາຕ້ອງຮຽນພາສາຈີນດີ."
+      },
+      {
+        "start": 270.0,
+        "end": 270.866,
+        "text": "ແມ່ນແລ້ວ, ມັນຈໍາເປັນ."
+      },
+      {
+        "start": 270.866,
+        "end": 272.0,
+        "text": "ໃນບ່ອນເຮັດວຽກຂອງຂ້ອຍ,"
+      },
+      {
+        "start": 272.0,
+        "end": 272.933,
+        "text": "ຂ້ອຍຮູ້ຈັກຄົນອາເມຣິກັນ."
+      },
+      {
+        "start": 272.933,
+        "end": 274.5,
+        "text": "ຊາວອາເມຣິກັນ ທີ່ຢູ່ຈີນ."
+      },
+      {
+        "start": 274.5,
+        "end": 275.466,
+        "text": "ເຖິງແມ່ນວ່າລາວໄດ້ຢູ່ໃນຈີນ"
+      },
+      {
+        "start": 275.466,
+        "end": 276.7,
+        "text": "ເກືອບ 10 ປີ."
+      },
+      {
+        "start": 276.7,
+        "end": 277.533,
+        "text": "ຊາວອາເມຣິກັນຄົນນຶ່ງ ຢູ່ທີ່ນີ້ເກືອບ 10 ປີແລ້ວ"
+      },
+      {
+        "start": 277.533,
+        "end": 279.033,
+        "text": "ແລະຄົນອາຟຣິກາຈາກປະເທດການາ"
+      },
+      {
+        "start": 279.033,
+        "end": 280.2,
+        "text": "ຢູ່ມາໄດ້ 20 ປີ"
+      },
+      {
+        "start": 280.2,
+        "end": 282.4,
+        "text": "ແຕ່ພາສາຈີນຂອງເຂົາເຈົ້າບໍ່ດີເທົ່າກັບຂອງຂ້າພະເຈົ້າ."
+      },
+      {
+        "start": 282.6,
+        "end": 283.433,
+        "text": "ບໍ່ດີເທົ່າກັບຂອງຂ້ອຍ."
+      },
+      {
+        "start": 283.433,
+        "end": 284.8,
+        "text": "ຕໍ່ມາ, ພວກເຂົາບໍ່ສາມາດ"
+      },
+      {
+        "start": 284.8,
+        "end": 285.933,
+        "text": "ພວກເຂົາບໍ່ສາມາດປັບຕົວກັບຈີນໄດ້."
+      },
+      {
+        "start": 285.933,
+        "end": 287.5,
+        "text": "ດັ່ງນັ້ນ ພວກເຂົາຈຶ່ງກັບຄືນປະເທດຂອງຕົນ."
+      },
+      {
+        "start": 287.733,
+        "end": 288.533,
+        "text": "ເຂົາເຈົ້າກັບບ້ານໄປແລ້ວ"
+      },
+      {
+        "start": 288.533,
+        "end": 290.666,
+        "text": "ກັບມາທີ່ສອງຂໍ້ທຳອິດ"
+      },
+      {
+        "start": 290.666,
+        "end": 292.266,
+        "text": "ຖ້າພວກເຂົາເລືອກທີ່ຈະຢູ່ປະເທດຈີນ,"
+      },
+      {
+        "start": 292.266,
+        "end": 295.833,
+        "text": "ຕ້ອງຮຽນພາສາຈີນກາງໃຫ້ດີ"
+      },
+      {
+        "start": 295.933,
+        "end": 297.933,
+        "text": "ຂໍ້ທີສາມ"
+      },
+      {
+        "start": 297.933,
+        "end": 299.1,
+        "text": "ຕ້ອງເຄົາລົບກົດໝາຍ"
+      },
+      {
+        "start": 299.1,
+        "end": 299.833,
+        "text": "ກົດໝາຍຂອງຈີນ"
+      }
+    ],
+    "UR": [
+      {
+        "start": 0.233,
+        "end": 1.633,
+        "text": "سلام، میرا نام لو بن ہے۔"
+      },
+      {
+        "start": 1.633,
+        "end": 3.1,
+        "text": "میں بینن، افریقہ سے ہوں."
+      },
+      {
+        "start": 3.266,
+        "end": 4.6,
+        "text": "بینن مغربی افریقہ میں واقع ہے۔"
+      },
+      {
+        "start": 4.933,
+        "end": 6.4,
+        "text": "وقت ملے تو وہاں ضرور گھومنے آئیے۔"
+      },
+      {
+        "start": 6.666,
+        "end": 7.433,
+        "text": "پھر،"
+      },
+      {
+        "start": 7.433,
+        "end": 10.933,
+        "text": "میں نے چھونگ چھنگ یونیورسٹی آف ٹیکنالوجی اینڈ بزنس میں ماسٹرز کی تعلیم حاصل کی۔"
+      },
+      {
+        "start": 11.033,
+        "end": 12.7,
+        "text": "میں نے 2017 میں گریجویشن کیا"
+      },
+      {
+        "start": 12.7,
+        "end": 15.733,
+        "text": "میں نے بزنس ایڈمنسٹریشن کی تعلیم حاصل کی۔"
+      },
+      {
+        "start": 16.133,
+        "end": 20.133,
+        "text": "آج کل میں موٹر سائیکلوں کی برآمد"
+      },
+      {
+        "start": 20.2,
+        "end": 21.7,
+        "text": "اور تیاری کے شعبے میں ہوں۔"
+      },
+      {
+        "start": 22.033,
+        "end": 23.233,
+        "text": "میں چھونگ چھنگ میں موٹر سائیکلوں کے ایک کارخانے میں کام کرتا ہوں۔"
+      },
+      {
+        "start": 23.233,
+        "end": 24.6,
+        "text": "میں خارجہ تجارت کے شعبے میں کام کرتا ہوں."
+      },
+      {
+        "start": 24.6,
+        "end": 25.433,
+        "text": "میں خارجہ تجارت کے شعبے میں کام کرتا ہوں."
+      },
+      {
+        "start": 25.433,
+        "end": 26.933,
+        "text": "میں بیرونی تجارت کا مینیجر ہوں۔"
+      },
+      {
+        "start": 27.2,
+        "end": 28.466,
+        "text": "کیا آپ اپنی کمپنی میں واحد غیر ملکی ملازم ہیں؟"
+      },
+      {
+        "start": 28.466,
+        "end": 29.833,
+        "text": "واحد غیر ملکی ملازم؟"
+      },
+      {
+        "start": 29.833,
+        "end": 30.8,
+        "text": "جی ہاں."
+      },
+      {
+        "start": 30.866,
+        "end": 32.3,
+        "text": "تو باقی تمام ملازمین چینی ہیں."
+      },
+      {
+        "start": 32.3,
+        "end": 33.433,
+        "text": "جی ہاں، جی ہاں."
+      },
+      {
+        "start": 33.433,
+        "end": 35.333,
+        "text": "جب آپ نے اس کمپنی میں کام کرنا شروع کیا،"
+      },
+      {
+        "start": 35.333,
+        "end": 36.266,
+        "text": "بنیادی طور پر،"
+      },
+      {
+        "start": 36.266,
+        "end": 37.933,
+        "text": "آپ کی سب سے بڑی مشکلات کیا تھیں؟"
+      },
+      {
+        "start": 37.933,
+        "end": 38.3,
+        "text": "وہ کیا ہیں؟"
+      },
+      {
+        "start": 38.3,
+        "end": 39.266,
+        "text": "کیا آپ ہمیں ان کے بارے میں بتا سکتے ہیں؟"
+      },
+      {
+        "start": 39.433,
+        "end": 41.2,
+        "text": "سب سے بڑی مشکل بات چیت میں پیش آتی ہے۔"
+      },
+      {
+        "start": 41.2,
+        "end": 43.833,
+        "text": "کبھی کبھار ایک دوسرے کی بات سمجھنے میں"
+      },
+      {
+        "start": 44.1,
+        "end": 45.233,
+        "text": "رکاوٹ پیش آتی ہے۔"
+      },
+      {
+        "start": 45.433,
+        "end": 46.266,
+        "text": "چونکہ میں غیر ملکی ہوں،"
+      },
+      {
+        "start": 46.266,
+        "end": 47.133,
+        "text": "میں ایک غیر ملکی ہوں."
+      },
+      {
+        "start": 47.233,
+        "end": 49.3,
+        "text": "اور میں چینی بول سکتا ہوں."
+      },
+      {
+        "start": 49.4,
+        "end": 50.7,
+        "text": "لیکن اس کے باوجود،"
+      },
+      {
+        "start": 50.7,
+        "end": 52.666,
+        "text": "کام کے دوران"
+      },
+      {
+        "start": 52.666,
+        "end": 54.333,
+        "text": "چینی ساتھیوں سے بات کرنے میں"
+      },
+      {
+        "start": 54.333,
+        "end": 56.233,
+        "text": "کبھی دشواری ہوتی ہے۔"
+      },
+      {
+        "start": 56.233,
+        "end": 57.533,
+        "text": "رکاوٹیں ہیں۔"
+      },
+      {
+        "start": 57.533,
+        "end": 58.8,
+        "text": "بعض الفاظ اتنے درست نہیں ہوتے۔"
+      },
+      {
+        "start": 58.8,
+        "end": 59.833,
+        "text": "شاید سمجھنے کے لحاظ سے،"
+      },
+      {
+        "start": 60.033,
+        "end": 60.6,
+        "text": "جی ہاں، جی ہاں، ہاں."
+      },
+      {
+        "start": 60.6,
+        "end": 61.633,
+        "text": "کبھی میں صحیح مطلب نہیں سمجھ پاتا۔"
+      },
+      {
+        "start": 61.633,
+        "end": 62.733,
+        "text": "مجھے آہستہ آہستہ بولنے کی ضرورت ہے."
+      },
+      {
+        "start": 62.933,
+        "end": 64.7,
+        "text": "چینی ساتھیوں کے لیے،"
+      },
+      {
+        "start": 64.866,
+        "end": 65.5,
+        "text": "مجھے آہستہ آہستہ بات کرنے کی ضرورت ہے۔"
+      },
+      {
+        "start": 65.5,
+        "end": 66.833,
+        "text": "اس لیے کبھی مجھے ان سے بات دہرانے کو کہنا پڑتا ہے۔"
+      },
+      {
+        "start": 66.833,
+        "end": 68.333,
+        "text": "کبھی میں بھی انہیں دوبارہ سمجھاتا ہوں۔"
+      },
+      {
+        "start": 68.333,
+        "end": 68.6,
+        "text": "اہ، ہاں."
+      },
+      {
+        "start": 68.6,
+        "end": 69.633,
+        "text": "اس کا کیا مطلب ہے؟"
+      },
+      {
+        "start": 69.633,
+        "end": 70.066,
+        "text": "اب میں عادی ہو گیا ہوں۔"
+      },
+      {
+        "start": 70.066,
+        "end": 70.866,
+        "text": "ان مسائل کے علاوہ"
+      },
+      {
+        "start": 70.9,
+        "end": 71.866,
+        "text": "کوئی اور مشکل نہیں۔"
+      },
+      {
+        "start": 71.866,
+        "end": 72.633,
+        "text": "اور کوئی مشکل نہیں۔"
+      },
+      {
+        "start": 72.633,
+        "end": 73.4,
+        "text": "جی، کوئی اور نہیں۔"
+      },
+      {
+        "start": 73.4,
+        "end": 74.2,
+        "text": "کام کرنے کا ماحول۔"
+      },
+      {
+        "start": 74.2,
+        "end": 75.0,
+        "text": "میں نے پہلے ہی"
+      },
+      {
+        "start": 75.033,
+        "end": 75.7,
+        "text": "اب میں اس ماحول کا عادی ہو گیا ہوں۔"
+      },
+      {
+        "start": 75.7,
+        "end": 77.333,
+        "text": "میں آسانی سے نئے ماحول میں ڈھل جاتا ہوں۔"
+      },
+      {
+        "start": 77.4,
+        "end": 78.4,
+        "text": "مجھے اس میں مشکل نہیں ہوتی۔"
+      },
+      {
+        "start": 78.4,
+        "end": 79.666,
+        "text": "اور پھر دوسری چیزیں،"
+      },
+      {
+        "start": 79.666,
+        "end": 80.333,
+        "text": "غذا کے لحاظ سے،"
+      },
+      {
+        "start": 80.333,
+        "end": 81.033,
+        "text": "ان میں کوئی مسئلہ نہیں ہے."
+      },
+      {
+        "start": 81.033,
+        "end": 82.033,
+        "text": "کوئی بڑا مسئلہ نہیں ہے."
+      },
+      {
+        "start": 82.066,
+        "end": 84.533,
+        "text": "آپ کے افسر اور ساتھی،"
+      },
+      {
+        "start": 84.533,
+        "end": 86.0,
+        "text": "خاص طور پر وہ جو آپ کے ساتھ روز کام کرتے ہیں،"
+      },
+      {
+        "start": 86.0,
+        "end": 87.6,
+        "text": "کیا وہ آپ کا"
+      },
+      {
+        "start": 87.6,
+        "end": 89.4,
+        "text": "خاص خیال رکھتے ہیں؟"
+      },
+      {
+        "start": 89.4,
+        "end": 90.3,
+        "text": "جی ہاں، جی ہاں، ہاں."
+      },
+      {
+        "start": 90.3,
+        "end": 91.1,
+        "text": "وہ بھی جانتے ہیں کہ"
+      },
+      {
+        "start": 91.1,
+        "end": 92.633,
+        "text": "میں غیر ملکی ہوں۔"
+      },
+      {
+        "start": 92.633,
+        "end": 94.4,
+        "text": "اور میں ایک غیر ملکی ساتھی ہوں،"
+      },
+      {
+        "start": 94.4,
+        "end": 95.2,
+        "text": "وہ بھی جانتے ہیں کہ"
+      },
+      {
+        "start": 95.2,
+        "end": 97.333,
+        "text": "وہ میرا خاص خیال رکھتے ہیں۔"
+      },
+      {
+        "start": 97.333,
+        "end": 98.933,
+        "text": "مثال کے طور پر، مواصلات کے لحاظ سے،"
+      },
+      {
+        "start": 99.033,
+        "end": 100.333,
+        "text": "وہ، ام،"
+      },
+      {
+        "start": 100.333,
+        "end": 103.066,
+        "text": "پہلی بات یہ کہ وہ مجھ سے مینڈارن میں بات کرتے ہیں۔"
+      },
+      {
+        "start": 103.433,
+        "end": 104.833,
+        "text": "آپس میں وہ عموماً چھونگ چھنگ کی مقامی بولی بولتے ہیں۔"
+      },
+      {
+        "start": 104.833,
+        "end": 106.5,
+        "text": "ہا ہا، تو، میرے لئے،"
+      },
+      {
+        "start": 106.5,
+        "end": 107.8,
+        "text": "اگر وہ مجھ سے بات کرنا چاہتے ہیں،"
+      },
+      {
+        "start": 107.8,
+        "end": 109.066,
+        "text": "وہ مجھ سے مینڈارن بولتے ہیں."
+      },
+      {
+        "start": 109.066,
+        "end": 111.4,
+        "text": "دوسری بات یہ کہ مجھ سے ذرا آہستہ بولتے ہیں"
+      },
+      {
+        "start": 111.6,
+        "end": 113.366,
+        "text": "تاکہ میں بات سمجھ سکوں۔"
+      },
+      {
+        "start": 113.366,
+        "end": 114.6,
+        "text": "تیسری بات یہ کہ وہ"
+      },
+      {
+        "start": 114.933,
+        "end": 116.233,
+        "text": "میری بات تحمل سے سنتے ہیں"
+      },
+      {
+        "start": 116.233,
+        "end": 117.066,
+        "text": "اور صبر سے سمجھاتے ہیں۔"
+      },
+      {
+        "start": 117.066,
+        "end": 118.033,
+        "text": "اچھا، میرا ایک اور سوال ہے۔"
+      },
+      {
+        "start": 118.033,
+        "end": 120.0,
+        "text": "ایک طرف"
+      },
+      {
+        "start": 120.0,
+        "end": 121.233,
+        "text": "آپ غیر ملکی ہیں،"
+      },
+      {
+        "start": 121.233,
+        "end": 122.3,
+        "text": "دوسری طرف آپ کو"
+      },
+      {
+        "start": 122.3,
+        "end": 123.033,
+        "text": "کئی زبانیں آتی ہیں۔"
+      },
+      {
+        "start": 123.033,
+        "end": 123.866,
+        "text": "ان کا ذکر ہم ذرا بعد میں کریں گے۔"
+      },
+      {
+        "start": 123.866,
+        "end": 125.0,
+        "text": "پھر، ام،"
+      },
+      {
+        "start": 125.0,
+        "end": 127.266,
+        "text": "آپ کی رائے میں ان باتوں کا کیا فائدہ ہے"
+      },
+      {
+        "start": 127.266,
+        "end": 128.633,
+        "text": "اس ملازمت میں؟"
+      },
+      {
+        "start": 128.633,
+        "end": 131.4,
+        "text": "ٹھیک ہے، دو بڑے فوائد ہیں."
+      },
+      {
+        "start": 131.4,
+        "end": 132.466,
+        "text": "دو اہم فوائد ہیں۔"
+      },
+      {
+        "start": 132.466,
+        "end": 133.733,
+        "text": "پہلی بات یہ ہے کہ میں غیر ملکی ہوں۔"
+      },
+      {
+        "start": 133.8,
+        "end": 134.466,
+        "text": "ہماری کمپنی کا"
+      },
+      {
+        "start": 134.466,
+        "end": 136.333,
+        "text": "بنیادی کاروبار برآمدات ہے۔"
+      },
+      {
+        "start": 136.333,
+        "end": 138.033,
+        "text": "ہماری مصنوعات غیر ملکیوں کے لئے ہیں."
+      },
+      {
+        "start": 138.133,
+        "end": 139.7,
+        "text": "بیرون ملک، ہماری مصنوعات بنیادی طور پر غیر ملکیوں کے لئے ہیں."
+      },
+      {
+        "start": 139.7,
+        "end": 141.133,
+        "text": "چین میں،"
+      },
+      {
+        "start": 141.133,
+        "end": 143.333,
+        "text": "ہمارے پاس چین میں صرف ایک ماڈل فروخت ہوتا ہے۔"
+      },
+      {
+        "start": 143.333,
+        "end": 145.2,
+        "text": "ہماری زیادہ تر مصنوعات بیرونِ ملک خریداروں کے لیے ہیں۔"
+      },
+      {
+        "start": 145.2,
+        "end": 148.066,
+        "text": "پہلا فائدہ یہ ہے کہ بیرونِ ملک سے آنے والے خریدار"
+      },
+      {
+        "start": 148.066,
+        "end": 148.866,
+        "text": "جب مجھ سے ملتے ہیں،"
+      },
+      {
+        "start": 148.866,
+        "end": 150.266,
+        "text": "وہ مجھ پر بہت بھروسہ کریں گے۔"
+      },
+      {
+        "start": 150.266,
+        "end": 151.866,
+        "text": "اور وہ زیادہ آرام دہ محسوس کریں گے."
+      },
+      {
+        "start": 151.933,
+        "end": 152.733,
+        "text": "وہ زیادہ آرام دہ اور پرسکون ہوں گے."
+      },
+      {
+        "start": 152.733,
+        "end": 154.333,
+        "text": "وہ زیادہ آرام دہ محسوس کریں گے."
+      },
+      {
+        "start": 154.333,
+        "end": 155.133,
+        "text": "انہیں کوئی جھجک نہیں ہوتی۔"
+      },
+      {
+        "start": 155.133,
+        "end": 156.1,
+        "text": "وہ پریشان نہیں ہوں گے."
+      },
+      {
+        "start": 156.133,
+        "end": 156.933,
+        "text": "وہ پریشان نہیں ہوں گے."
+      },
+      {
+        "start": 157.1,
+        "end": 158.233,
+        "text": "انہیں یہ فکر نہیں ہوتی"
+      },
+      {
+        "start": 158.233,
+        "end": 159.4,
+        "text": "کہ وہ بات کیسے سمجھائیں گے۔"
+      },
+      {
+        "start": 160.533,
+        "end": 162.2,
+        "text": "کیونکہ انہیں بھی چینی نہیں آتی۔"
+      },
+      {
+        "start": 162.2,
+        "end": 163.633,
+        "text": "اور جہاں تک انگریزی کا تعلق ہے،"
+      },
+      {
+        "start": 163.633,
+        "end": 165.5,
+        "text": "کچھ ملکوں کے خریدار انگریزی بھی نہیں بولتے۔"
+      },
+      {
+        "start": 165.666,
+        "end": 167.466,
+        "text": "اس لیے جب وہ یہاں مجھ سے ملتے ہیں،"
+      },
+      {
+        "start": 167.466,
+        "end": 168.1,
+        "text": "میں انگریزی بول سکتا ہوں،"
+      },
+      {
+        "start": 168.1,
+        "end": 170.033,
+        "text": "فرانسیسی، ہسپانوی، اور چینی."
+      },
+      {
+        "start": 170.266,
+        "end": 171.6,
+        "text": "میں ایک جملہ کہہ سکتا ہوں."
+      },
+      {
+        "start": 171.6,
+        "end": 172.633,
+        "text": "میں چینی بول سکتا ہوں."
+      },
+      {
+        "start": 172.633,
+        "end": 173.0,
+        "text": "چھونگ چھنگ کی بولی میں «کھانا کھایا؟»"
+      },
+      {
+        "start": 173.0,
+        "end": 174.733,
+        "text": "ہاہاہا"
+      },
+      {
+        "start": 174.733,
+        "end": 176.7,
+        "text": "تو پہلا یہ ہے کہ وہ زیادہ آرام دہ ہوں گے،"
+      },
+      {
+        "start": 176.7,
+        "end": 179.3,
+        "text": "اور وہ آزادانہ طور پر بات کر سکتے ہیں۔"
+      },
+      {
+        "start": 179.3,
+        "end": 180.666,
+        "text": "مواصلات کی کوئی رکاوٹ نہیں ہے۔"
+      },
+      {
+        "start": 180.833,
+        "end": 181.633,
+        "text": "دوسرا یہ ہے کہ"
+      },
+      {
+        "start": 181.633,
+        "end": 183.5,
+        "text": "جیسا کہ میں نے ابھی کہا،"
+      },
+      {
+        "start": 183.5,
+        "end": 184.6,
+        "text": "میں انگریزی، فرانسیسی بول سکتا ہوں،"
+      },
+      {
+        "start": 184.6,
+        "end": 186.933,
+        "text": "ہسپانوی، اور چینی."
+      },
+      {
+        "start": 187.066,
+        "end": 190.4,
+        "text": "میرے کام کے لئے،"
+      },
+      {
+        "start": 190.4,
+        "end": 192.0,
+        "text": "یہ ایک بڑا فائدہ ہے."
+      },
+      {
+        "start": 192.133,
+        "end": 193.2,
+        "text": "میرے ساتھیوں کے بارے میں،"
+      },
+      {
+        "start": 193.2,
+        "end": 195.333,
+        "text": "وہ بنیادی طور پر چینی اور انگریزی بول سکتے ہیں۔"
+      },
+      {
+        "start": 195.333,
+        "end": 196.533,
+        "text": "مگر کچھ کی انگریزی زیادہ اچھی نہیں۔"
+      },
+      {
+        "start": 196.533,
+        "end": 198.7,
+        "text": "اگر ہم یورپ میں گاہکوں سے ملتے ہیں،"
+      },
+      {
+        "start": 198.7,
+        "end": 200.7,
+        "text": "یورپ میں بہت سے لوگ فرانسیسی اور ہسپانوی بولتے ہیں۔"
+      },
+      {
+        "start": 200.7,
+        "end": 201.4,
+        "text": "یورپ کی طرح"
+      },
+      {
+        "start": 201.4,
+        "end": 205.1,
+        "text": "افریقہ کے کئی علاقوں میں بھی فرانسیسی بولی جاتی ہے۔"
+      },
+      {
+        "start": 205.3,
+        "end": 207.2,
+        "text": "اگر ہم ایسے گاہکوں سے ملیں تو،"
+      },
+      {
+        "start": 207.2,
+        "end": 210.2,
+        "text": "میں انہیں اپنی مصنوعات کے بارے میں اچھی طرح بتاتا ہوں"
+      },
+      {
+        "start": 210.2,
+        "end": 212.3,
+        "text": "اور اپنی کمپنی کا تعارف بھی کراتا ہوں۔"
+      },
+      {
+        "start": 213.066,
+        "end": 214.233,
+        "text": "طویل مدتی میں،"
+      },
+      {
+        "start": 214.233,
+        "end": 217.933,
+        "text": "سب سے پہلے، میں یہ کام جاری رکھنا چاہتا ہوں."
+      },
+      {
+        "start": 217.933,
+        "end": 220.033,
+        "text": "تاکہ مزید تجربہ حاصل کروں۔"
+      },
+      {
+        "start": 220.033,
+        "end": 223.9,
+        "text": "دوسرا، میں اپنے وسائل اور رابطے بڑھانا چاہتا ہوں۔"
+      },
+      {
+        "start": 223.9,
+        "end": 224.6,
+        "text": "کچھ وسائل کے ساتھ،"
+      },
+      {
+        "start": 224.6,
+        "end": 226.066,
+        "text": "میں اپنی کمپنی شروع کروں گا."
+      },
+      {
+        "start": 226.066,
+        "end": 227.433,
+        "text": "یہ میرا قلیل مدتی منصوبہ ہے."
+      },
+      {
+        "start": 227.466,
+        "end": 229.7,
+        "text": "آج میری کلاس میں بہت سے بین الاقوامی طلبہ"
+      },
+      {
+        "start": 229.7,
+        "end": 231.233,
+        "text": "اور چینی طلبہ بھی ہیں۔"
+      },
+      {
+        "start": 231.233,
+        "end": 234.533,
+        "text": "مثال کے طور پر،"
+      },
+      {
+        "start": 234.533,
+        "end": 235.5,
+        "text": "کیا آپ انہیں کوئی مشورہ دے سکتے ہیں؟"
+      },
+      {
+        "start": 235.5,
+        "end": 237.633,
+        "text": "چھونگ چھنگ یونیورسٹی آف ٹیکنالوجی اینڈ بزنس میں تعلیم کے دوران،"
+      },
+      {
+        "start": 237.633,
+        "end": 239.266,
+        "text": "سی ٹی بی یو میں،"
+      },
+      {
+        "start": 239.266,
+        "end": 241.233,
+        "text": "آپ انہیں کیا مشورہ دیں گے؟"
+      },
+      {
+        "start": 241.233,
+        "end": 242.433,
+        "text": "آپ کا شکریہ"
+      },
+      {
+        "start": 242.433,
+        "end": 245.533,
+        "text": "پہلا مشورہ یہ ہے کہ کلاس میں توجہ سے پڑھیں۔"
+      },
+      {
+        "start": 245.533,
+        "end": 246.6,
+        "text": "جو کہ بہت اہم ہے."
+      },
+      {
+        "start": 246.6,
+        "end": 247.533,
+        "text": "جی، لیکچر غور سے سنیں۔"
+      },
+      {
+        "start": 247.533,
+        "end": 249.033,
+        "text": "یہ کام کی جگہ پر بھی مفید ثابت ہوگا۔"
+      },
+      {
+        "start": 249.033,
+        "end": 250.0,
+        "text": "یہ کام کی جگہ میں مفید ثابت ہوگا۔"
+      },
+      {
+        "start": 250.033,
+        "end": 251.3,
+        "text": "کبھی کبھی میں"
+      },
+      {
+        "start": 251.3,
+        "end": 253.6,
+        "text": "جب میں اپنے ساتھیوں سے بات کرتا ہوں،"
+      },
+      {
+        "start": 253.6,
+        "end": 254.2,
+        "text": "یا ان کے ساتھ کام کرتا ہوں،"
+      },
+      {
+        "start": 254.2,
+        "end": 256.066,
+        "text": "تو مجھے اساتذہ کی بہت سی باتیں یاد آتی ہیں"
+      },
+      {
+        "start": 256.066,
+        "end": 258.3,
+        "text": "جو انہوں نے کلاس میں سکھائی تھیں۔"
+      },
+      {
+        "start": 258.7,
+        "end": 260.0,
+        "text": "جو کہ بہت مددگار ہے."
+      },
+      {
+        "start": 260.0,
+        "end": 261.0,
+        "text": "جو کہ بہت مددگار ہے."
+      },
+      {
+        "start": 261.066,
+        "end": 263.133,
+        "text": "دوسرا، چینی سیکھنا ہے۔"
+      },
+      {
+        "start": 263.133,
+        "end": 264.633,
+        "text": "سب سے اہم بات چینی زبان اچھی طرح سیکھنا ہے۔"
+      },
+      {
+        "start": 264.633,
+        "end": 265.533,
+        "text": "اگر وہ میری طرح"
+      },
+      {
+        "start": 265.533,
+        "end": 267.3,
+        "text": "چین میں رہنے کا فیصلہ کرتے ہیں،"
+      },
+      {
+        "start": 267.3,
+        "end": 269.333,
+        "text": "انہیں چینی اچھی طرح سیکھنے کی ضرورت ہے۔"
+      },
+      {
+        "start": 270.0,
+        "end": 270.866,
+        "text": "جی ہاں، یہ ضروری ہے."
+      },
+      {
+        "start": 270.866,
+        "end": 272.0,
+        "text": "میرے کام کی جگہ پر،"
+      },
+      {
+        "start": 272.0,
+        "end": 272.933,
+        "text": "میں ایک امریکی کو جانتا ہوں."
+      },
+      {
+        "start": 272.933,
+        "end": 274.5,
+        "text": "ایک امریکی جو چین میں رہا."
+      },
+      {
+        "start": 274.5,
+        "end": 275.466,
+        "text": "اگرچہ وہ چین میں رہا ہے"
+      },
+      {
+        "start": 275.466,
+        "end": 276.7,
+        "text": "تقریباً دس سال سے"
+      },
+      {
+        "start": 276.7,
+        "end": 277.533,
+        "text": "ایک امریکی تقریبا دس سال سے یہاں ہے،"
+      },
+      {
+        "start": 277.533,
+        "end": 279.033,
+        "text": "اور گھانا سے ایک افریقی"
+      },
+      {
+        "start": 279.033,
+        "end": 280.2,
+        "text": "بیس سال سے یہاں تھا۔"
+      },
+      {
+        "start": 280.2,
+        "end": 282.4,
+        "text": "مگر وہ دونوں میری طرح روانی سے چینی نہیں بولتے تھے۔"
+      },
+      {
+        "start": 282.6,
+        "end": 283.433,
+        "text": "ان کی چینی میری جتنی اچھی نہیں تھی۔"
+      },
+      {
+        "start": 283.433,
+        "end": 284.8,
+        "text": "آخرکار ان کے لیے"
+      },
+      {
+        "start": 284.8,
+        "end": 285.933,
+        "text": "چین کے ماحول میں ڈھلنا مشکل ہو گیا۔"
+      },
+      {
+        "start": 285.933,
+        "end": 287.5,
+        "text": "چنانچہ وہ اپنے ملک واپس چلے گئے۔"
+      },
+      {
+        "start": 287.733,
+        "end": 288.533,
+        "text": "وہ واپس چلے گئے۔"
+      },
+      {
+        "start": 288.533,
+        "end": 290.666,
+        "text": "پہلے دو مشوروں کی طرف واپس آتے ہیں۔"
+      },
+      {
+        "start": 290.666,
+        "end": 292.266,
+        "text": "اگر وہ چین میں رہنے کا انتخاب کرتے ہیں،"
+      },
+      {
+        "start": 292.266,
+        "end": 295.833,
+        "text": "مینڈارن اچھی طرح سیکھنا ضروری ہے۔"
+      },
+      {
+        "start": 295.933,
+        "end": 297.933,
+        "text": "تیسرا یہ ہے کہ"
+      },
+      {
+        "start": 297.933,
+        "end": 299.1,
+        "text": "یقیناً، انہیں قانون کی اطاعت کرنی چاہیے۔"
+      },
+      {
+        "start": 299.1,
+        "end": 299.833,
+        "text": "چینی قوانین."
+      }
+    ]
+  }
+}

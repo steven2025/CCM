@@ -1,0 +1,4456 @@
+{
+  "meta": {
+    "defaultLanguage": "EN",
+    "languages": {
+      "AR": "العربية",
+      "FR": "Français",
+      "ID": "Bahasa Indonesia",
+      "JP": "日本語",
+      "KR": "한국어",
+      "LAO": "ລາວ",
+      "MY": "Bahasa Melayu",
+      "RU": "Русский",
+      "TH": "ไทย",
+      "EN": "English",
+      "ZH": "中文",
+      "UR": "اردو"
+    },
+    "provenance": {
+      "AR": "existing COS SRT",
+      "FR": "existing COS SRT",
+      "ID": "existing COS SRT",
+      "JP": "existing COS SRT",
+      "KR": "existing COS SRT",
+      "LAO": "existing COS SRT",
+      "MY": "existing COS SRT",
+      "RU": "existing COS SRT",
+      "TH": "existing COS SRT",
+      "EN": "translation draft from FR",
+      "ZH": "translation draft from FR",
+      "UR": "translation draft from FR"
+    },
+    "llmReview": {
+      "EN": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "ZH": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "UR": {
+        "status": "text-reviewed",
+        "date": "2026-12-13",
+        "audioListening": false
+      }
+    }
+  },
+  "subtitles": {
+    "AR": [
+      {
+        "start": 1.733,
+        "end": 3.733,
+        "text": "انظروا، نحن نعيش في مجتمع سطحي جداً."
+      },
+      {
+        "start": 3.733,
+        "end": 6.866,
+        "text": "الجميع يحب التباهي بما يملكه،"
+      },
+      {
+        "start": 6.866,
+        "end": 8.533,
+        "text": "وبكمية المال التي يجنيها، ونحن أيضاً"
+      },
+      {
+        "start": 8.533,
+        "end": 10.366,
+        "text": "نتباهى جميعاً، كلنا مذنبون بذلك."
+      },
+      {
+        "start": 10.366,
+        "end": 12.866,
+        "text": "فقط كل واحد يفعلها بطريقته الخاصة."
+      },
+      {
+        "start": 12.866,
+        "end": 14.7,
+        "text": "خذوا البيض مثلاً،"
+      },
+      {
+        "start": 14.7,
+        "end": 18.1,
+        "text": "هم لا يتباهون أبداً بكم المال الذي يملكونه،"
+      },
+      {
+        "start": 18.133,
+        "end": 23.233,
+        "text": "بل يتباهون بمدى غلاء أسلوب حياتهم، مثل: أوه!"
+      },
+      {
+        "start": 23.266,
+        "end": 25.966,
+        "text": "جوي دخل للتو مدرسة خاصة."
+      },
+      {
+        "start": 25.966,
+        "end": 31.3,
+        "text": "الأمر مكلف جداً، وتجديد منزلنا تجاوز الميزانية."
+      },
+      {
+        "start": 31.933,
+        "end": 32.533,
+        "text": "أوه..."
+      },
+      {
+        "start": 32.533,
+        "end": 37.533,
+        "text": "ولن تصدقوا كم أنفقنا على الرحلة إلى فيجي."
+      },
+      {
+        "start": 37.533,
+        "end": 38.5,
+        "text": "وأنا أقول: حسناً."
+      },
+      {
+        "start": 38.5,
+        "end": 40.3,
+        "text": "كاتي، رأيت حياتك، حسناً."
+      },
+      {
+        "start": 40.7,
+        "end": 43.0,
+        "text": "إنها فاخرة جداً، أحسنتِ."
+      },
+      {
+        "start": 44.633,
+        "end": 46.066,
+        "text": "أما السود،"
+      },
+      {
+        "start": 46.066,
+        "end": 47.4,
+        "text": "فهم أكثر صراحة."
+      },
+      {
+        "start": 47.4,
+        "end": 50.933,
+        "text": "يقولون مباشرة كم أنفقوا."
+      },
+      {
+        "start": 51.3,
+        "end": 55.233,
+        "text": "انظروا لأصدقائي السود أو مغنيي الراب،"
+      },
+      {
+        "start": 55.233,
+        "end": 57.9,
+        "text": "يقولون: هذه السيارة بـ 80 ألف دولار،"
+      },
+      {
+        "start": 57.9,
+        "end": 63.133,
+        "text": "منزل أمي بـ 500 ألف،"
+      },
+      {
+        "start": 63.133,
+        "end": 66.533,
+        "text": "وهذا بمليون دولار يا رجل!"
+      },
+      {
+        "start": 66.533,
+        "end": 68.633,
+        "text": "وأنا أقول: حسناً."
+      },
+      {
+        "start": 68.633,
+        "end": 70.633,
+        "text": "واضح أن أولوياتك غريبة جداً."
+      },
+      {
+        "start": 72.033,
+        "end": 74.3,
+        "text": "لكنني أقدر صراحتك."
+      },
+      {
+        "start": 74.833,
+        "end": 78.8,
+        "text": "الناس يحبون التباهي بكم أنفقوا."
+      },
+      {
+        "start": 78.8,
+        "end": 79.833,
+        "text": "أما الآسيويون،"
+      },
+      {
+        "start": 79.833,
+        "end": 81.033,
+        "text": "فالعكس تماماً."
+      },
+      {
+        "start": 81.033,
+        "end": 82.733,
+        "text": "نفعل عكس ذلك."
+      },
+      {
+        "start": 82.733,
+        "end": 86.566,
+        "text": "نتباهى بمدى قلة ما أنفقناه."
+      },
+      {
+        "start": 87.033,
+        "end": 89.3,
+        "text": "لأن الفن الحقيقي هو التوفير."
+      },
+      {
+        "start": 89.833,
+        "end": 91.533,
+        "text": "لا ندفع السعر الكامل أبداً."
+      },
+      {
+        "start": 91.533,
+        "end": 93.5,
+        "text": "مثل أمي تماماً."
+      },
+      {
+        "start": 93.5,
+        "end": 95.066,
+        "text": "عبارتها المفضلة: \"خمن كم؟\""
+      },
+      {
+        "start": 95.066,
+        "end": 97.733,
+        "text": "\"خمن كم؟\""
+      },
+      {
+        "start": 100.333,
+        "end": 102.1,
+        "text": "هكذا نحن."
+      },
+      {
+        "start": 104.433,
+        "end": 105.133,
+        "text": "ألا تلعبون لعبة \"خمن السعر\"؟"
+      },
+      {
+        "start": 105.133,
+        "end": 108.8,
+        "text": "أمي تعود ومعها شيء جديد، مثلاً ساعة."
+      },
+      {
+        "start": 108.8,
+        "end": 110.8,
+        "text": "وتقول: جيمي! جيمي!"
+      },
+      {
+        "start": 110.866,
+        "end": 112.5,
+        "text": "\"خمن كم؟\""
+      },
+      {
+        "start": 112.5,
+        "end": 114.3,
+        "text": "\"خمن كم؟\" وأنا: أمي..."
+      },
+      {
+        "start": 114.3,
+        "end": 115.166,
+        "text": "لا أعرف."
+      },
+      {
+        "start": 115.166,
+        "end": 116.633,
+        "text": "إنها ساعة جميلة فعلاً."
+      },
+      {
+        "start": 116.633,
+        "end": 119.8,
+        "text": "حوالي 5 آلاف دولار؟ فتقول: لا."
+      },
+      {
+        "start": 121.0,
+        "end": 122.6,
+        "text": "فقط 200 دولار."
+      },
+      {
+        "start": 124.333,
+        "end": 125.433,
+        "text": "جيمي، هذا المنزل."
+      },
+      {
+        "start": 125.433,
+        "end": 126.8,
+        "text": "هذا المنزل هنا."
+      },
+      {
+        "start": 126.833,
+        "end": 128.066,
+        "text": "\"خمن كم؟\""
+      },
+      {
+        "start": 128.066,
+        "end": 129.533,
+        "text": "\"خمن كم؟\" وأنا: أمي..."
+      },
+      {
+        "start": 129.533,
+        "end": 130.4,
+        "text": "لا أعرف."
+      },
+      {
+        "start": 130.4,
+        "end": 133.966,
+        "text": "المنزل جميل جداً، مليون دولار؟"
+      },
+      {
+        "start": 133.966,
+        "end": 136.0,
+        "text": "فتقول: لا، نصف السعر،"
+      },
+      {
+        "start": 136.0,
+        "end": 137.2,
+        "text": "لأن شخصاً مات فيه."
+      },
+      {
+        "start": 144.333,
+        "end": 146.266,
+        "text": "إذا كنت تعرف قواعد اللعبة،"
+      },
+      {
+        "start": 146.266,
+        "end": 147.4,
+        "text": "فعليك أن تخمن بسعر أعلى،"
+      },
+      {
+        "start": 147.4,
+        "end": 150.6,
+        "text": "كي يشعر الطرف الآخر بالرضا عن شرائه."
+      },
+      {
+        "start": 150.6,
+        "end": 151.6,
+        "text": "لا تخمن أبداً بسعر منخفض جداً."
+      },
+      {
+        "start": 151.6,
+        "end": 155.466,
+        "text": "لأن ذلك إهانة كبرى للآسيويين."
+      },
+      {
+        "start": 155.9,
+        "end": 158.533,
+        "text": "ذات يوم عادت أمي بحذاء جديد."
+      },
+      {
+        "start": 158.533,
+        "end": 159.8,
+        "text": "خمنت بسعر منخفض جداً."
+      },
+      {
+        "start": 159.8,
+        "end": 162.266,
+        "text": "لم أرها حزينة هكذا من قبل."
+      },
+      {
+        "start": 163.7,
+        "end": 164.266,
+        "text": "قالت: جيمي..."
+      },
+      {
+        "start": 164.266,
+        "end": 165.066,
+        "text": "آه... جيمي..."
+      },
+      {
+        "start": 165.866,
+        "end": 167.433,
+        "text": "\"خمن كم؟\""
+      },
+      {
+        "start": 167.433,
+        "end": 168.3,
+        "text": "\"خمن كم؟\" وأنا: أمي..."
+      },
+      {
+        "start": 168.3,
+        "end": 170.766,
+        "text": "لا أعرف... الحذاء جميل، 200 دولار؟"
+      },
+      {
+        "start": 170.766,
+        "end": 171.533,
+        "text": "فقالت: أوه..."
+      },
+      {
+        "start": 171.533,
+        "end": 172.333,
+        "text": "يوه..."
+      },
+      {
+        "start": 179.3,
+        "end": 181.2,
+        "text": "هل تفهم شيئاً عن الأحذية أصلاً؟"
+      },
+      {
+        "start": 182.133,
+        "end": 183.5,
+        "text": "هذا الحذاء بـ 500 دولار!"
+      },
+      {
+        "start": 183.5,
+        "end": 185.466,
+        "text": "هذا من Jimmy Choo، مفهوم؟!"
+      },
+      {
+        "start": 185.466,
+        "end": 189.133,
+        "text": "هذا جيمي أفضل منك يا جيمي!"
+      },
+      {
+        "start": 189.133,
+        "end": 194.5,
+        "text": "هكذا نتباهى نحن يا جماعة."
+      }
+    ],
+    "FR": [
+      {
+        "start": 1.733,
+        "end": 3.733,
+        "text": "Franchement, on vit dans une société super superficielle."
+      },
+      {
+        "start": 3.733,
+        "end": 6.866,
+        "text": "Tout le monde adore se vanter de tout ce qu’il a,"
+      },
+      {
+        "start": 6.866,
+        "end": 8.533,
+        "text": "de combien d’argent il gagne, on"
+      },
+      {
+        "start": 8.533,
+        "end": 10.366,
+        "text": "se vante tous, on est tous coupables de ça."
+      },
+      {
+        "start": 10.366,
+        "end": 12.866,
+        "text": "C’est juste qu’on le fait chacun à notre façon."
+      },
+      {
+        "start": 12.866,
+        "end": 14.7,
+        "text": "Par exemple, les Blancs,"
+      },
+      {
+        "start": 14.7,
+        "end": 18.1,
+        "text": "eux ne se vantent jamais directement de leur argent,"
+      },
+      {
+        "start": 18.133,
+        "end": 23.233,
+        "text": "ils se vantent plutôt du prix de leur style de vie, genre : oh !"
+      },
+      {
+        "start": 23.266,
+        "end": 25.966,
+        "text": "Joey vient d’entrer dans une école privée."
+      },
+      {
+        "start": 25.966,
+        "end": 31.3,
+        "text": "C’est super cher, et notre rénovation explose le budget."
+      },
+      {
+        "start": 31.933,
+        "end": 32.533,
+        "text": "Oh..."
+      },
+      {
+        "start": 32.533,
+        "end": 37.533,
+        "text": "Et vous ne devinerez jamais combien on a dépensé pour aller aux Fidji."
+      },
+      {
+        "start": 37.533,
+        "end": 38.5,
+        "text": "Et moi je suis là : d’accord."
+      },
+      {
+        "start": 38.5,
+        "end": 40.3,
+        "text": "Katie, je vois ta vie, OK."
+      },
+      {
+        "start": 40.7,
+        "end": 43.0,
+        "text": "Elle est luxueuse, bravo à toi."
+      },
+      {
+        "start": 44.633,
+        "end": 46.066,
+        "text": "Mais les Noirs, eux,"
+      },
+      {
+        "start": 46.066,
+        "end": 47.4,
+        "text": "sont beaucoup plus directs."
+      },
+      {
+        "start": 47.4,
+        "end": 50.933,
+        "text": "Ils disent carrément combien ils ont payé."
+      },
+      {
+        "start": 51.3,
+        "end": 55.233,
+        "text": "Regardez mes amis noirs ou même les rappeurs,"
+      },
+      {
+        "start": 55.233,
+        "end": 57.9,
+        "text": "ils disent : cette voiture vaut 80 000 dollars,"
+      },
+      {
+        "start": 57.9,
+        "end": 63.133,
+        "text": "la maison de ma mère, 500 000,"
+      },
+      {
+        "start": 63.133,
+        "end": 66.533,
+        "text": "ça, c’est un million de dollars, mec !"
+      },
+      {
+        "start": 66.533,
+        "end": 68.633,
+        "text": "Et moi je suis là : OK."
+      },
+      {
+        "start": 68.633,
+        "end": 70.633,
+        "text": "Clairement, tes priorités sont foireuses."
+      },
+      {
+        "start": 72.033,
+        "end": 74.3,
+        "text": "Mais j’apprécie l’honnêteté."
+      },
+      {
+        "start": 74.833,
+        "end": 78.8,
+        "text": "Les gens adorent se vanter de combien ils ont dépensé."
+      },
+      {
+        "start": 78.8,
+        "end": 79.833,
+        "text": "Les Asiatiques, par contre,"
+      },
+      {
+        "start": 79.833,
+        "end": 81.033,
+        "text": "c’est l’inverse."
+      },
+      {
+        "start": 81.033,
+        "end": 82.733,
+        "text": "On fait exactement le contraire."
+      },
+      {
+        "start": 82.733,
+        "end": 86.566,
+        "text": "On adore se vanter d’avoir dépensé le moins possible."
+      },
+      {
+        "start": 87.033,
+        "end": 89.3,
+        "text": "Parce que l’art, c’est d’économiser."
+      },
+      {
+        "start": 89.833,
+        "end": 91.533,
+        "text": "Tu ne paies jamais le prix plein."
+      },
+      {
+        "start": 91.533,
+        "end": 93.5,
+        "text": "Comme ma mère."
+      },
+      {
+        "start": 93.5,
+        "end": 95.066,
+        "text": "Sa phrase fétiche, c’est : « Devine combien »."
+      },
+      {
+        "start": 95.066,
+        "end": 97.733,
+        "text": "« Devine combien »."
+      },
+      {
+        "start": 100.333,
+        "end": 102.1,
+        "text": "Ça, c’est notre peuple."
+      },
+      {
+        "start": 104.433,
+        "end": 105.133,
+        "text": "Vous ne jouez pas à \"devine combien\" ?"
+      },
+      {
+        "start": 105.133,
+        "end": 108.8,
+        "text": "Ma mère rentre avec un truc neuf, genre une montre."
+      },
+      {
+        "start": 108.8,
+        "end": 110.8,
+        "text": "Elle dit : Jimmy, Jimmy !"
+      },
+      {
+        "start": 110.866,
+        "end": 112.5,
+        "text": "Devine combien !"
+      },
+      {
+        "start": 112.5,
+        "end": 114.3,
+        "text": "Devine combien ! Et moi : maman..."
+      },
+      {
+        "start": 114.3,
+        "end": 115.166,
+        "text": "Je sais pas."
+      },
+      {
+        "start": 115.166,
+        "end": 116.633,
+        "text": "C’est une très jolie montre."
+      },
+      {
+        "start": 116.633,
+        "end": 119.8,
+        "text": "Genre 5 000 dollars ? Et elle dit : non."
+      },
+      {
+        "start": 121.0,
+        "end": 122.6,
+        "text": "C’est juste 200 dollars."
+      },
+      {
+        "start": 124.333,
+        "end": 125.433,
+        "text": "Jimmy, ma maison."
+      },
+      {
+        "start": 125.433,
+        "end": 126.8,
+        "text": "Cette maison-là."
+      },
+      {
+        "start": 126.833,
+        "end": 128.066,
+        "text": "Devine combien !"
+      },
+      {
+        "start": 128.066,
+        "end": 129.533,
+        "text": "Devine combien ! Moi : maman..."
+      },
+      {
+        "start": 129.533,
+        "end": 130.4,
+        "text": "Je sais pas."
+      },
+      {
+        "start": 130.4,
+        "end": 133.966,
+        "text": "Maison super belle, genre un million ?"
+      },
+      {
+        "start": 133.966,
+        "end": 136.0,
+        "text": "Elle dit : non, moitié prix,"
+      },
+      {
+        "start": 136.0,
+        "end": 137.2,
+        "text": "quelqu’un est mort dedans."
+      },
+      {
+        "start": 144.333,
+        "end": 146.266,
+        "text": "Et si tu connais les règles du jeu,"
+      },
+      {
+        "start": 146.266,
+        "end": 147.4,
+        "text": "tu dois toujours deviner plus haut,"
+      },
+      {
+        "start": 147.4,
+        "end": 150.6,
+        "text": "pour que la personne se sente bien avec son achat."
+      },
+      {
+        "start": 150.6,
+        "end": 151.6,
+        "text": "Ne devine jamais trop bas."
+      },
+      {
+        "start": 151.6,
+        "end": 155.466,
+        "text": "Si tu devines trop bas, c’est l’insulte suprême pour un Asiatique."
+      },
+      {
+        "start": 155.9,
+        "end": 158.533,
+        "text": "Un jour, ma mère est rentrée avec de nouvelles chaussures."
+      },
+      {
+        "start": 158.533,
+        "end": 159.8,
+        "text": "J’ai deviné trop bas."
+      },
+      {
+        "start": 159.8,
+        "end": 162.266,
+        "text": "Je ne l’avais jamais vue aussi déçue."
+      },
+      {
+        "start": 163.7,
+        "end": 164.266,
+        "text": "Elle dit : Jimmy..."
+      },
+      {
+        "start": 164.266,
+        "end": 165.066,
+        "text": "Ah... Jimmy..."
+      },
+      {
+        "start": 165.866,
+        "end": 167.433,
+        "text": "Devine combien !"
+      },
+      {
+        "start": 167.433,
+        "end": 168.3,
+        "text": "Devine combien ! Moi : maman..."
+      },
+      {
+        "start": 168.3,
+        "end": 170.766,
+        "text": "Je sais pas... jolies chaussures, 200 dollars ?"
+      },
+      {
+        "start": 170.766,
+        "end": 171.533,
+        "text": "Elle : oh..."
+      },
+      {
+        "start": 171.533,
+        "end": 172.333,
+        "text": "Yo..."
+      },
+      {
+        "start": 179.3,
+        "end": 181.2,
+        "text": "Tu connais même les chaussures, sérieusement ?"
+      },
+      {
+        "start": 182.133,
+        "end": 183.5,
+        "text": "Ça vaut 500 dollars !"
+      },
+      {
+        "start": 183.5,
+        "end": 185.466,
+        "text": "C’est du Jimmy Choo, OK ?!"
+      },
+      {
+        "start": 185.466,
+        "end": 189.133,
+        "text": "Ce Jimmy-là est meilleur que toi, Jimmy !"
+      },
+      {
+        "start": 189.133,
+        "end": 194.5,
+        "text": "Voilà comment on se vante, les gars."
+      }
+    ],
+    "ID": [
+      {
+        "start": 1.733,
+        "end": 3.733,
+        "text": "Lihat, kita hidup di masyarakat yang sangat dangkal."
+      },
+      {
+        "start": 3.733,
+        "end": 6.866,
+        "text": "Semua orang suka pamer soal seberapa sukses mereka,"
+      },
+      {
+        "start": 6.866,
+        "end": 8.533,
+        "text": "berapa banyak uang yang mereka hasilkan, kita"
+      },
+      {
+        "start": 8.533,
+        "end": 10.366,
+        "text": "semua suka pamer, kita semua bersalah soal ini."
+      },
+      {
+        "start": 10.366,
+        "end": 12.866,
+        "text": "Kita hanya melakukannya dengan cara yang berbeda-beda."
+      },
+      {
+        "start": 12.866,
+        "end": 14.7,
+        "text": "Misalnya orang kulit putih,"
+      },
+      {
+        "start": 14.7,
+        "end": 18.1,
+        "text": "mereka tidak pernah pamer soal berapa banyak uang yang mereka punya,"
+      },
+      {
+        "start": 18.133,
+        "end": 23.233,
+        "text": "mereka cuma pamer seberapa mahal gaya hidup mereka, seperti, oh~"
+      },
+      {
+        "start": 23.266,
+        "end": 25.966,
+        "text": "Joey baru saja masuk sekolah swasta."
+      },
+      {
+        "start": 25.966,
+        "end": 31.3,
+        "text": "Sangat mahal, dan renovasi rumah kami benar-benar di luar anggaran."
+      },
+      {
+        "start": 31.933,
+        "end": 32.533,
+        "text": "Oh~"
+      },
+      {
+        "start": 32.533,
+        "end": 37.533,
+        "text": "Dan kamu tidak akan percaya berapa banyak uang yang kami habiskan ke Fiji."
+      },
+      {
+        "start": 37.533,
+        "end": 38.5,
+        "text": "Aku seperti, oke."
+      },
+      {
+        "start": 38.5,
+        "end": 40.3,
+        "text": "Katie, aku melihat hidupmu, oke."
+      },
+      {
+        "start": 40.7,
+        "end": 43.0,
+        "text": "Mewah banget, selamat untukmu, ya."
+      },
+      {
+        "start": 44.633,
+        "end": 46.066,
+        "text": "Sementara orang kulit hitam,"
+      },
+      {
+        "start": 46.066,
+        "end": 47.4,
+        "text": "jauh lebih to the point."
+      },
+      {
+        "start": 47.4,
+        "end": 50.933,
+        "text": "Mereka langsung bilang berapa banyak uang yang mereka keluarkan."
+      },
+      {
+        "start": 51.3,
+        "end": 55.233,
+        "text": "Lihat saja, teman-teman kulit hitamku atau rapper misalnya,"
+      },
+      {
+        "start": 55.233,
+        "end": 57.9,
+        "text": "mereka suka pamer, seperti, mobil ini delapan puluh ribu,"
+      },
+      {
+        "start": 57.9,
+        "end": 63.133,
+        "text": "rumah mama aku lima ratus ribu,"
+      },
+      {
+        "start": 63.133,
+        "end": 66.533,
+        "text": "jam ini satu juta dolar, bro!"
+      },
+      {
+        "start": 66.533,
+        "end": 68.633,
+        "text": "Aku seperti, oke."
+      },
+      {
+        "start": 68.633,
+        "end": 70.633,
+        "text": "Jelas kamu belum punya prioritas yang benar."
+      },
+      {
+        "start": 72.033,
+        "end": 74.3,
+        "text": "Tapi aku menghargai kejujurannya."
+      },
+      {
+        "start": 74.833,
+        "end": 78.8,
+        "text": "Orang-orang suka pamer berapa banyak yang mereka habiskan."
+      },
+      {
+        "start": 78.8,
+        "end": 79.833,
+        "text": "Orang Asia,"
+      },
+      {
+        "start": 79.833,
+        "end": 81.033,
+        "text": "sebaliknya,"
+      },
+      {
+        "start": 81.033,
+        "end": 82.733,
+        "text": "kami justru kebalikannya."
+      },
+      {
+        "start": 82.733,
+        "end": 86.566,
+        "text": "Kami suka pamer seberapa sedikit uang yang kami keluarkan."
+      },
+      {
+        "start": 87.033,
+        "end": 89.3,
+        "text": "Karena seninya ada di penghematan."
+      },
+      {
+        "start": 89.833,
+        "end": 91.533,
+        "text": "Kamu tidak pernah bayar harga penuh."
+      },
+      {
+        "start": 91.533,
+        "end": 93.5,
+        "text": "Seperti ibuku."
+      },
+      {
+        "start": 93.5,
+        "end": 95.066,
+        "text": "Kalimat khasnya adalah: “Tebak berapa?”"
+      },
+      {
+        "start": 95.066,
+        "end": 97.733,
+        "text": "Tebak berapa?"
+      },
+      {
+        "start": 100.333,
+        "end": 102.1,
+        "text": "Itu ciri khas orang kita."
+      },
+      {
+        "start": 104.433,
+        "end": 105.133,
+        "text": "Kalian tidak main tebak-tebakan harga ya?"
+      },
+      {
+        "start": 105.133,
+        "end": 108.8,
+        "text": "Ibuku pulang bawa barang baru seperti jam tangan,"
+      },
+      {
+        "start": 108.8,
+        "end": 110.8,
+        "text": "dia bilang, “Jimmy, Jimmy.”"
+      },
+      {
+        "start": 110.866,
+        "end": 112.5,
+        "text": "Tebak berapa?"
+      },
+      {
+        "start": 112.5,
+        "end": 114.3,
+        "text": "Tebak berapa? Aku bilang, “Ma…”"
+      },
+      {
+        "start": 114.3,
+        "end": 115.166,
+        "text": "Aku nggak tahu."
+      },
+      {
+        "start": 115.166,
+        "end": 116.633,
+        "text": "Jamnya kelihatan bagus."
+      },
+      {
+        "start": 116.633,
+        "end": 119.8,
+        "text": "Mungkin lima ribu dolar, dan dia bilang, “Bukan.”"
+      },
+      {
+        "start": 121.0,
+        "end": 122.6,
+        "text": "Cuma dua ratus dolar."
+      },
+      {
+        "start": 124.333,
+        "end": 125.433,
+        "text": "Jimmy, rumah ibu,"
+      },
+      {
+        "start": 125.433,
+        "end": 126.8,
+        "text": "rumah ini…"
+      },
+      {
+        "start": 126.833,
+        "end": 128.066,
+        "text": "tebak berapa?"
+      },
+      {
+        "start": 128.066,
+        "end": 129.533,
+        "text": "Tebak berapa? Aku bilang, “Ma…”"
+      },
+      {
+        "start": 129.533,
+        "end": 130.4,
+        "text": "Aku nggak tahu."
+      },
+      {
+        "start": 130.4,
+        "end": 133.966,
+        "text": "Rumahnya bagus banget, mungkin satu juta dolar."
+      },
+      {
+        "start": 133.966,
+        "end": 136.0,
+        "text": "Dia bilang, “Bukan, setengah harga.”"
+      },
+      {
+        "start": 136.0,
+        "end": 137.2,
+        "text": "Ada orang mati di dalamnya."
+      },
+      {
+        "start": 144.333,
+        "end": 146.266,
+        "text": "Kalau kamu tahu aturan mainnya,"
+      },
+      {
+        "start": 146.266,
+        "end": 147.4,
+        "text": "kamu harus menebak lebih tinggi,"
+      },
+      {
+        "start": 147.4,
+        "end": 150.6,
+        "text": "supaya orang itu merasa senang dengan pembeliannya."
+      },
+      {
+        "start": 150.6,
+        "end": 151.6,
+        "text": "Jangan pernah menebak terlalu rendah."
+      },
+      {
+        "start": 151.6,
+        "end": 155.466,
+        "text": "Kalau terlalu rendah, itu penghinaan terbesar bagi orang Asia."
+      },
+      {
+        "start": 155.9,
+        "end": 158.533,
+        "text": "Suatu kali ibuku pulang bawa sepatu baru."
+      },
+      {
+        "start": 158.533,
+        "end": 159.8,
+        "text": "Aku menebak terlalu rendah,"
+      },
+      {
+        "start": 159.8,
+        "end": 162.266,
+        "text": "aku belum pernah lihat dia kecewa separah itu."
+      },
+      {
+        "start": 163.7,
+        "end": 164.266,
+        "text": "Dia bilang, “Jimmy…”"
+      },
+      {
+        "start": 164.266,
+        "end": 165.066,
+        "text": "Ah, Jimmy…"
+      },
+      {
+        "start": 165.866,
+        "end": 167.433,
+        "text": "tebak berapa?"
+      },
+      {
+        "start": 167.433,
+        "end": 168.3,
+        "text": "Tebak berapa? Aku bilang, “Ma…”"
+      },
+      {
+        "start": 168.3,
+        "end": 170.766,
+        "text": "Aku nggak tahu, sepatunya bagus banget, mungkin dua ratus dolar."
+      },
+      {
+        "start": 170.766,
+        "end": 171.533,
+        "text": "Dia bilang, “Oh…”"
+      },
+      {
+        "start": 171.533,
+        "end": 172.333,
+        "text": "Yo…"
+      },
+      {
+        "start": 179.3,
+        "end": 181.2,
+        "text": "Kamu tahu apa-apa nggak sih soal sepatu?"
+      },
+      {
+        "start": 182.133,
+        "end": 183.5,
+        "text": "Ini sepatu lima ratus dolar!"
+      },
+      {
+        "start": 183.5,
+        "end": 185.466,
+        "text": "Jimmy Choo, tahu?!"
+      },
+      {
+        "start": 185.466,
+        "end": 189.133,
+        "text": "Jimmy Choo lebih bagus daripada kamu, Jimmy!"
+      },
+      {
+        "start": 189.133,
+        "end": 194.5,
+        "text": "Begitulah cara kami pamer, kawan-kawan."
+      }
+    ],
+    "JP": [
+      {
+        "start": 1.733,
+        "end": 3.733,
+        "text": "見てくれよ、俺たちは本当にくだらない社会に生きてる。"
+      },
+      {
+        "start": 3.733,
+        "end": 6.866,
+        "text": "みんな自分がどれだけすごいか自慢するのが大好きで、"
+      },
+      {
+        "start": 6.866,
+        "end": 8.533,
+        "text": "どれだけ稼いでるかとかね、俺たちも"
+      },
+      {
+        "start": 8.533,
+        "end": 10.366,
+        "text": "全員自慢してる、全員この罪を犯してる。"
+      },
+      {
+        "start": 10.366,
+        "end": 12.866,
+        "text": "ただやり方がそれぞれ違うだけなんだ。"
+      },
+      {
+        "start": 12.866,
+        "end": 14.7,
+        "text": "例えば白人はね、"
+      },
+      {
+        "start": 14.7,
+        "end": 18.1,
+        "text": "自分がいくら持ってるかなんて絶対自慢しない。"
+      },
+      {
+        "start": 18.133,
+        "end": 23.233,
+        "text": "代わりにどれだけ生活が高級かを自慢するんだ、「ああ〜」って。"
+      },
+      {
+        "start": 23.266,
+        "end": 25.966,
+        "text": "ジョーイは私立学校に入ったのよ。"
+      },
+      {
+        "start": 25.966,
+        "end": 31.3,
+        "text": "すごく高くて、家の改装も予算オーバーなの。"
+      },
+      {
+        "start": 31.933,
+        "end": 32.533,
+        "text": "ああ…"
+      },
+      {
+        "start": 32.533,
+        "end": 37.533,
+        "text": "フィジー旅行にいくら使ったかなんて、きっと信じられないわよ。"
+      },
+      {
+        "start": 37.533,
+        "end": 38.5,
+        "text": "俺は「はいはい」って感じ。"
+      },
+      {
+        "start": 38.5,
+        "end": 40.3,
+        "text": "ケイティ、君の人生はよく分かったよ。"
+      },
+      {
+        "start": 40.7,
+        "end": 43.0,
+        "text": "すごく豪華だね、よかったね。"
+      },
+      {
+        "start": 44.633,
+        "end": 46.066,
+        "text": "一方で黒人は"
+      },
+      {
+        "start": 46.066,
+        "end": 47.4,
+        "text": "もっとストレートなんだ。"
+      },
+      {
+        "start": 47.4,
+        "end": 50.933,
+        "text": "いくら使ったかをそのまま言う。"
+      },
+      {
+        "start": 51.3,
+        "end": 55.233,
+        "text": "俺の黒人の友達とかラッパーを見ると、"
+      },
+      {
+        "start": 55.233,
+        "end": 57.9,
+        "text": "「この車8万ドルだぜ。」"
+      },
+      {
+        "start": 57.9,
+        "end": 63.133,
+        "text": "「母ちゃんの家は50万ドル。」"
+      },
+      {
+        "start": 63.133,
+        "end": 66.533,
+        "text": "「これは100万ドルだ、兄弟！」"
+      },
+      {
+        "start": 66.533,
+        "end": 68.633,
+        "text": "俺は「なるほどね。」"
+      },
+      {
+        "start": 68.633,
+        "end": 70.633,
+        "text": "優先順位、完全におかしいな。"
+      },
+      {
+        "start": 72.033,
+        "end": 74.3,
+        "text": "でも正直なのは評価するよ。"
+      },
+      {
+        "start": 74.833,
+        "end": 78.8,
+        "text": "人はどれだけ使ったかを自慢するけど"
+      },
+      {
+        "start": 78.8,
+        "end": 79.833,
+        "text": "アジア人は"
+      },
+      {
+        "start": 79.833,
+        "end": 81.033,
+        "text": "その逆。"
+      },
+      {
+        "start": 81.033,
+        "end": 82.733,
+        "text": "まったく逆のことをする。"
+      },
+      {
+        "start": 82.733,
+        "end": 86.566,
+        "text": "どれだけ安く済ませたかを自慢するんだ。"
+      },
+      {
+        "start": 87.033,
+        "end": 89.3,
+        "text": "節約こそが芸術だからね。"
+      },
+      {
+        "start": 89.833,
+        "end": 91.533,
+        "text": "定価なんて絶対払わない。"
+      },
+      {
+        "start": 91.533,
+        "end": 93.5,
+        "text": "俺の母さんみたいにさ。"
+      },
+      {
+        "start": 93.5,
+        "end": 95.066,
+        "text": "口癖は「いくらだと思う？」"
+      },
+      {
+        "start": 95.066,
+        "end": 97.733,
+        "text": "「いくらだと思う？」"
+      },
+      {
+        "start": 100.333,
+        "end": 102.1,
+        "text": "これが俺たちのやり方。"
+      },
+      {
+        "start": 104.433,
+        "end": 105.133,
+        "text": "君たち「いくらだと思う？」ゲームしないの？"
+      },
+      {
+        "start": 105.133,
+        "end": 108.8,
+        "text": "母さんが新しい物を持って帰ってくる、例えば時計。"
+      },
+      {
+        "start": 108.8,
+        "end": 110.8,
+        "text": "「ジミー、ジミー！」"
+      },
+      {
+        "start": 110.866,
+        "end": 112.5,
+        "text": "「いくらだと思う？」"
+      },
+      {
+        "start": 112.5,
+        "end": 114.3,
+        "text": "「いくらだと思う？」俺は「母さん…」"
+      },
+      {
+        "start": 114.3,
+        "end": 115.166,
+        "text": "分かんないよ。"
+      },
+      {
+        "start": 115.166,
+        "end": 116.633,
+        "text": "すごくいい時計だね。"
+      },
+      {
+        "start": 116.633,
+        "end": 119.8,
+        "text": "5千ドルぐらい？って言ったら「違う。」"
+      },
+      {
+        "start": 121.0,
+        "end": 122.6,
+        "text": "たった200ドルよ。"
+      },
+      {
+        "start": 124.333,
+        "end": 125.433,
+        "text": "ジミー、この家。"
+      },
+      {
+        "start": 125.433,
+        "end": 126.8,
+        "text": "この家ね。"
+      },
+      {
+        "start": 126.833,
+        "end": 128.066,
+        "text": "「いくらだと思う？」"
+      },
+      {
+        "start": 128.066,
+        "end": 129.533,
+        "text": "「いくらだと思う？」俺は「母さん…」"
+      },
+      {
+        "start": 129.533,
+        "end": 130.4,
+        "text": "分かんないよ。"
+      },
+      {
+        "start": 130.4,
+        "end": 133.966,
+        "text": "すごくいい家だね、100万ドルくらい？"
+      },
+      {
+        "start": 133.966,
+        "end": 136.0,
+        "text": "「違う、半額よ。」"
+      },
+      {
+        "start": 136.0,
+        "end": 137.2,
+        "text": "ここで人が死んでるの。"
+      },
+      {
+        "start": 144.333,
+        "end": 146.266,
+        "text": "このゲームのルールを知っていたら"
+      },
+      {
+        "start": 146.266,
+        "end": 147.4,
+        "text": "常に高めに言うんだ。"
+      },
+      {
+        "start": 147.4,
+        "end": 150.6,
+        "text": "そうすれば相手は気分よくなる。"
+      },
+      {
+        "start": 150.6,
+        "end": 151.6,
+        "text": "絶対に安く言いすぎるな。"
+      },
+      {
+        "start": 151.6,
+        "end": 155.466,
+        "text": "安く言い過ぎると、それはアジア人にとって最大の侮辱だ。"
+      },
+      {
+        "start": 155.9,
+        "end": 158.533,
+        "text": "ある日、母さんが新しい靴を買ってきた。"
+      },
+      {
+        "start": 158.533,
+        "end": 159.8,
+        "text": "俺は安く言い過ぎた。"
+      },
+      {
+        "start": 159.8,
+        "end": 162.266,
+        "text": "あんなに失望した母は初めて見たよ。"
+      },
+      {
+        "start": 163.7,
+        "end": 164.266,
+        "text": "「ジミー…」"
+      },
+      {
+        "start": 164.266,
+        "end": 165.066,
+        "text": "「あぁ…ジミー…」"
+      },
+      {
+        "start": 165.866,
+        "end": 167.433,
+        "text": "「いくらだと思う？」"
+      },
+      {
+        "start": 167.433,
+        "end": 168.3,
+        "text": "「いくらだと思う？」俺は「母さん…」"
+      },
+      {
+        "start": 168.3,
+        "end": 170.766,
+        "text": "分かんないよ…いい靴だね、200ドルくらい？"
+      },
+      {
+        "start": 170.766,
+        "end": 171.533,
+        "text": "「はぁ…」"
+      },
+      {
+        "start": 171.533,
+        "end": 172.333,
+        "text": "「ヨー…」"
+      },
+      {
+        "start": 179.3,
+        "end": 181.2,
+        "text": "お前、本当に靴のこと分かってるのか？"
+      },
+      {
+        "start": 182.133,
+        "end": 183.5,
+        "text": "これ500ドルだぞ！"
+      },
+      {
+        "start": 183.5,
+        "end": 185.466,
+        "text": "ジミー・チュウだぞ、いいか？！"
+      },
+      {
+        "start": 185.466,
+        "end": 189.133,
+        "text": "このジミーの方が、お前ジミーよりマシだ！"
+      },
+      {
+        "start": 189.133,
+        "end": 194.5,
+        "text": "これが俺たちの自慢の仕方だよ、みんな。"
+      }
+    ],
+    "KR": [
+      {
+        "start": 1.733,
+        "end": 3.733,
+        "text": "봐요, 우리는 정말 허영 가득한 사회에 살고 있어요."
+      },
+      {
+        "start": 3.733,
+        "end": 6.866,
+        "text": "다들 자기가 얼마나 대단한지 자랑하길 좋아하죠,"
+      },
+      {
+        "start": 6.866,
+        "end": 8.533,
+        "text": "얼마나 돈을 버는지 말이에요, 우리도"
+      },
+      {
+        "start": 8.533,
+        "end": 10.366,
+        "text": "다 자랑하죠, 다들 이래요."
+      },
+      {
+        "start": 10.366,
+        "end": 12.866,
+        "text": "다만 방법이 조금씩 다를 뿐이죠."
+      },
+      {
+        "start": 12.866,
+        "end": 14.7,
+        "text": "예를 들어 백인들은요,"
+      },
+      {
+        "start": 14.7,
+        "end": 18.1,
+        "text": "자기들이 얼마나 돈이 있는지는 절대 안 자랑하고"
+      },
+      {
+        "start": 18.133,
+        "end": 23.233,
+        "text": "대신 얼마나 삶이 비싼지만 자랑하죠, 막 “와~”"
+      },
+      {
+        "start": 23.266,
+        "end": 25.966,
+        "text": "조이가 사립학교에 들어갔대요."
+      },
+      {
+        "start": 25.966,
+        "end": 31.3,
+        "text": "너무 비싸고, 우리 집 리모델링도 예산 초과래요."
+      },
+      {
+        "start": 31.933,
+        "end": 32.533,
+        "text": "오..."
+      },
+      {
+        "start": 32.533,
+        "end": 37.533,
+        "text": "그리고 피지 여행에 쓴 돈, 상상도 못 할걸요."
+      },
+      {
+        "start": 37.533,
+        "end": 38.5,
+        "text": "난 그냥 “아, 그래요.”"
+      },
+      {
+        "start": 38.5,
+        "end": 40.3,
+        "text": "케이티, 당신 인생 잘 봤어요."
+      },
+      {
+        "start": 40.7,
+        "end": 43.0,
+        "text": "엄청 호화롭네요, 축하해요."
+      },
+      {
+        "start": 44.633,
+        "end": 46.066,
+        "text": "반면 흑인들은"
+      },
+      {
+        "start": 46.066,
+        "end": 47.4,
+        "text": "훨씬 더 직설적이에요."
+      },
+      {
+        "start": 47.4,
+        "end": 50.933,
+        "text": "그냥 얼마 썼는지 그대로 말해요."
+      },
+      {
+        "start": 51.3,
+        "end": 55.233,
+        "text": "내 흑인 친구들이나 래퍼들 보면"
+      },
+      {
+        "start": 55.233,
+        "end": 57.9,
+        "text": "“이 차 8만 달러야.”"
+      },
+      {
+        "start": 57.9,
+        "end": 63.133,
+        "text": "“엄마 집은 50만 달러.”"
+      },
+      {
+        "start": 63.133,
+        "end": 66.533,
+        "text": "“이건 백만 달러야, 친구!”"
+      },
+      {
+        "start": 66.533,
+        "end": 68.633,
+        "text": "난 그냥 “알았어.”"
+      },
+      {
+        "start": 68.633,
+        "end": 70.633,
+        "text": "넌 우선순위가 확실히 이상해."
+      },
+      {
+        "start": 72.033,
+        "end": 74.3,
+        "text": "그래도 솔직한 건 인정해야죠."
+      },
+      {
+        "start": 74.833,
+        "end": 78.8,
+        "text": "사람들은 얼마 썼는지 자랑하길 좋아하는데"
+      },
+      {
+        "start": 78.8,
+        "end": 79.833,
+        "text": "아시아 사람들은"
+      },
+      {
+        "start": 79.833,
+        "end": 81.033,
+        "text": "정반대예요."
+      },
+      {
+        "start": 81.033,
+        "end": 82.733,
+        "text": "완전히 반대로 하죠."
+      },
+      {
+        "start": 82.733,
+        "end": 86.566,
+        "text": "얼마나 적게 썼는지를 자랑해요."
+      },
+      {
+        "start": 87.033,
+        "end": 89.3,
+        "text": "절약이 곧 예술이거든요."
+      },
+      {
+        "start": 89.833,
+        "end": 91.533,
+        "text": "우린 절대 정가 안 내요."
+      },
+      {
+        "start": 91.533,
+        "end": 93.5,
+        "text": "우리 엄마 같은 사람 말이죠."
+      },
+      {
+        "start": 93.5,
+        "end": 95.066,
+        "text": "엄마의 유행어는 항상 “얼마게?”"
+      },
+      {
+        "start": 95.066,
+        "end": 97.733,
+        "text": "“얼마게?”"
+      },
+      {
+        "start": 100.333,
+        "end": 102.1,
+        "text": "이게 바로 우리 스타일이죠."
+      },
+      {
+        "start": 104.433,
+        "end": 105.133,
+        "text": "여러분은 “얼마게?” 게임 안 해요?"
+      },
+      {
+        "start": 105.133,
+        "end": 108.8,
+        "text": "엄마가 새 물건을 들고 와요, 예를 들면 시계."
+      },
+      {
+        "start": 108.8,
+        "end": 110.8,
+        "text": "그러면서 “지미, 지미!”"
+      },
+      {
+        "start": 110.866,
+        "end": 112.5,
+        "text": "“얼마게?”"
+      },
+      {
+        "start": 112.5,
+        "end": 114.3,
+        "text": "“얼마게?” 난 “엄마…”"
+      },
+      {
+        "start": 114.3,
+        "end": 115.166,
+        "text": "모르겠어요."
+      },
+      {
+        "start": 115.166,
+        "end": 116.633,
+        "text": "시계 진짜 좋아 보이네요."
+      },
+      {
+        "start": 116.633,
+        "end": 119.8,
+        "text": "한 5천 달러요? 그랬더니 “아니야.”"
+      },
+      {
+        "start": 121.0,
+        "end": 122.6,
+        "text": "고작 200달러야."
+      },
+      {
+        "start": 124.333,
+        "end": 125.433,
+        "text": "지미, 우리 집."
+      },
+      {
+        "start": 125.433,
+        "end": 126.8,
+        "text": "이 집 말이야."
+      },
+      {
+        "start": 126.833,
+        "end": 128.066,
+        "text": "“얼마게?”"
+      },
+      {
+        "start": 128.066,
+        "end": 129.533,
+        "text": "“얼마게?” 난 “엄마…”"
+      },
+      {
+        "start": 129.533,
+        "end": 130.4,
+        "text": "모르겠어요."
+      },
+      {
+        "start": 130.4,
+        "end": 133.966,
+        "text": "집 너무 좋은데, 백만 달러쯤?"
+      },
+      {
+        "start": 133.966,
+        "end": 136.0,
+        "text": "엄마가 “아니, 절반 가격이야.”"
+      },
+      {
+        "start": 136.0,
+        "end": 137.2,
+        "text": "여기서 사람 죽었거든."
+      },
+      {
+        "start": 144.333,
+        "end": 146.266,
+        "text": "이 게임의 룰을 안다면"
+      },
+      {
+        "start": 146.266,
+        "end": 147.4,
+        "text": "항상 높게 불러야 해요."
+      },
+      {
+        "start": 147.4,
+        "end": 150.6,
+        "text": "그래야 상대가 기분 좋아하죠."
+      },
+      {
+        "start": 150.6,
+        "end": 151.6,
+        "text": "절대 너무 낮게 부르면 안 돼요."
+      },
+      {
+        "start": 151.6,
+        "end": 155.466,
+        "text": "너무 낮게 부르면 그건 아시아인에겐 최악의 모욕이에요."
+      },
+      {
+        "start": 155.9,
+        "end": 158.533,
+        "text": "한번은 엄마가 새 신발을 들고 왔어요."
+      },
+      {
+        "start": 158.533,
+        "end": 159.8,
+        "text": "내가 너무 낮게 불렀죠."
+      },
+      {
+        "start": 159.8,
+        "end": 162.266,
+        "text": "그렇게 실망한 엄마는 처음 봤어요."
+      },
+      {
+        "start": 163.7,
+        "end": 164.266,
+        "text": "엄마가 말하길 “지미…”"
+      },
+      {
+        "start": 164.266,
+        "end": 165.066,
+        "text": "“아… 지미…”"
+      },
+      {
+        "start": 165.866,
+        "end": 167.433,
+        "text": "“얼마게?”"
+      },
+      {
+        "start": 167.433,
+        "end": 168.3,
+        "text": "“얼마게?” 난 “엄마…”"
+      },
+      {
+        "start": 168.3,
+        "end": 170.766,
+        "text": "모르겠어요… 신발 좋아 보여요, 200달러?"
+      },
+      {
+        "start": 170.766,
+        "end": 171.533,
+        "text": "엄마가 “어…”"
+      },
+      {
+        "start": 171.533,
+        "end": 172.333,
+        "text": "“요…”"
+      },
+      {
+        "start": 179.3,
+        "end": 181.2,
+        "text": "너 신발에 대해 아는 게 있긴 하니?"
+      },
+      {
+        "start": 182.133,
+        "end": 183.5,
+        "text": "이거 500달러짜리야!"
+      },
+      {
+        "start": 183.5,
+        "end": 185.466,
+        "text": "지미 추야, 알겠어?!"
+      },
+      {
+        "start": 185.466,
+        "end": 189.133,
+        "text": "이 지미가 너, 지미보다 훨씬 낫다!"
+      },
+      {
+        "start": 189.133,
+        "end": 194.5,
+        "text": "이게 우리가 자랑하는 방식이야, 여러분."
+      }
+    ],
+    "LAO": [
+      {
+        "start": 1.733,
+        "end": 3.733,
+        "text": "ເຫັນບໍ ພວກເຮົາດຳລົງຊີວິດໃນສັງຄົມທີ່ຟຸ່ມເຟືອຍຫຼາຍ"
+      },
+      {
+        "start": 3.733,
+        "end": 6.866,
+        "text": "ທຸກຄົນມັກອວດວ່າຕົນເອງມີຫຍັງແຄ່ໃດ"
+      },
+      {
+        "start": 6.866,
+        "end": 8.533,
+        "text": "ວ່າພວກເຂົາຫາເງິນໄດ້ເທົ່າໃດ"
+      },
+      {
+        "start": 8.533,
+        "end": 10.366,
+        "text": "ພວກເຮົາກໍອວດທຸກຄົນ"
+      },
+      {
+        "start": 10.366,
+        "end": 12.866,
+        "text": "ແຕ່ແຕ່ລະຄົນອວດບໍ່ແບບກັນ"
+      },
+      {
+        "start": 12.866,
+        "end": 14.7,
+        "text": "ເຊັ່ນຄົນຜິວຂາວ"
+      },
+      {
+        "start": 14.7,
+        "end": 18.1,
+        "text": "ພວກເຂົາບໍ່ເຄີຍອວດວ່າມີເງິນເທົ່າໃດ"
+      },
+      {
+        "start": 18.133,
+        "end": 23.233,
+        "text": "ແຕ່ມັກອວດວ່າຊີວິດຂອງເຂົາແພງປານໃດ"
+      },
+      {
+        "start": 23.266,
+        "end": 25.966,
+        "text": "Joey ຫາກໍໄປຮຽນໂຮງຮຽນເອກະຊົນ"
+      },
+      {
+        "start": 25.966,
+        "end": 31.3,
+        "text": "ມັນແພງຫຼາຍ ແລະການສ້ອມແປງບ້ານກໍເກີນງົບ"
+      },
+      {
+        "start": 31.933,
+        "end": 32.533,
+        "text": "ໂອ້..."
+      },
+      {
+        "start": 32.533,
+        "end": 37.533,
+        "text": "ແລະເຈົ້າບໍ່ເຊື່ອວ່າພວກເຮົາໃຊ້ເງິນໄປທ່ຽວຟີຈິຫຼາຍປານໃດ"
+      },
+      {
+        "start": 37.533,
+        "end": 38.5,
+        "text": "ຂ້ອຍກໍແບບ ໂອເຄ"
+      },
+      {
+        "start": 38.5,
+        "end": 40.3,
+        "text": "Katie ຂ້ອຍເຫັນຊີວິດເຈົ້າແລ້ວ"
+      },
+      {
+        "start": 40.3,
+        "end": 40.7,
+        "text": "16\n00:00:40,700 --> 00:00:43,000\nມັນຫຼູຫຼາ ດີແລ້ວສຳລັບເຈົ້າ"
+      },
+      {
+        "start": 44.633,
+        "end": 46.066,
+        "text": "ສ່ວນຄົນຜິວດຳ"
+      },
+      {
+        "start": 46.066,
+        "end": 47.4,
+        "text": "ຈະຊື່ສັດກົງໄປກົງມາກວ່າ"
+      },
+      {
+        "start": 47.4,
+        "end": 50.933,
+        "text": "ພວກເຂົາບອກຊັດເຈນວ່າໃຊ້ເງິນເທົ່າໃດ"
+      },
+      {
+        "start": 50.933,
+        "end": 51.3,
+        "text": "21\n00:00:51,300 --> 00:00:55,233\nເບິ່ງເພື່ອນຄົນຜິວດຳຂອງຂ້ອຍ ຫຼືພວກແຣັບເປີ"
+      },
+      {
+        "start": 55.233,
+        "end": 57.9,
+        "text": "ພວກເຂົາອວດວ່າ ລົດນີ້ແປດໝື່ນ"
+      },
+      {
+        "start": 57.9,
+        "end": 63.133,
+        "text": "ບ້ານແມ່ຂ້ອຍຫ້າແສນ"
+      },
+      {
+        "start": 63.133,
+        "end": 66.533,
+        "text": "ອັນນີ້ລ້ານໂດລາເດີ້"
+      },
+      {
+        "start": 66.533,
+        "end": 68.633,
+        "text": "ຂ້ອຍກໍແບບ ໂອເຄ"
+      },
+      {
+        "start": 68.633,
+        "end": 70.633,
+        "text": "ເຈົ້າຈັດລຳດັບຊີວິດຍັງບໍ່ຖືກ"
+      },
+      {
+        "start": 72.033,
+        "end": 74.3,
+        "text": "ແຕ່ຂ້ອຍຊົມຄວາມຈິງໃຈຂອງເຈົ້າ"
+      },
+      {
+        "start": 74.833,
+        "end": 78.8,
+        "text": "ຄົນມັກອວດວ່າໃຊ້ເງິນໄປເທົ່າໃດ"
+      },
+      {
+        "start": 78.8,
+        "end": 79.833,
+        "text": "ສ່ວນຄົນອາຊຽນ"
+      },
+      {
+        "start": 79.833,
+        "end": 81.033,
+        "text": "ກັບກັນ"
+      },
+      {
+        "start": 81.033,
+        "end": 82.733,
+        "text": "ພວກເຮົາເຮັດຕົງກັນຂ້າມ"
+      },
+      {
+        "start": 82.733,
+        "end": 86.566,
+        "text": "ພວກເຮົາຊອກຫາທາງອວດວ່າໃຊ້ເງິນໜ້ອຍປານໃດ"
+      },
+      {
+        "start": 87.033,
+        "end": 89.3,
+        "text": "ເພາະສິນລະປະຢູ່ທີ່ການປະຢັດ"
+      },
+      {
+        "start": 89.833,
+        "end": 91.533,
+        "text": "ບໍ່ເຄີຍຈ່າຍເຕັມລາຄາ"
+      },
+      {
+        "start": 91.533,
+        "end": 93.5,
+        "text": "ເຊັ່ນແມ່ຂອຍ"
+      },
+      {
+        "start": 93.5,
+        "end": 95.066,
+        "text": "ປະໂຫຍກທີ່ນາງເວົ້າປະຈຳແມ່ນ: ເດົາເບິ່ງເທົ່າໃດ"
+      },
+      {
+        "start": 95.066,
+        "end": 97.733,
+        "text": "ເດົາເບິ່ງເທົ່າໃດ"
+      },
+      {
+        "start": 100.333,
+        "end": 102.1,
+        "text": "ນີ້ແຫຼະຄົນຂອງເຮົາ"
+      },
+      {
+        "start": 104.433,
+        "end": 105.133,
+        "text": "ພວກເຈົ້າບໍ່ຫຼິ້ນເກມເດົາລາຄາບໍ?"
+      },
+      {
+        "start": 105.133,
+        "end": 108.8,
+        "text": "ແມ່ຂອຍກັບມາພ້ອມຂອງໃໝ່ເຊັ່ນນາລິກາ"
+      },
+      {
+        "start": 108.8,
+        "end": 110.8,
+        "text": "ນາງເວົ້າວ່າ Jimmy Jimmy"
+      },
+      {
+        "start": 110.866,
+        "end": 112.5,
+        "text": "ເດົາເບິ່ງເທົ່າໃດ"
+      },
+      {
+        "start": 112.5,
+        "end": 114.3,
+        "text": "ເດົາເບິ່ງເທົ່າໃດ ຂ້ອຍກໍແບບ ແມ່..."
+      },
+      {
+        "start": 114.3,
+        "end": 115.166,
+        "text": "ຂ້ອຍບໍ່ຮູ້"
+      },
+      {
+        "start": 115.166,
+        "end": 116.633,
+        "text": "ມັນເປັນນາລິກາທີ່ງາມຫຼາຍ"
+      },
+      {
+        "start": 116.633,
+        "end": 119.8,
+        "text": "ປະມານຫ້າພັນໂດລາ ແລະນາງກໍເວົ້າວ່າ ບໍ່"
+      },
+      {
+        "start": 121.0,
+        "end": 122.6,
+        "text": "ພຽງແຕ່ສອງຮ້ອຍໂດລາ"
+      },
+      {
+        "start": 124.333,
+        "end": 125.433,
+        "text": "Jimmy ບ້ານແມ່"
+      },
+      {
+        "start": 125.433,
+        "end": 126.8,
+        "text": "ບ້ານນີ້ນີ້"
+      },
+      {
+        "start": 126.833,
+        "end": 128.066,
+        "text": "ເດົາເບິ່ງເທົ່າໃດ"
+      },
+      {
+        "start": 128.066,
+        "end": 129.533,
+        "text": "ເດົາເບິ່ງເທົ່າໃດ ແມ່..."
+      },
+      {
+        "start": 129.533,
+        "end": 130.4,
+        "text": "ຂ້ອຍບໍ່ຮູ້"
+      },
+      {
+        "start": 130.4,
+        "end": 133.966,
+        "text": "ບ້ານແມ່ງາມຫຼາຍ ຄົງປະມານຫນຶ່ງລ້ານໂດລາ"
+      },
+      {
+        "start": 133.966,
+        "end": 136.0,
+        "text": "ນາງເວົ້າວ່າ ບໍ່ ມັນລາຄາຄິ່ງໜຶ່ງ"
+      },
+      {
+        "start": 136.0,
+        "end": 137.2,
+        "text": "ເພາະມີຄົນຕາຍໃນນັ້ນ"
+      },
+      {
+        "start": 144.333,
+        "end": 146.266,
+        "text": "ຖ້າເຈົ້າຮູ້ກົດຂອງເກມນີ້"
+      },
+      {
+        "start": 146.266,
+        "end": 147.4,
+        "text": "ກໍຕ້ອງເດົາໃຫ້ສູງເຂົ້າໄວ້"
+      },
+      {
+        "start": 147.4,
+        "end": 150.6,
+        "text": "ເພື່ອໃຫ້ອີກຝ່າຍຮູ້ສຶກດີກັບຂອງທີ່ຊື້"
+      },
+      {
+        "start": 150.6,
+        "end": 151.6,
+        "text": "ຢ່າເດົາຕ່ຳເກີນໄປ"
+      },
+      {
+        "start": 151.6,
+        "end": 155.466,
+        "text": "ຖ້າເດົາຕ່ຳໄປນັ້ນ ແມ່ນການດູຖູກຢ່າງໜັກສຳລັບຄົນອາຊຽນ"
+      },
+      {
+        "start": 155.9,
+        "end": 158.533,
+        "text": "ມື້ໜຶ່ງແມ່ຂອຍກັບມາພ້ອມເກີບໃໝ່"
+      },
+      {
+        "start": 158.533,
+        "end": 159.8,
+        "text": "ຂ້ອຍເດົາຕ່ຳໄປ"
+      },
+      {
+        "start": 159.8,
+        "end": 162.266,
+        "text": "ບໍ່ເຄີຍເຫັນນາງຜິດຫວັງຂະໜາດນີ້"
+      },
+      {
+        "start": 163.7,
+        "end": 164.266,
+        "text": "ນາງເວົ້າວ່າ Jimmy"
+      },
+      {
+        "start": 164.266,
+        "end": 165.066,
+        "text": "Ah Jimmy Ah"
+      },
+      {
+        "start": 165.866,
+        "end": 167.433,
+        "text": "ເດົາເບິ່ງເທົ່າໃດ"
+      },
+      {
+        "start": 167.433,
+        "end": 168.3,
+        "text": "ເດົາເບິ່ງເທົ່າໃດ ແມ່..."
+      },
+      {
+        "start": 168.3,
+        "end": 170.766,
+        "text": "ຂ້ອຍບໍ່ຮູ້ ເກີບງາມດີ ປະມານສອງຮ້ອຍໂດລາ"
+      },
+      {
+        "start": 170.766,
+        "end": 171.533,
+        "text": "ນາງກໍເວົ້າວ່າ ໂອ້..."
+      },
+      {
+        "start": 171.533,
+        "end": 172.333,
+        "text": "ໂຢ..."
+      },
+      {
+        "start": 179.3,
+        "end": 181.2,
+        "text": "ເຈົ້າຮູ້ຫຍັງເລີຍກ່ຽວກັບເກີບບໍ?"
+      },
+      {
+        "start": 182.133,
+        "end": 183.5,
+        "text": "ນີ້ແມ່ນເກີບຫ້າຮ້ອຍໂດລາ"
+      },
+      {
+        "start": 183.5,
+        "end": 185.466,
+        "text": "Jimmy Choo ເດີ້ ໂອເຄບໍ?!"
+      },
+      {
+        "start": 185.466,
+        "end": 189.133,
+        "text": "Jimmy ຄູ່ນີ້ ດີກວ່າ Jimmy ຂອງເຈົ້າອີກ!"
+      },
+      {
+        "start": 189.133,
+        "end": 194.5,
+        "text": "ນີ້ແຫຼະວິທີອວດຂອງພວກເຮົາ"
+      }
+    ],
+    "MY": [
+      {
+        "start": 1.733,
+        "end": 3.733,
+        "text": "Tengoklah, kita hidup dalam masyarakat yang sangat cetek."
+      },
+      {
+        "start": 3.733,
+        "end": 6.866,
+        "text": "Semua orang suka bermegah dengan apa yang mereka ada,"
+      },
+      {
+        "start": 6.866,
+        "end": 8.533,
+        "text": "berapa banyak duit yang mereka buat, kita pun"
+      },
+      {
+        "start": 8.533,
+        "end": 10.366,
+        "text": "semua bermegah, semua bersalah."
+      },
+      {
+        "start": 10.366,
+        "end": 12.866,
+        "text": "Cuma cara kita berbeza-beza."
+      },
+      {
+        "start": 12.866,
+        "end": 14.7,
+        "text": "Contohnya orang putih,"
+      },
+      {
+        "start": 14.7,
+        "end": 18.1,
+        "text": "mereka tak pernah bermegah tentang berapa duit mereka ada,"
+      },
+      {
+        "start": 18.133,
+        "end": 23.233,
+        "text": "mereka bermegah tentang betapa mahalnya gaya hidup mereka."
+      },
+      {
+        "start": 23.266,
+        "end": 25.966,
+        "text": "Joey baru masuk sekolah swasta."
+      },
+      {
+        "start": 25.966,
+        "end": 31.3,
+        "text": "Sangat mahal, dan renovasi rumah kami pun terlebih bajet."
+      },
+      {
+        "start": 31.933,
+        "end": 32.533,
+        "text": "Oh..."
+      },
+      {
+        "start": 32.533,
+        "end": 37.533,
+        "text": "Dan kau tak akan percaya berapa banyak yang kami habiskan untuk ke Fiji."
+      },
+      {
+        "start": 37.533,
+        "end": 38.5,
+        "text": "Saya pun macam, baiklah."
+      },
+      {
+        "start": 38.5,
+        "end": 40.3,
+        "text": "Katie, saya nampak hidup awak."
+      },
+      {
+        "start": 40.7,
+        "end": 43.0,
+        "text": "Memang mewah, tahniah la."
+      },
+      {
+        "start": 44.633,
+        "end": 46.066,
+        "text": "Tapi orang kulit hitam pula,"
+      },
+      {
+        "start": 46.066,
+        "end": 47.4,
+        "text": "mereka lebih terus terang."
+      },
+      {
+        "start": 47.4,
+        "end": 50.933,
+        "text": "Mereka beritahu berapa yang mereka belanja."
+      },
+      {
+        "start": 51.3,
+        "end": 55.233,
+        "text": "Tengok kawan-kawan kulit hitam saya atau rapper,"
+      },
+      {
+        "start": 55.233,
+        "end": 57.9,
+        "text": "mereka kata: kereta ini 80 ribu dolar,"
+      },
+      {
+        "start": 57.9,
+        "end": 63.133,
+        "text": "rumah mak saya 500 ribu,"
+      },
+      {
+        "start": 63.133,
+        "end": 66.533,
+        "text": "yang ni sejuta dolar, bro!"
+      },
+      {
+        "start": 66.533,
+        "end": 68.633,
+        "text": "Saya macam, ok."
+      },
+      {
+        "start": 68.633,
+        "end": 70.633,
+        "text": "Jelas sekali keutamaan kau pelik."
+      },
+      {
+        "start": 72.033,
+        "end": 74.3,
+        "text": "Tapi saya hargai kejujuran tu."
+      },
+      {
+        "start": 74.833,
+        "end": 78.8,
+        "text": "Orang suka bermegah dengan jumlah yang mereka belanja."
+      },
+      {
+        "start": 78.8,
+        "end": 79.833,
+        "text": "Orang Asia pula,"
+      },
+      {
+        "start": 79.833,
+        "end": 81.033,
+        "text": "sebaliknya."
+      },
+      {
+        "start": 81.033,
+        "end": 82.733,
+        "text": "Kami buat yang bertentangan."
+      },
+      {
+        "start": 82.733,
+        "end": 86.566,
+        "text": "Kami suka bermegah sebab belanja sikit."
+      },
+      {
+        "start": 87.033,
+        "end": 89.3,
+        "text": "Sebab seni itu ialah berjimat."
+      },
+      {
+        "start": 89.833,
+        "end": 91.533,
+        "text": "Kami tak pernah bayar harga penuh."
+      },
+      {
+        "start": 91.533,
+        "end": 93.5,
+        "text": "Macam mak saya."
+      },
+      {
+        "start": 93.5,
+        "end": 95.066,
+        "text": "Ayat kegemarannya: \"Cuba teka berapa?\""
+      },
+      {
+        "start": 95.066,
+        "end": 97.733,
+        "text": "\"Cuba teka berapa?\""
+      },
+      {
+        "start": 100.333,
+        "end": 102.1,
+        "text": "Inilah orang kita."
+      },
+      {
+        "start": 104.433,
+        "end": 105.133,
+        "text": "Kamu tak main permainan \"teka harga\" ke?"
+      },
+      {
+        "start": 105.133,
+        "end": 108.8,
+        "text": "Mak saya balik dengan barang baru, contohnya jam."
+      },
+      {
+        "start": 108.8,
+        "end": 110.8,
+        "text": "Dia kata: Jimmy! Jimmy!"
+      },
+      {
+        "start": 110.866,
+        "end": 112.5,
+        "text": "\"Cuba teka berapa?\""
+      },
+      {
+        "start": 112.5,
+        "end": 114.3,
+        "text": "\"Cuba teka berapa?\" Saya pun, mak..."
+      },
+      {
+        "start": 114.3,
+        "end": 115.166,
+        "text": "Saya tak tahu."
+      },
+      {
+        "start": 115.166,
+        "end": 116.633,
+        "text": "Jam ni memang cantik."
+      },
+      {
+        "start": 116.633,
+        "end": 119.8,
+        "text": "Dalam 5 ribu dolar? Dia jawab, tak."
+      },
+      {
+        "start": 121.0,
+        "end": 122.6,
+        "text": "Cuma 200 dolar sahaja."
+      },
+      {
+        "start": 124.333,
+        "end": 125.433,
+        "text": "Jimmy, rumah mak."
+      },
+      {
+        "start": 125.433,
+        "end": 126.8,
+        "text": "Rumah ni."
+      },
+      {
+        "start": 126.833,
+        "end": 128.066,
+        "text": "\"Cuba teka berapa?\""
+      },
+      {
+        "start": 128.066,
+        "end": 129.533,
+        "text": "\"Cuba teka berapa?\" Saya: mak..."
+      },
+      {
+        "start": 129.533,
+        "end": 130.4,
+        "text": "Saya tak tahu."
+      },
+      {
+        "start": 130.4,
+        "end": 133.966,
+        "text": "Rumah ni cantik, sejuta dolar?"
+      },
+      {
+        "start": 133.966,
+        "end": 136.0,
+        "text": "Dia kata: tak, separuh harga,"
+      },
+      {
+        "start": 136.0,
+        "end": 137.2,
+        "text": "sebab ada orang mati dalam tu."
+      },
+      {
+        "start": 144.333,
+        "end": 146.266,
+        "text": "Kalau kau tahu peraturan permainan ni,"
+      },
+      {
+        "start": 146.266,
+        "end": 147.4,
+        "text": "kau kena teka tinggi-tinggi,"
+      },
+      {
+        "start": 147.4,
+        "end": 150.6,
+        "text": "supaya orang tu rasa bangga dengan pembelian dia."
+      },
+      {
+        "start": 150.6,
+        "end": 151.6,
+        "text": "Jangan sesekali teka terlalu rendah."
+      },
+      {
+        "start": 151.6,
+        "end": 155.466,
+        "text": "Kalau terlalu rendah, itu penghinaan paling besar bagi orang Asia."
+      },
+      {
+        "start": 155.9,
+        "end": 158.533,
+        "text": "Suatu hari, mak saya beli kasut baru."
+      },
+      {
+        "start": 158.533,
+        "end": 159.8,
+        "text": "Saya teka terlalu rendah."
+      },
+      {
+        "start": 159.8,
+        "end": 162.266,
+        "text": "Saya tak pernah nampak dia kecewa seteruk itu."
+      },
+      {
+        "start": 163.7,
+        "end": 164.266,
+        "text": "Dia kata: Jimmy..."
+      },
+      {
+        "start": 164.266,
+        "end": 165.066,
+        "text": "Ah... Jimmy..."
+      },
+      {
+        "start": 165.866,
+        "end": 167.433,
+        "text": "\"Cuba teka berapa?\""
+      },
+      {
+        "start": 167.433,
+        "end": 168.3,
+        "text": "\"Cuba teka berapa?\" Saya: mak..."
+      },
+      {
+        "start": 168.3,
+        "end": 170.766,
+        "text": "Saya tak tahu... kasut cantik, 200 dolar?"
+      },
+      {
+        "start": 170.766,
+        "end": 171.533,
+        "text": "Dia pun: oh..."
+      },
+      {
+        "start": 171.533,
+        "end": 172.333,
+        "text": "Yo..."
+      },
+      {
+        "start": 179.3,
+        "end": 181.2,
+        "text": "Kau tahu tak pasal kasut ke?"
+      },
+      {
+        "start": 182.133,
+        "end": 183.5,
+        "text": "Ini kasut 500 dolar!"
+      },
+      {
+        "start": 183.5,
+        "end": 185.466,
+        "text": "Ini Jimmy Choo, faham?!"
+      },
+      {
+        "start": 185.466,
+        "end": 189.133,
+        "text": "Jimmy yang ni lagi bagus daripada kau, Jimmy!"
+      },
+      {
+        "start": 189.133,
+        "end": 194.5,
+        "text": "Inilah cara kami bermegah, semua."
+      }
+    ],
+    "RU": [
+      {
+        "start": 1.733,
+        "end": 3.733,
+        "text": "Смотрите, мы живём в очень поверхностном обществе."
+      },
+      {
+        "start": 3.733,
+        "end": 6.866,
+        "text": "Все обожают хвастаться тем, сколько у них всего,"
+      },
+      {
+        "start": 6.866,
+        "end": 8.533,
+        "text": "сколько денег они зарабатывают, мы"
+      },
+      {
+        "start": 8.533,
+        "end": 10.366,
+        "text": "все хвастаемся, все в этом виноваты."
+      },
+      {
+        "start": 10.366,
+        "end": 12.866,
+        "text": "Просто каждый делает это по-своему."
+      },
+      {
+        "start": 12.866,
+        "end": 14.7,
+        "text": "Например, белые люди."
+      },
+      {
+        "start": 14.7,
+        "end": 18.1,
+        "text": "Они никогда не хвастаются тем, сколько у них денег,"
+      },
+      {
+        "start": 18.133,
+        "end": 23.233,
+        "text": "они хвастаются тем, насколько дорогая у них жизнь, типа: о-о!"
+      },
+      {
+        "start": 23.266,
+        "end": 25.966,
+        "text": "Джоуи только что пошёл в частную школу."
+      },
+      {
+        "start": 25.966,
+        "end": 31.3,
+        "text": "Это так дорого, а наш ремонт вообще вышел за бюджет."
+      },
+      {
+        "start": 31.933,
+        "end": 32.533,
+        "text": "Ох..."
+      },
+      {
+        "start": 32.533,
+        "end": 37.533,
+        "text": "И вы не поверите, сколько денег мы потратили на поездку на Фиджи."
+      },
+      {
+        "start": 37.533,
+        "end": 38.5,
+        "text": "Я такой: ладно."
+      },
+      {
+        "start": 38.5,
+        "end": 40.3,
+        "text": "Кэти, я вижу твою жизнь, окей."
+      },
+      {
+        "start": 40.7,
+        "end": 43.0,
+        "text": "Она роскошная, молодец, поздравляю."
+      },
+      {
+        "start": 44.633,
+        "end": 46.066,
+        "text": "А вот темнокожие,"
+      },
+      {
+        "start": 46.066,
+        "end": 47.4,
+        "text": "они куда более прямолинейные."
+      },
+      {
+        "start": 47.4,
+        "end": 50.933,
+        "text": "Они прямо говорят, сколько денег потратили."
+      },
+      {
+        "start": 51.3,
+        "end": 55.233,
+        "text": "Посмотрите на моих темнокожих друзей или рэперов,"
+      },
+      {
+        "start": 55.233,
+        "end": 57.9,
+        "text": "они такие: эта машина — восемьдесят тысяч,"
+      },
+      {
+        "start": 57.9,
+        "end": 63.133,
+        "text": "дом моей мамы — пятьсот тысяч,"
+      },
+      {
+        "start": 63.133,
+        "end": 66.533,
+        "text": "а вот это — миллион долларов, чувак!"
+      },
+      {
+        "start": 66.533,
+        "end": 68.633,
+        "text": "Я такой: окей."
+      },
+      {
+        "start": 68.633,
+        "end": 70.633,
+        "text": "Очевидно, у тебя с приоритетами не всё в порядке."
+      },
+      {
+        "start": 72.033,
+        "end": 74.3,
+        "text": "Но я ценю эту честность."
+      },
+      {
+        "start": 74.833,
+        "end": 78.8,
+        "text": "Люди любят хвастаться тем, сколько они потратили."
+      },
+      {
+        "start": 78.8,
+        "end": 79.833,
+        "text": "А азиаты,"
+      },
+      {
+        "start": 79.833,
+        "end": 81.033,
+        "text": "наоборот,"
+      },
+      {
+        "start": 81.033,
+        "end": 82.733,
+        "text": "делают ровно противоположное."
+      },
+      {
+        "start": 82.733,
+        "end": 86.566,
+        "text": "Мы любим хвастаться тем, как мало мы потратили."
+      },
+      {
+        "start": 87.033,
+        "end": 89.3,
+        "text": "Потому что искусство — в экономии."
+      },
+      {
+        "start": 89.833,
+        "end": 91.533,
+        "text": "Ты никогда не платишь полную цену."
+      },
+      {
+        "start": 91.533,
+        "end": 93.5,
+        "text": "Вот как моя мама."
+      },
+      {
+        "start": 93.5,
+        "end": 95.066,
+        "text": "Её любимая фраза — «Угадай сколько»."
+      },
+      {
+        "start": 95.066,
+        "end": 97.733,
+        "text": "Угадай сколько."
+      },
+      {
+        "start": 100.333,
+        "end": 102.1,
+        "text": "Вот наши люди."
+      },
+      {
+        "start": 104.433,
+        "end": 105.133,
+        "text": "Вы что, не играете в «Угадай сколько»?"
+      },
+      {
+        "start": 105.133,
+        "end": 108.8,
+        "text": "Моя мама приходит домой с чем-то новым, например с часами,"
+      },
+      {
+        "start": 108.8,
+        "end": 110.8,
+        "text": "и говорит: «Джимми, Джимми!»"
+      },
+      {
+        "start": 110.866,
+        "end": 112.5,
+        "text": "Угадай сколько!"
+      },
+      {
+        "start": 112.5,
+        "end": 114.3,
+        "text": "Угадай сколько! Я такой: мама..."
+      },
+      {
+        "start": 114.3,
+        "end": 115.166,
+        "text": "Я не знаю."
+      },
+      {
+        "start": 115.166,
+        "end": 116.633,
+        "text": "Очень красивые часы."
+      },
+      {
+        "start": 116.633,
+        "end": 119.8,
+        "text": "Ну, тысяч пять долларов? А она такая: нет."
+      },
+      {
+        "start": 121.0,
+        "end": 122.6,
+        "text": "Всего двести долларов!"
+      },
+      {
+        "start": 124.333,
+        "end": 125.433,
+        "text": "Джимми, мой дом."
+      },
+      {
+        "start": 125.433,
+        "end": 126.8,
+        "text": "Этот дом."
+      },
+      {
+        "start": 126.833,
+        "end": 128.066,
+        "text": "Угадай сколько!"
+      },
+      {
+        "start": 128.066,
+        "end": 129.533,
+        "text": "Угадай сколько! Я такой: мама..."
+      },
+      {
+        "start": 129.533,
+        "end": 130.4,
+        "text": "Я не знаю."
+      },
+      {
+        "start": 130.4,
+        "end": 133.966,
+        "text": "Дом очень красивый, ну миллион долларов?"
+      },
+      {
+        "start": 133.966,
+        "end": 136.0,
+        "text": "А она: нет, он вдвое дешевле —"
+      },
+      {
+        "start": 136.0,
+        "end": 137.2,
+        "text": "в нём кто-то умер."
+      },
+      {
+        "start": 144.333,
+        "end": 146.266,
+        "text": "И если ты знаешь правила игры,"
+      },
+      {
+        "start": 146.266,
+        "end": 147.4,
+        "text": "ты всегда угадываешь выше,"
+      },
+      {
+        "start": 147.4,
+        "end": 150.6,
+        "text": "чтобы человек почувствовал себя хорошо из-за покупки."
+      },
+      {
+        "start": 150.6,
+        "end": 151.6,
+        "text": "Никогда не угадывай слишком низко."
+      },
+      {
+        "start": 151.6,
+        "end": 155.466,
+        "text": "Если угадаешь слишком мало — это худшее оскорбление для азиата."
+      },
+      {
+        "start": 155.9,
+        "end": 158.533,
+        "text": "Однажды мама пришла домой с новыми туфлями."
+      },
+      {
+        "start": 158.533,
+        "end": 159.8,
+        "text": "Я угадал слишком мало."
+      },
+      {
+        "start": 159.8,
+        "end": 162.266,
+        "text": "Я никогда не видел её такой разочарованной."
+      },
+      {
+        "start": 163.7,
+        "end": 164.266,
+        "text": "Она такая: Джимми..."
+      },
+      {
+        "start": 164.266,
+        "end": 165.066,
+        "text": "Ах, Джимми..."
+      },
+      {
+        "start": 165.866,
+        "end": 167.433,
+        "text": "Угадай сколько!"
+      },
+      {
+        "start": 167.433,
+        "end": 168.3,
+        "text": "Угадай сколько! Я такой: мама..."
+      },
+      {
+        "start": 168.3,
+        "end": 170.766,
+        "text": "Ну, не знаю... красивые туфли, долларов двести?"
+      },
+      {
+        "start": 170.766,
+        "end": 171.533,
+        "text": "Она такая: о..."
+      },
+      {
+        "start": 171.533,
+        "end": 172.333,
+        "text": "Йо..."
+      },
+      {
+        "start": 179.3,
+        "end": 181.2,
+        "text": "Ты вообще хоть что-то понимаешь в обуви?"
+      },
+      {
+        "start": 182.133,
+        "end": 183.5,
+        "text": "Это туфли за пятьсот долларов!"
+      },
+      {
+        "start": 183.5,
+        "end": 185.466,
+        "text": "Это Jimmy Choo, ясно?!"
+      },
+      {
+        "start": 185.466,
+        "end": 189.133,
+        "text": "Этот Jimmy лучше, чем ты, Jimmy!"
+      },
+      {
+        "start": 189.133,
+        "end": 194.5,
+        "text": "Вот так мы и хвастаемся, народ."
+      }
+    ],
+    "TH": [
+      {
+        "start": 1.733,
+        "end": 3.733,
+        "text": "ดูสิ เราอยู่ในสังคมที่ฟุ้งเฟ้อสุดๆ"
+      },
+      {
+        "start": 3.733,
+        "end": 6.866,
+        "text": "คือทุกคนชอบอวดว่าตัวเองมีเงินแค่ไหน"
+      },
+      {
+        "start": 6.866,
+        "end": 8.533,
+        "text": "ว่าพวกเขาหาเงินได้เท่าไหร่ เราเองก็"
+      },
+      {
+        "start": 8.533,
+        "end": 10.366,
+        "text": "อวดกันหมด เราทุกคนก็ผิดเรื่องนี้ทั้งนั้น"
+      },
+      {
+        "start": 10.366,
+        "end": 12.866,
+        "text": "แค่ทำกันในวิธีที่ต่างกันแบบเนียนๆ"
+      },
+      {
+        "start": 12.866,
+        "end": 14.7,
+        "text": "อย่างเช่นคนผิวขาวนะ"
+      },
+      {
+        "start": 14.7,
+        "end": 18.1,
+        "text": "คนผิวขาวไม่เคยอวดตรงๆ ว่ามีเงินเท่าไหร่"
+      },
+      {
+        "start": 18.133,
+        "end": 23.233,
+        "text": "แต่จะอวดว่าชีวิตพวกเขาแพงแค่ไหนแทน แบบว่า โอ้"
+      },
+      {
+        "start": 23.266,
+        "end": 25.966,
+        "text": "โจอี้เพิ่งเข้าโรงเรียนเอกชน"
+      },
+      {
+        "start": 25.966,
+        "end": 31.3,
+        "text": "แพงมาก แล้วบ้านที่กำลังรีโนเวตก็งบบานปลายสุดๆ"
+      },
+      {
+        "start": 31.933,
+        "end": 32.533,
+        "text": "โอ้"
+      },
+      {
+        "start": 32.533,
+        "end": 37.533,
+        "text": "แล้วคุณจะไม่เชื่อเลยว่าเราใช้เงินไปกับทริปฟิจิเท่าไหร่"
+      },
+      {
+        "start": 37.533,
+        "end": 38.5,
+        "text": "ฉันก็แบบ โอเค"
+      },
+      {
+        "start": 38.5,
+        "end": 40.3,
+        "text": "เคที่ ฉันเห็นชีวิตเธอแล้วนะ โอเค"
+      },
+      {
+        "start": 40.3,
+        "end": 40.7,
+        "text": "16\n00:00:40,700 --> 00:00:43,000\nมันหรูหรา ดีแล้วสำหรับเธอ โอเค"
+      },
+      {
+        "start": 44.633,
+        "end": 46.066,
+        "text": "ส่วนคนผิวดำนี่นะ"
+      },
+      {
+        "start": 46.066,
+        "end": 47.4,
+        "text": "จะตรงไปตรงมากกว่าเยอะ"
+      },
+      {
+        "start": 47.4,
+        "end": 50.933,
+        "text": "คนผิวดำจะบอกตรงๆ เลยว่าเขาจ่ายของชิ้นนั้นไปเท่าไหร่"
+      },
+      {
+        "start": 50.933,
+        "end": 51.3,
+        "text": "21\n00:00:51,300 --> 00:00:55,233\nมันก็ดีนะ เห็นไหม อย่างเพื่อนผิวดำของผมหรือแร็ปเปอร์"
+      },
+      {
+        "start": 55.233,
+        "end": 57.9,
+        "text": "พวกเขาชอบอวด แบบว่า รถคันนี้แปดหมื่น"
+      },
+      {
+        "start": 57.9,
+        "end": 63.133,
+        "text": "บ้านแม่ผมห้าแสน"
+      },
+      {
+        "start": 63.133,
+        "end": 66.533,
+        "text": "อันนี้ล้านเหรียญเลยนะเพื่อน"
+      },
+      {
+        "start": 66.533,
+        "end": 68.633,
+        "text": "ผมก็แบบ โอเค"
+      },
+      {
+        "start": 68.633,
+        "end": 70.633,
+        "text": "เห็นชัดเลยว่าลำดับความสำคัญคุณยังไม่ตรง"
+      },
+      {
+        "start": 72.033,
+        "end": 74.3,
+        "text": "แต่ผมชื่นชมความจริงใจนะ"
+      },
+      {
+        "start": 74.3,
+        "end": 74.833,
+        "text": "29\n00:01:14,833 --> 00:01:18,800\nผู้คนชอบอวดว่าใช้เงินไปเท่าไหร่"
+      },
+      {
+        "start": 78.8,
+        "end": 79.833,
+        "text": "ส่วนคนเอเชีย"
+      },
+      {
+        "start": 79.833,
+        "end": 81.033,
+        "text": "ในทางกลับกัน"
+      },
+      {
+        "start": 81.033,
+        "end": 82.733,
+        "text": "เราทำตรงกันข้ามเลย"
+      },
+      {
+        "start": 82.733,
+        "end": 86.566,
+        "text": "เราชอบอวดว่าเราใช้เงินไปน้อยแค่ไหน"
+      },
+      {
+        "start": 86.566,
+        "end": 87.033,
+        "text": "35\n00:01:27,033 --> 00:01:29,300\nเพราะศิลปะมันอยู่ที่การประหยัด"
+      },
+      {
+        "start": 89.3,
+        "end": 89.833,
+        "text": "37\n00:01:29,833 --> 00:01:31,533\nคุณไม่มีวันจ่ายราคาเต็ม"
+      },
+      {
+        "start": 91.533,
+        "end": 93.5,
+        "text": "อย่างแม่ของผม"
+      },
+      {
+        "start": 93.5,
+        "end": 95.066,
+        "text": "ประโยคเด็ดของเธอคือ เดาว่าเท่าไหร่"
+      },
+      {
+        "start": 95.066,
+        "end": 97.733,
+        "text": "เดาว่าเท่าไหร่"
+      },
+      {
+        "start": 100.333,
+        "end": 102.1,
+        "text": "นี่แหละพวกเรา"
+      },
+      {
+        "start": 104.433,
+        "end": 105.133,
+        "text": "พวกคุณไม่เล่นเกมเดาว่าเท่าไหร่นี่หรอก"
+      },
+      {
+        "start": 105.133,
+        "end": 108.8,
+        "text": "แม่ผมจะกลับบ้านพร้อมของใหม่ อย่างเช่นนาฬิกา"
+      },
+      {
+        "start": 108.8,
+        "end": 110.8,
+        "text": "แล้วเธอก็จะบอกว่า จิมมี่ จิมมี่"
+      },
+      {
+        "start": 110.866,
+        "end": 112.5,
+        "text": "เดาว่าเท่าไหร่"
+      },
+      {
+        "start": 112.5,
+        "end": 114.3,
+        "text": "เดาว่าเท่าไหร่ ผมก็แบบ แม่"
+      },
+      {
+        "start": 114.3,
+        "end": 115.166,
+        "text": "ผมไม่รู้"
+      },
+      {
+        "start": 115.166,
+        "end": 116.633,
+        "text": "มันเป็นนาฬิกาที่สวยมาก"
+      },
+      {
+        "start": 116.633,
+        "end": 119.8,
+        "text": "ประมาณห้าพันดอลลาร์ แล้วเธอก็บอกว่า ไม่ใช่"
+      },
+      {
+        "start": 121.0,
+        "end": 122.6,
+        "text": "มันแค่สองร้อยดอลลาร์"
+      },
+      {
+        "start": 124.333,
+        "end": 125.433,
+        "text": "จิมมี่ บ้านของแม่"
+      },
+      {
+        "start": 125.433,
+        "end": 126.8,
+        "text": "บ้านนี้แหละ"
+      },
+      {
+        "start": 126.833,
+        "end": 128.066,
+        "text": "เดาว่าเท่าไหร่"
+      },
+      {
+        "start": 128.066,
+        "end": 129.533,
+        "text": "เดาว่าเท่าไหร่ ผมก็แบบ แม่"
+      },
+      {
+        "start": 129.533,
+        "end": 130.4,
+        "text": "ผมไม่รู้"
+      },
+      {
+        "start": 130.4,
+        "end": 133.966,
+        "text": "แม่อยู่บ้านสวยขนาดนี้ น่าจะประมาณหนึ่งล้านดอลลาร์"
+      },
+      {
+        "start": 133.966,
+        "end": 136.0,
+        "text": "เธอก็บอกว่า ไม่ใช่ มันถูกลงครึ่งหนึ่ง"
+      },
+      {
+        "start": 136.0,
+        "end": 137.2,
+        "text": "มีคนตายในบ้านนี้"
+      },
+      {
+        "start": 144.333,
+        "end": 146.266,
+        "text": "แล้วถ้าคุณรู้กติกาของเกมนี้"
+      },
+      {
+        "start": 146.266,
+        "end": 147.4,
+        "text": "คุณต้องเดาสูงเข้าไว้เสมอ"
+      },
+      {
+        "start": 147.4,
+        "end": 150.6,
+        "text": "เพื่อให้อีกฝ่ายรู้สึกดีกับของที่เขาซื้อมา"
+      },
+      {
+        "start": 150.6,
+        "end": 151.6,
+        "text": "ห้ามเดาต่ำเกินไป"
+      },
+      {
+        "start": 151.6,
+        "end": 155.466,
+        "text": "ถ้าคุณเดาต่ำเกินไป นั่นคือการดูถูกขั้นสุดสำหรับคนเอเชียเลยนะ"
+      },
+      {
+        "start": 155.9,
+        "end": 158.533,
+        "text": "ครั้งหนึ่งแม่ผมกลับมาพร้อมรองเท้าใหม่"
+      },
+      {
+        "start": 158.533,
+        "end": 159.8,
+        "text": "ผมเดาต่ำไป"
+      },
+      {
+        "start": 159.8,
+        "end": 162.266,
+        "text": "ไม่เคยเห็นเธอผิดหวังในตัวผมขนาดนี้มาก่อน"
+      },
+      {
+        "start": 163.7,
+        "end": 164.266,
+        "text": "เธอบอกว่า จิมมี่"
+      },
+      {
+        "start": 164.266,
+        "end": 165.066,
+        "text": "อ่า จิมมี่ อ่า"
+      },
+      {
+        "start": 165.866,
+        "end": 167.433,
+        "text": "เดาว่าเท่าไหร่"
+      },
+      {
+        "start": 167.433,
+        "end": 168.3,
+        "text": "เดาว่าเท่าไหร่ ผมก็แบบ แม่"
+      },
+      {
+        "start": 168.3,
+        "end": 170.766,
+        "text": "ผมไม่รู้ รองเท้าสวยมาก ประมาณสองร้อยดอลลาร์"
+      },
+      {
+        "start": 170.766,
+        "end": 171.533,
+        "text": "เธอก็แบบ โอ้"
+      },
+      {
+        "start": 171.533,
+        "end": 172.333,
+        "text": "โย่"
+      },
+      {
+        "start": 179.3,
+        "end": 181.2,
+        "text": "ลูกนี่รู้เรื่องรองเท้าบ้างไหมเนี่ย"
+      },
+      {
+        "start": 182.133,
+        "end": 183.5,
+        "text": "นี่มันรองเท้าห้าร้อยดอลลาร์นะ"
+      },
+      {
+        "start": 183.5,
+        "end": 185.466,
+        "text": "จิมมี่ชูส์เลยนะ โอเคไหม?!"
+      },
+      {
+        "start": 185.466,
+        "end": 189.133,
+        "text": "จิมมี่แบบนี้ ดีกว่า จิมมี่ลูกอีกนะ!"
+      },
+      {
+        "start": 189.133,
+        "end": 194.5,
+        "text": "นี่แหละวิธีอวดของพวกเรา"
+      }
+    ],
+    "EN": [
+      {
+        "start": 1.733,
+        "end": 3.733,
+        "text": "Honestly, we live in such a superficial society."
+      },
+      {
+        "start": 3.733,
+        "end": 6.866,
+        "text": "Everyone loves bragging about what they own,"
+      },
+      {
+        "start": 6.866,
+        "end": 8.533,
+        "text": "how much money they make. We"
+      },
+      {
+        "start": 8.533,
+        "end": 10.366,
+        "text": "all brag. We are all guilty of it."
+      },
+      {
+        "start": 10.366,
+        "end": 12.866,
+        "text": "We just do it in our own ways."
+      },
+      {
+        "start": 12.866,
+        "end": 14.7,
+        "text": "For example, white people"
+      },
+      {
+        "start": 14.7,
+        "end": 18.1,
+        "text": "never brag directly about their money."
+      },
+      {
+        "start": 18.133,
+        "end": 23.233,
+        "text": "They brag about how expensive their lifestyle is. Like,"
+      },
+      {
+        "start": 23.266,
+        "end": 25.966,
+        "text": "Joey just got into private school."
+      },
+      {
+        "start": 25.966,
+        "end": 31.3,
+        "text": "It’s so expensive, and our renovation is way over budget."
+      },
+      {
+        "start": 31.933,
+        "end": 32.533,
+        "text": "Oh…"
+      },
+      {
+        "start": 32.533,
+        "end": 37.533,
+        "text": "You’ll never guess how much we spent on Fiji."
+      },
+      {
+        "start": 37.533,
+        "end": 38.5,
+        "text": "And I’m like, okay."
+      },
+      {
+        "start": 38.5,
+        "end": 40.3,
+        "text": "Katie, I get it. I see your life."
+      },
+      {
+        "start": 40.7,
+        "end": 43.0,
+        "text": "It’s luxurious. Good for you."
+      },
+      {
+        "start": 44.633,
+        "end": 46.066,
+        "text": "But Black people,"
+      },
+      {
+        "start": 46.066,
+        "end": 47.4,
+        "text": "they are much more direct."
+      },
+      {
+        "start": 47.4,
+        "end": 50.933,
+        "text": "They tell you exactly what they paid."
+      },
+      {
+        "start": 51.3,
+        "end": 55.233,
+        "text": "Look at my Black friends, or rappers."
+      },
+      {
+        "start": 55.233,
+        "end": 57.9,
+        "text": "They say, this car cost eighty thousand dollars."
+      },
+      {
+        "start": 57.9,
+        "end": 63.133,
+        "text": "My mother’s house, five hundred thousand."
+      },
+      {
+        "start": 63.133,
+        "end": 66.533,
+        "text": "This is a million dollars, man!"
+      },
+      {
+        "start": 66.533,
+        "end": 68.633,
+        "text": "And I’m like, okay."
+      },
+      {
+        "start": 68.633,
+        "end": 70.633,
+        "text": "Your priorities are clearly messed up."
+      },
+      {
+        "start": 72.033,
+        "end": 74.3,
+        "text": "But I appreciate the honesty."
+      },
+      {
+        "start": 74.833,
+        "end": 78.8,
+        "text": "People love bragging about how much they spend."
+      },
+      {
+        "start": 78.8,
+        "end": 79.833,
+        "text": "Asians, though,"
+      },
+      {
+        "start": 79.833,
+        "end": 81.033,
+        "text": "are the opposite."
+      },
+      {
+        "start": 81.033,
+        "end": 82.733,
+        "text": "We do exactly the opposite."
+      },
+      {
+        "start": 82.733,
+        "end": 86.566,
+        "text": "We love bragging about spending as little as possible."
+      },
+      {
+        "start": 87.033,
+        "end": 89.3,
+        "text": "The skill is in saving money."
+      },
+      {
+        "start": 89.833,
+        "end": 91.533,
+        "text": "You never pay full price."
+      },
+      {
+        "start": 91.533,
+        "end": 93.5,
+        "text": "Like my mother."
+      },
+      {
+        "start": 93.5,
+        "end": 95.066,
+        "text": "Her favorite line is, guess how much."
+      },
+      {
+        "start": 95.066,
+        "end": 97.733,
+        "text": "Guess how much!"
+      },
+      {
+        "start": 100.333,
+        "end": 102.1,
+        "text": "That’s our people."
+      },
+      {
+        "start": 104.433,
+        "end": 105.133,
+        "text": "Don’t you play guess how much?"
+      },
+      {
+        "start": 105.133,
+        "end": 108.8,
+        "text": "My mother comes home with something new, like a watch."
+      },
+      {
+        "start": 108.8,
+        "end": 110.8,
+        "text": "She says, Jimmy, Jimmy!"
+      },
+      {
+        "start": 110.866,
+        "end": 112.5,
+        "text": "Guess how much!"
+      },
+      {
+        "start": 112.5,
+        "end": 114.3,
+        "text": "Guess how much! And I say, Mom…"
+      },
+      {
+        "start": 114.3,
+        "end": 115.166,
+        "text": "I don’t know."
+      },
+      {
+        "start": 115.166,
+        "end": 116.633,
+        "text": "It’s a very nice watch."
+      },
+      {
+        "start": 116.633,
+        "end": 119.8,
+        "text": "Five thousand dollars? She says, no."
+      },
+      {
+        "start": 121.0,
+        "end": 122.6,
+        "text": "Only two hundred dollars."
+      },
+      {
+        "start": 124.333,
+        "end": 125.433,
+        "text": "Jimmy, my house."
+      },
+      {
+        "start": 125.433,
+        "end": 126.8,
+        "text": "This house right here."
+      },
+      {
+        "start": 126.833,
+        "end": 128.066,
+        "text": "Guess how much!"
+      },
+      {
+        "start": 128.066,
+        "end": 129.533,
+        "text": "Guess how much! I say, Mom…"
+      },
+      {
+        "start": 129.533,
+        "end": 130.4,
+        "text": "I don’t know."
+      },
+      {
+        "start": 130.4,
+        "end": 133.966,
+        "text": "It’s a beautiful house. A million?"
+      },
+      {
+        "start": 133.966,
+        "end": 136.0,
+        "text": "She says, no. Half price."
+      },
+      {
+        "start": 136.0,
+        "end": 137.2,
+        "text": "Someone died in it."
+      },
+      {
+        "start": 144.333,
+        "end": 146.266,
+        "text": "If you know the rules of the game,"
+      },
+      {
+        "start": 146.266,
+        "end": 147.4,
+        "text": "you must always guess high,"
+      },
+      {
+        "start": 147.4,
+        "end": 150.6,
+        "text": "so the buyer feels good about the purchase."
+      },
+      {
+        "start": 150.6,
+        "end": 151.6,
+        "text": "Never guess too low."
+      },
+      {
+        "start": 151.6,
+        "end": 155.466,
+        "text": "Guessing too low is the ultimate insult to an Asian."
+      },
+      {
+        "start": 155.9,
+        "end": 158.533,
+        "text": "Once, my mother came home with new shoes."
+      },
+      {
+        "start": 158.533,
+        "end": 159.8,
+        "text": "I guessed too low."
+      },
+      {
+        "start": 159.8,
+        "end": 162.266,
+        "text": "I had never seen her so disappointed."
+      },
+      {
+        "start": 163.7,
+        "end": 164.266,
+        "text": "She said, Jimmy…"
+      },
+      {
+        "start": 164.266,
+        "end": 165.066,
+        "text": "Ah… Jimmy…"
+      },
+      {
+        "start": 165.866,
+        "end": 167.433,
+        "text": "Guess how much!"
+      },
+      {
+        "start": 167.433,
+        "end": 168.3,
+        "text": "Guess how much! I said, Mom…"
+      },
+      {
+        "start": 168.3,
+        "end": 170.766,
+        "text": "I don’t know. Nice shoes. Two hundred dollars?"
+      },
+      {
+        "start": 170.766,
+        "end": 171.533,
+        "text": "She said, oh…"
+      },
+      {
+        "start": 171.533,
+        "end": 172.333,
+        "text": "Yo…"
+      },
+      {
+        "start": 179.3,
+        "end": 181.2,
+        "text": "Do you even know shoes? Seriously?"
+      },
+      {
+        "start": 182.133,
+        "end": 183.5,
+        "text": "They cost five hundred dollars!"
+      },
+      {
+        "start": 183.5,
+        "end": 185.466,
+        "text": "They’re Jimmy Choo, okay?!"
+      },
+      {
+        "start": 185.466,
+        "end": 189.133,
+        "text": "That Jimmy is better than you, Jimmy!"
+      },
+      {
+        "start": 189.133,
+        "end": 194.5,
+        "text": "That’s how we brag, everyone."
+      }
+    ],
+    "ZH": [
+      {
+        "start": 1.733,
+        "end": 3.733,
+        "text": "说真的，我们生活在一个特别肤浅的社会里。"
+      },
+      {
+        "start": 3.733,
+        "end": 6.866,
+        "text": "人人都爱炫耀自己有什么，"
+      },
+      {
+        "start": 6.866,
+        "end": 8.533,
+        "text": "挣多少钱。我们"
+      },
+      {
+        "start": 8.533,
+        "end": 10.366,
+        "text": "都会炫耀，谁都不例外。"
+      },
+      {
+        "start": 10.366,
+        "end": 12.866,
+        "text": "只不过各有各的方式。"
+      },
+      {
+        "start": 12.866,
+        "end": 14.7,
+        "text": "比如白人，"
+      },
+      {
+        "start": 14.7,
+        "end": 18.1,
+        "text": "他们从不直接炫耀有多少钱，"
+      },
+      {
+        "start": 18.133,
+        "end": 23.233,
+        "text": "而是炫耀生活方式有多贵，比如说，"
+      },
+      {
+        "start": 23.266,
+        "end": 25.966,
+        "text": "乔伊刚进了私立学校。"
+      },
+      {
+        "start": 25.966,
+        "end": 31.3,
+        "text": "学费可贵了，我们家装修也超预算了。"
+      },
+      {
+        "start": 31.933,
+        "end": 32.533,
+        "text": "哦……"
+      },
+      {
+        "start": 32.533,
+        "end": 37.533,
+        "text": "你绝对猜不到我们去斐济花了多少钱。"
+      },
+      {
+        "start": 37.533,
+        "end": 38.5,
+        "text": "我就想，好吧，"
+      },
+      {
+        "start": 38.5,
+        "end": 40.3,
+        "text": "凯蒂，我懂了，你的生活我看明白了，"
+      },
+      {
+        "start": 40.7,
+        "end": 43.0,
+        "text": "真奢华，恭喜你。"
+      },
+      {
+        "start": 44.633,
+        "end": 46.066,
+        "text": "但黑人，"
+      },
+      {
+        "start": 46.066,
+        "end": 47.4,
+        "text": "他们就直接得多。"
+      },
+      {
+        "start": 47.4,
+        "end": 50.933,
+        "text": "直接说花了多少钱。"
+      },
+      {
+        "start": 51.3,
+        "end": 55.233,
+        "text": "看看我的黑人朋友，或者说唱歌手，"
+      },
+      {
+        "start": 55.233,
+        "end": 57.9,
+        "text": "他们会说，这辆车八万美元，"
+      },
+      {
+        "start": 57.9,
+        "end": 63.133,
+        "text": "我妈的房子五十万美元，"
+      },
+      {
+        "start": 63.133,
+        "end": 66.533,
+        "text": "这东西一百万美元，哥们！"
+      },
+      {
+        "start": 66.533,
+        "end": 68.633,
+        "text": "我就想，好吧，"
+      },
+      {
+        "start": 68.633,
+        "end": 70.633,
+        "text": "你这轻重缓急明显搞错了。"
+      },
+      {
+        "start": 72.033,
+        "end": 74.3,
+        "text": "但我欣赏你的坦诚。"
+      },
+      {
+        "start": 74.833,
+        "end": 78.8,
+        "text": "人们都爱炫耀自己花了多少钱。"
+      },
+      {
+        "start": 78.8,
+        "end": 79.833,
+        "text": "亚洲人呢，"
+      },
+      {
+        "start": 79.833,
+        "end": 81.033,
+        "text": "正好相反。"
+      },
+      {
+        "start": 81.033,
+        "end": 82.733,
+        "text": "我们做的完全相反。"
+      },
+      {
+        "start": 82.733,
+        "end": 86.566,
+        "text": "我们爱炫耀自己花得有多么少。"
+      },
+      {
+        "start": 87.033,
+        "end": 89.3,
+        "text": "才是真本事。"
+      },
+      {
+        "start": 89.833,
+        "end": 91.533,
+        "text": "绝不付原价。"
+      },
+      {
+        "start": 91.533,
+        "end": 93.5,
+        "text": "就像我妈，"
+      },
+      {
+        "start": 93.5,
+        "end": 95.066,
+        "text": "她的口头禅是，猜猜多少钱。"
+      },
+      {
+        "start": 95.066,
+        "end": 97.733,
+        "text": "猜猜多少钱！"
+      },
+      {
+        "start": 100.333,
+        "end": 102.1,
+        "text": "这就是我们这群人。"
+      },
+      {
+        "start": 104.433,
+        "end": 105.133,
+        "text": "你们没玩过猜猜多少钱吗？"
+      },
+      {
+        "start": 105.133,
+        "end": 108.8,
+        "text": "我妈买了新东西回家，比如手表，"
+      },
+      {
+        "start": 108.8,
+        "end": 110.8,
+        "text": "就会喊，吉米，吉米！"
+      },
+      {
+        "start": 110.866,
+        "end": 112.5,
+        "text": "猜猜多少钱！"
+      },
+      {
+        "start": 112.5,
+        "end": 114.3,
+        "text": "猜猜多少钱！我说，妈……"
+      },
+      {
+        "start": 114.3,
+        "end": 115.166,
+        "text": "我不知道，"
+      },
+      {
+        "start": 115.166,
+        "end": 116.633,
+        "text": "表确实挺漂亮，"
+      },
+      {
+        "start": 116.633,
+        "end": 119.8,
+        "text": "五千美元？她说，不。"
+      },
+      {
+        "start": 121.0,
+        "end": 122.6,
+        "text": "才两百美元。"
+      },
+      {
+        "start": 124.333,
+        "end": 125.433,
+        "text": "吉米，我的房子，"
+      },
+      {
+        "start": 125.433,
+        "end": 126.8,
+        "text": "就是这栋房子，"
+      },
+      {
+        "start": 126.833,
+        "end": 128.066,
+        "text": "猜猜多少钱！"
+      },
+      {
+        "start": 128.066,
+        "end": 129.533,
+        "text": "猜猜多少钱！我说，妈……"
+      },
+      {
+        "start": 129.533,
+        "end": 130.4,
+        "text": "我不知道，"
+      },
+      {
+        "start": 130.4,
+        "end": 133.966,
+        "text": "房子这么漂亮，一百万？"
+      },
+      {
+        "start": 133.966,
+        "end": 136.0,
+        "text": "她说，不，半价，"
+      },
+      {
+        "start": 136.0,
+        "end": 137.2,
+        "text": "里面死过人。"
+      },
+      {
+        "start": 144.333,
+        "end": 146.266,
+        "text": "如果你懂这个游戏的规矩，"
+      },
+      {
+        "start": 146.266,
+        "end": 147.4,
+        "text": "一定要往高了猜，"
+      },
+      {
+        "start": 147.4,
+        "end": 150.6,
+        "text": "让买东西的人觉得买得划算。"
+      },
+      {
+        "start": 150.6,
+        "end": 151.6,
+        "text": "千万别猜太低。"
+      },
+      {
+        "start": 151.6,
+        "end": 155.466,
+        "text": "猜太低，对亚洲人来说就是最大的侮辱。"
+      },
+      {
+        "start": 155.9,
+        "end": 158.533,
+        "text": "有一次我妈买了新鞋回来。"
+      },
+      {
+        "start": 158.533,
+        "end": 159.8,
+        "text": "我猜低了，"
+      },
+      {
+        "start": 159.8,
+        "end": 162.266,
+        "text": "从没见过她那么失望。"
+      },
+      {
+        "start": 163.7,
+        "end": 164.266,
+        "text": "她说，吉米……"
+      },
+      {
+        "start": 164.266,
+        "end": 165.066,
+        "text": "唉……吉米……"
+      },
+      {
+        "start": 165.866,
+        "end": 167.433,
+        "text": "猜猜多少钱！"
+      },
+      {
+        "start": 167.433,
+        "end": 168.3,
+        "text": "猜猜多少钱！我说，妈……"
+      },
+      {
+        "start": 168.3,
+        "end": 170.766,
+        "text": "我不知道，鞋挺漂亮，两百美元？"
+      },
+      {
+        "start": 170.766,
+        "end": 171.533,
+        "text": "她说，哦……"
+      },
+      {
+        "start": 171.533,
+        "end": 172.333,
+        "text": "哎哟……"
+      },
+      {
+        "start": 179.3,
+        "end": 181.2,
+        "text": "你到底懂不懂鞋啊，真的？"
+      },
+      {
+        "start": 182.133,
+        "end": 183.5,
+        "text": "这要五百美元！"
+      },
+      {
+        "start": 183.5,
+        "end": 185.466,
+        "text": "这是Jimmy Choo，好吗？！"
+      },
+      {
+        "start": 185.466,
+        "end": 189.133,
+        "text": "那个吉米比你强，吉米！"
+      },
+      {
+        "start": 189.133,
+        "end": 194.5,
+        "text": "各位，我们就是这么炫耀的。"
+      }
+    ],
+    "UR": [
+      {
+        "start": 1.733,
+        "end": 3.733,
+        "text": "سچ کہوں، ہم بہت سطحی معاشرے میں رہتے ہیں۔"
+      },
+      {
+        "start": 3.733,
+        "end": 6.866,
+        "text": "ہر کوئی اپنی چیزوں کی شیخی مارتا ہے،"
+      },
+      {
+        "start": 6.866,
+        "end": 8.533,
+        "text": "کتنا کماتا ہے۔ ہم،"
+      },
+      {
+        "start": 8.533,
+        "end": 10.366,
+        "text": "سب شیخی مارتے ہیں، کوئی مستثنیٰ نہیں۔"
+      },
+      {
+        "start": 10.366,
+        "end": 12.866,
+        "text": "بس ہمارے انداز الگ ہیں۔"
+      },
+      {
+        "start": 12.866,
+        "end": 14.7,
+        "text": "مثلاً سفید فام لوگ،"
+      },
+      {
+        "start": 14.7,
+        "end": 18.1,
+        "text": "اپنی دولت کا براہِ راست ذکر نہیں کرتے،"
+      },
+      {
+        "start": 18.133,
+        "end": 23.233,
+        "text": "وہ مہنگے طرزِ زندگی کی شیخی مارتے ہیں۔ جیسے،"
+      },
+      {
+        "start": 23.266,
+        "end": 25.966,
+        "text": "جوئی کا نجی اسکول میں داخلہ ہو گیا۔"
+      },
+      {
+        "start": 25.966,
+        "end": 31.3,
+        "text": "بہت مہنگا ہے، گھر کی مرمت بھی بجٹ سے نکل گئی۔"
+      },
+      {
+        "start": 31.933,
+        "end": 32.533,
+        "text": "اوہ…"
+      },
+      {
+        "start": 32.533,
+        "end": 37.533,
+        "text": "اندازہ بھی نہیں ہوگا فجی کے سفر پر کتنا لگا۔"
+      },
+      {
+        "start": 37.533,
+        "end": 38.5,
+        "text": "اور میں کہتا ہوں، اچھا۔"
+      },
+      {
+        "start": 38.5,
+        "end": 40.3,
+        "text": "کیٹی، سمجھ گیا، تمہاری زندگی دیکھ لی۔"
+      },
+      {
+        "start": 40.7,
+        "end": 43.0,
+        "text": "بڑی پُرتعیش ہے، مبارک ہو۔"
+      },
+      {
+        "start": 44.633,
+        "end": 46.066,
+        "text": "لیکن سیاہ فام لوگ،"
+      },
+      {
+        "start": 46.066,
+        "end": 47.4,
+        "text": "زیادہ براہِ راست ہوتے ہیں۔"
+      },
+      {
+        "start": 47.4,
+        "end": 50.933,
+        "text": "صاف بتاتے ہیں کتنے پیسے دیے۔"
+      },
+      {
+        "start": 51.3,
+        "end": 55.233,
+        "text": "میرے سیاہ فام دوست یا ریپر دیکھیں،"
+      },
+      {
+        "start": 55.233,
+        "end": 57.9,
+        "text": "کہتے ہیں، گاڑی اسی ہزار ڈالر کی،"
+      },
+      {
+        "start": 57.9,
+        "end": 63.133,
+        "text": "میری ماں کا گھر پانچ لاکھ ڈالر کا،"
+      },
+      {
+        "start": 63.133,
+        "end": 66.533,
+        "text": "یہ دس لاکھ ڈالر کا ہے، بھائی!"
+      },
+      {
+        "start": 66.533,
+        "end": 68.633,
+        "text": "میں کہتا ہوں، اچھا۔"
+      },
+      {
+        "start": 68.633,
+        "end": 70.633,
+        "text": "تمہاری ترجیحات تو بگڑی ہوئی ہیں۔"
+      },
+      {
+        "start": 72.033,
+        "end": 74.3,
+        "text": "مگر سچائی پسند آئی۔"
+      },
+      {
+        "start": 74.833,
+        "end": 78.8,
+        "text": "لوگ اپنے خرچ کی شیخی پسند کرتے ہیں۔"
+      },
+      {
+        "start": 78.8,
+        "end": 79.833,
+        "text": "ایشیائی لوگ،"
+      },
+      {
+        "start": 79.833,
+        "end": 81.033,
+        "text": "بالکل الٹ ہیں۔"
+      },
+      {
+        "start": 81.033,
+        "end": 82.733,
+        "text": "ہم بالکل برعکس کرتے ہیں۔"
+      },
+      {
+        "start": 82.733,
+        "end": 86.566,
+        "text": "ہم سب سے کم خرچ کرنے کی شیخی مارتے ہیں۔"
+      },
+      {
+        "start": 87.033,
+        "end": 89.3,
+        "text": "کیونکہ اصل ہنر بچت ہے۔"
+      },
+      {
+        "start": 89.833,
+        "end": 91.533,
+        "text": "پوری قیمت کبھی نہیں دیتے۔"
+      },
+      {
+        "start": 91.533,
+        "end": 93.5,
+        "text": "میری ماں کی طرح۔"
+      },
+      {
+        "start": 93.5,
+        "end": 95.066,
+        "text": "ان کا پسندیدہ جملہ ہے، بتاؤ کتنے کی؟"
+      },
+      {
+        "start": 95.066,
+        "end": 97.733,
+        "text": "بتاؤ کتنے کی!"
+      },
+      {
+        "start": 100.333,
+        "end": 102.1,
+        "text": "ہمارے لوگ ایسے ہیں۔"
+      },
+      {
+        "start": 104.433,
+        "end": 105.133,
+        "text": "آپ بتاؤ کتنے کی والا کھیل نہیں کھیلتے؟"
+      },
+      {
+        "start": 105.133,
+        "end": 108.8,
+        "text": "ماں کوئی نئی چیز، مثلاً گھڑی، لے کر آتی ہیں۔"
+      },
+      {
+        "start": 108.8,
+        "end": 110.8,
+        "text": "کہتی ہیں، جمی، جمی!"
+      },
+      {
+        "start": 110.866,
+        "end": 112.5,
+        "text": "بتاؤ کتنے کی!"
+      },
+      {
+        "start": 112.5,
+        "end": 114.3,
+        "text": "بتاؤ کتنے کی! میں کہتا ہوں، امی…"
+      },
+      {
+        "start": 114.3,
+        "end": 115.166,
+        "text": "مجھے نہیں معلوم۔"
+      },
+      {
+        "start": 115.166,
+        "end": 116.633,
+        "text": "گھڑی بہت اچھی ہے۔"
+      },
+      {
+        "start": 116.633,
+        "end": 119.8,
+        "text": "پانچ ہزار ڈالر؟ کہتی ہیں، نہیں۔"
+      },
+      {
+        "start": 121.0,
+        "end": 122.6,
+        "text": "صرف دو سو ڈالر۔"
+      },
+      {
+        "start": 124.333,
+        "end": 125.433,
+        "text": "جمی، میرا گھر۔"
+      },
+      {
+        "start": 125.433,
+        "end": 126.8,
+        "text": "یہ والا گھر۔"
+      },
+      {
+        "start": 126.833,
+        "end": 128.066,
+        "text": "بتاؤ کتنے کا!"
+      },
+      {
+        "start": 128.066,
+        "end": 129.533,
+        "text": "بتاؤ کتنے کا! میں کہتا ہوں، امی…"
+      },
+      {
+        "start": 129.533,
+        "end": 130.4,
+        "text": "معلوم نہیں۔"
+      },
+      {
+        "start": 130.4,
+        "end": 133.966,
+        "text": "بڑا خوبصورت گھر، دس لاکھ؟"
+      },
+      {
+        "start": 133.966,
+        "end": 136.0,
+        "text": "کہتی ہیں، نہیں، آدھی قیمت۔"
+      },
+      {
+        "start": 136.0,
+        "end": 137.2,
+        "text": "اس میں کوئی مر گیا تھا۔"
+      },
+      {
+        "start": 144.333,
+        "end": 146.266,
+        "text": "کھیل کے اصول جانتے ہوں،"
+      },
+      {
+        "start": 146.266,
+        "end": 147.4,
+        "text": "تو ہمیشہ زیادہ قیمت بتائیں،"
+      },
+      {
+        "start": 147.4,
+        "end": 150.6,
+        "text": "تاکہ خریدار کو خرید پر خوشی ہو۔"
+      },
+      {
+        "start": 150.6,
+        "end": 151.6,
+        "text": "بہت کم کبھی نہ بتائیں۔"
+      },
+      {
+        "start": 151.6,
+        "end": 155.466,
+        "text": "ایشیائی کے لیے کم اندازہ سب سے بڑی توہین ہے۔"
+      },
+      {
+        "start": 155.9,
+        "end": 158.533,
+        "text": "ایک بار ماں نئے جوتے لائیں۔"
+      },
+      {
+        "start": 158.533,
+        "end": 159.8,
+        "text": "میں نے بہت کم قیمت بتائی۔"
+      },
+      {
+        "start": 159.8,
+        "end": 162.266,
+        "text": "انہیں اتنا مایوس کبھی نہیں دیکھا۔"
+      },
+      {
+        "start": 163.7,
+        "end": 164.266,
+        "text": "کہتی ہیں، جمی…"
+      },
+      {
+        "start": 164.266,
+        "end": 165.066,
+        "text": "آہ… جمی…"
+      },
+      {
+        "start": 165.866,
+        "end": 167.433,
+        "text": "بتاؤ کتنے کے!"
+      },
+      {
+        "start": 167.433,
+        "end": 168.3,
+        "text": "بتاؤ کتنے کے! میں کہتا ہوں، امی…"
+      },
+      {
+        "start": 168.3,
+        "end": 170.766,
+        "text": "معلوم نہیں، اچھے جوتے، دو سو ڈالر؟"
+      },
+      {
+        "start": 170.766,
+        "end": 171.533,
+        "text": "کہتی ہیں، اوہ…"
+      },
+      {
+        "start": 171.533,
+        "end": 172.333,
+        "text": "ارے…"
+      },
+      {
+        "start": 179.3,
+        "end": 181.2,
+        "text": "تم جوتوں کو جانتے بھی ہو، سچ؟"
+      },
+      {
+        "start": 182.133,
+        "end": 183.5,
+        "text": "یہ پانچ سو ڈالر کے ہیں!"
+      },
+      {
+        "start": 183.5,
+        "end": 185.466,
+        "text": "یہ جمی چو ہیں، سمجھے؟!"
+      },
+      {
+        "start": 185.466,
+        "end": 189.133,
+        "text": "وہ جمی تم سے بہتر ہے، جمی!"
+      },
+      {
+        "start": 189.133,
+        "end": 194.5,
+        "text": "دوستو، ہم یوں شیخی مارتے ہیں۔"
+      }
+    ]
+  }
+}

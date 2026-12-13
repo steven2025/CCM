@@ -1,0 +1,5 @@
+.chapter4-caption-toolbar{position:absolute;z-index:5;top:.45rem;right:.45rem;display:flex;align-items:center;gap:.3rem;padding:.22rem .35rem;border:1px solid rgba(255,255,255,.48);border-radius:.55rem;background:rgba(13,25,43,.78);color:#fff;font:500 .72rem/1.2 system-ui,sans-serif;backdrop-filter:blur(6px)}
+.chapter4-caption-toolbar label{white-space:nowrap}
+.chapter4-caption-toolbar select{max-width:9rem;min-height:1.7rem;padding:.12rem .35rem;border:1px solid #a9bed8;border-radius:.4rem;background:#fff;color:#18263a;font:inherit}
+video::cue{background:rgba(10,18,32,.84);color:#fff;font-size:clamp(14px,2vw,24px);line-height:1.35}
+@media(max-width:600px){.chapter4-caption-toolbar{top:.3rem;right:.3rem;font-size:.66rem;padding:.16rem .25rem}.chapter4-caption-toolbar select{max-width:7.8rem;min-height:1.55rem}}

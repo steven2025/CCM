@@ -1,0 +1,1428 @@
+{
+  "videoId": "german-high-context",
+  "source": "chapter3/SRT/德国高语境-AI字幕-20240428-223557-cn.srt",
+  "translationStatus": "draft-review-needed",
+  "tracks": {
+    "en": [
+      {
+        "startMs": 1500,
+        "endMs": 3100,
+        "text": "Hello, I’m Gideon."
+      },
+      {
+        "startMs": 3100,
+        "endMs": 4700,
+        "text": "I’m a German who loves Chinese."
+      },
+      {
+        "startMs": 4700,
+        "endMs": 6500,
+        "text": "Many people say German is difficult to learn."
+      },
+      {
+        "startMs": 6500,
+        "endMs": 9300,
+        "text": "But you may not realize that Chinese can be a real nightmare."
+      },
+      {
+        "startMs": 9500,
+        "endMs": 11066,
+        "text": "Chinese is truly so hard to learn."
+      },
+      {
+        "startMs": 11100,
+        "endMs": 13933,
+        "text": "There are many expressions in Chinese that are unclear to me."
+      },
+      {
+        "startMs": 13933,
+        "endMs": 16666,
+        "text": "For example, the phrase you often use: ‘差不多’ (chàbuduō)."
+      },
+      {
+        "startMs": 16933,
+        "endMs": 18766,
+        "text": "You can use ‘差不多’ to describe almost anything."
+      },
+      {
+        "startMs": 18766,
+        "endMs": 20866,
+        "text": "Even now, I still don’t quite understand it."
+      },
+      {
+        "startMs": 20866,
+        "endMs": 22800,
+        "text": "What exactly does ‘差不多’ mean?"
+      },
+      {
+        "startMs": 22866,
+        "endMs": 24166,
+        "text": "When I ask a Chinese friend,"
+      },
+      {
+        "startMs": 24166,
+        "endMs": 25100,
+        "text": "‘Have you arrived yet?’"
+      },
+      {
+        "startMs": 25100,
+        "endMs": 26333,
+        "text": "they say, ‘差不多.’"
+      },
+      {
+        "startMs": 26366,
+        "endMs": 28366,
+        "text": "But they may not have even set off."
+      },
+      {
+        "startMs": 28466,
+        "endMs": 29866,
+        "text": "‘Have you finished the task?’"
+      },
+      {
+        "startMs": 29866,
+        "endMs": 30966,
+        "text": "They say, ‘差不多.’"
+      },
+      {
+        "startMs": 31066,
+        "endMs": 32933,
+        "text": "That may mean they haven’t started yet."
+      },
+      {
+        "startMs": 32933,
+        "endMs": 34366,
+        "text": "When we are about to go out, I ask,"
+      },
+      {
+        "startMs": 34400,
+        "endMs": 35566,
+        "text": "‘Are you ready?’"
+      },
+      {
+        "startMs": 35800,
+        "endMs": 36900,
+        "text": "They also say, ‘差不多.’"
+      },
+      {
+        "startMs": 36933,
+        "endMs": 39100,
+        "text": "But they may have only just washed their hair."
+      },
+      {
+        "startMs": 39133,
+        "endMs": 40900,
+        "text": "Why is everything described as ‘差不多’?"
+      },
+      {
+        "startMs": 41000,
+        "endMs": 42500,
+        "text": "How close is it, really?"
+      },
+      {
+        "startMs": 42566,
+        "endMs": 44533,
+        "text": "You can’t even tell how far off it is."
+      },
+      {
+        "startMs": 44600,
+        "endMs": 47200,
+        "text": "Why is this way of speaking hard for us to understand?"
+      },
+      {
+        "startMs": 47300,
+        "endMs": 48733,
+        "text": "Because in Germany, people generally don’t"
+      },
+      {
+        "startMs": 48733,
+        "endMs": 50766,
+        "text": "describe things so vaguely."
+      },
+      {
+        "startMs": 50900,
+        "endMs": 52666,
+        "text": "We prefer to state more precisely"
+      },
+      {
+        "startMs": 52666,
+        "endMs": 54666,
+        "text": "how far along something is."
+      },
+      {
+        "startMs": 54933,
+        "endMs": 55866,
+        "text": "That is more concrete."
+      },
+      {
+        "startMs": 55866,
+        "endMs": 57166,
+        "text": "We don’t want to mislead the other person."
+      },
+      {
+        "startMs": 57366,
+        "endMs": 60466,
+        "text": "For example, my professor may ask, ‘How is the project going?’"
+      },
+      {
+        "startMs": 60466,
+        "endMs": 61900,
+        "text": "I give a specific answer:"
+      },
+      {
+        "startMs": 61900,
+        "endMs": 63100,
+        "text": "It has just started,"
+      },
+      {
+        "startMs": 63133,
+        "endMs": 65266,
+        "text": "or it is halfway done,"
+      },
+      {
+        "startMs": 65266,
+        "endMs": 66766,
+        "text": "or it is almost finished,"
+      },
+      {
+        "startMs": 66766,
+        "endMs": 68300,
+        "text": "with only ten percent left."
+      },
+      {
+        "startMs": 68566,
+        "endMs": 69733,
+        "text": "Most people communicate this way."
+      },
+      {
+        "startMs": 69733,
+        "endMs": 71733,
+        "text": "It helps the other person understand clearly"
+      },
+      {
+        "startMs": 71733,
+        "endMs": 73300,
+        "text": "where things currently stand."
+      }
+    ],
+    "zh": [
+      {
+        "startMs": 1500,
+        "endMs": 3100,
+        "text": "大家好我是Gideon吉祥"
+      },
+      {
+        "startMs": 3100,
+        "endMs": 4700,
+        "text": "一个热爱中文的德国人"
+      },
+      {
+        "startMs": 4700,
+        "endMs": 6500,
+        "text": "很多人说德语难学"
+      },
+      {
+        "startMs": 6500,
+        "endMs": 9300,
+        "text": "但是你们不知道中文是实在是魔鬼"
+      },
+      {
+        "startMs": 9500,
+        "endMs": 11066,
+        "text": "中文真的太难学了"
+      },
+      {
+        "startMs": 11100,
+        "endMs": 13933,
+        "text": "你们中文有很多很多不清楚的表达"
+      },
+      {
+        "startMs": 13933,
+        "endMs": 16666,
+        "text": "就例如你们经常口中说的\"差不多\""
+      },
+      {
+        "startMs": 16933,
+        "endMs": 18766,
+        "text": "什么事情都可以说\"差不多\""
+      },
+      {
+        "startMs": 18766,
+        "endMs": 20866,
+        "text": "但我到现在还是不太明白"
+      },
+      {
+        "startMs": 20866,
+        "endMs": 22800,
+        "text": "\"差不多\"到底要怎么理解"
+      },
+      {
+        "startMs": 22866,
+        "endMs": 24166,
+        "text": "因为我问中国朋友"
+      },
+      {
+        "startMs": 24166,
+        "endMs": 25100,
+        "text": "你到了吗"
+      },
+      {
+        "startMs": 25100,
+        "endMs": 26333,
+        "text": "他说\"差不多\""
+      },
+      {
+        "startMs": 26366,
+        "endMs": 28366,
+        "text": "但是很有可能他还没出发"
+      },
+      {
+        "startMs": 28466,
+        "endMs": 29866,
+        "text": "你事情做完了吗"
+      },
+      {
+        "startMs": 29866,
+        "endMs": 30966,
+        "text": "他说\"差不多\""
+      },
+      {
+        "startMs": 31066,
+        "endMs": 32933,
+        "text": "那应该还没开始做呢"
+      },
+      {
+        "startMs": 32933,
+        "endMs": 34366,
+        "text": "我们出门了我问他"
+      },
+      {
+        "startMs": 34400,
+        "endMs": 35566,
+        "text": "你准备好了吗"
+      },
+      {
+        "startMs": 35800,
+        "endMs": 36900,
+        "text": "他也说\"差不多\""
+      },
+      {
+        "startMs": 36933,
+        "endMs": 39100,
+        "text": "但是他可能刚刚洗完头发呀"
+      },
+      {
+        "startMs": 39133,
+        "endMs": 40900,
+        "text": "\"差不多\"为啥都\"差不多\""
+      },
+      {
+        "startMs": 41000,
+        "endMs": 42500,
+        "text": "到底差的多不多"
+      },
+      {
+        "startMs": 42566,
+        "endMs": 44533,
+        "text": "到底差多少都不知道"
+      },
+      {
+        "startMs": 44600,
+        "endMs": 47200,
+        "text": "为什么我们不能理解这种说话方式"
+      },
+      {
+        "startMs": 47300,
+        "endMs": 48733,
+        "text": "因为德国这里都不会"
+      },
+      {
+        "startMs": 48733,
+        "endMs": 50766,
+        "text": "这样含糊的去表达事情"
+      },
+      {
+        "startMs": 50900,
+        "endMs": 52666,
+        "text": "我们喜欢比较正确的去"
+      },
+      {
+        "startMs": 52666,
+        "endMs": 54666,
+        "text": "说一个事情的进展程度"
+      },
+      {
+        "startMs": 54933,
+        "endMs": 55866,
+        "text": "就是更实在"
+      },
+      {
+        "startMs": 55866,
+        "endMs": 57166,
+        "text": "不会去骗对方"
+      },
+      {
+        "startMs": 57366,
+        "endMs": 60466,
+        "text": "例如我教授问我\"项目进行的怎么样了?\""
+      },
+      {
+        "startMs": 60466,
+        "endMs": 61900,
+        "text": "我会具体跟他说"
+      },
+      {
+        "startMs": 61900,
+        "endMs": 63100,
+        "text": "刚开始进行"
+      },
+      {
+        "startMs": 63133,
+        "endMs": 65266,
+        "text": "或者项目进行到一半了"
+      },
+      {
+        "startMs": 65266,
+        "endMs": 66766,
+        "text": "或者说:快好了"
+      },
+      {
+        "startMs": 66766,
+        "endMs": 68300,
+        "text": "剩下10%而已"
+      },
+      {
+        "startMs": 68566,
+        "endMs": 69733,
+        "text": "就是大部分都是这样"
+      },
+      {
+        "startMs": 69733,
+        "endMs": 71733,
+        "text": "能让对方能具体了解到"
+      },
+      {
+        "startMs": 71733,
+        "endMs": 73300,
+        "text": "我们目前的一个状况"
+      }
+    ],
+    "fr": [
+      {
+        "startMs": 1500,
+        "endMs": 3100,
+        "text": "Bonjour, je m’appelle Gideon."
+      },
+      {
+        "startMs": 3100,
+        "endMs": 4700,
+        "text": "Je suis un Allemand passionné de chinois."
+      },
+      {
+        "startMs": 4700,
+        "endMs": 6500,
+        "text": "Beaucoup disent que l’allemand est difficile."
+      },
+      {
+        "startMs": 6500,
+        "endMs": 9300,
+        "text": "Mais vous ignorez peut-être que le chinois peut être un cauchemar."
+      },
+      {
+        "startMs": 9500,
+        "endMs": 11066,
+        "text": "Le chinois est vraiment très difficile."
+      },
+      {
+        "startMs": 11100,
+        "endMs": 13933,
+        "text": "Beaucoup d’expressions chinoises me semblent peu claires."
+      },
+      {
+        "startMs": 13933,
+        "endMs": 16666,
+        "text": "Par exemple, votre fameux « chàbuduō »."
+      },
+      {
+        "startMs": 16933,
+        "endMs": 18766,
+        "text": "On peut l’employer pour presque tout."
+      },
+      {
+        "startMs": 18766,
+        "endMs": 20866,
+        "text": "Aujourd’hui encore, je ne le comprends pas bien."
+      },
+      {
+        "startMs": 20866,
+        "endMs": 22800,
+        "text": "Que veut dire exactement « chàbuduō » ?"
+      },
+      {
+        "startMs": 22866,
+        "endMs": 24166,
+        "text": "Quand je demande à un ami chinois"
+      },
+      {
+        "startMs": 24166,
+        "endMs": 25100,
+        "text": "« Tu es arrivé ? »,"
+      },
+      {
+        "startMs": 25100,
+        "endMs": 26333,
+        "text": "il répond « presque »."
+      },
+      {
+        "startMs": 26366,
+        "endMs": 28366,
+        "text": "Mais il n’est peut-être même pas parti."
+      },
+      {
+        "startMs": 28466,
+        "endMs": 29866,
+        "text": "« Tu as fini le travail ? »"
+      },
+      {
+        "startMs": 29866,
+        "endMs": 30966,
+        "text": "Il répond « presque »."
+      },
+      {
+        "startMs": 31066,
+        "endMs": 32933,
+        "text": "Cela peut signifier qu’il n’a pas commencé."
+      },
+      {
+        "startMs": 32933,
+        "endMs": 34366,
+        "text": "Avant de sortir, je demande"
+      },
+      {
+        "startMs": 34400,
+        "endMs": 35566,
+        "text": "« Tu es prêt ? »"
+      },
+      {
+        "startMs": 35800,
+        "endMs": 36900,
+        "text": "On me répond encore « presque »."
+      },
+      {
+        "startMs": 36933,
+        "endMs": 39100,
+        "text": "Mais la personne vient peut-être de se laver les cheveux."
+      },
+      {
+        "startMs": 39133,
+        "endMs": 40900,
+        "text": "Pourquoi tout est-il « presque » ?"
+      },
+      {
+        "startMs": 41000,
+        "endMs": 42500,
+        "text": "À quel point, exactement ?"
+      },
+      {
+        "startMs": 42566,
+        "endMs": 44533,
+        "text": "On ne sait même pas ce qu’il reste à faire."
+      },
+      {
+        "startMs": 44600,
+        "endMs": 47200,
+        "text": "Pourquoi cela nous paraît-il difficile à comprendre ?"
+      },
+      {
+        "startMs": 47300,
+        "endMs": 48733,
+        "text": "Parce qu’en Allemagne, en général, on ne"
+      },
+      {
+        "startMs": 48733,
+        "endMs": 50766,
+        "text": "décrit pas les choses aussi vaguement."
+      },
+      {
+        "startMs": 50900,
+        "endMs": 52666,
+        "text": "Nous préférons préciser"
+      },
+      {
+        "startMs": 52666,
+        "endMs": 54666,
+        "text": "le degré d’avancement."
+      },
+      {
+        "startMs": 54933,
+        "endMs": 55866,
+        "text": "C’est plus concret."
+      },
+      {
+        "startMs": 55866,
+        "endMs": 57166,
+        "text": "Nous ne voulons pas induire l’autre en erreur."
+      },
+      {
+        "startMs": 57366,
+        "endMs": 60466,
+        "text": "Si mon professeur demande où en est le projet,"
+      },
+      {
+        "startMs": 60466,
+        "endMs": 61900,
+        "text": "je réponds précisément"
+      },
+      {
+        "startMs": 61900,
+        "endMs": 63100,
+        "text": "qu’il vient de commencer,"
+      },
+      {
+        "startMs": 63133,
+        "endMs": 65266,
+        "text": "qu’il est à moitié terminé,"
+      },
+      {
+        "startMs": 65266,
+        "endMs": 66766,
+        "text": "ou presque terminé,"
+      },
+      {
+        "startMs": 66766,
+        "endMs": 68300,
+        "text": "avec seulement dix pour cent à faire."
+      },
+      {
+        "startMs": 68566,
+        "endMs": 69733,
+        "text": "La plupart des gens communiquent ainsi."
+      },
+      {
+        "startMs": 69733,
+        "endMs": 71733,
+        "text": "Cela aide l’autre à comprendre clairement"
+      },
+      {
+        "startMs": 71733,
+        "endMs": 73300,
+        "text": "où en sont les choses."
+      }
+    ],
+    "th": [
+      {
+        "startMs": 1500,
+        "endMs": 3100,
+        "text": "สวัสดีครับ ผมชื่อกิเดียน"
+      },
+      {
+        "startMs": 3100,
+        "endMs": 4700,
+        "text": "ผมเป็นชาวเยอรมันที่รักภาษาจีน"
+      },
+      {
+        "startMs": 4700,
+        "endMs": 6500,
+        "text": "หลายคนบอกว่าภาษาเยอรมันเรียนยาก"
+      },
+      {
+        "startMs": 6500,
+        "endMs": 9300,
+        "text": "แต่คุณอาจไม่รู้ว่าภาษาจีนก็เป็นฝันร้ายได้"
+      },
+      {
+        "startMs": 9500,
+        "endMs": 11066,
+        "text": "ภาษาจีนเรียนยากจริง ๆ"
+      },
+      {
+        "startMs": 11100,
+        "endMs": 13933,
+        "text": "มีหลายสำนวนที่ผมไม่เข้าใจชัดเจน"
+      },
+      {
+        "startMs": 13933,
+        "endMs": 16666,
+        "text": "เช่นคำว่า chàbuduō ที่พวกคุณใช้กันบ่อย"
+      },
+      {
+        "startMs": 16933,
+        "endMs": 18766,
+        "text": "คำนี้ใช้กับแทบทุกเรื่องได้เลย"
+      },
+      {
+        "startMs": 18766,
+        "endMs": 20866,
+        "text": "ถึงตอนนี้ผมก็ยังไม่ค่อยเข้าใจ"
+      },
+      {
+        "startMs": 20866,
+        "endMs": 22800,
+        "text": "คำว่า chàbuduō หมายถึงอะไรกันแน่"
+      },
+      {
+        "startMs": 22866,
+        "endMs": 24166,
+        "text": "เวลาผมถามเพื่อนชาวจีนว่า"
+      },
+      {
+        "startMs": 24166,
+        "endMs": 25100,
+        "text": "ถึงแล้วหรือยัง"
+      },
+      {
+        "startMs": 25100,
+        "endMs": 26333,
+        "text": "เขาตอบว่า ใกล้แล้ว"
+      },
+      {
+        "startMs": 26366,
+        "endMs": 28366,
+        "text": "แต่บางทีเขายังไม่ออกเดินทางด้วยซ้ำ"
+      },
+      {
+        "startMs": 28466,
+        "endMs": 29866,
+        "text": "ทำงานเสร็จหรือยัง"
+      },
+      {
+        "startMs": 29866,
+        "endMs": 30966,
+        "text": "เขาตอบว่า เกือบแล้ว"
+      },
+      {
+        "startMs": 31066,
+        "endMs": 32933,
+        "text": "ซึ่งอาจหมายถึงยังไม่ได้เริ่มเลย"
+      },
+      {
+        "startMs": 32933,
+        "endMs": 34366,
+        "text": "เวลาเรากำลังจะออกไป ผมถามว่า"
+      },
+      {
+        "startMs": 34400,
+        "endMs": 35566,
+        "text": "พร้อมหรือยัง"
+      },
+      {
+        "startMs": 35800,
+        "endMs": 36900,
+        "text": "เขาก็ตอบว่า เกือบแล้ว"
+      },
+      {
+        "startMs": 36933,
+        "endMs": 39100,
+        "text": "แต่บางทีเพิ่งสระผมเสร็จ"
+      },
+      {
+        "startMs": 39133,
+        "endMs": 40900,
+        "text": "ทำไมทุกอย่างต้องเกือบไปหมด"
+      },
+      {
+        "startMs": 41000,
+        "endMs": 42500,
+        "text": "ตกลงใกล้แค่ไหน"
+      },
+      {
+        "startMs": 42566,
+        "endMs": 44533,
+        "text": "เราไม่รู้ด้วยซ้ำว่ายังเหลืออีกเท่าไร"
+      },
+      {
+        "startMs": 44600,
+        "endMs": 47200,
+        "text": "ทำไมวิธีพูดแบบนี้จึงเข้าใจยากสำหรับเรา"
+      },
+      {
+        "startMs": 47300,
+        "endMs": 48733,
+        "text": "เพราะโดยทั่วไปในเยอรมนี เราจะไม่"
+      },
+      {
+        "startMs": 48733,
+        "endMs": 50766,
+        "text": "อธิบายอะไรคลุมเครือขนาดนี้"
+      },
+      {
+        "startMs": 50900,
+        "endMs": 52666,
+        "text": "เราชอบบอกให้ชัดเจนว่า"
+      },
+      {
+        "startMs": 52666,
+        "endMs": 54666,
+        "text": "งานคืบหน้าไปเท่าไรแล้ว"
+      },
+      {
+        "startMs": 54933,
+        "endMs": 55866,
+        "text": "แบบนั้นเป็นรูปธรรมกว่า"
+      },
+      {
+        "startMs": 55866,
+        "endMs": 57166,
+        "text": "เราไม่อยากทำให้อีกฝ่ายเข้าใจผิด"
+      },
+      {
+        "startMs": 57366,
+        "endMs": 60466,
+        "text": "เช่น อาจารย์ถามว่าโครงการเป็นอย่างไรบ้าง"
+      },
+      {
+        "startMs": 60466,
+        "endMs": 61900,
+        "text": "ผมจะตอบให้ชัดว่า"
+      },
+      {
+        "startMs": 61900,
+        "endMs": 63100,
+        "text": "เพิ่งเริ่ม"
+      },
+      {
+        "startMs": 63133,
+        "endMs": 65266,
+        "text": "หรือเสร็จไปครึ่งหนึ่งแล้ว"
+      },
+      {
+        "startMs": 65266,
+        "endMs": 66766,
+        "text": "หรือใกล้เสร็จแล้ว"
+      },
+      {
+        "startMs": 66766,
+        "endMs": 68300,
+        "text": "เหลือเพียงสิบเปอร์เซ็นต์"
+      },
+      {
+        "startMs": 68566,
+        "endMs": 69733,
+        "text": "คนส่วนใหญ่สื่อสารแบบนี้"
+      },
+      {
+        "startMs": 69733,
+        "endMs": 71733,
+        "text": "เพื่อให้อีกฝ่ายเข้าใจชัดเจนว่า"
+      },
+      {
+        "startMs": 71733,
+        "endMs": 73300,
+        "text": "สถานการณ์ตอนนี้เป็นอย่างไร"
+      }
+    ],
+    "id": [
+      {
+        "startMs": 1500,
+        "endMs": 3100,
+        "text": "Halo, saya Gideon."
+      },
+      {
+        "startMs": 3100,
+        "endMs": 4700,
+        "text": "Saya orang Jerman yang menyukai bahasa Mandarin."
+      },
+      {
+        "startMs": 4700,
+        "endMs": 6500,
+        "text": "Banyak orang bilang bahasa Jerman sulit."
+      },
+      {
+        "startMs": 6500,
+        "endMs": 9300,
+        "text": "Namun, bahasa Mandarin juga bisa menjadi mimpi buruk."
+      },
+      {
+        "startMs": 9500,
+        "endMs": 11066,
+        "text": "Bahasa Mandarin memang sulit dipelajari."
+      },
+      {
+        "startMs": 11100,
+        "endMs": 13933,
+        "text": "Banyak ungkapannya terasa tidak jelas bagi saya."
+      },
+      {
+        "startMs": 13933,
+        "endMs": 16666,
+        "text": "Misalnya, chàbuduō yang sering kalian ucapkan."
+      },
+      {
+        "startMs": 16933,
+        "endMs": 18766,
+        "text": "Kata itu bisa dipakai untuk hampir semua hal."
+      },
+      {
+        "startMs": 18766,
+        "endMs": 20866,
+        "text": "Sampai sekarang saya belum benar-benar memahaminya."
+      },
+      {
+        "startMs": 20866,
+        "endMs": 22800,
+        "text": "Apa sebenarnya arti chàbuduō?"
+      },
+      {
+        "startMs": 22866,
+        "endMs": 24166,
+        "text": "Ketika saya bertanya kepada teman Tiongkok,"
+      },
+      {
+        "startMs": 24166,
+        "endMs": 25100,
+        "text": "Sudah sampai?"
+      },
+      {
+        "startMs": 25100,
+        "endMs": 26333,
+        "text": "Dia menjawab, hampir."
+      },
+      {
+        "startMs": 26366,
+        "endMs": 28366,
+        "text": "Padahal mungkin dia belum berangkat."
+      },
+      {
+        "startMs": 28466,
+        "endMs": 29866,
+        "text": "Pekerjaannya sudah selesai?"
+      },
+      {
+        "startMs": 29866,
+        "endMs": 30966,
+        "text": "Dia menjawab, hampir."
+      },
+      {
+        "startMs": 31066,
+        "endMs": 32933,
+        "text": "Itu bisa berarti belum mulai."
+      },
+      {
+        "startMs": 32933,
+        "endMs": 34366,
+        "text": "Saat akan pergi, saya bertanya,"
+      },
+      {
+        "startMs": 34400,
+        "endMs": 35566,
+        "text": "Sudah siap?"
+      },
+      {
+        "startMs": 35800,
+        "endMs": 36900,
+        "text": "Jawabannya juga, hampir."
+      },
+      {
+        "startMs": 36933,
+        "endMs": 39100,
+        "text": "Padahal mungkin baru selesai keramas."
+      },
+      {
+        "startMs": 39133,
+        "endMs": 40900,
+        "text": "Mengapa semuanya hampir?"
+      },
+      {
+        "startMs": 41000,
+        "endMs": 42500,
+        "text": "Seberapa dekat sebenarnya?"
+      },
+      {
+        "startMs": 42566,
+        "endMs": 44533,
+        "text": "Kita bahkan tidak tahu berapa banyak yang tersisa."
+      },
+      {
+        "startMs": 44600,
+        "endMs": 47200,
+        "text": "Mengapa cara bicara ini sulit kami pahami?"
+      },
+      {
+        "startMs": 47300,
+        "endMs": 48733,
+        "text": "Karena di Jerman, orang umumnya tidak"
+      },
+      {
+        "startMs": 48733,
+        "endMs": 50766,
+        "text": "menjelaskan sesuatu sesamar itu."
+      },
+      {
+        "startMs": 50900,
+        "endMs": 52666,
+        "text": "Kami lebih suka menjelaskan secara tepat"
+      },
+      {
+        "startMs": 52666,
+        "endMs": 54666,
+        "text": "sejauh mana kemajuannya."
+      },
+      {
+        "startMs": 54933,
+        "endMs": 55866,
+        "text": "Itu lebih konkret."
+      },
+      {
+        "startMs": 55866,
+        "endMs": 57166,
+        "text": "Kami tidak ingin menyesatkan orang lain."
+      },
+      {
+        "startMs": 57366,
+        "endMs": 60466,
+        "text": "Misalnya dosen bertanya tentang kemajuan proyek."
+      },
+      {
+        "startMs": 60466,
+        "endMs": 61900,
+        "text": "Saya menjawab secara spesifik,"
+      },
+      {
+        "startMs": 61900,
+        "endMs": 63100,
+        "text": "baru dimulai,"
+      },
+      {
+        "startMs": 63133,
+        "endMs": 65266,
+        "text": "atau sudah setengah selesai,"
+      },
+      {
+        "startMs": 65266,
+        "endMs": 66766,
+        "text": "atau hampir selesai,"
+      },
+      {
+        "startMs": 66766,
+        "endMs": 68300,
+        "text": "tinggal sepuluh persen."
+      },
+      {
+        "startMs": 68566,
+        "endMs": 69733,
+        "text": "Kebanyakan orang berkomunikasi seperti itu."
+      },
+      {
+        "startMs": 69733,
+        "endMs": 71733,
+        "text": "Dengan begitu, lawan bicara dapat memahami"
+      },
+      {
+        "startMs": 71733,
+        "endMs": 73300,
+        "text": "keadaan saat ini dengan jelas."
+      }
+    ],
+    "lo": [
+      {
+        "startMs": 1500,
+        "endMs": 3100,
+        "text": "ສະບາຍດີ ຂ້ອຍຊື່ Gideon."
+      },
+      {
+        "startMs": 3100,
+        "endMs": 4700,
+        "text": "ຂ້ອຍເປັນຄົນເຢຍລະມັນທີ່ມັກພາສາຈີນ."
+      },
+      {
+        "startMs": 4700,
+        "endMs": 6500,
+        "text": "ຫຼາຍຄົນວ່າພາສາເຢຍລະມັນຮຽນຍາກ."
+      },
+      {
+        "startMs": 6500,
+        "endMs": 9300,
+        "text": "ແຕ່ທ່ານອາດບໍ່ຮູ້ວ່າພາສາຈີນກໍຍາກຫຼາຍ."
+      },
+      {
+        "startMs": 9500,
+        "endMs": 11066,
+        "text": "ພາສາຈີນຮຽນຍາກແທ້ໆ."
+      },
+      {
+        "startMs": 11100,
+        "endMs": 13933,
+        "text": "ຫຼາຍສຳນວນບໍ່ຊັດເຈນສຳລັບຂ້ອຍ."
+      },
+      {
+        "startMs": 13933,
+        "endMs": 16666,
+        "text": "ເຊັ່ນຄຳວ່າ chàbuduō ທີ່ໃຊ້ກັນເລື້ອຍໆ."
+      },
+      {
+        "startMs": 16933,
+        "endMs": 18766,
+        "text": "ຄຳນີ້ໃຊ້ໄດ້ແທບທຸກເລື່ອງ."
+      },
+      {
+        "startMs": 18766,
+        "endMs": 20866,
+        "text": "ຈົນຮອດຕອນນີ້ ຂ້ອຍກໍຍັງບໍ່ເຂົ້າໃຈດີ."
+      },
+      {
+        "startMs": 20866,
+        "endMs": 22800,
+        "text": "ມັນໝາຍເຖິງຫຍັງແທ້?"
+      },
+      {
+        "startMs": 22866,
+        "endMs": 24166,
+        "text": "ເມື່ອຂ້ອຍຖາມໝູ່ຄົນຈີນວ່າ"
+      },
+      {
+        "startMs": 24166,
+        "endMs": 25100,
+        "text": "ຮອດແລ້ວບໍ?"
+      },
+      {
+        "startMs": 25100,
+        "endMs": 26333,
+        "text": "ລາວຕອບວ່າ ໃກ້ແລ້ວ."
+      },
+      {
+        "startMs": 26366,
+        "endMs": 28366,
+        "text": "ແຕ່ລາວອາດຍັງບໍ່ອອກຈາກເຮືອນ."
+      },
+      {
+        "startMs": 28466,
+        "endMs": 29866,
+        "text": "ວຽກເສັດແລ້ວບໍ?"
+      },
+      {
+        "startMs": 29866,
+        "endMs": 30966,
+        "text": "ລາວຕອບວ່າ ເກືອບແລ້ວ."
+      },
+      {
+        "startMs": 31066,
+        "endMs": 32933,
+        "text": "ແຕ່ອາດຍັງບໍ່ເລີ່ມເລີຍ."
+      },
+      {
+        "startMs": 32933,
+        "endMs": 34366,
+        "text": "ກ່ອນຈະອອກໄປ ຂ້ອຍຖາມວ່າ"
+      },
+      {
+        "startMs": 34400,
+        "endMs": 35566,
+        "text": "ພ້ອມແລ້ວບໍ?"
+      },
+      {
+        "startMs": 35800,
+        "endMs": 36900,
+        "text": "ກໍຕອບອີກວ່າ ເກືອບແລ້ວ."
+      },
+      {
+        "startMs": 36933,
+        "endMs": 39100,
+        "text": "ແຕ່ອາດພຽງແຕ່ສະຜົມແລ້ວ."
+      },
+      {
+        "startMs": 39133,
+        "endMs": 40900,
+        "text": "ເປັນຫຍັງທຸກຢ່າງຈຶ່ງເກືອບແລ້ວ?"
+      },
+      {
+        "startMs": 41000,
+        "endMs": 42500,
+        "text": "ຕົກລົງໃກ້ປານໃດ?"
+      },
+      {
+        "startMs": 42566,
+        "endMs": 44533,
+        "text": "ບໍ່ຮູ້ເລີຍວ່າຍັງເຫຼືອເທົ່າໃດ."
+      },
+      {
+        "startMs": 44600,
+        "endMs": 47200,
+        "text": "ເປັນຫຍັງວິທີເວົ້ານີ້ຈຶ່ງເຂົ້າໃຈຍາກສຳລັບພວກເຮົາ?"
+      },
+      {
+        "startMs": 47300,
+        "endMs": 48733,
+        "text": "ເພາະຢູ່ເຢຍລະມັນ ປົກກະຕິຄົນບໍ່"
+      },
+      {
+        "startMs": 48733,
+        "endMs": 50766,
+        "text": "ອະທິບາຍຄຸມເຄືອແບບນີ້."
+      },
+      {
+        "startMs": 50900,
+        "endMs": 52666,
+        "text": "ເຮົາມັກບອກໃຫ້ຊັດວ່າ"
+      },
+      {
+        "startMs": 52666,
+        "endMs": 54666,
+        "text": "ວຽກຄືບໜ້າຮອດໃສແລ້ວ."
+      },
+      {
+        "startMs": 54933,
+        "endMs": 55866,
+        "text": "ແບບນັ້ນເປັນຮູບທຳກວ່າ."
+      },
+      {
+        "startMs": 55866,
+        "endMs": 57166,
+        "text": "ເຮົາບໍ່ຢາກໃຫ້ອີກຝ່າຍເຂົ້າໃຈຜິດ."
+      },
+      {
+        "startMs": 57366,
+        "endMs": 60466,
+        "text": "ເຊັ່ນ ອາຈານຖາມວ່າໂຄງການເປັນແນວໃດ."
+      },
+      {
+        "startMs": 60466,
+        "endMs": 61900,
+        "text": "ຂ້ອຍຈະຕອບໃຫ້ຊັດວ່າ"
+      },
+      {
+        "startMs": 61900,
+        "endMs": 63100,
+        "text": "ຫາກໍເລີ່ມ"
+      },
+      {
+        "startMs": 63133,
+        "endMs": 65266,
+        "text": "ຫຼືເສັດເຄິ່ງໜຶ່ງແລ້ວ"
+      },
+      {
+        "startMs": 65266,
+        "endMs": 66766,
+        "text": "ຫຼືໃກ້ເສັດ"
+      },
+      {
+        "startMs": 66766,
+        "endMs": 68300,
+        "text": "ເຫຼືອອີກພຽງສິບເປີເຊັນ."
+      },
+      {
+        "startMs": 68566,
+        "endMs": 69733,
+        "text": "ຄົນສ່ວນໃຫຍ່ສື່ສານແບບນີ້."
+      },
+      {
+        "startMs": 69733,
+        "endMs": 71733,
+        "text": "ຊ່ວຍໃຫ້ອີກຝ່າຍເຂົ້າໃຈຊັດເຈນ"
+      },
+      {
+        "startMs": 71733,
+        "endMs": 73300,
+        "text": "ວ່າປັດຈຸບັນຢູ່ຂັ້ນໃດ."
+      }
+    ],
+    "ur": [
+      {
+        "startMs": 1500,
+        "endMs": 3100,
+        "text": "ہیلو، میرا نام گڈیئن ہے۔"
+      },
+      {
+        "startMs": 3100,
+        "endMs": 4700,
+        "text": "میں ایک جرمن ہوں اور چینی زبان پسند کرتا ہوں۔"
+      },
+      {
+        "startMs": 4700,
+        "endMs": 6500,
+        "text": "بہت سے لوگ جرمن کو مشکل کہتے ہیں۔"
+      },
+      {
+        "startMs": 6500,
+        "endMs": 9300,
+        "text": "لیکن چینی زبان بھی ایک ڈراؤنا خواب بن سکتی ہے۔"
+      },
+      {
+        "startMs": 9500,
+        "endMs": 11066,
+        "text": "چینی سیکھنا واقعی بہت مشکل ہے۔"
+      },
+      {
+        "startMs": 11100,
+        "endMs": 13933,
+        "text": "اس کے کئی فقرے مجھے واضح نہیں لگتے۔"
+      },
+      {
+        "startMs": 13933,
+        "endMs": 16666,
+        "text": "مثلاً آپ کا اکثر بولا جانے والا chàbuduō۔"
+      },
+      {
+        "startMs": 16933,
+        "endMs": 18766,
+        "text": "یہ تقریباً ہر بات کے لیے استعمال ہو جاتا ہے۔"
+      },
+      {
+        "startMs": 18766,
+        "endMs": 20866,
+        "text": "آج بھی میں اسے پوری طرح نہیں سمجھتا۔"
+      },
+      {
+        "startMs": 20866,
+        "endMs": 22800,
+        "text": "آخر chàbuduō کا مطلب کیا ہے؟"
+      },
+      {
+        "startMs": 22866,
+        "endMs": 24166,
+        "text": "جب میں چینی دوست سے پوچھتا ہوں،"
+      },
+      {
+        "startMs": 24166,
+        "endMs": 25100,
+        "text": "کیا پہنچ گئے؟"
+      },
+      {
+        "startMs": 25100,
+        "endMs": 26333,
+        "text": "وہ کہتا ہے، تقریباً۔"
+      },
+      {
+        "startMs": 26366,
+        "endMs": 28366,
+        "text": "حالانکہ شاید ابھی نکلا بھی نہ ہو۔"
+      },
+      {
+        "startMs": 28466,
+        "endMs": 29866,
+        "text": "کیا کام مکمل ہو گیا؟"
+      },
+      {
+        "startMs": 29866,
+        "endMs": 30966,
+        "text": "وہ کہتا ہے، تقریباً۔"
+      },
+      {
+        "startMs": 31066,
+        "endMs": 32933,
+        "text": "شاید اس نے ابھی شروع بھی نہ کیا ہو۔"
+      },
+      {
+        "startMs": 32933,
+        "endMs": 34366,
+        "text": "باہر جانے سے پہلے میں پوچھتا ہوں،"
+      },
+      {
+        "startMs": 34400,
+        "endMs": 35566,
+        "text": "کیا تیار ہو؟"
+      },
+      {
+        "startMs": 35800,
+        "endMs": 36900,
+        "text": "جواب پھر ہوتا ہے، تقریباً۔"
+      },
+      {
+        "startMs": 36933,
+        "endMs": 39100,
+        "text": "حالانکہ شاید ابھی بال دھوئے ہوں۔"
+      },
+      {
+        "startMs": 39133,
+        "endMs": 40900,
+        "text": "ہر چیز تقریباً کیوں ہے؟"
+      },
+      {
+        "startMs": 41000,
+        "endMs": 42500,
+        "text": "آخر کتنا قریب؟"
+      },
+      {
+        "startMs": 42566,
+        "endMs": 44533,
+        "text": "یہ بھی معلوم نہیں ہوتا کہ کتنا باقی ہے۔"
+      },
+      {
+        "startMs": 44600,
+        "endMs": 47200,
+        "text": "ہمیں یہ انداز سمجھنے میں مشکل کیوں ہوتی ہے؟"
+      },
+      {
+        "startMs": 47300,
+        "endMs": 48733,
+        "text": "کیونکہ جرمنی میں عام طور پر لوگ"
+      },
+      {
+        "startMs": 48733,
+        "endMs": 50766,
+        "text": "اتنی مبہم بات نہیں کرتے۔"
+      },
+      {
+        "startMs": 50900,
+        "endMs": 52666,
+        "text": "ہم واضح طور پر بتانا پسند کرتے ہیں"
+      },
+      {
+        "startMs": 52666,
+        "endMs": 54666,
+        "text": "کہ کام کہاں تک پہنچا ہے۔"
+      },
+      {
+        "startMs": 54933,
+        "endMs": 55866,
+        "text": "یہ زیادہ ٹھوس بات ہے۔"
+      },
+      {
+        "startMs": 55866,
+        "endMs": 57166,
+        "text": "ہم دوسرے کو غلط تاثر نہیں دینا چاہتے۔"
+      },
+      {
+        "startMs": 57366,
+        "endMs": 60466,
+        "text": "مثلاً پروفیسر پوچھیں کہ منصوبہ کیسا چل رہا ہے،"
+      },
+      {
+        "startMs": 60466,
+        "endMs": 61900,
+        "text": "تو میں واضح جواب دیتا ہوں،"
+      },
+      {
+        "startMs": 61900,
+        "endMs": 63100,
+        "text": "ابھی شروع ہوا ہے،"
+      },
+      {
+        "startMs": 63133,
+        "endMs": 65266,
+        "text": "یا آدھا مکمل ہے،"
+      },
+      {
+        "startMs": 65266,
+        "endMs": 66766,
+        "text": "یا تقریباً مکمل ہے،"
+      },
+      {
+        "startMs": 66766,
+        "endMs": 68300,
+        "text": "صرف دس فیصد باقی ہے۔"
+      },
+      {
+        "startMs": 68566,
+        "endMs": 69733,
+        "text": "اکثر لوگ اسی طرح بات کرتے ہیں۔"
+      },
+      {
+        "startMs": 69733,
+        "endMs": 71733,
+        "text": "اس سے دوسرے کو صاف سمجھ آتی ہے"
+      },
+      {
+        "startMs": 71733,
+        "endMs": 73300,
+        "text": "کہ اس وقت کام کس مرحلے میں ہے۔"
+      }
+    ]
+  },
+  "reviewStatus": {
+    "fr": "llm-reviewed-against-source-text",
+    "th": "llm-reviewed-against-source-text",
+    "id": "llm-reviewed-against-source-text",
+    "lo": "llm-reviewed-against-source-text",
+    "ur": "llm-reviewed-against-source-text"
+  }
+}

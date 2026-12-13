@@ -1,0 +1,3602 @@
+{
+  "meta": {
+    "defaultLanguage": "NONE",
+    "languages": {
+      "EN": "English",
+      "ZH": "中文",
+      "TH": "ไทย",
+      "FR": "Français",
+      "ID": "Bahasa Indonesia",
+      "LAO": "ລາວ",
+      "UR": "اردو"
+    },
+    "sourceFile": "22-杨过1-EN.srt",
+    "translationStatus": "Draft translations aligned to EN cue times. Audio and language review pending."
+  },
+  "subtitles": {
+    "EN": [
+      {
+        "start": 0.133,
+        "end": 0.7,
+        "text": "Hello Mr. Yan"
+      },
+      {
+        "start": 0.7,
+        "end": 2.833,
+        "text": "and hello to all my brothers and sisters."
+      },
+      {
+        "start": 2.833,
+        "end": 3.433,
+        "text": "My name is Yang Guo."
+      },
+      {
+        "start": 3.433,
+        "end": 5.666,
+        "text": "I graduated from Chongqing Technology and Business University."
+      },
+      {
+        "start": 5.666,
+        "end": 8.9,
+        "text": "I graduated from MBA program in 2023"
+      },
+      {
+        "start": 8.9,
+        "end": 11.2,
+        "text": "It's an honor to interact with you today."
+      },
+      {
+        "start": 11.633,
+        "end": 12.533,
+        "text": "Okay."
+      },
+      {
+        "start": 12.533,
+        "end": 14.133,
+        "text": "You are from Thailand."
+      },
+      {
+        "start": 14.133,
+        "end": 14.733,
+        "text": "Oh, I forgot."
+      },
+      {
+        "start": 14.733,
+        "end": 15.533,
+        "text": "I think of myself as a Chongqing person."
+      },
+      {
+        "start": 15.533,
+        "end": 16.1,
+        "text": "I'm sorry."
+      },
+      {
+        "start": 16.1,
+        "end": 17.2,
+        "text": "It's okay."
+      },
+      {
+        "start": 17.2,
+        "end": 17.533,
+        "text": "It's okay."
+      },
+      {
+        "start": 17.533,
+        "end": 19.266,
+        "text": "I'm from Thailand."
+      },
+      {
+        "start": 19.266,
+        "end": 20.7,
+        "text": "Yes, yes, yes."
+      },
+      {
+        "start": 20.7,
+        "end": 22.3,
+        "text": "Then let me introduce the company."
+      },
+      {
+        "start": 22.466,
+        "end": 22.666,
+        "text": "Hey."
+      },
+      {
+        "start": 22.666,
+        "end": 24.2,
+        "text": "Can you tell me about your first job?"
+      },
+      {
+        "start": 24.2,
+        "end": 27.533,
+        "text": "My first job was in a state-owned enterprise in Sichuan."
+      },
+      {
+        "start": 27.533,
+        "end": 29.7,
+        "text": "We mainly do logistics,"
+      },
+      {
+        "start": 29.7,
+        "end": 32.666,
+        "text": "foreign trade and some inland ports."
+      },
+      {
+        "start": 32.8,
+        "end": 33.733,
+        "text": "We are engaged in this field."
+      },
+      {
+        "start": 33.733,
+        "end": 35.633,
+        "text": "It's about international transportation."
+      },
+      {
+        "start": 35.866,
+        "end": 37.8,
+        "text": "As for my job,"
+      },
+      {
+        "start": 37.8,
+        "end": 40.8,
+        "text": "I was the only foreign employee at that time."
+      },
+      {
+        "start": 40.933,
+        "end": 41.9,
+        "text": "And to be honest,"
+      },
+      {
+        "start": 41.9,
+        "end": 43.466,
+        "text": "I couldn't get hired at first."
+      },
+      {
+        "start": 43.466,
+        "end": 45.0,
+        "text": "After all, I am a foreign national."
+      },
+      {
+        "start": 45.233,
+        "end": 47.5,
+        "text": "I was arranged to sign an employment contract with a third-party company"
+      },
+      {
+        "start": 47.6,
+        "end": 49.266,
+        "text": "because of the work visa issue."
+      },
+      {
+        "start": 49.266,
+        "end": 50.8,
+        "text": "I couldn't get it."
+      },
+      {
+        "start": 50.8,
+        "end": 54.033,
+        "text": "Every time I go back to headquarters, I have to use a tourist visa."
+      },
+      {
+        "start": 54.333,
+        "end": 56.3,
+        "text": "Yes, and it was inconvenient."
+      },
+      {
+        "start": 56.3,
+        "end": 58.8,
+        "text": "I lacked various skills and knowledge."
+      },
+      {
+        "start": 58.8,
+        "end": 60.733,
+        "text": "were not enough."
+      },
+      {
+        "start": 60.733,
+        "end": 63.3,
+        "text": "To be honest, because I was alone,"
+      },
+      {
+        "start": 63.3,
+        "end": 64.1,
+        "text": "In a foreign country,"
+      },
+      {
+        "start": 64.5,
+        "end": 66.433,
+        "text": "one is to send you to Thailand to be responsible for a market."
+      },
+      {
+        "start": 66.433,
+        "end": 67.8,
+        "text": "Yes, yes, yes, yes, yes."
+      },
+      {
+        "start": 67.8,
+        "end": 69.4,
+        "text": "And the company's support is also relatively small."
+      },
+      {
+        "start": 69.4,
+        "end": 70.433,
+        "text": "I don't have colleagues."
+      },
+      {
+        "start": 70.633,
+        "end": 72.1,
+        "text": "Yes, because my colleagues are basically"
+      },
+      {
+        "start": 72.1,
+        "end": 73.7,
+        "text": "and basically all of them are in China."
+      },
+      {
+        "start": 73.833,
+        "end": 75.5,
+        "text": "So you still feel a little lonely sometimes"
+      },
+      {
+        "start": 75.5,
+        "end": 77.433,
+        "text": "Yes, and how to say,"
+      },
+      {
+        "start": 77.466,
+        "end": 78.066,
+        "text": "or training?"
+      },
+      {
+        "start": 78.066,
+        "end": 78.7,
+        "text": "and no training."
+      },
+      {
+        "start": 78.7,
+        "end": 81.3,
+        "text": "I figured it out by myself."
+      },
+      {
+        "start": 81.3,
+        "end": 83.1,
+        "text": "and built up the business."
+      },
+      {
+        "start": 83.166,
+        "end": 84.466,
+        "text": "Well, we are doing the Belt and Road Initiative,"
+      },
+      {
+        "start": 84.466,
+        "end": 86.9,
+        "text": "from Singapore to Sichuan,"
+      },
+      {
+        "start": 86.9,
+        "end": 89.8,
+        "text": "and then pass through Germany."
+      },
+      {
+        "start": 89.8,
+        "end": 91.8,
+        "text": "Because it is a logistics route."
+      },
+      {
+        "start": 91.8,
+        "end": 92.933,
+        "text": "and then pass through Thailand."
+      },
+      {
+        "start": 92.933,
+        "end": 94.633,
+        "text": "I was responsible for Thailand and below"
+      },
+      {
+        "start": 94.633,
+        "end": 95.466,
+        "text": "and Southeast Asia."
+      },
+      {
+        "start": 95.5,
+        "end": 97.6,
+        "text": "We were doing cold chain logistics at that time."
+      },
+      {
+        "start": 97.6,
+        "end": 99.833,
+        "text": "with some partners in Thailand"
+      },
+      {
+        "start": 99.833,
+        "end": 101.0,
+        "text": "and partners together."
+      },
+      {
+        "start": 101.0,
+        "end": 101.266,
+        "text": "At that time,"
+      },
+      {
+        "start": 101.266,
+        "end": 103.6,
+        "text": "I was already working in the partner's office."
+      },
+      {
+        "start": 103.6,
+        "end": 105.4,
+        "text": "Because the company itself did not have"
+      },
+      {
+        "start": 105.4,
+        "end": 106.433,
+        "text": "no office"
+      },
+      {
+        "start": 106.433,
+        "end": 108.033,
+        "text": "or office."
+      },
+      {
+        "start": 108.133,
+        "end": 109.0,
+        "text": "So in this case,"
+      },
+      {
+        "start": 109.0,
+        "end": 110.666,
+        "text": "Maybe the company treats you like this"
+      },
+      {
+        "start": 110.666,
+        "end": 111.3,
+        "text": "for example,"
+      },
+      {
+        "start": 111.3,
+        "end": 112.866,
+        "text": "you could have played a great role."
+      },
+      {
+        "start": 112.866,
+        "end": 113.833,
+        "text": "You are good at Chinese,"
+      },
+      {
+        "start": 113.833,
+        "end": 114.533,
+        "text": "and English."
+      },
+      {
+        "start": 114.533,
+        "end": 116.266,
+        "text": "and Thai."
+      },
+      {
+        "start": 116.266,
+        "end": 118.533,
+        "text": "You also know various cultures in Thailand,"
+      },
+      {
+        "start": 118.533,
+        "end": 119.2,
+        "text": "laws and so on."
+      },
+      {
+        "start": 119.2,
+        "end": 121.4,
+        "text": "But they may not support you much."
+      },
+      {
+        "start": 121.4,
+        "end": 122.433,
+        "text": "may be less."
+      },
+      {
+        "start": 122.433,
+        "end": 123.233,
+        "text": "That is to say,"
+      },
+      {
+        "start": 123.233,
+        "end": 123.8,
+        "text": "My support"
+      },
+      {
+        "start": 123.8,
+        "end": 124.5,
+        "text": "the support I mentioned"
+      },
+      {
+        "start": 124.5,
+        "end": 126.333,
+        "text": "may be for you,"
+      },
+      {
+        "start": 126.333,
+        "end": 127.6,
+        "text": "one is the implementation of your identity,"
+      },
+      {
+        "start": 127.6,
+        "end": 129.066,
+        "text": "and the second is the support in your work."
+      },
+      {
+        "start": 129.066,
+        "end": 129.533,
+        "text": "support."
+      },
+      {
+        "start": 129.533,
+        "end": 131.0,
+        "text": "It may let you work hard in that place"
+      },
+      {
+        "start": 131.0,
+        "end": 131.866,
+        "text": "and work hard there by yourself."
+      },
+      {
+        "start": 131.866,
+        "end": 132.6,
+        "text": "Right?"
+      },
+      {
+        "start": 132.6,
+        "end": 133.666,
+        "text": "Is that what you feel?"
+      },
+      {
+        "start": 133.666,
+        "end": 134.033,
+        "text": "Yes."
+      },
+      {
+        "start": 134.033,
+        "end": 134.833,
+        "text": "Actually, I'm very willing."
+      },
+      {
+        "start": 134.833,
+        "end": 135.4,
+        "text": "I'm very willing."
+      },
+      {
+        "start": 135.4,
+        "end": 136.666,
+        "text": "But how to say,"
+      },
+      {
+        "start": 137.3,
+        "end": 138.666,
+        "text": "it felt very challenging at first,"
+      },
+      {
+        "start": 138.666,
+        "end": 139.933,
+        "text": "but later I gradually realized"
+      },
+      {
+        "start": 139.933,
+        "end": 140.733,
+        "text": "Hey,"
+      },
+      {
+        "start": 141.533,
+        "end": 143.433,
+        "text": "I want to have some of me."
+      },
+      {
+        "start": 143.433,
+        "end": 145.233,
+        "text": "I want to have a sense of achievement."
+      },
+      {
+        "start": 145.266,
+        "end": 146.233,
+        "text": "Yes."
+      },
+      {
+        "start": 146.233,
+        "end": 147.833,
+        "text": "I don't want to keep doing nothing."
+      },
+      {
+        "start": 147.833,
+        "end": 148.4,
+        "text": "and nothing was accomplished."
+      },
+      {
+        "start": 148.4,
+        "end": 150.1,
+        "text": "I feel that this is a waste of me,"
+      },
+      {
+        "start": 150.1,
+        "end": 150.6,
+        "text": "I'm a loser."
+      },
+      {
+        "start": 150.6,
+        "end": 151.633,
+        "text": "It's a waste."
+      },
+      {
+        "start": 152.6,
+        "end": 153.033,
+        "text": "Yes."
+      }
+    ],
+    "ZH": [
+      {
+        "start": 0.133,
+        "end": 0.7,
+        "text": "严老师，您好。"
+      },
+      {
+        "start": 0.7,
+        "end": 2.833,
+        "text": "也向学弟学妹们问好。"
+      },
+      {
+        "start": 2.833,
+        "end": 3.433,
+        "text": "我叫杨过。"
+      },
+      {
+        "start": 3.433,
+        "end": 5.666,
+        "text": "我毕业于重庆工商大学。"
+      },
+      {
+        "start": 5.666,
+        "end": 8.9,
+        "text": "我于2023年完成MBA学习。"
+      },
+      {
+        "start": 8.9,
+        "end": 11.2,
+        "text": "今天能和大家交流，我很荣幸。"
+      },
+      {
+        "start": 11.633,
+        "end": 12.533,
+        "text": "好。"
+      },
+      {
+        "start": 12.533,
+        "end": 14.133,
+        "text": "你来自泰国。"
+      },
+      {
+        "start": 14.133,
+        "end": 14.733,
+        "text": "哦，我忘了。"
+      },
+      {
+        "start": 14.733,
+        "end": 15.533,
+        "text": "我觉得自己算重庆人。"
+      },
+      {
+        "start": 15.533,
+        "end": 16.1,
+        "text": "不好意思。"
+      },
+      {
+        "start": 16.1,
+        "end": 17.2,
+        "text": "没关系。"
+      },
+      {
+        "start": 17.2,
+        "end": 17.533,
+        "text": "没关系。"
+      },
+      {
+        "start": 17.533,
+        "end": 19.266,
+        "text": "我来自泰国。"
+      },
+      {
+        "start": 19.266,
+        "end": 20.7,
+        "text": "对，对，对。"
+      },
+      {
+        "start": 20.7,
+        "end": 22.3,
+        "text": "那我来介绍一下公司。"
+      },
+      {
+        "start": 22.466,
+        "end": 22.666,
+        "text": "哎。"
+      },
+      {
+        "start": 22.666,
+        "end": 24.2,
+        "text": "能讲讲你的第一份工作吗？"
+      },
+      {
+        "start": 24.2,
+        "end": 27.533,
+        "text": "我的第一份工作是在四川一家国有企业。"
+      },
+      {
+        "start": 27.533,
+        "end": 29.7,
+        "text": "我们主要做物流，"
+      },
+      {
+        "start": 29.7,
+        "end": 32.666,
+        "text": "外贸和一些内陆港业务。"
+      },
+      {
+        "start": 32.8,
+        "end": 33.733,
+        "text": "我们从事这个领域，"
+      },
+      {
+        "start": 33.733,
+        "end": 35.633,
+        "text": "主要是国际运输。"
+      },
+      {
+        "start": 35.866,
+        "end": 37.8,
+        "text": "至于我的工作，"
+      },
+      {
+        "start": 37.8,
+        "end": 40.8,
+        "text": "当时我是唯一一名外籍员工。"
+      },
+      {
+        "start": 40.933,
+        "end": 41.9,
+        "text": "说实话，"
+      },
+      {
+        "start": 41.9,
+        "end": 43.466,
+        "text": "一开始我没能入职。"
+      },
+      {
+        "start": 43.466,
+        "end": 45.0,
+        "text": "毕竟我是外国人。"
+      },
+      {
+        "start": 45.233,
+        "end": 47.5,
+        "text": "公司安排我和第三方公司签劳动合同，"
+      },
+      {
+        "start": 47.6,
+        "end": 49.266,
+        "text": "是因为工作签证的问题。"
+      },
+      {
+        "start": 49.266,
+        "end": 50.8,
+        "text": "（直接办工作签证）办不下来。"
+      },
+      {
+        "start": 50.8,
+        "end": 54.033,
+        "text": "每次回总部，我都得用旅游签证。"
+      },
+      {
+        "start": 54.333,
+        "end": 56.3,
+        "text": "对，这很不方便。"
+      },
+      {
+        "start": 56.3,
+        "end": 58.8,
+        "text": "我当时缺少很多技能和知识，"
+      },
+      {
+        "start": 58.8,
+        "end": 60.733,
+        "text": "经验也不够。"
+      },
+      {
+        "start": 60.733,
+        "end": 63.3,
+        "text": "说实话，因为我一个人在"
+      },
+      {
+        "start": 63.3,
+        "end": 64.1,
+        "text": "异国他乡，"
+      },
+      {
+        "start": 64.5,
+        "end": 66.433,
+        "text": "一方面是派你到泰国负责一个市场。"
+      },
+      {
+        "start": 66.433,
+        "end": 67.8,
+        "text": "对，对，对，对，对。"
+      },
+      {
+        "start": 67.8,
+        "end": 69.4,
+        "text": "公司的支持也相对有限。"
+      },
+      {
+        "start": 69.4,
+        "end": 70.433,
+        "text": "我没有同事。"
+      },
+      {
+        "start": 70.633,
+        "end": 72.1,
+        "text": "是，因为我的同事基本上"
+      },
+      {
+        "start": 72.1,
+        "end": 73.7,
+        "text": "都在中国。"
+      },
+      {
+        "start": 73.833,
+        "end": 75.5,
+        "text": "所以你有时还是会觉得有点孤独？"
+      },
+      {
+        "start": 75.5,
+        "end": 77.433,
+        "text": "是的，怎么说呢，"
+      },
+      {
+        "start": 77.466,
+        "end": 78.066,
+        "text": "还有培训方面呢？"
+      },
+      {
+        "start": 78.066,
+        "end": 78.7,
+        "text": "也没有培训。"
+      },
+      {
+        "start": 78.7,
+        "end": 81.3,
+        "text": "我只能自己摸索，"
+      },
+      {
+        "start": 81.3,
+        "end": 83.1,
+        "text": "把业务一点点做起来。"
+      },
+      {
+        "start": 83.166,
+        "end": 84.466,
+        "text": "当时我们在做“一带一路”业务，"
+      },
+      {
+        "start": 84.466,
+        "end": 86.9,
+        "text": "从新加坡到四川，"
+      },
+      {
+        "start": 86.9,
+        "end": 89.8,
+        "text": "再经过德国。"
+      },
+      {
+        "start": 89.8,
+        "end": 91.8,
+        "text": "这是一条物流线路，"
+      },
+      {
+        "start": 91.8,
+        "end": 92.933,
+        "text": "然后经过泰国。"
+      },
+      {
+        "start": 92.933,
+        "end": 94.633,
+        "text": "我负责泰国及其以南地区，"
+      },
+      {
+        "start": 94.633,
+        "end": 95.466,
+        "text": "也就是东南亚。"
+      },
+      {
+        "start": 95.5,
+        "end": 97.6,
+        "text": "当时我们做冷链物流，"
+      },
+      {
+        "start": 97.6,
+        "end": 99.833,
+        "text": "和泰国的一些合作伙伴"
+      },
+      {
+        "start": 99.833,
+        "end": 101.0,
+        "text": "一起合作。"
+      },
+      {
+        "start": 101.0,
+        "end": 101.266,
+        "text": "那时，"
+      },
+      {
+        "start": 101.266,
+        "end": 103.6,
+        "text": "我已经在合作伙伴的办公室办公。"
+      },
+      {
+        "start": 103.6,
+        "end": 105.4,
+        "text": "因为公司本身没有"
+      },
+      {
+        "start": 105.4,
+        "end": 106.433,
+        "text": "办公室，"
+      },
+      {
+        "start": 106.433,
+        "end": 108.033,
+        "text": "或者说没有自己的办公室。"
+      },
+      {
+        "start": 108.133,
+        "end": 109.0,
+        "text": "所以在这种情况下，"
+      },
+      {
+        "start": 109.0,
+        "end": 110.666,
+        "text": "公司或许会这样看待你："
+      },
+      {
+        "start": 110.666,
+        "end": 111.3,
+        "text": "例如，"
+      },
+      {
+        "start": 111.3,
+        "end": 112.866,
+        "text": "你本来可以发挥很大作用。"
+      },
+      {
+        "start": 112.866,
+        "end": 113.833,
+        "text": "你中文很好，"
+      },
+      {
+        "start": 113.833,
+        "end": 114.533,
+        "text": "英语也好，"
+      },
+      {
+        "start": 114.533,
+        "end": 116.266,
+        "text": "还会泰语。"
+      },
+      {
+        "start": 116.266,
+        "end": 118.533,
+        "text": "你也了解泰国的各种文化、"
+      },
+      {
+        "start": 118.533,
+        "end": 119.2,
+        "text": "法律等等。"
+      },
+      {
+        "start": 119.2,
+        "end": 121.4,
+        "text": "但他们给你的支持可能不多，"
+      },
+      {
+        "start": 121.4,
+        "end": 122.433,
+        "text": "或者说很有限。"
+      },
+      {
+        "start": 122.433,
+        "end": 123.233,
+        "text": "也就是说，"
+      },
+      {
+        "start": 123.233,
+        "end": 123.8,
+        "text": "我指的支持，"
+      },
+      {
+        "start": 123.8,
+        "end": 124.5,
+        "text": "具体来说，"
+      },
+      {
+        "start": 124.5,
+        "end": 126.333,
+        "text": "对你而言可能包括两方面。"
+      },
+      {
+        "start": 126.333,
+        "end": 127.6,
+        "text": "一是办妥你的用工身份手续，"
+      },
+      {
+        "start": 127.6,
+        "end": 129.066,
+        "text": "二是在工作中提供实际帮助，"
+      },
+      {
+        "start": 129.066,
+        "end": 129.533,
+        "text": "给你必要的支持。"
+      },
+      {
+        "start": 129.533,
+        "end": 131.0,
+        "text": "结果到了当地，"
+      },
+      {
+        "start": 131.0,
+        "end": 131.866,
+        "text": "你只能一个人打拼。"
+      },
+      {
+        "start": 131.866,
+        "end": 132.6,
+        "text": "对吗？"
+      },
+      {
+        "start": 132.6,
+        "end": 133.666,
+        "text": "你有这种感受吗？"
+      },
+      {
+        "start": 133.666,
+        "end": 134.033,
+        "text": "是。"
+      },
+      {
+        "start": 134.033,
+        "end": 134.833,
+        "text": "其实我很愿意。"
+      },
+      {
+        "start": 134.833,
+        "end": 135.4,
+        "text": "我非常愿意。"
+      },
+      {
+        "start": 135.4,
+        "end": 136.666,
+        "text": "但怎么说呢，"
+      },
+      {
+        "start": 137.3,
+        "end": 138.666,
+        "text": "一开始我觉得很有挑战，"
+      },
+      {
+        "start": 138.666,
+        "end": 139.933,
+        "text": "后来我渐渐意识到，"
+      },
+      {
+        "start": 139.933,
+        "end": 140.733,
+        "text": "哎，"
+      },
+      {
+        "start": 141.533,
+        "end": 143.433,
+        "text": "我也想有所成就。"
+      },
+      {
+        "start": 143.433,
+        "end": 145.233,
+        "text": "我想获得成就感。"
+      },
+      {
+        "start": 145.266,
+        "end": 146.233,
+        "text": "是的。"
+      },
+      {
+        "start": 146.233,
+        "end": 147.833,
+        "text": "我不想一直无所事事，"
+      },
+      {
+        "start": 147.833,
+        "end": 148.4,
+        "text": "什么也没有做成。"
+      },
+      {
+        "start": 148.4,
+        "end": 150.1,
+        "text": "我觉得那样是在浪费我自己，"
+      },
+      {
+        "start": 150.1,
+        "end": 150.6,
+        "text": "我觉得自己像个失败者。"
+      },
+      {
+        "start": 150.6,
+        "end": 151.633,
+        "text": "太浪费了。"
+      },
+      {
+        "start": 152.6,
+        "end": 153.033,
+        "text": "是的。"
+      }
+    ],
+    "TH": [
+      {
+        "start": 0.133,
+        "end": 0.7,
+        "text": "สวัสดีค่ะ อาจารย์เหยียน"
+      },
+      {
+        "start": 0.7,
+        "end": 2.833,
+        "text": "สวัสดีน้อง ๆ นักศึกษาทุกคนด้วยค่ะ"
+      },
+      {
+        "start": 2.833,
+        "end": 3.433,
+        "text": "ฉันชื่อหยางกั้ว"
+      },
+      {
+        "start": 3.433,
+        "end": 5.666,
+        "text": "ฉันจบจากมหาวิทยาลัยเทคโนโลยีและธุรกิจฉงชิ่ง"
+      },
+      {
+        "start": 5.666,
+        "end": 8.9,
+        "text": "ฉันจบการศึกษา MBA ในปี 2023"
+      },
+      {
+        "start": 8.9,
+        "end": 11.2,
+        "text": "เป็นเกียรติที่ได้พูดคุยกับคุณวันนี้"
+      },
+      {
+        "start": 11.633,
+        "end": 12.533,
+        "text": "- โอเค"
+      },
+      {
+        "start": 12.533,
+        "end": 14.133,
+        "text": "คุณมาจากไทย"
+      },
+      {
+        "start": 14.133,
+        "end": 14.733,
+        "text": "โอ้ ฉันลืมแล้ว"
+      },
+      {
+        "start": 14.733,
+        "end": 15.533,
+        "text": "ฉันถือว่าตัวเองเป็นคนฉงชิ่งไปแล้ว"
+      },
+      {
+        "start": 15.533,
+        "end": 16.1,
+        "text": "ฉันขอโทษ"
+      },
+      {
+        "start": 16.1,
+        "end": 17.2,
+        "text": "ไม่เป็นไร"
+      },
+      {
+        "start": 17.2,
+        "end": 17.533,
+        "text": "ไม่เป็นไร"
+      },
+      {
+        "start": 17.533,
+        "end": 19.266,
+        "text": "ฉันมาจากไทย"
+      },
+      {
+        "start": 19.266,
+        "end": 20.7,
+        "text": "ใช่ ใช่ ใช่ ใช่"
+      },
+      {
+        "start": 20.7,
+        "end": 22.3,
+        "text": "งั้นขอแนะนำบริษัทก่อนนะคะ"
+      },
+      {
+        "start": 22.466,
+        "end": 22.666,
+        "text": "เอ่อ…"
+      },
+      {
+        "start": 22.666,
+        "end": 24.2,
+        "text": "เล่าเรื่องงานแรกให้ฟังหน่อยได้ไหม"
+      },
+      {
+        "start": 24.2,
+        "end": 27.533,
+        "text": "งานแรกของฉันอยู่ที่รัฐวิสาหกิจแห่งหนึ่งในมณฑลเสฉวน"
+      },
+      {
+        "start": 27.533,
+        "end": 29.7,
+        "text": "เราทำธุรกิจโลจิสติกส์เป็นหลัก"
+      },
+      {
+        "start": 29.7,
+        "end": 32.666,
+        "text": "รวมถึงการค้าต่างประเทศและกิจการท่าเรือบก"
+      },
+      {
+        "start": 32.8,
+        "end": 33.733,
+        "text": "งานของเราในด้านนี้"
+      },
+      {
+        "start": 33.733,
+        "end": 35.633,
+        "text": "เกี่ยวข้องกับการขนส่งระหว่างประเทศ"
+      },
+      {
+        "start": 35.866,
+        "end": 37.8,
+        "text": "ในส่วนของงานของฉัน"
+      },
+      {
+        "start": 37.8,
+        "end": 40.8,
+        "text": "ตอนนั้นฉันเป็นพนักงานต่างชาติเพียงคนเดียว"
+      },
+      {
+        "start": 40.933,
+        "end": 41.9,
+        "text": "พูดตามตรง"
+      },
+      {
+        "start": 41.9,
+        "end": 43.466,
+        "text": "ตอนแรกบริษัทจ้างฉันโดยตรงไม่ได้"
+      },
+      {
+        "start": 43.466,
+        "end": 45.0,
+        "text": "เพราะฉันเป็นชาวต่างชาติ"
+      },
+      {
+        "start": 45.233,
+        "end": 47.5,
+        "text": "บริษัทจึงให้ฉันเซ็นสัญญาจ้างกับบริษัทอื่น"
+      },
+      {
+        "start": 47.6,
+        "end": 49.266,
+        "text": "เนื่องจากมีปัญหาเรื่องวีซ่าทำงาน"
+      },
+      {
+        "start": 49.266,
+        "end": 50.8,
+        "text": "ฉันขอวีซ่าทำงานไม่ได้"
+      },
+      {
+        "start": 50.8,
+        "end": 54.033,
+        "text": "ทุกครั้งที่ฉันกลับไปที่สํานักงานใหญ่ ฉันต้องใช้วีซ่าท่องเที่ยว"
+      },
+      {
+        "start": 54.333,
+        "end": 56.3,
+        "text": "ใช่ และมันไม่สะดวก"
+      },
+      {
+        "start": 56.3,
+        "end": 58.8,
+        "text": "ตอนนั้นทั้งทักษะและความรู้ของฉัน"
+      },
+      {
+        "start": 58.8,
+        "end": 60.733,
+        "text": "ยังไม่เพียงพอ"
+      },
+      {
+        "start": 60.733,
+        "end": 63.3,
+        "text": "พูดตามตรง ฉันต้องอยู่คนเดียว"
+      },
+      {
+        "start": 63.3,
+        "end": 64.1,
+        "text": "ในต่างแดน"
+      },
+      {
+        "start": 64.5,
+        "end": 66.433,
+        "text": "บริษัทส่งคุณไปดูแลตลาดในไทยใช่ไหม"
+      },
+      {
+        "start": 66.433,
+        "end": 67.8,
+        "text": "ใช่ ใช่ ใช่ ใช่"
+      },
+      {
+        "start": 67.8,
+        "end": 69.4,
+        "text": "บริษัทก็ให้การสนับสนุนค่อนข้างจำกัด"
+      },
+      {
+        "start": 69.4,
+        "end": 70.433,
+        "text": "ฉันไม่มีเพื่อนร่วมงานที่นั่น"
+      },
+      {
+        "start": 70.633,
+        "end": 72.1,
+        "text": "เพราะเพื่อนร่วมงานเกือบทั้งหมด"
+      },
+      {
+        "start": 72.1,
+        "end": 73.7,
+        "text": "อยู่ที่จีน"
+      },
+      {
+        "start": 73.833,
+        "end": 75.5,
+        "text": "บางครั้งคุณก็เลยรู้สึกเหงาใช่ไหม"
+      },
+      {
+        "start": 75.5,
+        "end": 77.433,
+        "text": "ใช่ค่ะ จะพูดอย่างไรดี"
+      },
+      {
+        "start": 77.466,
+        "end": 78.066,
+        "text": "แล้วเรื่องการฝึกอบรมล่ะ"
+      },
+      {
+        "start": 78.066,
+        "end": 78.7,
+        "text": "ไม่มีการฝึกอบรมเหมือนกันค่ะ"
+      },
+      {
+        "start": 78.7,
+        "end": 81.3,
+        "text": "ฉันต้องเรียนรู้ด้วยตัวเอง"
+      },
+      {
+        "start": 81.3,
+        "end": 83.1,
+        "text": "ค่อย ๆ สร้างธุรกิจขึ้นมา"
+      },
+      {
+        "start": 83.166,
+        "end": 84.466,
+        "text": "ตอนนั้นเราทำงานภายใต้โครงการหนึ่งแถบหนึ่งเส้นทาง"
+      },
+      {
+        "start": 84.466,
+        "end": 86.9,
+        "text": "จากสิงคโปร์ไปถึงเสฉวน"
+      },
+      {
+        "start": 86.9,
+        "end": 89.8,
+        "text": "แล้วผ่านเยอรมนี"
+      },
+      {
+        "start": 89.8,
+        "end": 91.8,
+        "text": "เป็นเส้นทางขนส่งสินค้า"
+      },
+      {
+        "start": 91.8,
+        "end": 92.933,
+        "text": "ที่ผ่านประเทศไทยด้วย"
+      },
+      {
+        "start": 92.933,
+        "end": 94.633,
+        "text": "ฉันดูแลตลาดไทยและพื้นที่ทางใต้ของไทย"
+      },
+      {
+        "start": 94.633,
+        "end": 95.466,
+        "text": "ในภูมิภาคเอเชียตะวันออกเฉียงใต้"
+      },
+      {
+        "start": 95.5,
+        "end": 97.6,
+        "text": "ตอนนั้นเราทำโลจิสติกส์โซ่ความเย็น"
+      },
+      {
+        "start": 97.6,
+        "end": 99.833,
+        "text": "โดยร่วมงานกับพันธมิตร"
+      },
+      {
+        "start": 99.833,
+        "end": 101.0,
+        "text": "ทางธุรกิจในไทย"
+      },
+      {
+        "start": 101.0,
+        "end": 101.266,
+        "text": "ในตอนนั้น"
+      },
+      {
+        "start": 101.266,
+        "end": 103.6,
+        "text": "ฉันทำงานที่สำนักงานของบริษัทคู่ค้า"
+      },
+      {
+        "start": 103.6,
+        "end": 105.4,
+        "text": "เพราะบริษัทของเรา"
+      },
+      {
+        "start": 105.4,
+        "end": 106.433,
+        "text": "ยังไม่มีสำนักงานที่นั่น"
+      },
+      {
+        "start": 106.433,
+        "end": 108.033,
+        "text": "หมายถึงไม่มีสำนักงานของตัวเอง"
+      },
+      {
+        "start": 108.133,
+        "end": 109.0,
+        "text": "ดังนั้นในกรณีนี้"
+      },
+      {
+        "start": 109.0,
+        "end": 110.666,
+        "text": "บางทีทางบริษัทอาจจะทําแบบนี้กับคุณ"
+      },
+      {
+        "start": 110.666,
+        "end": 111.3,
+        "text": "ตัวอย่างเช่น"
+      },
+      {
+        "start": 111.3,
+        "end": 112.866,
+        "text": "จริง ๆ แล้วคุณน่าจะมีบทบาทสำคัญมาก"
+      },
+      {
+        "start": 112.866,
+        "end": 113.833,
+        "text": "คุณพูดภาษาจีนได้ดี"
+      },
+      {
+        "start": 113.833,
+        "end": 114.533,
+        "text": "รวมทั้งภาษาอังกฤษ"
+      },
+      {
+        "start": 114.533,
+        "end": 116.266,
+        "text": "และภาษาไทย"
+      },
+      {
+        "start": 116.266,
+        "end": 118.533,
+        "text": "คุณยังรู้จักวัฒนธรรมต่าง ๆ ในไทย"
+      },
+      {
+        "start": 118.533,
+        "end": 119.2,
+        "text": "กฎหมาย และอื่นๆ"
+      },
+      {
+        "start": 119.2,
+        "end": 121.4,
+        "text": "แต่บริษัทอาจสนับสนุนคุณ"
+      },
+      {
+        "start": 121.4,
+        "end": 122.433,
+        "text": "ค่อนข้างน้อย"
+      },
+      {
+        "start": 122.433,
+        "end": 123.233,
+        "text": "นั่นก็คือ"
+      },
+      {
+        "start": 123.233,
+        "end": 123.8,
+        "text": "การสนับสนุนที่ผมหมายถึง"
+      },
+      {
+        "start": 123.8,
+        "end": 124.5,
+        "text": "ในกรณีของคุณ"
+      },
+      {
+        "start": 124.5,
+        "end": 126.333,
+        "text": "อาจแบ่งได้เป็นสองด้าน"
+      },
+      {
+        "start": 126.333,
+        "end": 127.6,
+        "text": "หนึ่ง จัดการเอกสารสถานะการจ้างงานให้เรียบร้อย"
+      },
+      {
+        "start": 127.6,
+        "end": 129.066,
+        "text": "สอง ให้ความช่วยเหลือ"
+      },
+      {
+        "start": 129.066,
+        "end": 129.533,
+        "text": "ในการทำงานประจำวัน"
+      },
+      {
+        "start": 129.533,
+        "end": 131.0,
+        "text": "ผลคือคุณอาจต้อง"
+      },
+      {
+        "start": 131.0,
+        "end": 131.866,
+        "text": "บุกเบิกงานที่นั่นตามลำพัง"
+      },
+      {
+        "start": 131.866,
+        "end": 132.6,
+        "text": "ใช่ไหม?"
+      },
+      {
+        "start": 132.6,
+        "end": 133.666,
+        "text": "คุณรู้สึกอย่างนั้นเหรอ?"
+      },
+      {
+        "start": 133.666,
+        "end": 134.033,
+        "text": "ใช่แล้ว"
+      },
+      {
+        "start": 134.033,
+        "end": 134.833,
+        "text": "จริงๆแล้ว ฉันยินดีมาก"
+      },
+      {
+        "start": 134.833,
+        "end": 135.4,
+        "text": "ฉันยินดีมาก"
+      },
+      {
+        "start": 135.4,
+        "end": 136.666,
+        "text": "แต่จะอธิบายอย่างไรดี"
+      },
+      {
+        "start": 137.3,
+        "end": 138.666,
+        "text": "ตอนแรกฉันรู้สึกว่างานนี้ท้าทายมาก"
+      },
+      {
+        "start": 138.666,
+        "end": 139.933,
+        "text": "แต่ต่อมาก็ค่อย ๆ รู้ว่า"
+      },
+      {
+        "start": 139.933,
+        "end": 140.733,
+        "text": "ที่จริงแล้ว"
+      },
+      {
+        "start": 141.533,
+        "end": 143.433,
+        "text": "ฉันอยากสร้างผลงานของตัวเอง"
+      },
+      {
+        "start": 143.433,
+        "end": 145.233,
+        "text": "อยากรู้สึกว่าทำบางอย่างสำเร็จ"
+      },
+      {
+        "start": 145.266,
+        "end": 146.233,
+        "text": "ใช่แล้ว"
+      },
+      {
+        "start": 146.233,
+        "end": 147.833,
+        "text": "ฉันไม่อยากอยู่เฉย ๆ ไปเรื่อย ๆ"
+      },
+      {
+        "start": 147.833,
+        "end": 148.4,
+        "text": "โดยไม่มีผลงานอะไรเลย"
+      },
+      {
+        "start": 148.4,
+        "end": 150.1,
+        "text": "รู้สึกว่าเสียศักยภาพของตัวเองไปเปล่า ๆ"
+      },
+      {
+        "start": 150.1,
+        "end": 150.6,
+        "text": "เหมือนตัวเองล้มเหลว"
+      },
+      {
+        "start": 150.6,
+        "end": 151.633,
+        "text": "น่าเสียดายมาก"
+      },
+      {
+        "start": 152.6,
+        "end": 153.033,
+        "text": "ใช่แล้ว"
+      }
+    ],
+    "FR": [
+      {
+        "start": 0.133,
+        "end": 0.7,
+        "text": "Bonjour, professeur Yan."
+      },
+      {
+        "start": 0.7,
+        "end": 2.833,
+        "text": "Bonjour aussi à toutes les étudiantes et à tous les étudiants."
+      },
+      {
+        "start": 2.833,
+        "end": 3.433,
+        "text": "Je m’appelle Yang Guo."
+      },
+      {
+        "start": 3.433,
+        "end": 5.666,
+        "text": "J’ai étudié à l’Université de technologie et de commerce de Chongqing."
+      },
+      {
+        "start": 5.666,
+        "end": 8.9,
+        "text": "J’ai obtenu mon MBA en 2023."
+      },
+      {
+        "start": 8.9,
+        "end": 11.2,
+        "text": "C’est un honneur d’échanger avec vous aujourd’hui."
+      },
+      {
+        "start": 11.633,
+        "end": 12.533,
+        "text": "Très bien."
+      },
+      {
+        "start": 12.533,
+        "end": 14.133,
+        "text": "Vous venez de Thaïlande."
+      },
+      {
+        "start": 14.133,
+        "end": 14.733,
+        "text": "Je l'avais oublié."
+      },
+      {
+        "start": 14.733,
+        "end": 15.533,
+        "text": "Je me considère comme quelqu’un de Chongqing."
+      },
+      {
+        "start": 15.533,
+        "end": 16.1,
+        "text": "Pardon !"
+      },
+      {
+        "start": 16.1,
+        "end": 17.2,
+        "text": "Ça va."
+      },
+      {
+        "start": 17.2,
+        "end": 17.533,
+        "text": "Ça va."
+      },
+      {
+        "start": 17.533,
+        "end": 19.266,
+        "text": "Je viens de Thaïlande."
+      },
+      {
+        "start": 19.266,
+        "end": 20.7,
+        "text": "Oui, tout à fait."
+      },
+      {
+        "start": 20.7,
+        "end": 22.3,
+        "text": "Je vais vous présenter l’entreprise."
+      },
+      {
+        "start": 22.466,
+        "end": 22.666,
+        "text": "Alors…"
+      },
+      {
+        "start": 22.666,
+        "end": 24.2,
+        "text": "Parlez-moi de votre premier emploi."
+      },
+      {
+        "start": 24.2,
+        "end": 27.533,
+        "text": "Mon premier emploi était dans une entreprise publique au Sichuan."
+      },
+      {
+        "start": 27.533,
+        "end": 29.7,
+        "text": "Nous faisions surtout de la logistique,"
+      },
+      {
+        "start": 29.7,
+        "end": 32.666,
+        "text": "du commerce extérieur et des opérations portuaires à l’intérieur des terres."
+      },
+      {
+        "start": 32.8,
+        "end": 33.733,
+        "text": "Nous sommes engagés dans ce domaine."
+      },
+      {
+        "start": 33.733,
+        "end": 35.633,
+        "text": "Il s'agit du transport international."
+      },
+      {
+        "start": 35.866,
+        "end": 37.8,
+        "text": "Quant à mon travail,"
+      },
+      {
+        "start": 37.8,
+        "end": 40.8,
+        "text": "À l’époque, j’étais la seule personne de nationalité étrangère."
+      },
+      {
+        "start": 40.933,
+        "end": 41.9,
+        "text": "Pour être honnête,"
+      },
+      {
+        "start": 41.9,
+        "end": 43.466,
+        "text": "Au début, l’entreprise ne pouvait pas m’embaucher directement."
+      },
+      {
+        "start": 43.466,
+        "end": 45.0,
+        "text": "Je n’avais pas la nationalité chinoise."
+      },
+      {
+        "start": 45.233,
+        "end": 47.5,
+        "text": "On m’a fait signer un contrat avec une société tierce"
+      },
+      {
+        "start": 47.6,
+        "end": 49.266,
+        "text": "à cause d’un problème de visa de travail."
+      },
+      {
+        "start": 49.266,
+        "end": 50.8,
+        "text": "Je n’arrivais pas à l’obtenir."
+      },
+      {
+        "start": 50.8,
+        "end": 54.033,
+        "text": "Pour chaque visite au siège, il me fallait un visa touristique."
+      },
+      {
+        "start": 54.333,
+        "end": 56.3,
+        "text": "Oui, c’était vraiment peu pratique."
+      },
+      {
+        "start": 56.3,
+        "end": 58.8,
+        "text": "Mes compétences et mes connaissances"
+      },
+      {
+        "start": 58.8,
+        "end": 60.733,
+        "text": "étaient encore insuffisantes."
+      },
+      {
+        "start": 60.733,
+        "end": 63.3,
+        "text": "À vrai dire, je me retrouvais sans collègues"
+      },
+      {
+        "start": 63.3,
+        "end": 64.1,
+        "text": "dans un autre pays…"
+      },
+      {
+        "start": 64.5,
+        "end": 66.433,
+        "text": "On vous a donc confié le marché thaïlandais sur place ?"
+      },
+      {
+        "start": 66.433,
+        "end": 67.8,
+        "text": "Oui, oui, oui, Oui, oui."
+      },
+      {
+        "start": 67.8,
+        "end": 69.4,
+        "text": "L’entreprise m’apportait assez peu de soutien."
+      },
+      {
+        "start": 69.4,
+        "end": 70.433,
+        "text": "Je n’avais pas de collègues sur place."
+      },
+      {
+        "start": 70.633,
+        "end": 72.1,
+        "text": "En effet, presque tous mes collègues"
+      },
+      {
+        "start": 72.1,
+        "end": 73.7,
+        "text": "étaient en Chine."
+      },
+      {
+        "start": 73.833,
+        "end": 75.5,
+        "text": "Vous ressentiez donc parfois une certaine solitude ?"
+      },
+      {
+        "start": 75.5,
+        "end": 77.433,
+        "text": "Oui, comment dire…"
+      },
+      {
+        "start": 77.466,
+        "end": 78.066,
+        "text": "Et la formation ?"
+      },
+      {
+        "start": 78.066,
+        "end": 78.7,
+        "text": "Je n’en ai pas reçu non plus."
+      },
+      {
+        "start": 78.7,
+        "end": 81.3,
+        "text": "J’ai dû apprendre sur le tas"
+      },
+      {
+        "start": 81.3,
+        "end": 83.1,
+        "text": "et développer l’activité par mes propres moyens."
+      },
+      {
+        "start": 83.166,
+        "end": 84.466,
+        "text": "Nous travaillions dans le cadre des nouvelles routes de la soie,"
+      },
+      {
+        "start": 84.466,
+        "end": 86.9,
+        "text": "De Singapour au Sichuan,"
+      },
+      {
+        "start": 86.9,
+        "end": 89.8,
+        "text": "puis par l’Allemagne."
+      },
+      {
+        "start": 89.8,
+        "end": 91.8,
+        "text": "C’était un corridor logistique"
+      },
+      {
+        "start": 91.8,
+        "end": 92.933,
+        "text": "qui passait aussi par la Thaïlande."
+      },
+      {
+        "start": 92.933,
+        "end": 94.633,
+        "text": "Je couvrais la Thaïlande et les pays plus au sud,"
+      },
+      {
+        "start": 94.633,
+        "end": 95.466,
+        "text": "en Asie du Sud-Est."
+      },
+      {
+        "start": 95.5,
+        "end": 97.6,
+        "text": "À l’époque, nous assurions la logistique de la chaîne du froid."
+      },
+      {
+        "start": 97.6,
+        "end": 99.833,
+        "text": "en collaboration"
+      },
+      {
+        "start": 99.833,
+        "end": 101.0,
+        "text": "avec des partenaires thaïlandais."
+      },
+      {
+        "start": 101.0,
+        "end": 101.266,
+        "text": "À l'époque,"
+      },
+      {
+        "start": 101.266,
+        "end": 103.6,
+        "text": "je travaillais dans les locaux d’un partenaire,"
+      },
+      {
+        "start": 103.6,
+        "end": 105.4,
+        "text": "car notre entreprise ne disposait pas"
+      },
+      {
+        "start": 105.4,
+        "end": 106.433,
+        "text": "de bureaux sur place,"
+      },
+      {
+        "start": 106.433,
+        "end": 108.033,
+        "text": "du moins pas de locaux à elle."
+      },
+      {
+        "start": 108.133,
+        "end": 109.0,
+        "text": "Donc dans ce cas,"
+      },
+      {
+        "start": 109.0,
+        "end": 110.666,
+        "text": "Peut-être que la compagnie vous traite comme ça."
+      },
+      {
+        "start": 110.666,
+        "end": 111.3,
+        "text": "Par exemple,"
+      },
+      {
+        "start": 111.3,
+        "end": 112.866,
+        "text": "Vous auriez pu jouer un rôle important."
+      },
+      {
+        "start": 112.866,
+        "end": 113.833,
+        "text": "Vous parlez très bien chinois,"
+      },
+      {
+        "start": 113.833,
+        "end": 114.533,
+        "text": "ainsi qu’anglais"
+      },
+      {
+        "start": 114.533,
+        "end": 116.266,
+        "text": "et thaï."
+      },
+      {
+        "start": 116.266,
+        "end": 118.533,
+        "text": "Vous connaissez aussi différentes cultures en Thaïlande,"
+      },
+      {
+        "start": 118.533,
+        "end": 119.2,
+        "text": "Les lois et ainsi de suite."
+      },
+      {
+        "start": 119.2,
+        "end": 121.4,
+        "text": "Mais le soutien de l’entreprise"
+      },
+      {
+        "start": 121.4,
+        "end": 122.433,
+        "text": "semble avoir été limité."
+      },
+      {
+        "start": 122.433,
+        "end": 123.233,
+        "text": "En d'autres termes,"
+      },
+      {
+        "start": 123.233,
+        "end": 123.8,
+        "text": "quand je parle de soutien,"
+      },
+      {
+        "start": 123.8,
+        "end": 124.5,
+        "text": "je pense notamment"
+      },
+      {
+        "start": 124.5,
+        "end": 126.333,
+        "text": "à deux choses dans votre cas."
+      },
+      {
+        "start": 126.333,
+        "end": 127.6,
+        "text": "D’abord, régler les formalités liées à votre statut professionnel."
+      },
+      {
+        "start": 127.6,
+        "end": 129.066,
+        "text": "Ensuite, vous épauler dans votre travail"
+      },
+      {
+        "start": 129.066,
+        "end": 129.533,
+        "text": "au quotidien."
+      },
+      {
+        "start": 129.533,
+        "end": 131.0,
+        "text": "Or, sur place, vous deviez peut-être"
+      },
+      {
+        "start": 131.0,
+        "end": 131.866,
+        "text": "vous débrouiller sans aide."
+      },
+      {
+        "start": 131.866,
+        "end": 132.6,
+        "text": "C’est bien ça ?"
+      },
+      {
+        "start": 132.6,
+        "end": 133.666,
+        "text": "C’est ce que vous avez ressenti ?"
+      },
+      {
+        "start": 133.666,
+        "end": 134.033,
+        "text": "Oui."
+      },
+      {
+        "start": 134.033,
+        "end": 134.833,
+        "text": "En fait, j’en avais très envie."
+      },
+      {
+        "start": 134.833,
+        "end": 135.4,
+        "text": "Vraiment."
+      },
+      {
+        "start": 135.4,
+        "end": 136.666,
+        "text": "Mais comment dire,"
+      },
+      {
+        "start": 137.3,
+        "end": 138.666,
+        "text": "Au début, c'était très difficile."
+      },
+      {
+        "start": 138.666,
+        "end": 139.933,
+        "text": "Mais plus tard, j'ai réalisé"
+      },
+      {
+        "start": 139.933,
+        "end": 140.733,
+        "text": "enfin…"
+      },
+      {
+        "start": 141.533,
+        "end": 143.433,
+        "text": "je voulais accomplir quelque chose,"
+      },
+      {
+        "start": 143.433,
+        "end": 145.233,
+        "text": "avoir le sentiment de réussir."
+      },
+      {
+        "start": 145.266,
+        "end": 146.233,
+        "text": "Oui."
+      },
+      {
+        "start": 146.233,
+        "end": 147.833,
+        "text": "Je ne voulais pas rester sans rien faire,"
+      },
+      {
+        "start": 147.833,
+        "end": 148.4,
+        "text": "sans résultat concret."
+      },
+      {
+        "start": 148.4,
+        "end": 150.1,
+        "text": "J’avais l’impression de gâcher mon potentiel,"
+      },
+      {
+        "start": 150.1,
+        "end": 150.6,
+        "text": "d’être en échec."
+      },
+      {
+        "start": 150.6,
+        "end": 151.633,
+        "text": "Quel gâchis !"
+      },
+      {
+        "start": 152.6,
+        "end": 153.033,
+        "text": "Oui."
+      }
+    ],
+    "ID": [
+      {
+        "start": 0.133,
+        "end": 0.7,
+        "text": "Selamat siang, Pak Yan."
+      },
+      {
+        "start": 0.7,
+        "end": 2.833,
+        "text": "Salam juga untuk semua adik tingkat."
+      },
+      {
+        "start": 2.833,
+        "end": 3.433,
+        "text": "Nama saya Yang Guo."
+      },
+      {
+        "start": 3.433,
+        "end": 5.666,
+        "text": "Saya lulusan Universitas Teknologi dan Bisnis Chongqing."
+      },
+      {
+        "start": 5.666,
+        "end": 8.9,
+        "text": "Saya lulus MBA pada 2023."
+      },
+      {
+        "start": 8.9,
+        "end": 11.2,
+        "text": "Saya merasa terhormat bisa berdiskusi dengan Anda semua hari ini."
+      },
+      {
+        "start": 11.633,
+        "end": 12.533,
+        "text": "Baik."
+      },
+      {
+        "start": 12.533,
+        "end": 14.133,
+        "text": "Anda berasal dari Thailand."
+      },
+      {
+        "start": 14.133,
+        "end": 14.733,
+        "text": "Oh, saya lupa."
+      },
+      {
+        "start": 14.733,
+        "end": 15.533,
+        "text": "Saya menganggap diri saya sebagai orang Chongqing."
+      },
+      {
+        "start": 15.533,
+        "end": 16.1,
+        "text": "Maaf."
+      },
+      {
+        "start": 16.1,
+        "end": 17.2,
+        "text": "Tidak apa-apa."
+      },
+      {
+        "start": 17.2,
+        "end": 17.533,
+        "text": "Tidak apa-apa."
+      },
+      {
+        "start": 17.533,
+        "end": 19.266,
+        "text": "Saya dari Thailand."
+      },
+      {
+        "start": 19.266,
+        "end": 20.7,
+        "text": "Ya, ya, ya."
+      },
+      {
+        "start": 20.7,
+        "end": 22.3,
+        "text": "Izinkan saya memperkenalkan perusahaan itu."
+      },
+      {
+        "start": 22.466,
+        "end": 22.666,
+        "text": "Nah…"
+      },
+      {
+        "start": 22.666,
+        "end": 24.2,
+        "text": "Bisa ceritakan pekerjaan pertama Anda?"
+      },
+      {
+        "start": 24.2,
+        "end": 27.533,
+        "text": "Pekerjaan pertama saya adalah di sebuah perusahaan milik negara di Sichuan."
+      },
+      {
+        "start": 27.533,
+        "end": 29.7,
+        "text": "Kami terutama bergerak di bidang logistik,"
+      },
+      {
+        "start": 29.7,
+        "end": 32.666,
+        "text": "perdagangan luar negeri, dan layanan pelabuhan darat."
+      },
+      {
+        "start": 32.8,
+        "end": 33.733,
+        "text": "Kami terlibat dalam bidang ini."
+      },
+      {
+        "start": 33.733,
+        "end": 35.633,
+        "text": "Ini tentang transportasi internasional."
+      },
+      {
+        "start": 35.866,
+        "end": 37.8,
+        "text": "Mengenai pekerjaan saya,"
+      },
+      {
+        "start": 37.8,
+        "end": 40.8,
+        "text": "saat itu saya satu-satunya karyawan asing."
+      },
+      {
+        "start": 40.933,
+        "end": 41.9,
+        "text": "Sejujurnya,"
+      },
+      {
+        "start": 41.9,
+        "end": 43.466,
+        "text": "awalnya perusahaan tidak bisa merekrut saya secara langsung."
+      },
+      {
+        "start": 43.466,
+        "end": 45.0,
+        "text": "Bagaimanapun, saya warga negara asing."
+      },
+      {
+        "start": 45.233,
+        "end": 47.5,
+        "text": "Saya diminta menandatangani kontrak dengan perusahaan pihak ketiga"
+      },
+      {
+        "start": 47.6,
+        "end": 49.266,
+        "text": "karena masalah visa kerja."
+      },
+      {
+        "start": 49.266,
+        "end": 50.8,
+        "text": "Saya tidak bisa mendapatkan visa itu."
+      },
+      {
+        "start": 50.8,
+        "end": 54.033,
+        "text": "Setiap kali kembali ke kantor pusat, saya harus memakai visa turis."
+      },
+      {
+        "start": 54.333,
+        "end": 56.3,
+        "text": "Ya, itu sangat merepotkan."
+      },
+      {
+        "start": 56.3,
+        "end": 58.8,
+        "text": "Keterampilan dan pengetahuan saya"
+      },
+      {
+        "start": 58.8,
+        "end": 60.733,
+        "text": "masih belum memadai."
+      },
+      {
+        "start": 60.733,
+        "end": 63.3,
+        "text": "Terus terang, saya sendirian"
+      },
+      {
+        "start": 63.3,
+        "end": 64.1,
+        "text": "di negeri orang."
+      },
+      {
+        "start": 64.5,
+        "end": 66.433,
+        "text": "Jadi, Anda ditugaskan mengelola pasar Thailand di sana?"
+      },
+      {
+        "start": 66.433,
+        "end": 67.8,
+        "text": "Ya, ya, ya. Ya, ya."
+      },
+      {
+        "start": 67.8,
+        "end": 69.4,
+        "text": "Dan dukungan perusahaan juga relatif kecil."
+      },
+      {
+        "start": 69.4,
+        "end": 70.433,
+        "text": "Saya tidak punya rekan di lokasi."
+      },
+      {
+        "start": 70.633,
+        "end": 72.1,
+        "text": "Hampir semua rekan saya"
+      },
+      {
+        "start": 72.1,
+        "end": 73.7,
+        "text": "berada di Tiongkok."
+      },
+      {
+        "start": 73.833,
+        "end": 75.5,
+        "text": "Jadi, kadang Anda merasa kesepian?"
+      },
+      {
+        "start": 75.5,
+        "end": 77.433,
+        "text": "Ya, bagaimana menjelaskannya…"
+      },
+      {
+        "start": 77.466,
+        "end": 78.066,
+        "text": "Bagaimana dengan pelatihan?"
+      },
+      {
+        "start": 78.066,
+        "end": 78.7,
+        "text": "Saya juga tidak mendapat pelatihan."
+      },
+      {
+        "start": 78.7,
+        "end": 81.3,
+        "text": "Saya belajar sendiri sambil bekerja"
+      },
+      {
+        "start": 81.3,
+        "end": 83.1,
+        "text": "dan merintis bisnis itu dari awal."
+      },
+      {
+        "start": 83.166,
+        "end": 84.466,
+        "text": "Saat itu kami terlibat dalam Prakarsa Sabuk dan Jalan,"
+      },
+      {
+        "start": 84.466,
+        "end": 86.9,
+        "text": "Dari Singapura ke Sichuan,"
+      },
+      {
+        "start": 86.9,
+        "end": 89.8,
+        "text": "Dan kemudian melewati Jerman."
+      },
+      {
+        "start": 89.8,
+        "end": 91.8,
+        "text": "Karena itu adalah rute logistik."
+      },
+      {
+        "start": 91.8,
+        "end": 92.933,
+        "text": "Dan kemudian lewat Thailand."
+      },
+      {
+        "start": 92.933,
+        "end": 94.633,
+        "text": "Saya menangani Thailand dan wilayah di selatannya,"
+      },
+      {
+        "start": 94.633,
+        "end": 95.466,
+        "text": "di Asia Tenggara."
+      },
+      {
+        "start": 95.5,
+        "end": 97.6,
+        "text": "Saat itu kami menangani logistik rantai dingin."
+      },
+      {
+        "start": 97.6,
+        "end": 99.833,
+        "text": "bekerja sama"
+      },
+      {
+        "start": 99.833,
+        "end": 101.0,
+        "text": "dengan beberapa mitra di Thailand."
+      },
+      {
+        "start": 101.0,
+        "end": 101.266,
+        "text": "Pada saat itu,"
+      },
+      {
+        "start": 101.266,
+        "end": 103.6,
+        "text": "saya bekerja di kantor mitra"
+      },
+      {
+        "start": 103.6,
+        "end": 105.4,
+        "text": "karena perusahaan kami belum memiliki"
+      },
+      {
+        "start": 105.4,
+        "end": 106.433,
+        "text": "kantor di sana,"
+      },
+      {
+        "start": 106.433,
+        "end": 108.033,
+        "text": "maksud saya, kantor sendiri."
+      },
+      {
+        "start": 108.133,
+        "end": 109.0,
+        "text": "Jadi dalam kasus ini,"
+      },
+      {
+        "start": 109.0,
+        "end": 110.666,
+        "text": "mungkin begitulah perusahaan memperlakukan Anda."
+      },
+      {
+        "start": 110.666,
+        "end": 111.3,
+        "text": "Sebagai contoh,"
+      },
+      {
+        "start": 111.3,
+        "end": 112.866,
+        "text": "Anda sebenarnya bisa berperan besar."
+      },
+      {
+        "start": 112.866,
+        "end": 113.833,
+        "text": "Anda fasih berbahasa Mandarin,"
+      },
+      {
+        "start": 113.833,
+        "end": 114.533,
+        "text": "juga bahasa Inggris"
+      },
+      {
+        "start": 114.533,
+        "end": 116.266,
+        "text": "dan bahasa Thai."
+      },
+      {
+        "start": 116.266,
+        "end": 118.533,
+        "text": "Anda juga tahu berbagai budaya di Thailand,"
+      },
+      {
+        "start": 118.533,
+        "end": 119.2,
+        "text": "Hukum dan sebagainya."
+      },
+      {
+        "start": 119.2,
+        "end": 121.4,
+        "text": "Tetapi perusahaan tampaknya"
+      },
+      {
+        "start": 121.4,
+        "end": 122.433,
+        "text": "hanya memberi sedikit dukungan."
+      },
+      {
+        "start": 122.433,
+        "end": 123.233,
+        "text": "Dengan kata lain,"
+      },
+      {
+        "start": 123.233,
+        "end": 123.8,
+        "text": "yang saya maksud dengan dukungan"
+      },
+      {
+        "start": 123.8,
+        "end": 124.5,
+        "text": "khususnya dalam kasus Anda"
+      },
+      {
+        "start": 124.5,
+        "end": 126.333,
+        "text": "mencakup dua hal."
+      },
+      {
+        "start": 126.333,
+        "end": 127.6,
+        "text": "Pertama, mengurus status ketenagakerjaan Anda."
+      },
+      {
+        "start": 127.6,
+        "end": 129.066,
+        "text": "Kedua, membantu Anda menjalankan pekerjaan"
+      },
+      {
+        "start": 129.066,
+        "end": 129.533,
+        "text": "sehari-hari."
+      },
+      {
+        "start": 129.533,
+        "end": 131.0,
+        "text": "Akhirnya, di sana Anda harus"
+      },
+      {
+        "start": 131.0,
+        "end": 131.866,
+        "text": "berjuang sendiri."
+      },
+      {
+        "start": 131.866,
+        "end": 132.6,
+        "text": "Benarkah?"
+      },
+      {
+        "start": 132.6,
+        "end": 133.666,
+        "text": "Begitukah yang Anda rasakan?"
+      },
+      {
+        "start": 133.666,
+        "end": 134.033,
+        "text": "Ya."
+      },
+      {
+        "start": 134.033,
+        "end": 134.833,
+        "text": "Sebenarnya saya sangat ingin melakukannya."
+      },
+      {
+        "start": 134.833,
+        "end": 135.4,
+        "text": "Benar-benar ingin."
+      },
+      {
+        "start": 135.4,
+        "end": 136.666,
+        "text": "Tapi bagaimana ya…"
+      },
+      {
+        "start": 137.3,
+        "end": 138.666,
+        "text": "Ini terasa sangat menantang pada awalnya,"
+      },
+      {
+        "start": 138.666,
+        "end": 139.933,
+        "text": "Tapi kemudian saya sadar"
+      },
+      {
+        "start": 139.933,
+        "end": 140.733,
+        "text": "Nah…"
+      },
+      {
+        "start": 141.533,
+        "end": 143.433,
+        "text": "saya ingin mencapai sesuatu."
+      },
+      {
+        "start": 143.433,
+        "end": 145.233,
+        "text": "Saya ingin merasakan keberhasilan."
+      },
+      {
+        "start": 145.266,
+        "end": 146.233,
+        "text": "Ya."
+      },
+      {
+        "start": 146.233,
+        "end": 147.833,
+        "text": "Saya tidak ingin terus berpangku tangan"
+      },
+      {
+        "start": 147.833,
+        "end": 148.4,
+        "text": "tanpa menghasilkan apa pun."
+      },
+      {
+        "start": 148.4,
+        "end": 150.1,
+        "text": "Saya merasa menyia-nyiakan potensi saya,"
+      },
+      {
+        "start": 150.1,
+        "end": 150.6,
+        "text": "seolah saya gagal."
+      },
+      {
+        "start": 150.6,
+        "end": 151.633,
+        "text": "Sayang sekali."
+      },
+      {
+        "start": 152.6,
+        "end": 153.033,
+        "text": "Ya."
+      }
+    ],
+    "LAO": [
+      {
+        "start": 0.133,
+        "end": 0.7,
+        "text": "ສະບາຍດີ ອາຈານຢຽນ"
+      },
+      {
+        "start": 0.7,
+        "end": 2.833,
+        "text": "ສະບາຍດີນ້ອງໆນັກສຶກສາທຸກຄົນ"
+      },
+      {
+        "start": 2.833,
+        "end": 3.433,
+        "text": "ຂ້ອຍຊື່ຢາງກົ້ວ"
+      },
+      {
+        "start": 3.433,
+        "end": 5.666,
+        "text": "ຂ້ອຍຮຽນຈົບຈາກມະຫາວິທະຍາໄລເຕັກໂນໂລຊີແລະທຸລະກິດສົງຊິ່ງ"
+      },
+      {
+        "start": 5.666,
+        "end": 8.9,
+        "text": "ຂ້ອຍຈົບຈາກໂຄງການ MBA ໃນປີ 2023"
+      },
+      {
+        "start": 8.9,
+        "end": 11.2,
+        "text": "ມື້ນີ້ຂ້ອຍຮູ້ສຶກເປັນກຽດທີ່ໄດ້ລົມກັບທຸກຄົນ"
+      },
+      {
+        "start": 11.633,
+        "end": 12.533,
+        "text": "ດີແລ້ວ."
+      },
+      {
+        "start": 12.533,
+        "end": 14.133,
+        "text": "ທ່ານມາຈາກໄທ."
+      },
+      {
+        "start": 14.133,
+        "end": 14.733,
+        "text": "ໂອ, ຂ້ອຍລືມ."
+      },
+      {
+        "start": 14.733,
+        "end": 15.533,
+        "text": "ຂ້ອຍຖືວ່າຕົນເອງເປັນຄົນສົງຊິ່ງແລ້ວ"
+      },
+      {
+        "start": 15.533,
+        "end": 16.1,
+        "text": "ຂ້ອຍຂໍໂທດ."
+      },
+      {
+        "start": 16.1,
+        "end": 17.2,
+        "text": "ມັນບໍ່ເປັນຫຍັງ."
+      },
+      {
+        "start": 17.2,
+        "end": 17.533,
+        "text": "ມັນບໍ່ເປັນຫຍັງ."
+      },
+      {
+        "start": 17.533,
+        "end": 19.266,
+        "text": "ຂ້ອຍມາຈາກປະເທດໄທ."
+      },
+      {
+        "start": 19.266,
+        "end": 20.7,
+        "text": "ແມ່ນແລ້ວ, ແມ່ນແລ້ວ."
+      },
+      {
+        "start": 20.7,
+        "end": 22.3,
+        "text": "ຂໍແນະນຳບໍລິສັດກ່ອນ"
+      },
+      {
+        "start": 22.466,
+        "end": 22.666,
+        "text": "ເອີ…"
+      },
+      {
+        "start": 22.666,
+        "end": 24.2,
+        "text": "ຊ່ວຍເລົ່າເລື່ອງວຽກທຳອິດໃຫ້ຟັງແດ່ໄດ້ບໍ?"
+      },
+      {
+        "start": 24.2,
+        "end": 27.533,
+        "text": "ວຽກທຳອິດຂອງຂ້ອຍຢູ່ລັດວິສາຫະກິດແຫ່ງໜຶ່ງໃນແຂວງເສສວນ"
+      },
+      {
+        "start": 27.533,
+        "end": 29.7,
+        "text": "ເຮົາເຮັດທຸລະກິດໂລຈິສຕິກເປັນຫຼັກ"
+      },
+      {
+        "start": 29.7,
+        "end": 32.666,
+        "text": "ລວມທັງການຄ້າຕ່າງປະເທດແລະທ່າບົກ"
+      },
+      {
+        "start": 32.8,
+        "end": 33.733,
+        "text": "ພວກເຮົາຍັງປະຕິບັດໃນຂົງເຂດນີ້."
+      },
+      {
+        "start": 33.733,
+        "end": 35.633,
+        "text": "ມັນກ່ຽວກັບການຂົນສົ່ງສາກົນ."
+      },
+      {
+        "start": 35.866,
+        "end": 37.8,
+        "text": "ກ່ຽວກັບວຽກຂອງຂ້ອຍ,"
+      },
+      {
+        "start": 37.8,
+        "end": 40.8,
+        "text": "ໃນເວລານັ້ນ, ຂ້ອຍເປັນຄົນງານຕ່າງປະເທດຄົນດຽວ."
+      },
+      {
+        "start": 40.933,
+        "end": 41.9,
+        "text": "ເວົ້າຕາມກົງ"
+      },
+      {
+        "start": 41.9,
+        "end": 43.466,
+        "text": "ໃນຕອນທຳອິດບໍລິສັດຈ້າງຂ້ອຍໂດຍກົງບໍ່ໄດ້"
+      },
+      {
+        "start": 43.466,
+        "end": 45.0,
+        "text": "ເພາະຂ້ອຍເປັນຄົນຕ່າງປະເທດ"
+      },
+      {
+        "start": 45.233,
+        "end": 47.5,
+        "text": "ບໍລິສັດຈຶ່ງໃຫ້ຂ້ອຍເຊັນສັນຍາຈ້າງກັບບໍລິສັດອື່ນ"
+      },
+      {
+        "start": 47.6,
+        "end": 49.266,
+        "text": "ຍ້ອນບັນຫາວີຊາເຮັດວຽກ."
+      },
+      {
+        "start": 49.266,
+        "end": 50.8,
+        "text": "ຂ້ອຍຂໍວີຊາເຮັດວຽກບໍ່ໄດ້"
+      },
+      {
+        "start": 50.8,
+        "end": 54.033,
+        "text": "ທຸກຄັ້ງທີ່ຂ້ອຍກັບຄືນໄປຫ້ອງການໃຫຍ່, ຂ້ອຍຕ້ອງໃຊ້ວີຊາທ່ອງທ່ຽວ."
+      },
+      {
+        "start": 54.333,
+        "end": 56.3,
+        "text": "ແມ່ນແລ້ວ, ແລະມັນບໍ່ສະດວກ."
+      },
+      {
+        "start": 56.3,
+        "end": 58.8,
+        "text": "ທັກສະແລະຄວາມຮູ້ຂອງຂ້ອຍ"
+      },
+      {
+        "start": 58.8,
+        "end": 60.733,
+        "text": "ຍັງບໍ່ພຽງພໍ"
+      },
+      {
+        "start": 60.733,
+        "end": 63.3,
+        "text": "ເວົ້າຕາມກົງ ຂ້ອຍຢູ່ຄົນດຽວ"
+      },
+      {
+        "start": 63.3,
+        "end": 64.1,
+        "text": "ໃນຕ່າງແດນ"
+      },
+      {
+        "start": 64.5,
+        "end": 66.433,
+        "text": "ບໍລິສັດສົ່ງເຈົ້າໄປດູແລຕະຫຼາດໃນໄທແມ່ນບໍ?"
+      },
+      {
+        "start": 66.433,
+        "end": 67.8,
+        "text": "ແມ່ນແລ້ວ, ແມ່ນແລ້ວ, ໄດ້, ແມ່ນແລ້ວ."
+      },
+      {
+        "start": 67.8,
+        "end": 69.4,
+        "text": "ແລະການສະຫນັບສະຫນູນຂອງບໍລິສັດແມ່ນຍັງຂ້ອນຂ້າງຫນ້ອຍ."
+      },
+      {
+        "start": 69.4,
+        "end": 70.433,
+        "text": "ຂ້ອຍບໍ່ມີເພື່ອນຮ່ວມງານຢູ່ທີ່ນັ້ນ"
+      },
+      {
+        "start": 70.633,
+        "end": 72.1,
+        "text": "ເພາະເພື່ອນຮ່ວມງານເກືອບທັງໝົດ"
+      },
+      {
+        "start": 72.1,
+        "end": 73.7,
+        "text": "ຢູ່ຈີນ"
+      },
+      {
+        "start": 73.833,
+        "end": 75.5,
+        "text": "ບາງຄັ້ງເຈົ້າກໍເຫງົາແມ່ນບໍ?"
+      },
+      {
+        "start": 75.5,
+        "end": 77.433,
+        "text": "ແມ່ນ ຈະເວົ້າແນວໃດດີ…"
+      },
+      {
+        "start": 77.466,
+        "end": 78.066,
+        "text": "ແລ້ວການຝຶກອົບຮົມເດ?"
+      },
+      {
+        "start": 78.066,
+        "end": 78.7,
+        "text": "ກໍບໍ່ມີຄືກັນ"
+      },
+      {
+        "start": 78.7,
+        "end": 81.3,
+        "text": "ຂ້ອຍຕ້ອງຮຽນຮູ້ເອງ"
+      },
+      {
+        "start": 81.3,
+        "end": 83.1,
+        "text": "ແລ້ວຄ່ອຍໆສ້າງທຸລະກິດຂຶ້ນມາ"
+      },
+      {
+        "start": 83.166,
+        "end": 84.466,
+        "text": "ຕອນນັ້ນເຮົາເຮັດວຽກໃນໂຄງການໜຶ່ງແລວໜຶ່ງເສັ້ນທາງ"
+      },
+      {
+        "start": 84.466,
+        "end": 86.9,
+        "text": "ຈາກສິງກະໂປໄປເສສວນ"
+      },
+      {
+        "start": 86.9,
+        "end": 89.8,
+        "text": "ແລ້ວຜ່ານເຢຍລະມັນ."
+      },
+      {
+        "start": 89.8,
+        "end": 91.8,
+        "text": "ເປັນເສັ້ນທາງຂົນສົ່ງສິນຄ້າ"
+      },
+      {
+        "start": 91.8,
+        "end": 92.933,
+        "text": "ທີ່ຜ່ານປະເທດໄທດ້ວຍ"
+      },
+      {
+        "start": 92.933,
+        "end": 94.633,
+        "text": "ຂ້ອຍດູແລຕະຫຼາດໄທແລະເຂດທາງໃຕ້ຂອງໄທ"
+      },
+      {
+        "start": 94.633,
+        "end": 95.466,
+        "text": "ໃນອາຊີຕາເວັນອອກສ່ຽງໃຕ້"
+      },
+      {
+        "start": 95.5,
+        "end": 97.6,
+        "text": "ຕອນນັ້ນເຮົາເຮັດວຽກຂົນສົ່ງແບບຄວບຄຸມອຸນຫະພູມ"
+      },
+      {
+        "start": 97.6,
+        "end": 99.833,
+        "text": "ໂດຍຮ່ວມມືກັບ"
+      },
+      {
+        "start": 99.833,
+        "end": 101.0,
+        "text": "ຄູ່ຄ້າໃນປະເທດໄທ"
+      },
+      {
+        "start": 101.0,
+        "end": 101.266,
+        "text": "ໃນເວລານັ້ນ,"
+      },
+      {
+        "start": 101.266,
+        "end": 103.6,
+        "text": "ຂ້ອຍເຮັດວຽກຢູ່ຫ້ອງການຂອງຄູ່ຄ້າ"
+      },
+      {
+        "start": 103.6,
+        "end": 105.4,
+        "text": "ເພາະບໍລິສັດຂອງເຮົາ"
+      },
+      {
+        "start": 105.4,
+        "end": 106.433,
+        "text": "ຍັງບໍ່ມີຫ້ອງການຢູ່ທີ່ນັ້ນ"
+      },
+      {
+        "start": 106.433,
+        "end": 108.033,
+        "text": "ໝາຍເຖິງຫ້ອງການຂອງຕົນເອງ"
+      },
+      {
+        "start": 108.133,
+        "end": 109.0,
+        "text": "ໃນກໍລະນີນີ້,"
+      },
+      {
+        "start": 109.0,
+        "end": 110.666,
+        "text": "ບາງທີບໍລິສັດຈະຖືເຈົ້າແບບນີ້"
+      },
+      {
+        "start": 110.666,
+        "end": 111.3,
+        "text": "ຍົກຕົວຢ່າງ,"
+      },
+      {
+        "start": 111.3,
+        "end": 112.866,
+        "text": "ເຈົ້າຄວນຈະມີບົດບາດສຳຄັນໄດ້"
+      },
+      {
+        "start": 112.866,
+        "end": 113.833,
+        "text": "ເຈົ້າເວົ້າພາສາຈີນໄດ້ດີ"
+      },
+      {
+        "start": 113.833,
+        "end": 114.533,
+        "text": "ທັງພາສາອັງກິດ"
+      },
+      {
+        "start": 114.533,
+        "end": 116.266,
+        "text": "ແລະພາສາໄທ"
+      },
+      {
+        "start": 116.266,
+        "end": 118.533,
+        "text": "ທ່ານຍັງຮູ້ຈັກວັດທະນະທໍາຕ່າງໆໃນໄທ,"
+      },
+      {
+        "start": 118.533,
+        "end": 119.2,
+        "text": "ກົດຫມາຍ ແລະ ອື່ນໆ."
+      },
+      {
+        "start": 119.2,
+        "end": 121.4,
+        "text": "ແຕ່ພວກເຂົາອາດຈະບໍ່ສະຫນັບສະຫນູນທ່ານຫຼາຍ."
+      },
+      {
+        "start": 121.4,
+        "end": 122.433,
+        "text": "ອາດຈະຫນ້ອຍລົງ."
+      },
+      {
+        "start": 122.433,
+        "end": 123.233,
+        "text": "ຫມາຍຄວາມວ່າ,"
+      },
+      {
+        "start": 123.233,
+        "end": 123.8,
+        "text": "ການຊ່ວຍເຫຼືອ"
+      },
+      {
+        "start": 123.8,
+        "end": 124.5,
+        "text": "ທີ່ຂ້ອຍເວົ້າເຖິງ"
+      },
+      {
+        "start": 124.5,
+        "end": 126.333,
+        "text": "ໃນກໍລະນີຂອງເຈົ້າອາດມີສອງດ້ານ"
+      },
+      {
+        "start": 126.333,
+        "end": 127.6,
+        "text": "ໜຶ່ງ ຈັດການເອກະສານການຈ້າງງານໃຫ້ຮຽບຮ້ອຍ"
+      },
+      {
+        "start": 127.6,
+        "end": 129.066,
+        "text": "ສອງ ໃຫ້ຄວາມຊ່ວຍເຫຼືອ"
+      },
+      {
+        "start": 129.066,
+        "end": 129.533,
+        "text": "ໃນວຽກປະຈຳວັນ"
+      },
+      {
+        "start": 129.533,
+        "end": 131.0,
+        "text": "ແຕ່ພໍໄປຮອດທີ່ນັ້ນ"
+      },
+      {
+        "start": 131.0,
+        "end": 131.866,
+        "text": "ເຈົ້າອາດຕ້ອງດີ້ນຮົນຄົນດຽວ"
+      },
+      {
+        "start": 131.866,
+        "end": 132.6,
+        "text": "ແມ່ນບໍ?"
+      },
+      {
+        "start": 132.6,
+        "end": 133.666,
+        "text": "ເຈົ້າຮູ້ສຶກແບບນີ້ບໍ?"
+      },
+      {
+        "start": 133.666,
+        "end": 134.033,
+        "text": "- ແມ່ນແລ້ວ."
+      },
+      {
+        "start": 134.033,
+        "end": 134.833,
+        "text": "ທີ່ຈິງຂ້ອຍເຕັມໃຈເຮັດຫຼາຍ"
+      },
+      {
+        "start": 134.833,
+        "end": 135.4,
+        "text": "ເຕັມໃຈແທ້ໆ"
+      },
+      {
+        "start": 135.4,
+        "end": 136.666,
+        "text": "ແຕ່ຈະເວົ້າແນວໃດ,"
+      },
+      {
+        "start": 137.3,
+        "end": 138.666,
+        "text": "ໃນເບື້ອງຕົ້ນມັນຮູ້ສຶກເປັນສິ່ງທ້າທາຍຫຼາຍ."
+      },
+      {
+        "start": 138.666,
+        "end": 139.933,
+        "text": "ແຕ່ຕໍ່ມາ ຂ້ອຍຮູ້ສຶກວ່າ"
+      },
+      {
+        "start": 139.933,
+        "end": 140.733,
+        "text": "ທີ່ຈິງແລ້ວ"
+      },
+      {
+        "start": 141.533,
+        "end": 143.433,
+        "text": "ຂ້ອຍຢາກສ້າງຜົນງານຂອງຕົນເອງ"
+      },
+      {
+        "start": 143.433,
+        "end": 145.233,
+        "text": "ຢາກຮູ້ສຶກວ່າເຮັດບາງຢ່າງສຳເລັດ"
+      },
+      {
+        "start": 145.266,
+        "end": 146.233,
+        "text": "- ແມ່ນແລ້ວ."
+      },
+      {
+        "start": 146.233,
+        "end": 147.833,
+        "text": "ຂ້ອຍບໍ່ຢາກຢູ່ລ້າໆໄປເລື້ອຍໆ"
+      },
+      {
+        "start": 147.833,
+        "end": 148.4,
+        "text": "ໂດຍບໍ່ມີຜົນງານຫຍັງເລີຍ"
+      },
+      {
+        "start": 148.4,
+        "end": 150.1,
+        "text": "ຂ້ອຍຮູ້ສຶກວ່າເສຍຄວາມສາມາດໄປລ້າໆ"
+      },
+      {
+        "start": 150.1,
+        "end": 150.6,
+        "text": "ຄືກັບວ່າຕົນເອງລົ້ມເຫຼວ"
+      },
+      {
+        "start": 150.6,
+        "end": 151.633,
+        "text": "ໜ້າເສຍດາຍແທ້ໆ"
+      },
+      {
+        "start": 152.6,
+        "end": 153.033,
+        "text": "- ແມ່ນແລ້ວ."
+      }
+    ],
+    "UR": [
+      {
+        "start": 0.133,
+        "end": 0.7,
+        "text": "استاد یان، السلام علیکم۔"
+      },
+      {
+        "start": 0.7,
+        "end": 2.833,
+        "text": "تمام جونیئر طلبہ و طالبات کو بھی سلام۔"
+      },
+      {
+        "start": 2.833,
+        "end": 3.433,
+        "text": "میرا نام یانگ گو ہے۔"
+      },
+      {
+        "start": 3.433,
+        "end": 5.666,
+        "text": "میں نے چھونگ چھنگ یونیورسٹی آف ٹیکنالوجی اینڈ بزنس سے تعلیم مکمل کی۔"
+      },
+      {
+        "start": 5.666,
+        "end": 8.9,
+        "text": "میں نے 2023 میں ایم بی اے مکمل کیا۔"
+      },
+      {
+        "start": 8.9,
+        "end": 11.2,
+        "text": "آج آپ سب سے بات کرنا میرے لیے اعزاز ہے۔"
+      },
+      {
+        "start": 11.633,
+        "end": 12.533,
+        "text": "ٹھیک ہے."
+      },
+      {
+        "start": 12.533,
+        "end": 14.133,
+        "text": "آپ تھائی لینڈ سے ہیں."
+      },
+      {
+        "start": 14.133,
+        "end": 14.733,
+        "text": "اوہ، میں بھول گیا."
+      },
+      {
+        "start": 14.733,
+        "end": 15.533,
+        "text": "میں خود کو چھونگ چھنگ کا باشندہ سمجھتی ہوں۔"
+      },
+      {
+        "start": 15.533,
+        "end": 16.1,
+        "text": "مجھے افسوس ہے."
+      },
+      {
+        "start": 16.1,
+        "end": 17.2,
+        "text": "یہ ٹھیک ہے."
+      },
+      {
+        "start": 17.2,
+        "end": 17.533,
+        "text": "یہ ٹھیک ہے."
+      },
+      {
+        "start": 17.533,
+        "end": 19.266,
+        "text": "میں تھائی لینڈ سے ہوں."
+      },
+      {
+        "start": 19.266,
+        "end": 20.7,
+        "text": "جی ہاں، جی ہاں، ہاں."
+      },
+      {
+        "start": 20.7,
+        "end": 22.3,
+        "text": "تو پہلے میں کمپنی کا تعارف کرا دوں۔"
+      },
+      {
+        "start": 22.466,
+        "end": 22.666,
+        "text": "اچھا…"
+      },
+      {
+        "start": 22.666,
+        "end": 24.2,
+        "text": "اپنی پہلی ملازمت کے بارے میں بتائیے۔"
+      },
+      {
+        "start": 24.2,
+        "end": 27.533,
+        "text": "میری پہلی ملازمت سیچوان کی ایک سرکاری کمپنی میں تھی۔"
+      },
+      {
+        "start": 27.533,
+        "end": 29.7,
+        "text": "ہمارا بنیادی کاروبار لاجسٹکس،"
+      },
+      {
+        "start": 29.7,
+        "end": 32.666,
+        "text": "بیرونی تجارت اور خشک بندرگاہوں سے متعلق تھا۔"
+      },
+      {
+        "start": 32.8,
+        "end": 33.733,
+        "text": "ہم اس شعبے میں مصروف ہیں۔"
+      },
+      {
+        "start": 33.733,
+        "end": 35.633,
+        "text": "یہ بین الاقوامی نقل و حمل کے بارے میں ہے."
+      },
+      {
+        "start": 35.866,
+        "end": 37.8,
+        "text": "میرے کام کے بارے میں،"
+      },
+      {
+        "start": 37.8,
+        "end": 40.8,
+        "text": "اس وقت کمپنی میں میرے سوا کوئی غیر ملکی ملازم نہیں تھا۔"
+      },
+      {
+        "start": 40.933,
+        "end": 41.9,
+        "text": "سچ کہوں تو"
+      },
+      {
+        "start": 41.9,
+        "end": 43.466,
+        "text": "شروع میں کمپنی مجھے براہ راست ملازمت نہیں دے سکی۔"
+      },
+      {
+        "start": 43.466,
+        "end": 45.0,
+        "text": "بہرحال، میں ایک غیر ملکی شہری ہوں."
+      },
+      {
+        "start": 45.233,
+        "end": 47.5,
+        "text": "مجھے ایک تیسری کمپنی سے ملازمت کا معاہدہ کرنا پڑا"
+      },
+      {
+        "start": 47.6,
+        "end": 49.266,
+        "text": "کیونکہ ورک ویزے کا مسئلہ تھا۔"
+      },
+      {
+        "start": 49.266,
+        "end": 50.8,
+        "text": "مجھے وہ ویزا نہیں مل رہا تھا۔"
+      },
+      {
+        "start": 50.8,
+        "end": 54.033,
+        "text": "ہر بار صدر دفتر جانے کے لیے سیاحتی ویزا استعمال کرنا پڑتا تھا۔"
+      },
+      {
+        "start": 54.333,
+        "end": 56.3,
+        "text": "جی ہاں، اور یہ تکلیف دہ تھا."
+      },
+      {
+        "start": 56.3,
+        "end": 58.8,
+        "text": "اس وقت میرا علم اور میری مہارتیں"
+      },
+      {
+        "start": 58.8,
+        "end": 60.733,
+        "text": "ناکافی تھیں۔"
+      },
+      {
+        "start": 60.733,
+        "end": 63.3,
+        "text": "سچ تو یہ ہے کہ میں اکیلی تھی،"
+      },
+      {
+        "start": 63.3,
+        "end": 64.1,
+        "text": "وہ بھی پردیس میں۔"
+      },
+      {
+        "start": 64.5,
+        "end": 66.433,
+        "text": "آپ کو تھائی لینڈ کی مارکیٹ سنبھالنے بھیجا گیا تھا؟"
+      },
+      {
+        "start": 66.433,
+        "end": 67.8,
+        "text": "جی ہاں، جی ہاں، ہاں، جی، جی ہاں."
+      },
+      {
+        "start": 67.8,
+        "end": 69.4,
+        "text": "کمپنی سے بھی بہت کم مدد ملتی تھی۔"
+      },
+      {
+        "start": 69.4,
+        "end": 70.433,
+        "text": "وہاں میرے ساتھ کوئی ساتھی نہیں تھا۔"
+      },
+      {
+        "start": 70.633,
+        "end": 72.1,
+        "text": "کیونکہ میرے تقریباً سبھی ساتھی"
+      },
+      {
+        "start": 72.1,
+        "end": 73.7,
+        "text": "چین میں تھے۔"
+      },
+      {
+        "start": 73.833,
+        "end": 75.5,
+        "text": "تو کبھی کبھار آپ کو تنہائی محسوس ہوتی تھی؟"
+      },
+      {
+        "start": 75.5,
+        "end": 77.433,
+        "text": "جی، کیسے بتاؤں…"
+      },
+      {
+        "start": 77.466,
+        "end": 78.066,
+        "text": "اور تربیت کا کیا انتظام تھا؟"
+      },
+      {
+        "start": 78.066,
+        "end": 78.7,
+        "text": "تربیت بھی نہیں ملی۔"
+      },
+      {
+        "start": 78.7,
+        "end": 81.3,
+        "text": "میں نے خود سیکھا"
+      },
+      {
+        "start": 81.3,
+        "end": 83.1,
+        "text": "اور آہستہ آہستہ کاروبار کھڑا کیا۔"
+      },
+      {
+        "start": 83.166,
+        "end": 84.466,
+        "text": "اس وقت ہم بیلٹ اینڈ روڈ منصوبے پر کام کر رہے تھے،"
+      },
+      {
+        "start": 84.466,
+        "end": 86.9,
+        "text": "سنگاپور سے سیچوان تک،"
+      },
+      {
+        "start": 86.9,
+        "end": 89.8,
+        "text": "اور پھر جرمنی سے گزرتا تھا۔"
+      },
+      {
+        "start": 89.8,
+        "end": 91.8,
+        "text": "یہ مال برداری کا راستہ تھا"
+      },
+      {
+        "start": 91.8,
+        "end": 92.933,
+        "text": "جو تھائی لینڈ سے بھی گزرتا تھا۔"
+      },
+      {
+        "start": 92.933,
+        "end": 94.633,
+        "text": "تھائی لینڈ اور اس کے جنوب کے علاقوں کی ذمہ داری میری تھی،"
+      },
+      {
+        "start": 94.633,
+        "end": 95.466,
+        "text": "یعنی جنوب مشرقی ایشیا میں۔"
+      },
+      {
+        "start": 95.5,
+        "end": 97.6,
+        "text": "اس وقت ہم کولڈ چین لاجسٹکس کا کام کرتے تھے۔"
+      },
+      {
+        "start": 97.6,
+        "end": 99.833,
+        "text": "ہم نے تھائی لینڈ کے چند کاروباری شراکت داروں"
+      },
+      {
+        "start": 99.833,
+        "end": 101.0,
+        "text": "کے ساتھ مل کر کام کیا۔"
+      },
+      {
+        "start": 101.0,
+        "end": 101.266,
+        "text": "اس وقت،"
+      },
+      {
+        "start": 101.266,
+        "end": 103.6,
+        "text": "میں ایک شراکت دار کے دفتر میں کام کرتی تھی۔"
+      },
+      {
+        "start": 103.6,
+        "end": 105.4,
+        "text": "ہماری اپنی کمپنی کا وہاں"
+      },
+      {
+        "start": 105.4,
+        "end": 106.433,
+        "text": "کوئی دفتر نہیں تھا،"
+      },
+      {
+        "start": 106.433,
+        "end": 108.033,
+        "text": "یعنی اپنا دفتر نہیں تھا۔"
+      },
+      {
+        "start": 108.133,
+        "end": 109.0,
+        "text": "تو اس معاملے میں،"
+      },
+      {
+        "start": 109.0,
+        "end": 110.666,
+        "text": "شاید کمپنی نے آپ کے ساتھ ایسا ہی کیا۔"
+      },
+      {
+        "start": 110.666,
+        "end": 111.3,
+        "text": "مثال کے طور پر"
+      },
+      {
+        "start": 111.3,
+        "end": 112.866,
+        "text": "آپ ایک عظیم کردار ادا کر سکتے تھے."
+      },
+      {
+        "start": 112.866,
+        "end": 113.833,
+        "text": "آپ چینی میں اچھے ہیں،"
+      },
+      {
+        "start": 113.833,
+        "end": 114.533,
+        "text": "اور انگریزی."
+      },
+      {
+        "start": 114.533,
+        "end": 116.266,
+        "text": "اور تھائی."
+      },
+      {
+        "start": 116.266,
+        "end": 118.533,
+        "text": "آپ تھائی لینڈ میں مختلف ثقافتوں کو بھی جانتے ہیں،"
+      },
+      {
+        "start": 118.533,
+        "end": 119.2,
+        "text": "قوانین وغیرہ۔"
+      },
+      {
+        "start": 119.2,
+        "end": 121.4,
+        "text": "لیکن شاید کمپنی کی طرف سے"
+      },
+      {
+        "start": 121.4,
+        "end": 122.433,
+        "text": "آپ کو کم ہی مدد ملی۔"
+      },
+      {
+        "start": 122.433,
+        "end": 123.233,
+        "text": "اس کا مطلب ہے،"
+      },
+      {
+        "start": 123.233,
+        "end": 123.8,
+        "text": "مدد سے میری مراد"
+      },
+      {
+        "start": 123.8,
+        "end": 124.5,
+        "text": "آپ کے معاملے میں"
+      },
+      {
+        "start": 124.5,
+        "end": 126.333,
+        "text": "دو طرح کی مدد ہے۔"
+      },
+      {
+        "start": 126.333,
+        "end": 127.6,
+        "text": "ایک تو ملازمت سے متعلق قانونی کارروائی مکمل کرنا،"
+      },
+      {
+        "start": 127.6,
+        "end": 129.066,
+        "text": "دوسرا آپ کو روزمرہ کام میں"
+      },
+      {
+        "start": 129.066,
+        "end": 129.533,
+        "text": "ضروری مدد فراہم کرنا۔"
+      },
+      {
+        "start": 129.533,
+        "end": 131.0,
+        "text": "شاید اسی لیے وہاں آپ کو"
+      },
+      {
+        "start": 131.0,
+        "end": 131.866,
+        "text": "اکیلے ہی محنت کرنا پڑی۔"
+      },
+      {
+        "start": 131.866,
+        "end": 132.6,
+        "text": "ٹھیک ہے؟"
+      },
+      {
+        "start": 132.6,
+        "end": 133.666,
+        "text": "کیا آپ بھی ایسا ہی محسوس کرتے ہیں؟"
+      },
+      {
+        "start": 133.666,
+        "end": 134.033,
+        "text": "جی ہاں."
+      },
+      {
+        "start": 134.033,
+        "end": 134.833,
+        "text": "دراصل مجھے اس کام کا بہت شوق تھا۔"
+      },
+      {
+        "start": 134.833,
+        "end": 135.4,
+        "text": "واقعی بہت شوق تھا۔"
+      },
+      {
+        "start": 135.4,
+        "end": 136.666,
+        "text": "لیکن کیسے کہوں…"
+      },
+      {
+        "start": 137.3,
+        "end": 138.666,
+        "text": "شروع میں یہ کام بہت مشکل لگا،"
+      },
+      {
+        "start": 138.666,
+        "end": 139.933,
+        "text": "پھر مجھے آہستہ آہستہ احساس ہوا"
+      },
+      {
+        "start": 139.933,
+        "end": 140.733,
+        "text": "کہ دراصل"
+      },
+      {
+        "start": 141.533,
+        "end": 143.433,
+        "text": "میں کچھ کر دکھانا چاہتی تھی۔"
+      },
+      {
+        "start": 143.433,
+        "end": 145.233,
+        "text": "مجھے کامیابی کا احساس چاہیے تھا۔"
+      },
+      {
+        "start": 145.266,
+        "end": 146.233,
+        "text": "جی ہاں."
+      },
+      {
+        "start": 146.233,
+        "end": 147.833,
+        "text": "میں یونہی فارغ نہیں بیٹھنا چاہتی تھی"
+      },
+      {
+        "start": 147.833,
+        "end": 148.4,
+        "text": "کہ کچھ بھی حاصل نہ ہو۔"
+      },
+      {
+        "start": 148.4,
+        "end": 150.1,
+        "text": "مجھے لگتا تھا کہ میں اپنی صلاحیتیں ضائع کر رہی ہوں،"
+      },
+      {
+        "start": 150.1,
+        "end": 150.6,
+        "text": "جیسے میں ناکام ہو گئی ہوں۔"
+      },
+      {
+        "start": 150.6,
+        "end": 151.633,
+        "text": "یہ تو بہت بڑا ضیاع تھا۔"
+      },
+      {
+        "start": 152.6,
+        "end": 153.033,
+        "text": "جی ہاں."
+      }
+    ]
+  }
+}

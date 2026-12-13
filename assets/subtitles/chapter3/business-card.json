@@ -1,0 +1,519 @@
+{
+  "videoId": "business-card",
+  "source": "chapter3/SRT/businesscard-en.srt",
+  "tracks": {
+    "en": [
+      {
+        "startMs": 66,
+        "endMs": 1533,
+        "text": "in America what happens when"
+      },
+      {
+        "startMs": 1533,
+        "endMs": 2900,
+        "text": "somebody hands you a business card"
+      },
+      {
+        "startMs": 3100,
+        "endMs": 5500,
+        "text": "you take it and you put it in your wallet right"
+      },
+      {
+        "startMs": 5766,
+        "endMs": 6866,
+        "text": "but in China"
+      },
+      {
+        "startMs": 7166,
+        "endMs": 8866,
+        "text": "and I assume some of you"
+      },
+      {
+        "startMs": 8866,
+        "endMs": 9866,
+        "text": "although I can't see your faces"
+      },
+      {
+        "startMs": 9866,
+        "endMs": 10766,
+        "text": "are gonna shake your head"
+      },
+      {
+        "startMs": 10766,
+        "endMs": 13566,
+        "text": "yes in China what you're supposed to do is"
+      },
+      {
+        "startMs": 13566,
+        "endMs": 15466,
+        "text": "present the business card this way"
+      },
+      {
+        "startMs": 16533,
+        "endMs": 17666,
+        "text": "present it look at it"
+      },
+      {
+        "startMs": 17666,
+        "endMs": 20000,
+        "text": "and put it in your jacket pocket near your heart"
+      },
+      {
+        "startMs": 20566,
+        "endMs": 22100,
+        "text": "and that is a sign of respect"
+      },
+      {
+        "startMs": 23066,
+        "endMs": 25600,
+        "text": "and when I was meeting with these"
+      },
+      {
+        "startMs": 25600,
+        "endMs": 29966,
+        "text": "Chinese  business people, I did that and"
+      }
+    ],
+    "fr": [
+      {
+        "startMs": 66,
+        "endMs": 1533,
+        "text": "Aux États-Unis, que se passe-t-il quand"
+      },
+      {
+        "startMs": 1533,
+        "endMs": 2900,
+        "text": "quelqu’un vous tend une carte de visite ?"
+      },
+      {
+        "startMs": 3100,
+        "endMs": 5500,
+        "text": "Vous la prenez et la rangez dans votre portefeuille, n’est-ce pas ?"
+      },
+      {
+        "startMs": 5766,
+        "endMs": 6866,
+        "text": "Mais en Chine…"
+      },
+      {
+        "startMs": 7166,
+        "endMs": 8866,
+        "text": "Et j’imagine que certains d’entre vous,"
+      },
+      {
+        "startMs": 8866,
+        "endMs": 9866,
+        "text": "même si je ne vois pas vos visages,"
+      },
+      {
+        "startMs": 9866,
+        "endMs": 10766,
+        "text": "vont hocher la tête."
+      },
+      {
+        "startMs": 10766,
+        "endMs": 13566,
+        "text": "Oui, en Chine, ce qu’il faut faire, c’est"
+      },
+      {
+        "startMs": 13566,
+        "endMs": 15466,
+        "text": "présenter la carte de cette façon,"
+      },
+      {
+        "startMs": 16533,
+        "endMs": 17666,
+        "text": "la présenter, la regarder,"
+      },
+      {
+        "startMs": 17666,
+        "endMs": 20000,
+        "text": "puis la ranger dans la poche de votre veste, près du cœur."
+      },
+      {
+        "startMs": 20566,
+        "endMs": 22100,
+        "text": "C’est une marque de respect."
+      },
+      {
+        "startMs": 23066,
+        "endMs": 25600,
+        "text": "Et quand j’ai rencontré ces"
+      },
+      {
+        "startMs": 25600,
+        "endMs": 29966,
+        "text": "professionnels chinois, j’ai fait cela, et…"
+      }
+    ],
+    "th": [
+      {
+        "startMs": 66,
+        "endMs": 1533,
+        "text": "ในอเมริกา จะเกิดอะไรขึ้นเมื่อ"
+      },
+      {
+        "startMs": 1533,
+        "endMs": 2900,
+        "text": "มีคนยื่นนามบัตรให้คุณ"
+      },
+      {
+        "startMs": 3100,
+        "endMs": 5500,
+        "text": "คุณรับมาแล้วใส่กระเป๋าสตางค์ ใช่ไหม"
+      },
+      {
+        "startMs": 5766,
+        "endMs": 6866,
+        "text": "แต่ในจีน"
+      },
+      {
+        "startMs": 7166,
+        "endMs": 8866,
+        "text": "ฉันคิดว่าบางคนในที่นี้"
+      },
+      {
+        "startMs": 8866,
+        "endMs": 9866,
+        "text": "แม้ฉันจะมองไม่เห็นหน้าพวกคุณ"
+      },
+      {
+        "startMs": 9866,
+        "endMs": 10766,
+        "text": "คงกำลังพยักหน้าอยู่"
+      },
+      {
+        "startMs": 10766,
+        "endMs": 13566,
+        "text": "ใช่แล้ว ในจีน สิ่งที่ควรทำคือ"
+      },
+      {
+        "startMs": 13566,
+        "endMs": 15466,
+        "text": "ยื่นนามบัตรแบบนี้"
+      },
+      {
+        "startMs": 16533,
+        "endMs": 17666,
+        "text": "ยื่นให้ มองดู"
+      },
+      {
+        "startMs": 17666,
+        "endMs": 20000,
+        "text": "แล้วใส่ในกระเป๋าเสื้อสูทใกล้หัวใจ"
+      },
+      {
+        "startMs": 20566,
+        "endMs": 22100,
+        "text": "นั่นคือการแสดงความเคารพ"
+      },
+      {
+        "startMs": 23066,
+        "endMs": 25600,
+        "text": "ตอนที่ฉันได้พบกับ"
+      },
+      {
+        "startMs": 25600,
+        "endMs": 29966,
+        "text": "นักธุรกิจจีนเหล่านี้ ฉันก็ทำแบบนั้น แล้ว…"
+      }
+    ],
+    "id": [
+      {
+        "startMs": 66,
+        "endMs": 1533,
+        "text": "Di Amerika, apa yang terjadi ketika"
+      },
+      {
+        "startMs": 1533,
+        "endMs": 2900,
+        "text": "seseorang memberikan kartu nama kepada Anda?"
+      },
+      {
+        "startMs": 3100,
+        "endMs": 5500,
+        "text": "Anda menerimanya lalu memasukkannya ke dompet, bukan?"
+      },
+      {
+        "startMs": 5766,
+        "endMs": 6866,
+        "text": "Namun, di Tiongkok…"
+      },
+      {
+        "startMs": 7166,
+        "endMs": 8866,
+        "text": "Dan saya kira beberapa dari Anda,"
+      },
+      {
+        "startMs": 8866,
+        "endMs": 9866,
+        "text": "meskipun saya tidak bisa melihat wajah Anda,"
+      },
+      {
+        "startMs": 9866,
+        "endMs": 10766,
+        "text": "akan mengangguk."
+      },
+      {
+        "startMs": 10766,
+        "endMs": 13566,
+        "text": "Ya, di Tiongkok, yang seharusnya Anda lakukan adalah"
+      },
+      {
+        "startMs": 13566,
+        "endMs": 15466,
+        "text": "menyerahkan kartu nama seperti ini,"
+      },
+      {
+        "startMs": 16533,
+        "endMs": 17666,
+        "text": "menyerahkannya, melihatnya,"
+      },
+      {
+        "startMs": 17666,
+        "endMs": 20000,
+        "text": "lalu menyimpannya di saku jas dekat jantung."
+      },
+      {
+        "startMs": 20566,
+        "endMs": 22100,
+        "text": "Itu merupakan tanda hormat."
+      },
+      {
+        "startMs": 23066,
+        "endMs": 25600,
+        "text": "Dan ketika saya bertemu dengan"
+      },
+      {
+        "startMs": 25600,
+        "endMs": 29966,
+        "text": "para pebisnis Tiongkok itu, saya melakukannya, lalu…"
+      }
+    ],
+    "zh": [
+      {
+        "startMs": 66,
+        "endMs": 1533,
+        "text": "在美国，如果有人递给你一张名片，会发生什么？"
+      },
+      {
+        "startMs": 1533,
+        "endMs": 2900,
+        "text": "你接过来，然后把它放进钱包，对吗？"
+      },
+      {
+        "startMs": 3100,
+        "endMs": 5500,
+        "text": "但在中国，"
+      },
+      {
+        "startMs": 5766,
+        "endMs": 6866,
+        "text": "我想你们当中有些人"
+      },
+      {
+        "startMs": 7166,
+        "endMs": 8866,
+        "text": "虽然我看不见你们的表情，"
+      },
+      {
+        "startMs": 8866,
+        "endMs": 9866,
+        "text": "会摇头表示不同意。"
+      },
+      {
+        "startMs": 9866,
+        "endMs": 10766,
+        "text": "是的，在中国，你应该"
+      },
+      {
+        "startMs": 10766,
+        "endMs": 13566,
+        "text": "这样递出名片，"
+      },
+      {
+        "startMs": 13566,
+        "endMs": 15466,
+        "text": "递上去后看一看，"
+      },
+      {
+        "startMs": 16533,
+        "endMs": 17666,
+        "text": "再把它放进靠近心口的上衣口袋。"
+      },
+      {
+        "startMs": 17666,
+        "endMs": 20000,
+        "text": "这是表示尊重的方式。"
+      },
+      {
+        "startMs": 20566,
+        "endMs": 22100,
+        "text": "后来我与这些中国商界人士见面时，"
+      },
+      {
+        "startMs": 23066,
+        "endMs": 25600,
+        "text": "我照这样做了，"
+      },
+      {
+        "startMs": 25600,
+        "endMs": 29966,
+        "text": "然后……"
+      }
+    ],
+    "lo": [
+      {
+        "startMs": 66,
+        "endMs": 1533,
+        "text": "ຢູ່ອາເມລິກາ ເກີດຫຍັງຂຶ້ນເມື່ອ"
+      },
+      {
+        "startMs": 1533,
+        "endMs": 2900,
+        "text": "ມີຄົນຍື່ນນາມບັດໃຫ້ທ່ານ?"
+      },
+      {
+        "startMs": 3100,
+        "endMs": 5500,
+        "text": "ທ່ານຮັບແລ້ວເອົາໃສ່ກະເປົາເງິນ ແມ່ນບໍ?"
+      },
+      {
+        "startMs": 5766,
+        "endMs": 6866,
+        "text": "ແຕ່ຢູ່ຈີນ…"
+      },
+      {
+        "startMs": 7166,
+        "endMs": 8866,
+        "text": "ຂ້ອຍຄິດວ່າບາງຄົນໃນທີ່ນີ້"
+      },
+      {
+        "startMs": 8866,
+        "endMs": 9866,
+        "text": "ເຖິງຂ້ອຍຈະບໍ່ເຫັນໜ້າພວກທ່ານ"
+      },
+      {
+        "startMs": 9866,
+        "endMs": 10766,
+        "text": "ກໍຄົງກຳລັງງຶກຫົວຢູ່."
+      },
+      {
+        "startMs": 10766,
+        "endMs": 13566,
+        "text": "ແມ່ນແລ້ວ ຢູ່ຈີນ ສິ່ງທີ່ຄວນເຮັດຄື"
+      },
+      {
+        "startMs": 13566,
+        "endMs": 15466,
+        "text": "ຍື່ນນາມບັດແບບນີ້"
+      },
+      {
+        "startMs": 16533,
+        "endMs": 17666,
+        "text": "ຍື່ນໃຫ້ ເບິ່ງນາມບັດ"
+      },
+      {
+        "startMs": 17666,
+        "endMs": 20000,
+        "text": "ແລ້ວໃສ່ກະເປົາເສື້ອສູດໃກ້ຫົວໃຈ."
+      },
+      {
+        "startMs": 20566,
+        "endMs": 22100,
+        "text": "ນັ້ນແມ່ນການສະແດງຄວາມເຄົາລົບ."
+      },
+      {
+        "startMs": 23066,
+        "endMs": 25600,
+        "text": "ເມື່ອຂ້ອຍໄດ້ພົບກັບ"
+      },
+      {
+        "startMs": 25600,
+        "endMs": 29966,
+        "text": "ນັກທຸລະກິດຈີນເຫຼົ່ານັ້ນ ຂ້ອຍກໍເຮັດແບບນັ້ນ ແລ້ວ…"
+      }
+    ],
+    "ur": [
+      {
+        "startMs": 66,
+        "endMs": 1533,
+        "text": "امریکہ میں کیا ہوتا ہے جب"
+      },
+      {
+        "startMs": 1533,
+        "endMs": 2900,
+        "text": "کوئی آپ کو اپنا تعارفی کارڈ دیتا ہے؟"
+      },
+      {
+        "startMs": 3100,
+        "endMs": 5500,
+        "text": "آپ اسے لے کر بٹوے میں رکھ لیتے ہیں، ہے نا؟"
+      },
+      {
+        "startMs": 5766,
+        "endMs": 6866,
+        "text": "لیکن چین میں…"
+      },
+      {
+        "startMs": 7166,
+        "endMs": 8866,
+        "text": "اور میرا خیال ہے کہ آپ میں سے کچھ لوگ،"
+      },
+      {
+        "startMs": 8866,
+        "endMs": 9866,
+        "text": "اگرچہ میں آپ کے چہرے نہیں دیکھ سکتی،"
+      },
+      {
+        "startMs": 9866,
+        "endMs": 10766,
+        "text": "اثبات میں سر ہلا رہے ہوں گے۔"
+      },
+      {
+        "startMs": 10766,
+        "endMs": 13566,
+        "text": "جی ہاں، چین میں آپ کو چاہیے کہ"
+      },
+      {
+        "startMs": 13566,
+        "endMs": 15466,
+        "text": "کارڈ اس طرح پیش کریں،"
+      },
+      {
+        "startMs": 16533,
+        "endMs": 17666,
+        "text": "اسے پیش کریں، اسے دیکھیں،"
+      },
+      {
+        "startMs": 17666,
+        "endMs": 20000,
+        "text": "پھر دل کے قریب کوٹ کی جیب میں رکھیں۔"
+      },
+      {
+        "startMs": 20566,
+        "endMs": 22100,
+        "text": "یہ احترام کی علامت ہے۔"
+      },
+      {
+        "startMs": 23066,
+        "endMs": 25600,
+        "text": "اور جب میں ان"
+      },
+      {
+        "startMs": 25600,
+        "endMs": 29966,
+        "text": "چینی کاروباری افراد سے ملی تو میں نے ایسا ہی کیا، اور…"
+      }
+    ]
+  },
+  "reviewStatus": {
+    "en": "source",
+    "zh": "draft-translation",
+    "th": "llm-reviewed-against-source-text",
+    "fr": "llm-reviewed-against-source-text",
+    "id": "llm-reviewed-against-source-text",
+    "lo": "llm-reviewed-against-source-text",
+    "ur": "llm-reviewed-against-source-text"
+  }
+}

@@ -1,0 +1,6818 @@
+{
+  "meta": {
+    "defaultLanguage": "EN",
+    "languages": {
+      "ZH": "中文",
+      "ID": "Bahasa Indonesia",
+      "LAO": "ລາວ",
+      "TH": "ไทย",
+      "EN": "English",
+      "FR": "Français",
+      "UR": "اردو"
+    },
+    "provenance": {
+      "ZH": "user-provided reviewed SRT (2026-12-13)",
+      "ID": "user-provided reviewed SRT (2026-12-13)",
+      "LAO": "user-provided reviewed SRT (2026-12-13)",
+      "TH": "user-provided reviewed SRT (2026-12-13)",
+      "EN": "user-provided reviewed SRT (2026-12-13)",
+      "FR": "translation draft from ZH",
+      "UR": "translation draft from ZH"
+    },
+    "llmReview": {
+      "EN": {
+        "status": "source-preserved",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "FR": {
+        "reviewedRows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182
+        ],
+        "date": "2026-12-13",
+        "audioListening": false,
+        "status": "text-reviewed"
+      },
+      "UR": {
+        "reviewedRows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182
+        ],
+        "date": "2026-12-13",
+        "audioListening": false,
+        "status": "text-reviewed"
+      },
+      "ZH": {
+        "status": "source-preserved",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "TH": {
+        "status": "source-preserved",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "LAO": {
+        "status": "source-preserved",
+        "date": "2026-12-13",
+        "audioListening": false
+      },
+      "ID": {
+        "status": "source-preserved",
+        "date": "2026-12-13",
+        "audioListening": false
+      }
+    },
+    "sourceFiles": {
+      "EN": "G:\\小程序开发\\-跨文化管理-多语言版本\\index.site\\srt\\1\\1.4-en-Mosuo.srt",
+      "ZH": "G:\\小程序开发\\-跨文化管理-多语言版本\\index.site\\srt\\1\\1.4-chn-mosuo.srt",
+      "TH": "G:\\小程序开发\\-跨文化管理-多语言版本\\index.site\\srt\\1\\1.4-en-Mosuo_th.srt",
+      "LAO": "G:\\小程序开发\\-跨文化管理-多语言版本\\index.site\\srt\\1\\1.4-en-Mosuo_lo.srt",
+      "ID": "G:\\小程序开发\\-跨文化管理-多语言版本\\index.site\\srt\\1\\1.4-en-Mosuo_id.srt"
+    }
+  },
+  "subtitles": {
+    "ZH": [
+      {
+        "start": 7.833,
+        "end": 11.466,
+        "text": "我们旅行了七千多英里来到中国西南部"
+      },
+      {
+        "start": 11.533,
+        "end": 17.433,
+        "text": "花了36小时,经过四次转机才抵达这个美丽迷人的湖泊"
+      },
+      {
+        "start": 17.433,
+        "end": 23.466,
+        "text": "泸沽湖碧波荡漾，山岚清爽"
+      },
+      {
+        "start": 23.466,
+        "end": 27.0,
+        "text": "但我们此行并非为沉醉于此美景"
+      },
+      {
+        "start": 27.1,
+        "end": 34.166,
+        "text": "我们是来探索中国一个被称为“女儿国”的角落"
+      },
+      {
+        "start": 36.866,
+        "end": 42.633,
+        "text": "它是摩梭人的家园，摩梭人是一个约有4万人的少数民族"
+      },
+      {
+        "start": 42.633,
+        "end": 45.333,
+        "text": "几个世纪以来，这里终年云雾缭绕的峦峰叠嶂"
+      },
+      {
+        "start": 45.466,
+        "end": 50.033,
+        "text": "锁住了这这个隐秘的世界，让他们建立的本可让所有人受益的生活方式变得不为人知。"
+      },
+      {
+        "start": 50.033,
+        "end": 53.3,
+        "text": "但是现在随着该地区变得更加容易接近"
+      },
+      {
+        "start": 53.3,
+        "end": 57.966,
+        "text": "现代世界正在威胁他们独特的生活方式。"
+      },
+      {
+        "start": 58.2,
+        "end": 61.5,
+        "text": "我偶然发现了这个女性乌托邦"
+      },
+      {
+        "start": 61.5,
+        "end": 63.966,
+        "text": "乌托邦？乌托邦是一个强烈的术语！"
+      },
+      {
+        "start": 64.233,
+        "end": 70.5,
+        "text": "一切都围绕着女性的的尊贵地位"
+      },
+      {
+        "start": 70.633,
+        "end": 73.366,
+        "text": "我们需要一个向导来帮助我们了解这个"
+      },
+      {
+        "start": 73.533,
+        "end": 77.666,
+        "text": "和我们自己的很不一样社会，所以我们找到朱惠红，"
+      },
+      {
+        "start": 77.833,
+        "end": 80.6,
+        "text": "一本名为《妇女王国》的书的作者，"
+      },
+      {
+        "start": 80.833,
+        "end": 83.666,
+        "text": "作为曾在新加坡和洛杉矶工作的公司律师"
+      },
+      {
+        "start": 83.666,
+        "end": 86.9,
+        "text": "她受够了她的男性主导的工作场所。"
+      },
+      {
+        "start": 86.9,
+        "end": 91.233,
+        "text": "十年前的一次造访彻底改变了她的人生"
+      },
+      {
+        "start": 91.333,
+        "end": 94.3,
+        "text": "你觉得这地方不像"
+      },
+      {
+        "start": 94.3,
+        "end": 95.6,
+        "text": "地球上大多数地方？"
+      },
+      {
+        "start": 95.6,
+        "end": 100.666,
+        "text": "是的！是的！女性的地位比男性要高"
+      },
+      {
+        "start": 100.666,
+        "end": 102.466,
+        "text": "你听到年轻女人唱："
+      },
+      {
+        "start": 102.8,
+        "end": 107.533,
+        "text": "“当你出生的时候，你会觉得自己真的很珍贵”"
+      },
+      {
+        "start": 107.533,
+        "end": 109.866,
+        "text": "一开始我们并不是很清楚"
+      },
+      {
+        "start": 110.0,
+        "end": 111.5,
+        "text": "当我们看到摩梭女人"
+      },
+      {
+        "start": 111.5,
+        "end": 115.166,
+        "text": "你在许多欠发达国家看到的工作："
+      },
+      {
+        "start": 115.166,
+        "end": 118.833,
+        "text": "在织布、烹饪或在田间收割"
+      },
+      {
+        "start": 118.933,
+        "end": 123.533,
+        "text": "但是我们开始意识到这个地方是多么的不同"
+      },
+      {
+        "start": 123.633,
+        "end": 129.4,
+        "text": "是当我们走进摩梭人的家，看到女人到底有多大的力量"
+      },
+      {
+        "start": 129.466,
+        "end": 133.333,
+        "text": "典型的摩梭家庭有一个华丽的前门，然后在里面"
+      },
+      {
+        "start": 133.333,
+        "end": 137.2,
+        "text": "一个非常大的院子，每个人都住在这个院子周围"
+      },
+      {
+        "start": 137.366,
+        "end": 141.866,
+        "text": "所有的房间，卧室都在外面，玉米都干了，用来喂猪"
+      },
+      {
+        "start": 141.866,
+        "end": 146.366,
+        "text": "我们是来拜访阿鲁一家的四代同堂"
+      },
+      {
+        "start": 146.8,
+        "end": 150.233,
+        "text": "你是祖母？你是长女？"
+      },
+      {
+        "start": 150.233,
+        "end": 153.666,
+        "text": "你是最小的女儿？你是她的女儿？"
+      },
+      {
+        "start": 153.933,
+        "end": 155.9,
+        "text": "是的，是的，一家人。"
+      },
+      {
+        "start": 156.233,
+        "end": 160.7,
+        "text": "你的家庭是延续你祖母的血脉（母系）？是的。"
+      },
+      {
+        "start": 160.7,
+        "end": 163.533,
+        "text": "在这里祖母是一家之主"
+      },
+      {
+        "start": 163.833,
+        "end": 166.8,
+        "text": "她房间里火塘中的火永远不会熄灭"
+      },
+      {
+        "start": 166.8,
+        "end": 170.433,
+        "text": "而每个家庭成员都为家庭贡献金钱。"
+      },
+      {
+        "start": 170.5,
+        "end": 173.766,
+        "text": "是祖母控制财务。"
+      },
+      {
+        "start": 173.766,
+        "end": 179.3,
+        "text": "在中国其他地方，财产由父亲传给儿子，但在这里却不是这样？是的！"
+      },
+      {
+        "start": 179.3,
+        "end": 182.1,
+        "text": "在这里，东西是从母亲那里传下来的"
+      },
+      {
+        "start": 182.333,
+        "end": 185.933,
+        "text": "男人们服从大家庭的安排，好吧。"
+      },
+      {
+        "start": 185.933,
+        "end": 189.033,
+        "text": "你祖母和你的"
+      },
+      {
+        "start": 189.033,
+        "end": 191.9,
+        "text": "姐妹比你重要一点。"
+      },
+      {
+        "start": 191.9,
+        "end": 194.9,
+        "text": "卓玛，她的女儿是第四代"
+      },
+      {
+        "start": 194.933,
+        "end": 197.833,
+        "text": "希望有一天能成为“当家祖母”。"
+      },
+      {
+        "start": 197.866,
+        "end": 200.8,
+        "text": "将来谁赚钱多"
+      },
+      {
+        "start": 200.9,
+        "end": 204.333,
+        "text": "并且是最有能力管理家务的女人就会当家。"
+      },
+      {
+        "start": 204.533,
+        "end": 209.0,
+        "text": "所以我真的很期待成为这个家庭的当家人"
+      },
+      {
+        "start": 209.0,
+        "end": 211.6,
+        "text": "像这样的文化并不多。"
+      },
+      {
+        "start": 211.766,
+        "end": 217.833,
+        "text": "人类学家Tammy Blumenfield已经来这里研究摩梭人将近20年了"
+      },
+      {
+        "start": 217.866,
+        "end": 220.266,
+        "text": "你会如何描述这里的一切？"
+      },
+      {
+        "start": 220.4,
+        "end": 225.666,
+        "text": "这是母系社会，你父亲在母系社会并不重要。"
+      },
+      {
+        "start": 225.766,
+        "end": 230.533,
+        "text": "你的归属（家族身份）是按母系来算的：关键看你母亲是谁"
+      },
+      {
+        "start": 230.533,
+        "end": 236.5,
+        "text": "在这里，兄弟姐妹一生都生活在他们出生和长大的母系家庭，"
+      },
+      {
+        "start": 236.5,
+        "end": 241.0,
+        "text": "只有家族中女性成员所生的孩子，才属于这个母系大家庭。"
+      },
+      {
+        "start": 241.033,
+        "end": 242.466,
+        "text": "只有家庭中女性成员的孩子？没错。"
+      },
+      {
+        "start": 242.5,
+        "end": 243.6,
+        "text": "才由这个家庭抚养，对吧！"
+      },
+      {
+        "start": 243.6,
+        "end": 246.966,
+        "text": "家庭成员中的男性和别人生的孩子不在这个家庭养大"
+      },
+      {
+        "start": 246.966,
+        "end": 249.133,
+        "text": "那些孩子由对方（女方）家庭抚养"
+      },
+      {
+        "start": 249.133,
+        "end": 250.233,
+        "text": "所以在我家"
+      },
+      {
+        "start": 250.433,
+        "end": 253.633,
+        "text": "我会和我妈妈住在一起"
+      },
+      {
+        "start": 253.633,
+        "end": 256.833,
+        "text": "我哥哥姐姐和我姐姐的孩子，对吗？"
+      },
+      {
+        "start": 256.866,
+        "end": 258.133,
+        "text": "还有我的孩子？对！"
+      },
+      {
+        "start": 258.333,
+        "end": 260.966,
+        "text": "没有很明显的界限：这是你的孩子"
+      },
+      {
+        "start": 260.966,
+        "end": 263.6,
+        "text": "那是你姐姐的孩子。他们都在互相照顾"
+      },
+      {
+        "start": 263.633,
+        "end": 267.333,
+        "text": "女性的兄弟也会帮助照顾姐妹的小孩"
+      },
+      {
+        "start": 267.333,
+        "end": 271.033,
+        "text": "舅舅对姐妹的小孩有责任！没错！"
+      },
+      {
+        "start": 271.333,
+        "end": 276.3,
+        "text": "我们不禁注意到摩梭人的家里好像少了个什么角色？丈夫！"
+      },
+      {
+        "start": 276.3,
+        "end": 281.266,
+        "text": "我们在美国的那种婚姻传统在这里是不存在的"
+      },
+      {
+        "start": 281.4,
+        "end": 284.1,
+        "text": "但他们确实有关系"
+      },
+      {
+        "start": 284.133,
+        "end": 285.033,
+        "text": "那么他们是如何"
+      },
+      {
+        "start": 285.033,
+        "end": 287.233,
+        "text": "然后有点适应"
+      },
+      {
+        "start": 287.5,
+        "end": 290.666,
+        "text": "人类对与异性互动的需求，对吧？"
+      },
+      {
+        "start": 290.9,
+        "end": 293.1,
+        "text": "他们称之为“走婚”"
+      },
+      {
+        "start": 293.1,
+        "end": 298.266,
+        "text": "走婚。摩梭女孩成年后有自己的卧室"
+      },
+      {
+        "start": 298.266,
+        "end": 301.4,
+        "text": "通过独立的入口可以俯瞰庭院"
+      },
+      {
+        "start": 301.4,
+        "end": 305.833,
+        "text": "一个男人可以来和她约会，但前提是她邀请他来"
+      },
+      {
+        "start": 305.866,
+        "end": 308.133,
+        "text": "男人晚上才能来"
+      },
+      {
+        "start": 308.133,
+        "end": 310.3,
+        "text": "和她共度良宵的是她的情人"
+      },
+      {
+        "start": 310.466,
+        "end": 313.633,
+        "text": "你知道，他可能会一辈子"
+      },
+      {
+        "start": 313.633,
+        "end": 315.466,
+        "text": "只和这个女人走婚。"
+      },
+      {
+        "start": 315.566,
+        "end": 318.7,
+        "text": "或者他可能只走婚一次？一次或一辈子都不走婚。"
+      },
+      {
+        "start": 318.833,
+        "end": 324.366,
+        "text": "但是他早上有要回到自己的母系家庭中去"
+      },
+      {
+        "start": 324.4,
+        "end": 325.733,
+        "text": "-他去找他妈妈？-是的"
+      },
+      {
+        "start": 325.733,
+        "end": 326.633,
+        "text": "还有他奶奶"
+      },
+      {
+        "start": 326.633,
+        "end": 329.4,
+        "text": "你在二楼有个房间，对吗？"
+      },
+      {
+        "start": 329.466,
+        "end": 330.533,
+        "text": "是的就在这里"
+      },
+      {
+        "start": 330.933,
+        "end": 336.5,
+        "text": "卓玛与女儿的父亲走婚近六年"
+      },
+      {
+        "start": 336.866,
+        "end": 339.6,
+        "text": "两个人在一起是因为他们喜欢对方"
+      },
+      {
+        "start": 339.6,
+        "end": 340.4,
+        "text": "如果你不再"
+      },
+      {
+        "start": 340.4,
+        "end": 342.166,
+        "text": "对那个人有感觉"
+      },
+      {
+        "start": 342.2,
+        "end": 344.133,
+        "text": "然后你们毫无疑问地分手"
+      },
+      {
+        "start": 344.166,
+        "end": 345.666,
+        "text": "这是自然分手"
+      },
+      {
+        "start": 345.666,
+        "end": 347.733,
+        "text": "听起来这里的女人有很多自由"
+      },
+      {
+        "start": 348.0,
+        "end": 350.533,
+        "text": "是的你可以选择你喜欢的人"
+      },
+      {
+        "start": 350.866,
+        "end": 355.266,
+        "text": "我们问了一个叫加夏的人，一个男人是如何得到一个女人的邀请的？"
+      },
+      {
+        "start": 355.4,
+        "end": 359.066,
+        "text": "现在人们可以通过微信聊天"
+      },
+      {
+        "start": 359.233,
+        "end": 362.033,
+        "text": "但在那之前是在晚上的舞会上"
+      },
+      {
+        "start": 362.066,
+        "end": 365.5,
+        "text": "如果我喜欢她，我会挠她的手掌三次，如果她也喜欢我"
+      },
+      {
+        "start": 365.6,
+        "end": 367.733,
+        "text": "她还挠我手掌三次"
+      },
+      {
+        "start": 367.733,
+        "end": 370.0,
+        "text": "好的，像这样：一，二，三。"
+      },
+      {
+        "start": 370.133,
+        "end": 373.966,
+        "text": "你有多少次走婚？"
+      },
+      {
+        "start": 374.133,
+        "end": 375.033,
+        "text": "太多"
+      },
+      {
+        "start": 376.033,
+        "end": 378.033,
+        "text": "数不清，好吧！"
+      },
+      {
+        "start": 378.133,
+        "end": 379.233,
+        "text": "记不清了"
+      },
+      {
+        "start": 379.466,
+        "end": 385.233,
+        "text": "于是我们想，这个女性王国是一个自由恋爱和滥交的社会吗？"
+      },
+      {
+        "start": 385.233,
+        "end": 387.766,
+        "text": "但这并不意味着，完全不是。"
+      },
+      {
+        "start": 387.866,
+        "end": 392.766,
+        "text": "布卢门菲尔德说，现在绝大多数摩梭夫妇都是一夫一妻制"
+      },
+      {
+        "start": 392.866,
+        "end": 394.633,
+        "text": "他们只是分开住。"
+      },
+      {
+        "start": 394.733,
+        "end": 397.166,
+        "text": "但是告诉我爱情呢？"
+      },
+      {
+        "start": 397.166,
+        "end": 400.266,
+        "text": "结婚？组建家庭？"
+      },
+      {
+        "start": 400.333,
+        "end": 403.533,
+        "text": "所以问题是他们实际上说这样更好，"
+      },
+      {
+        "start": 403.533,
+        "end": 406.733,
+        "text": "这是一个更好的爱情体系，因为在美国"
+      },
+      {
+        "start": 406.733,
+        "end": 411.5,
+        "text": "我们把一切都结合起来，然后你把家庭放在一起，账单要付，"
+      },
+      {
+        "start": 411.566,
+        "end": 415.8,
+        "text": "如果你把我们在照顾家庭方面的所有压力分开，"
+      },
+      {
+        "start": 416.033,
+        "end": 418.0,
+        "text": "那就只有爱了"
+      },
+      {
+        "start": 418.5,
+        "end": 421.633,
+        "text": "天亮时，我们在泸沽湖上遇到了二车姆，"
+      },
+      {
+        "start": 421.633,
+        "end": 424.233,
+        "text": "带游客去划猪槽艇"
+      },
+      {
+        "start": 424.266,
+        "end": 428.3,
+        "text": "她已经走婚30年了，"
+      },
+      {
+        "start": 428.5,
+        "end": 433.366,
+        "text": "走婚最棒的是我能和我的姐妹们住在一起"
+      },
+      {
+        "start": 434.066,
+        "end": 436.833,
+        "text": "我们没有法律问题，没有争论"
+      },
+      {
+        "start": 437.8,
+        "end": 440.166,
+        "text": "它颠倒过来，"
+      },
+      {
+        "start": 440.166,
+        "end": 440.8,
+        "text": "确实如此，"
+      },
+      {
+        "start": 440.9,
+        "end": 444.466,
+        "text": "我们美国人和大多数社会所做的一切"
+      },
+      {
+        "start": 444.533,
+        "end": 448.4,
+        "text": "他们会告诉你，既然我们没有结婚，我们就没有离婚"
+      },
+      {
+        "start": 448.4,
+        "end": 449.866,
+        "text": "我们没有孤儿"
+      },
+      {
+        "start": 450.166,
+        "end": 453.7,
+        "text": "因为每个人都属于这个幸福的大家庭。是的！"
+      },
+      {
+        "start": 453.766,
+        "end": 455.5,
+        "text": "父亲会来探望吗？"
+      },
+      {
+        "start": 455.733,
+        "end": 457.1,
+        "text": "是的，如果他们选择"
+      },
+      {
+        "start": 457.4,
+        "end": 460.166,
+        "text": "但不是必须？他们不是必须来！"
+      },
+      {
+        "start": 460.166,
+        "end": 462.233,
+        "text": "我们又和二车姆见面了"
+      },
+      {
+        "start": 462.5,
+        "end": 464.466,
+        "text": "整晚都在开啤酒"
+      },
+      {
+        "start": 464.466,
+        "end": 470.033,
+        "text": "穿着她最好的传统服装和惠红以及一些女性朋友一起"
+      },
+      {
+        "start": 470.033,
+        "end": 474.133,
+        "text": "我们谈论我们的孩子和家庭生活，但是随着夜色渐深"
+      },
+      {
+        "start": 474.366,
+        "end": 476.366,
+        "text": "我觉得我们应该谈谈男人"
+      },
+      {
+        "start": 476.533,
+        "end": 479.133,
+        "text": "这导致了很多关于男人的笑话"
+      },
+      {
+        "start": 481.433,
+        "end": 485.533,
+        "text": "她只是说男人晚上确实很卖力"
+      },
+      {
+        "start": 486.2,
+        "end": 488.166,
+        "text": "但是在这个小角落之外的世界，"
+      },
+      {
+        "start": 488.2,
+        "end": 492.433,
+        "text": "当今女性面临的问题可不是那么好笑"
+      },
+      {
+        "start": 492.6,
+        "end": 495.6,
+        "text": "这个社会的人一听到就觉得很奇怪"
+      },
+      {
+        "start": 495.6,
+        "end": 497.566,
+        "text": "其他社会中妇女面临的一些问题"
+      },
+      {
+        "start": 497.866,
+        "end": 499.933,
+        "text": "家庭暴力和强奸"
+      },
+      {
+        "start": 499.933,
+        "end": 501.766,
+        "text": "诸如此类的事情。他们不明白吗？"
+      },
+      {
+        "start": 501.833,
+        "end": 503.1,
+        "text": "他们不明白，"
+      },
+      {
+        "start": 503.1,
+        "end": 507.366,
+        "text": "研究人员会来到这里问：“你听说过这件事吗？”“这在你的社会发生过吗？”"
+      },
+      {
+        "start": 507.7,
+        "end": 509.9,
+        "text": "他们只是觉得这个问题很恶心"
+      },
+      {
+        "start": 509.966,
+        "end": 517.833,
+        "text": "甚至摩梭语也显示了当男人对女人没有权力时，一个社会会有多么深刻的不同"
+      },
+      {
+        "start": 518.1,
+        "end": 519.633,
+        "text": "没有强奸这个词，"
+      },
+      {
+        "start": 519.7,
+        "end": 521.866,
+        "text": "这是一个在这里不存在的概念"
+      },
+      {
+        "start": 521.866,
+        "end": 529.8,
+        "text": "我们听说在西方有一些概念，对妇女的暴力，你甚至没有一个词来形容？"
+      },
+      {
+        "start": 529.933,
+        "end": 531.7,
+        "text": "不，不！在这里我们重视女人"
+      },
+      {
+        "start": 532.033,
+        "end": 533.1,
+        "text": "不只是你自己的母亲"
+      },
+      {
+        "start": 533.1,
+        "end": 536.166,
+        "text": "但是所有的女人，"
+      },
+      {
+        "start": 536.166,
+        "end": 539.233,
+        "text": "所以女人不仅要传承家族的姓氏和所有财产"
+      },
+      {
+        "start": 539.266,
+        "end": 542.266,
+        "text": "但女人在这里是受人崇拜的"
+      },
+      {
+        "start": 542.266,
+        "end": 546.533,
+        "text": "有一个叫格姆的女神，我要去她的神殿"
+      },
+      {
+        "start": 546.533,
+        "end": 551.866,
+        "text": "在当地的宗教里她是所有神中最受尊敬的"
+      },
+      {
+        "start": 551.933,
+        "end": 555.766,
+        "text": "并崇拜她的女性精神，"
+      },
+      {
+        "start": 555.766,
+        "end": 559.6,
+        "text": "他们每年都为她举办盛大的节日"
+      },
+      {
+        "start": 559.6,
+        "end": 562.766,
+        "text": "但是这个传统会持续多久呢？"
+      },
+      {
+        "start": 562.866,
+        "end": 568.066,
+        "text": "越来越多的旅游业正在改变这个曾经与世隔绝的社会"
+      },
+      {
+        "start": 568.1,
+        "end": 569.7,
+        "text": "现在有很多巴士"
+      },
+      {
+        "start": 569.7,
+        "end": 572.033,
+        "text": "他们来把外面的世界带进来"
+      },
+      {
+        "start": 572.2,
+        "end": 576.6,
+        "text": "手机，自拍，社交媒体充斥着这里"
+      },
+      {
+        "start": 576.6,
+        "end": 581.1,
+        "text": "年轻的摩梭人看到外面的世界是如何婚配的，"
+      },
+      {
+        "start": 581.166,
+        "end": 584.8,
+        "text": "年轻一代中的许多夫妇正在结婚"
+      },
+      {
+        "start": 585.1,
+        "end": 587.866,
+        "text": "我不知道，可能他们觉得这很酷，"
+      },
+      {
+        "start": 587.933,
+        "end": 589.5,
+        "text": "很时髦？很时髦！"
+      },
+      {
+        "start": 589.533,
+        "end": 592.666,
+        "text": "随着越来越多的人选择举行婚礼"
+      },
+      {
+        "start": 592.9,
+        "end": 596.133,
+        "text": "然后他们邀请全村的人来参加他们的婚礼"
+      },
+      {
+        "start": 596.166,
+        "end": 598.033,
+        "text": "然后其他家庭会想，哦，好吧，"
+      },
+      {
+        "start": 598.033,
+        "end": 601.2,
+        "text": "我们想让我们的孩子也举行婚礼"
+      },
+      {
+        "start": 601.2,
+        "end": 604.366,
+        "text": "布卢门菲尔德说摩梭文化仍然是独一无二的"
+      },
+      {
+        "start": 604.4,
+        "end": 606.0,
+        "text": "即使有变化"
+      },
+      {
+        "start": 606.0,
+        "end": 607.6,
+        "text": "还有很大的希望"
+      },
+      {
+        "start": 607.6,
+        "end": 615.933,
+        "text": "这个古老的女儿国及其在性别与家庭制度上的进步理念依然将在现代世界中生存。"
+      },
+      {
+        "start": 615.966,
+        "end": 619.666,
+        "text": "如果摩梭的核心理念消失了"
+      },
+      {
+        "start": 620.466,
+        "end": 624.133,
+        "text": "那我们就失去了人性中非常珍贵的东西"
+      },
+      {
+        "start": 625.6,
+        "end": 627.766,
+        "text": "为了女性"
+      }
+    ],
+    "ID": [
+      {
+        "start": 7.833,
+        "end": 11.466,
+        "text": "Kami telah melakukan perjalanan lebih dari tujuh ribu mil ke Tiongkok barat daya"
+      },
+      {
+        "start": 11.533,
+        "end": 17.433,
+        "text": "melalui empat bandara berbeda selama 36 jam terakhir untuk sampai ke danau indah yang menakjubkan ini"
+      },
+      {
+        "start": 17.433,
+        "end": 23.466,
+        "text": "Danau Lugu, dengan airnya yang biru jernih dan udara pegunungan yang bersih dan sejuk"
+      },
+      {
+        "start": 27.1,
+        "end": 34.166,
+        "text": "kami di sini untuk menjelajahi sudut Tiongkok yang dikenal sebagai \"kerajaan wanita\""
+      },
+      {
+        "start": 36.866,
+        "end": 42.633,
+        "text": "ini adalah rumah bagi Mosuo, kelompok etnis minoritas yang berpenduduk sekitar 40.000 orang"
+      },
+      {
+        "start": 42.633,
+        "end": 45.333,
+        "text": "Selama berabad-abad, awan ini menutupi pegunungan"
+      },
+      {
+        "start": 45.466,
+        "end": 50.033,
+        "text": "menutup rahasia mereka, pelajaran yang bisa mereka ajarkan kepada kita semua."
+      },
+      {
+        "start": 50.033,
+        "end": 53.3,
+        "text": "Namun kini wilayah tersebut menjadi lebih mudah diakses"
+      },
+      {
+        "start": 53.3,
+        "end": 57.966,
+        "text": "dunia modern mengancam cara hidup mereka yang unik."
+      },
+      {
+        "start": 58.2,
+        "end": 61.5,
+        "text": "Saya telah menemukan Utopia perempuan ini"
+      },
+      {
+        "start": 61.5,
+        "end": 63.966,
+        "text": "Utopia? Utopia adalah istilah yang kuat!"
+      },
+      {
+        "start": 64.233,
+        "end": 70.5,
+        "text": "Semuanya berkisar pada posisi kewanitaan di puncak"
+      },
+      {
+        "start": 70.633,
+        "end": 73.366,
+        "text": "Kami membutuhkan panduan untuk membantu kami memahami masyarakat"
+      },
+      {
+        "start": 73.533,
+        "end": 75.966,
+        "text": "sangat berbeda dengan kami, jadi kami bertanya pada Wai Hong Chu,"
+      },
+      {
+        "start": 75.966,
+        "end": 80.6,
+        "text": "penulis buku berjudul “Kerajaan Wanita”,"
+      },
+      {
+        "start": 80.833,
+        "end": 83.666,
+        "text": "Sebagai pengacara perusahaan yang bekerja di Singapura dan Los Angeles"
+      },
+      {
+        "start": 83.666,
+        "end": 86.9,
+        "text": "dia muak dengan tempat kerjanya yang didominasi laki-laki."
+      },
+      {
+        "start": 86.9,
+        "end": 91.233,
+        "text": "Kunjungan ke sini 10 tahun lalu mengubah hidupnya selamanya"
+      },
+      {
+        "start": 91.333,
+        "end": 94.3,
+        "text": "Apakah menurut Anda tempat ini berbeda"
+      },
+      {
+        "start": 94.3,
+        "end": 95.6,
+        "text": "sebagian besar tempat di bumi?"
+      },
+      {
+        "start": 95.6,
+        "end": 100.666,
+        "text": "Ya! Dia! Suara wanita terhitung sedikit lebih keras dibandingkan suara pria"
+      },
+      {
+        "start": 100.666,
+        "end": 102.466,
+        "text": "Anda mendengar remaja putri bernyanyi:"
+      },
+      {
+        "start": 102.8,
+        "end": 107.533,
+        "text": "\"Ketika kamu lahir, kamu merasa seperti kamu benar-benar berharga\""
+      },
+      {
+        "start": 107.533,
+        "end": 109.866,
+        "text": "Hal itu tidak langsung jelas bagi kami pada awalnya"
+      },
+      {
+        "start": 110.0,
+        "end": 111.5,
+        "text": "kami melihat wanita moso melakukannya"
+      },
+      {
+        "start": 111.5,
+        "end": 115.166,
+        "text": "jenis pekerjaan yang Anda lihat di banyak negara kurang berkembang:"
+      },
+      {
+        "start": 115.166,
+        "end": 118.833,
+        "text": "menenun, memasak, atau memanen di ladang"
+      },
+      {
+        "start": 118.933,
+        "end": 123.533,
+        "text": "Namun kami mulai memahami betapa berbedanya tempat ini"
+      },
+      {
+        "start": 123.633,
+        "end": 129.4,
+        "text": "dan seberapa besar kekuatan yang dimiliki wanita begitu kita masuk ke dalam rumah mosuo"
+      },
+      {
+        "start": 129.466,
+        "end": 133.333,
+        "text": "Rumah khas mosuo memiliki pintu depan yang penuh hiasan dan kemudian bagian dalam"
+      },
+      {
+        "start": 133.333,
+        "end": 137.2,
+        "text": "halaman yang sangat luas dan semua orang tinggal di sekitar halaman ini"
+      },
+      {
+        "start": 137.366,
+        "end": 141.866,
+        "text": "semua ruangan, kamar tidur di luar, jagung dikeringkan untuk memberi makan babi"
+      },
+      {
+        "start": 141.866,
+        "end": 146.366,
+        "text": "Kami di sini untuk mengunjungi keluarga Au Lu, empat generasi yang hidup dalam satu atap"
+      },
+      {
+        "start": 146.8,
+        "end": 150.233,
+        "text": "kamu neneknya? kamu putri sulung?"
+      },
+      {
+        "start": 150.233,
+        "end": 153.666,
+        "text": "kamu putri bungsu? dan kamu adalah putrinya?"
+      },
+      {
+        "start": 153.933,
+        "end": 155.9,
+        "text": "ya ya, satu keluarga."
+      },
+      {
+        "start": 156.233,
+        "end": 160.7,
+        "text": "Dan keluarga Anda terstruktur berdasarkan garis keturunan nenek Anda? Ya!"
+      },
+      {
+        "start": 160.7,
+        "end": 163.533,
+        "text": "Di sini nenek adalah kepala keluarga"
+      },
+      {
+        "start": 163.833,
+        "end": 166.8,
+        "text": "dan api di kamarnya tidak pernah dibiarkan padam"
+      },
+      {
+        "start": 166.8,
+        "end": 170.433,
+        "text": "sementara setiap anggota keluarga menyumbangkan uang untuk rumah tangga."
+      },
+      {
+        "start": 170.5,
+        "end": 173.766,
+        "text": "Neneklah yang mengendalikan keuangan."
+      },
+      {
+        "start": 173.766,
+        "end": 179.3,
+        "text": "Di wilayah lain di Tiongkok, harta benda diwariskan dari ayah ke anak, tetapi tidak di sini? Ya!"
+      },
+      {
+        "start": 179.3,
+        "end": 182.1,
+        "text": "Di sini, segala sesuatunya diturunkan dari ibu"
+      },
+      {
+        "start": 182.333,
+        "end": 185.933,
+        "text": "Para pria mematuhi skema yang ada, oke."
+      },
+      {
+        "start": 185.933,
+        "end": 189.033,
+        "text": "Skema hal-hal yang nenek dan Anda"
+      },
+      {
+        "start": 189.033,
+        "end": 191.9,
+        "text": "saudara perempuan sedikit lebih penting daripada kamu."
+      },
+      {
+        "start": 191.9,
+        "end": 194.9,
+        "text": "ZhuoMa, yang putrinya adalah generasi keempat"
+      },
+      {
+        "start": 194.933,
+        "end": 197.833,
+        "text": "berharap suatu hari menjadi nenek yang bertanggung jawab."
+      },
+      {
+        "start": 197.866,
+        "end": 200.8,
+        "text": "di masa depan siapa pun yang menghasilkan uang"
+      },
+      {
+        "start": 200.9,
+        "end": 204.333,
+        "text": "dan yang paling cakap akan mengatur urusan rumah tangga."
+      },
+      {
+        "start": 204.533,
+        "end": 209.0,
+        "text": "Jadi saya sangat menantikan untuk menjadi pemimpin wanita di keluarga ini"
+      },
+      {
+        "start": 209.0,
+        "end": 211.6,
+        "text": "Tidak banyak budaya seperti ini."
+      },
+      {
+        "start": 211.766,
+        "end": 217.833,
+        "text": "Antropolog Tammy Blumenfield telah bepergian ke sini untuk mempelajari Mosuo selama hampir 20 tahun"
+      },
+      {
+        "start": 217.866,
+        "end": 220.266,
+        "text": "Bagaimana Anda menggambarkan apa yang ada di sini?"
+      },
+      {
+        "start": 220.4,
+        "end": 225.666,
+        "text": "ini adalah masyarakat matrilineal, ayahmu tidak terlalu berarti dalam masyarakat matrilineal."
+      },
+      {
+        "start": 225.766,
+        "end": 230.533,
+        "text": "Ibumu adalah orang yang diperhitungkan dalam keanggotaan keluargamu."
+      },
+      {
+        "start": 230.533,
+        "end": 236.5,
+        "text": "Di sini, saudara laki-laki dan perempuan menjalani seluruh hidup mereka di rumah ibu mereka tempat mereka dilahirkan dan dibesarkan,"
+      },
+      {
+        "start": 236.5,
+        "end": 241.0,
+        "text": "dan hanya anak-anak perempuan yang menjadi bagian dari keluarga besar ini."
+      },
+      {
+        "start": 241.033,
+        "end": 242.466,
+        "text": "Selalu anak-anak perempuan? Benar!"
+      },
+      {
+        "start": 242.5,
+        "end": 243.6,
+        "text": "Tetap di rumah, kan!"
+      },
+      {
+        "start": 243.6,
+        "end": 246.966,
+        "text": "para pria akan memiliki anak dengan orang lain di tempat lain,"
+      },
+      {
+        "start": 246.966,
+        "end": 249.133,
+        "text": "dan anak-anak itu akan tinggal di sana"
+      },
+      {
+        "start": 249.133,
+        "end": 250.233,
+        "text": "Jadi, di keluargaku"
+      },
+      {
+        "start": 250.433,
+        "end": 253.633,
+        "text": "Saya akan tinggal bersama ibu saya dan saya akan tinggal bersama"
+      },
+      {
+        "start": 253.633,
+        "end": 256.833,
+        "text": "saudara laki-laki saya, saudara perempuan saya, dan anak-anak saudara perempuan saya, bukan?"
+      },
+      {
+        "start": 256.866,
+        "end": 258.133,
+        "text": "dan anak-anakku? Benar!"
+      },
+      {
+        "start": 258.333,
+        "end": 260.966,
+        "text": "Tidak akan ada banyak perbedaan antara ini adalah anak Anda dan"
+      },
+      {
+        "start": 260.966,
+        "end": 263.6,
+        "text": "itu anak adikmu, mereka semua saling menjaga satu sama lain"
+      },
+      {
+        "start": 263.633,
+        "end": 267.333,
+        "text": "Termasuk para kakak beradik yang membantu mengasuh anak adiknya."
+      },
+      {
+        "start": 267.333,
+        "end": 271.033,
+        "text": "Para paman mempunyai tanggung jawab terhadap anak-anaknya. Tepat sekali!"
+      },
+      {
+        "start": 271.333,
+        "end": 276.3,
+        "text": "Mau tidak mau kami memperhatikan apa yang hilang dari rumah mosuo? Para suami!"
+      },
+      {
+        "start": 276.3,
+        "end": 281.266,
+        "text": "Jenis pernikahan yang kami lakukan di AS tidak ada secara tradisional di sini"
+      },
+      {
+        "start": 281.4,
+        "end": 284.1,
+        "text": "tapi mereka memang punya hubungan"
+      },
+      {
+        "start": 284.133,
+        "end": 285.033,
+        "text": "jadi bagaimana mereka"
+      },
+      {
+        "start": 285.033,
+        "end": 287.233,
+        "text": "lalu semacam mengakomodasi"
+      },
+      {
+        "start": 287.5,
+        "end": 290.666,
+        "text": "kebutuhan manusia yang Anda tahu untuk berinteraksi, bukan?"
+      },
+      {
+        "start": 290.9,
+        "end": 293.1,
+        "text": "mereka menyebutnya \"Pernikahan Berjalan\""
+      },
+      {
+        "start": 293.1,
+        "end": 298.266,
+        "text": "Pernikahan berjalan, ketika seorang gadis mosuo sudah cukup umur, dia mendapatkan kamar tidurnya sendiri"
+      },
+      {
+        "start": 298.266,
+        "end": 301.4,
+        "text": "menghadap ke halaman dengan pintu masuk tersendiri"
+      },
+      {
+        "start": 301.4,
+        "end": 305.833,
+        "text": "seorang pria dapat berkunjung tetapi hanya jika dia mengundangnya"
+      },
+      {
+        "start": 305.866,
+        "end": 308.133,
+        "text": "Pria itu datang dalam semalam"
+      },
+      {
+        "start": 308.133,
+        "end": 310.3,
+        "text": "menghabiskan malam bersamanya adalah kekasihnya"
+      },
+      {
+        "start": 310.466,
+        "end": 313.633,
+        "text": "dan dia mungkin melakukan itu seumur hidupnya lho"
+      },
+      {
+        "start": 313.633,
+        "end": 315.466,
+        "text": "seperti dengan wanita lajang ini."
+      },
+      {
+        "start": 315.566,
+        "end": 318.7,
+        "text": "Atau dia mungkin melakukannya sekali? Sekali atau tidak lagi."
+      },
+      {
+        "start": 318.833,
+        "end": 324.366,
+        "text": "Tapi kemudian dia memiliki keluarga keturunan perempuan untuk kembali di pagi hari"
+      },
+      {
+        "start": 324.4,
+        "end": 325.733,
+        "text": "Dia pergi ke ibunya? Ya"
+      },
+      {
+        "start": 325.733,
+        "end": 326.633,
+        "text": "dan neneknya"
+      },
+      {
+        "start": 326.633,
+        "end": 329.4,
+        "text": "dan kamu punya kamar di lantai dua di sini, kan?"
+      },
+      {
+        "start": 329.466,
+        "end": 330.533,
+        "text": "ya di sini"
+      },
+      {
+        "start": 330.933,
+        "end": 336.5,
+        "text": "ZhuoMa telah menikah berjalan dengan ayah dari putrinya selama hampir enam tahun"
+      },
+      {
+        "start": 336.866,
+        "end": 339.6,
+        "text": "dua orang bersama karena mereka saling menyukai"
+      },
+      {
+        "start": 339.6,
+        "end": 340.4,
+        "text": "dan jika Anda tidak lagi"
+      },
+      {
+        "start": 340.4,
+        "end": 342.166,
+        "text": "mempunyai perasaan pada orang itu"
+      },
+      {
+        "start": 342.2,
+        "end": 344.133,
+        "text": "lalu kamu putus tanpa pertanyaan"
+      },
+      {
+        "start": 344.166,
+        "end": 345.666,
+        "text": "itu adalah pemisahan alami"
+      },
+      {
+        "start": 345.666,
+        "end": 347.733,
+        "text": "Sepertinya perempuan di sini punya banyak kebebasan"
+      },
+      {
+        "start": 348.0,
+        "end": 350.533,
+        "text": "ya, kamu punya pilihan siapa yang kamu suka"
+      },
+      {
+        "start": 350.866,
+        "end": 355.266,
+        "text": "Kami bertanya kepada seorang pria bernama Gaxia tentang bagaimana seorang pria mendapat undangan dari seorang wanita?"
+      },
+      {
+        "start": 355.4,
+        "end": 359.066,
+        "text": "Kini orang dapat mengobrol melalui aplikasi perpesanan bernama WeChat"
+      },
+      {
+        "start": 359.233,
+        "end": 362.033,
+        "text": "tapi sebelumnya saat pesta dansa di malam hari"
+      },
+      {
+        "start": 362.066,
+        "end": 365.5,
+        "text": "jika aku menyukainya aku akan menggelitik telapak tangannya tiga kali dan jika dia juga menyukaiku"
+      },
+      {
+        "start": 365.6,
+        "end": 367.733,
+        "text": "dia juga menggelitik telapak tanganku tiga kali"
+      },
+      {
+        "start": 367.733,
+        "end": 370.0,
+        "text": "oke, seperti ini: satu, dua, tiga."
+      },
+      {
+        "start": 370.133,
+        "end": 373.966,
+        "text": "Menurut Anda, berapa kali Anda melakukan pernikahan berjalan?"
+      },
+      {
+        "start": 374.133,
+        "end": 375.033,
+        "text": "terlalu banyak"
+      },
+      {
+        "start": 376.033,
+        "end": 378.033,
+        "text": "terlalu banyak untuk dihitung, oke!"
+      },
+      {
+        "start": 378.133,
+        "end": 379.233,
+        "text": "tidak dapat mengingatnya"
+      },
+      {
+        "start": 379.466,
+        "end": 385.233,
+        "text": "Lalu kita bertanya-tanya apakah kerajaan perempuan ini merupakan masyarakat yang bebas dari cinta bebas dan pergaulan bebas?"
+      },
+      {
+        "start": 385.233,
+        "end": 387.766,
+        "text": "Bukan berarti begitu, tidak sama sekali."
+      },
+      {
+        "start": 387.866,
+        "end": 392.766,
+        "text": "Blumenfeld mengatakan sebagian besar pasangan Mosuo saat ini adalah monogami"
+      },
+      {
+        "start": 392.866,
+        "end": 394.633,
+        "text": "Mereka hanya hidup terpisah."
+      },
+      {
+        "start": 394.733,
+        "end": 397.166,
+        "text": "Tapi katakan padaku bagaimana dengan cinta?"
+      },
+      {
+        "start": 397.166,
+        "end": 400.266,
+        "text": "Dan menikah?dan membentuk rumah tangga?"
+      },
+      {
+        "start": 400.333,
+        "end": 403.533,
+        "text": "jadi masalahnya mereka bilang itu lebih baik,"
+      },
+      {
+        "start": 403.533,
+        "end": 406.733,
+        "text": "ini adalah sistem cinta yang lebih baik, karena di Amerika Serikat"
+      },
+      {
+        "start": 406.733,
+        "end": 411.5,
+        "text": "kami menggabungkan semuanya, dan kemudian Anda memiliki rumah tangga bersama, tagihan yang harus dibayar,"
+      },
+      {
+        "start": 411.566,
+        "end": 415.8,
+        "text": "jika Anda memisahkan semua tekanan yang kita miliki dalam hal mengurus keluarga,"
+      },
+      {
+        "start": 416.033,
+        "end": 418.0,
+        "text": "maka itu hanya cinta"
+      },
+      {
+        "start": 418.5,
+        "end": 421.633,
+        "text": "Saat fajar di danau Lugu, kami bertemu dengan ErCheMu,"
+      },
+      {
+        "start": 421.633,
+        "end": 424.233,
+        "text": "yang mengajak turis naik perahu dayung"
+      },
+      {
+        "start": 424.266,
+        "end": 428.3,
+        "text": "Dia telah menjalani pernikahan berjalan yang sama selama lebih dari 30 tahun,"
+      },
+      {
+        "start": 428.5,
+        "end": 433.366,
+        "text": "Bagian terbaik dari pernikahan berjalan adalah aku bisa bersama saudara perempuanku"
+      },
+      {
+        "start": 434.066,
+        "end": 436.833,
+        "text": "kami tidak memiliki masalah hukum, tidak ada argumen"
+      },
+      {
+        "start": 437.8,
+        "end": 440.166,
+        "text": "itu terbalik,"
+      },
+      {
+        "start": 440.166,
+        "end": 440.8,
+        "text": "memang demikian,"
+      },
+      {
+        "start": 440.9,
+        "end": 444.466,
+        "text": "segala sesuatu yang dilakukan oleh orang Amerika dan sebagian besar masyarakat"
+      },
+      {
+        "start": 444.533,
+        "end": 448.4,
+        "text": "Dan mereka akan memberitahumu karena kami tidak menikah, maka kami tidak bercerai"
+      },
+      {
+        "start": 450.166,
+        "end": 453.7,
+        "text": "karena semua orang termasuk dalam keluarga besar yang bahagia ini.YA!"
+      },
+      {
+        "start": 453.766,
+        "end": 455.5,
+        "text": "Apakah ayah berkunjung?"
+      },
+      {
+        "start": 455.733,
+        "end": 457.1,
+        "text": "ya, jika mereka memilihnya"
+      },
+      {
+        "start": 457.4,
+        "end": 460.166,
+        "text": "tapi mereka tidak perlu melakukannya? mereka tidak perlu melakukannya!"
+      },
+      {
+        "start": 460.166,
+        "end": 462.233,
+        "text": "Kami bertemu lagi dengan Er Che Mu"
+      },
+      {
+        "start": 462.5,
+        "end": 464.466,
+        "text": "yang membuka bir sepanjang malam"
+      },
+      {
+        "start": 464.466,
+        "end": 470.033,
+        "text": "sambil mengenakan pakaian tradisional terbaiknya bersama Wai Hong dan beberapa pacarnya"
+      },
+      {
+        "start": 470.033,
+        "end": 474.133,
+        "text": "Kami berbicara tentang anak-anak kami dan kehidupan rumah tangga, tetapi seiring berlalunya malam"
+      },
+      {
+        "start": 474.366,
+        "end": 476.366,
+        "text": "aku rasa kita harus bicara tentang laki-laki"
+      },
+      {
+        "start": 476.533,
+        "end": 479.133,
+        "text": "yang menyebabkan banyak lelucon tentang pria"
+      },
+      {
+        "start": 481.433,
+        "end": 485.533,
+        "text": "dia hanya mengatakan para pria bekerja sangat keras di malam hari"
+      },
+      {
+        "start": 486.2,
+        "end": 488.166,
+        "text": "tapi di luar sudut kecil dunia ini,"
+      },
+      {
+        "start": 488.2,
+        "end": 492.433,
+        "text": "permasalahan yang dihadapi perempuan saat ini bukanlah bahan tertawaan."
+      },
+      {
+        "start": 492.6,
+        "end": 495.6,
+        "text": "Orang-orang di masyarakat ini menganggap aneh sekali ketika mereka mendengarnya"
+      },
+      {
+        "start": 495.6,
+        "end": 497.566,
+        "text": "beberapa permasalahan yang dihadapi perempuan di masyarakat lain"
+      },
+      {
+        "start": 497.866,
+        "end": 499.933,
+        "text": "kekerasan dalam rumah tangga dan pemerkosaan"
+      },
+      {
+        "start": 499.933,
+        "end": 501.766,
+        "text": "dan segala sesuatu seperti itu. Mereka tidak memahaminya?"
+      },
+      {
+        "start": 501.833,
+        "end": 503.1,
+        "text": "mereka tidak memahaminya,"
+      },
+      {
+        "start": 503.1,
+        "end": 507.366,
+        "text": "Para peneliti akan datang ke sini dan bertanya seperti: \"Apakah Anda pernah mendengar hal ini?\" “Apakah ini terjadi di masyarakatmu?”"
+      },
+      {
+        "start": 507.7,
+        "end": 509.9,
+        "text": "Dan mereka hanya menganggap pertanyaan itu menjijikkan"
+      },
+      {
+        "start": 509.966,
+        "end": 517.833,
+        "text": "Bahkan bahasa mosuo menunjukkan betapa berbedanya suatu masyarakat jika laki-laki tidak mempunyai kekuasaan atas perempuan"
+      },
+      {
+        "start": 518.1,
+        "end": 519.633,
+        "text": "Tidak ada kata untuk pemerkosaan,"
+      },
+      {
+        "start": 519.7,
+        "end": 521.866,
+        "text": "itu hanya sebuah konsep yang tidak ada di sini"
+      },
+      {
+        "start": 521.866,
+        "end": 529.8,
+        "text": "Kami telah mendengar bahwa ada konsep yang kita miliki di barat, kekerasan terhadap perempuan yang bahkan Anda tidak tahu apa-apanya?"
+      },
+      {
+        "start": 529.933,
+        "end": 531.7,
+        "text": "Tidak, tidak! Di sini kami menghargai wanita"
+      },
+      {
+        "start": 532.033,
+        "end": 533.1,
+        "text": "bukan hanya ibumu sendiri"
+      },
+      {
+        "start": 533.1,
+        "end": 536.166,
+        "text": "tapi semua wanita,"
+      },
+      {
+        "start": 536.166,
+        "end": 539.233,
+        "text": "jadi perempuan tidak hanya mewariskan nama keluarga dan seluruh harta bendanya"
+      },
+      {
+        "start": 539.266,
+        "end": 542.266,
+        "text": "tapi wanita disembah di sini secara harfiah"
+      },
+      {
+        "start": 542.266,
+        "end": 546.533,
+        "text": "ada dewi wanita bernama GeMu, aku mendaki ke kuilnya"
+      },
+      {
+        "start": 546.533,
+        "end": 551.866,
+        "text": "dalam agama lokal mereka, dia adalah yang paling dihormati di antara semua dewa dan dewi mereka"
+      },
+      {
+        "start": 551.933,
+        "end": 555.766,
+        "text": "dan dipuja justru karena roh kewanitaannya,"
+      },
+      {
+        "start": 555.766,
+        "end": 559.6,
+        "text": "mereka mengadakan festival besar setiap tahun untuk menghormatinya"
+      },
+      {
+        "start": 559.6,
+        "end": 562.766,
+        "text": "tapi sampai kapan tradisi itu akan bertahan?"
+      },
+      {
+        "start": 562.866,
+        "end": 568.066,
+        "text": "Pariwisata kini semakin mengubah masyarakat yang tadinya terisolasi ini"
+      },
+      {
+        "start": 568.1,
+        "end": 569.7,
+        "text": "Sekarang ada banyak bus"
+      },
+      {
+        "start": 569.7,
+        "end": 572.033,
+        "text": "Mereka datang dan membawa dunia luar masuk"
+      },
+      {
+        "start": 572.2,
+        "end": 576.6,
+        "text": "ponsel, selfie, media sosial, semuanya ada di sini sekarang"
+      },
+      {
+        "start": 576.6,
+        "end": 581.1,
+        "text": "dan dengan mosuo muda melihat bagaimana dunia luar berpasangan,"
+      },
+      {
+        "start": 581.166,
+        "end": 584.8,
+        "text": "banyak pasangan generasi muda yang menikah"
+      },
+      {
+        "start": 585.1,
+        "end": 587.866,
+        "text": "Entahlah menurutku itu sesuatu yang keren,"
+      },
+      {
+        "start": 587.933,
+        "end": 589.5,
+        "text": "itu trendi? sedang trendi!"
+      },
+      {
+        "start": 589.533,
+        "end": 592.666,
+        "text": "Karena semakin banyak orang yang memilih untuk mengadakan upacara pernikahan"
+      },
+      {
+        "start": 592.9,
+        "end": 596.133,
+        "text": "dan kemudian mereka mengundang seluruh desa untuk datang ke pernikahan mereka"
+      },
+      {
+        "start": 596.166,
+        "end": 598.033,
+        "text": "lalu keluarga yang lain berpikir, oh baiklah,"
+      },
+      {
+        "start": 598.033,
+        "end": 601.2,
+        "text": "kami ingin anak-anak kami mengadakan upacara pernikahan juga"
+      },
+      {
+        "start": 601.2,
+        "end": 604.366,
+        "text": "Blumenfield mengatakan budaya mosuo masih unik"
+      },
+      {
+        "start": 604.4,
+        "end": 606.0,
+        "text": "bahkan dengan perubahan tersebut"
+      },
+      {
+        "start": 606.0,
+        "end": 607.6,
+        "text": "Dan ada harapan besar"
+      },
+      {
+        "start": 607.6,
+        "end": 615.933,
+        "text": "bahwa kerajaan perempuan kuno dan cita-cita progresifnya akan bertahan di dunia modern."
+      },
+      {
+        "start": 615.966,
+        "end": 619.666,
+        "text": "Jika ide mosuo mati"
+      },
+      {
+        "start": 620.466,
+        "end": 624.133,
+        "text": "maka menurutku kita akan kehilangan hal yang sangat berharga dalam kemanusiaan"
+      },
+      {
+        "start": 625.6,
+        "end": 627.766,
+        "text": "untuk kewanitaan"
+      }
+    ],
+    "LAO": [
+      {
+        "start": 7.833,
+        "end": 11.466,
+        "text": "ພວກ​ເຮົາ​ໄດ້​ເດີນ​ທາງ​ຫຼາຍ​ກວ່າ​ເຈັດ​ພັນ​ໄມ​ໄປ​ຫາ​ພາກ​ຕາ​ເວັນ​ຕົກ​ສຽງ​ໃຕ້​ຂອງ​ຈີນ"
+      },
+      {
+        "start": 11.533,
+        "end": 17.433,
+        "text": "ຜ່ານສີ່ສະຫນາມບິນທີ່ແຕກຕ່າງກັນໃນໄລຍະ 36 ຊົ່ວໂມງທີ່ຜ່ານມາເພື່ອໄປທະເລສາບທີ່ສວຍງາມນີ້"
+      },
+      {
+        "start": 17.433,
+        "end": 23.466,
+        "text": "ທະເລສາບ Lugu, ມີນ້ໍາສີຟ້າທີ່ບໍລິສຸດແລະອາກາດພູເຂົາທີ່ສະອາດ"
+      },
+      {
+        "start": 27.1,
+        "end": 34.166,
+        "text": "ພວກ​ເຮົາ​ມາ​ທີ່​ນີ້​ເພື່ອ​ຊອກ​ຫາ​ແຈ​ຂອງ​ຈີນ​ທີ່​ຮູ້​ຈັກ​ເປັນ \"ອາ​ນາ​ຈັກ​ຂອງ​ແມ່​ຍິງ​\""
+      },
+      {
+        "start": 36.866,
+        "end": 42.633,
+        "text": "​ແມ່ນ​ບ້ານ​ຂອງ​ຊາວ Mosuo ​ເຊິ່ງ​ເປັນ​ຊົນ​ເຜົ່າ​ສ່ວນ​ໜ້ອຍ​ປະມານ 40,000 ຄົນ"
+      },
+      {
+        "start": 42.633,
+        "end": 45.333,
+        "text": "ເປັນເວລາຫຼາຍສັດຕະວັດແລ້ວ, ເມກເຫຼົ່ານີ້ໄດ້ປົກຄຸມພູເຂົາ"
+      },
+      {
+        "start": 45.466,
+        "end": 50.033,
+        "text": "ຜະນຶກເຂົ້າກັບຄວາມລັບຂອງພວກເຂົາ, ບົດຮຽນທີ່ເຂົາເຈົ້າສາມາດສອນພວກເຮົາທຸກຄົນ."
+      },
+      {
+        "start": 50.033,
+        "end": 53.3,
+        "text": "​ແຕ່​ໃນ​ປັດ​ຈຸ​ບັນ​ເມື່ອ​ພາກ​ພື້ນ​ໄດ້​ຮັບ​ການ​ເຂົ້າ​ເຖິງ​ຫຼາຍ​ຂຶ້ນ"
+      },
+      {
+        "start": 53.3,
+        "end": 57.966,
+        "text": "ໂລກທີ່ທັນສະໄຫມແມ່ນໄພຂົ່ມຂູ່ຕໍ່ວິທີການດໍາລົງຊີວິດທີ່ເປັນເອກະລັກຂອງເຂົາເຈົ້າ."
+      },
+      {
+        "start": 58.2,
+        "end": 61.5,
+        "text": "ຂ້າພະເຈົ້າໄດ້ stumbled ໃນທົ່ວ Utopia ແມ່ຍິງນີ້"
+      },
+      {
+        "start": 61.5,
+        "end": 63.966,
+        "text": "Utopia? Utopia ເປັນໄລຍະທີ່ເຂັ້ມແຂງ!"
+      },
+      {
+        "start": 64.233,
+        "end": 70.5,
+        "text": "ທຸກ​ສິ່ງ​ທຸກ​ຢ່າງ revolves ໃນ​ສະ​ຖານ​ທີ່​ຂອງ​ການ​ເປັນ​ແມ່​ຍິງ​ໃນ​ຈຸດ​ທີ່​ສຸດ"
+      },
+      {
+        "start": 70.633,
+        "end": 73.366,
+        "text": "ພວກເຮົາຕ້ອງການຄໍາແນະນໍາເພື່ອຊ່ວຍພວກເຮົາເຂົ້າໃຈສັງຄົມ"
+      },
+      {
+        "start": 73.533,
+        "end": 75.966,
+        "text": "ຕ່າງ​ຈາກ​ພວກ​ເຮົາ​ຫຼາຍ, ດັ່ງ​ນັ້ນ​ພວກ​ເຮົາ​ໄດ້​ຖາມ Wai Hong Chu,"
+      },
+      {
+        "start": 75.966,
+        "end": 80.6,
+        "text": "ຜູ້ຂຽນຫນັງສືທີ່ມີຊື່ວ່າ \"ອານາຈັກຂອງແມ່ຍິງ\","
+      },
+      {
+        "start": 80.833,
+        "end": 83.666,
+        "text": "ໃນຖານະເປັນທະນາຍຄວາມຂອງບໍລິສັດທີ່ເຮັດວຽກຢູ່ໃນສິງກະໂປແລະ Los Angeles"
+      },
+      {
+        "start": 83.666,
+        "end": 86.9,
+        "text": "ນາງຮູ້ສຶກເບື່ອໜ່າຍກັບບ່ອນເຮັດວຽກທີ່ຜູ້ຊາຍເດັ່ນຂອງນາງ."
+      },
+      {
+        "start": 86.9,
+        "end": 91.233,
+        "text": "ການຢ້ຽມຢາມຢູ່ທີ່ນີ້ເມື່ອ 10 ປີກ່ອນໄດ້ປ່ຽນຊີວິດຂອງນາງຕະຫຼອດໄປ"
+      },
+      {
+        "start": 91.333,
+        "end": 94.3,
+        "text": "ເຈົ້າຄິດວ່າສະຖານທີ່ນີ້ບໍ່ຄືກັນ"
+      },
+      {
+        "start": 94.3,
+        "end": 95.6,
+        "text": "ສະຖານທີ່ຫຼາຍທີ່ສຸດໃນໂລກ?"
+      },
+      {
+        "start": 95.6,
+        "end": 100.666,
+        "text": "ແມ່ນແລ້ວ! ມັນແມ່ນ! ສຽງຂອງຜູ້ຍິງນັບວ່າດັງກວ່າສຽງຂອງຜູ້ຊາຍ"
+      },
+      {
+        "start": 100.666,
+        "end": 102.466,
+        "text": "ເຈົ້າໄດ້ຍິນຍິງຫນຸ່ມຮ້ອງວ່າ:"
+      },
+      {
+        "start": 102.8,
+        "end": 107.533,
+        "text": "\"ເມື່ອເຈົ້າເກີດມາ ເຈົ້າຮູ້ສຶກຄືກັບວ່າເຈົ້າມີຄ່າແທ້ໆ\""
+      },
+      {
+        "start": 107.533,
+        "end": 109.866,
+        "text": "ນັ້ນບໍ່ຈະແຈ້ງໃນທັນທີສໍາລັບພວກເຮົາໃນຕອນທໍາອິດ"
+      },
+      {
+        "start": 110.0,
+        "end": 111.5,
+        "text": "ພວກເຮົາເຫັນແມ່ຍິງ moso ເຮັດ"
+      },
+      {
+        "start": 111.5,
+        "end": 115.166,
+        "text": "ປະເພດວຽກທີ່ທ່ານເຫັນຢູ່ໃນຫຼາຍປະເທດທີ່ດ້ອຍພັດທະນາ:"
+      },
+      {
+        "start": 115.166,
+        "end": 118.833,
+        "text": "ຖັກແສ່ວ, ແຕ່ງກິນ, ຫຼືເກັບກ່ຽວໃນທົ່ງນາ"
+      },
+      {
+        "start": 118.933,
+        "end": 123.533,
+        "text": "ແຕ່ພວກເຮົາເລີ່ມເຂົ້າໃຈແລ້ວວ່າສະຖານທີ່ນີ້ແຕກຕ່າງກັນແນວໃດ"
+      },
+      {
+        "start": 123.633,
+        "end": 129.4,
+        "text": "ແລະແມ່ຍິງມີພະລັງງານຫຼາຍປານໃດທັນທີທີ່ພວກເຮົາເຂົ້າໄປໃນເຮືອນ mosuo"
+      },
+      {
+        "start": 129.466,
+        "end": 133.333,
+        "text": "ເຮືອນ mosuo ທົ່ວໄປມີປະຕູທາງຫນ້າທີ່ສວຍງາມແລະຫຼັງຈາກນັ້ນພາຍໃນ"
+      },
+      {
+        "start": 133.333,
+        "end": 137.2,
+        "text": "ເດີ່ນບ້ານໃຫຍ່ແທ້ໆ ແລະທຸກຄົນອາໄສຢູ່ອ້ອມເດີ່ນບ້ານນີ້"
+      },
+      {
+        "start": 137.366,
+        "end": 141.866,
+        "text": "ຫ້ອງທັງໝົດຫ້ອງນອນອ້ອມຮອບນອກ, ສາລີແຫ້ງເພື່ອລ້ຽງໝູ"
+      },
+      {
+        "start": 141.866,
+        "end": 146.366,
+        "text": "ພວກ​ເຮົາ​ມາ​ທີ່​ນີ້​ເພື່ອ​ໄປ​ຢ້ຽມ​ຢາມ​ຄອບ​ຄົວ Au Lu, 4 ລຸ້ນ​ຄົນ​ອາ​ໄສ​ຢູ່​ພາຍ​ໃຕ້​ຫລັງ​ຄາ​ດຽວ"
+      },
+      {
+        "start": 146.8,
+        "end": 150.233,
+        "text": "ເຈົ້າແມ່ນແມ່ຕູ້ບໍ? ເຈົ້າເປັນລູກສາວກົກບໍ?"
+      },
+      {
+        "start": 150.233,
+        "end": 153.666,
+        "text": "ເຈົ້າເປັນລູກສາວຫລ້າບໍ? ແລະເຈົ້າເປັນລູກສາວຂອງນາງບໍ?"
+      },
+      {
+        "start": 153.933,
+        "end": 155.9,
+        "text": "ແມ່ນແລ້ວ, ຄອບຄົວດຽວ."
+      },
+      {
+        "start": 156.233,
+        "end": 160.7,
+        "text": "ແລະຄອບຄົວຂອງເຈົ້າມີໂຄງສ້າງຕາມສາຍຂອງແມ່ຕູ້ຂອງເຈົ້າບໍ? ແມ່ນແລ້ວ!"
+      },
+      {
+        "start": 160.7,
+        "end": 163.533,
+        "text": "ທີ່ນີ້ແມ່ຕູ້ເປັນຫົວຫນ້າຄອບຄົວ"
+      },
+      {
+        "start": 163.833,
+        "end": 166.8,
+        "text": "ແລະໄຟຢູ່ໃນຫ້ອງຂອງນາງບໍ່ເຄີຍຖືກອະນຸຍາດໃຫ້ເຜົາໄຫມ້"
+      },
+      {
+        "start": 166.8,
+        "end": 170.433,
+        "text": "ໃນຂະນະທີ່ສະມາຊິກຄອບຄົວທຸກຄົນປະກອບສ່ວນເງິນເຂົ້າຄອບຄົວ."
+      },
+      {
+        "start": 170.5,
+        "end": 173.766,
+        "text": "ມັນແມ່ນແມ່ຕູ້ຜູ້ທີ່ຄວບຄຸມການເງິນ."
+      },
+      {
+        "start": 173.766,
+        "end": 179.3,
+        "text": "ໃນສ່ວນທີ່ເຫຼືອຂອງປະເທດຈີນ, ຊັບສິນຜ່ານຈາກພໍ່ໄປຫາລູກຊາຍ, ແຕ່ບໍ່ແມ່ນຢູ່ທີ່ນີ້? ແມ່ນແລ້ວ!"
+      },
+      {
+        "start": 179.3,
+        "end": 182.1,
+        "text": "ຢູ່ທີ່ນີ້, ສິ່ງຕ່າງໆໄດ້ຖ່າຍທອດມາຈາກແມ່"
+      },
+      {
+        "start": 182.333,
+        "end": 185.933,
+        "text": "ຜູ້ຊາຍແມ່ນ obeding ກັບໂຄງການຂອງສິ່ງຕ່າງໆ, ບໍ່ເປັນຫຍັງ."
+      },
+      {
+        "start": 185.933,
+        "end": 189.033,
+        "text": "ໂຄງການຂອງສິ່ງທີ່ grandmother ແລະຂອງທ່ານ"
+      },
+      {
+        "start": 189.033,
+        "end": 191.9,
+        "text": "ເອື້ອຍນ້ອງມີຄວາມສໍາຄັນກວ່າເຈົ້າເລັກນ້ອຍ."
+      },
+      {
+        "start": 191.9,
+        "end": 194.9,
+        "text": "ZhuoMa, ລູກສາວຂອງລາວແມ່ນລຸ້ນທີສີ່"
+      },
+      {
+        "start": 194.933,
+        "end": 197.833,
+        "text": "ຫວັງວ່າມື້ຫນຶ່ງຈະເປັນແມ່ຕູ້ທີ່ຮັບຜິດຊອບ."
+      },
+      {
+        "start": 197.866,
+        "end": 200.8,
+        "text": "ໃນອະນາຄົດຜູ້ໃດທີ່ສ້າງລາຍໄດ້"
+      },
+      {
+        "start": 200.9,
+        "end": 204.333,
+        "text": "ແລະມີຄວາມສາມາດຫຼາຍທີ່ສຸດໃນການຄຸ້ມຄອງວຽກງານຂອງຄົວເຮືອນ."
+      },
+      {
+        "start": 204.533,
+        "end": 209.0,
+        "text": "ສະນັ້ນຂ້າພະເຈົ້າກໍ່ຫວັງວ່າຈະໄດ້ເປັນຜູ້ນໍາແມ່ຍິງຂອງຄອບຄົວນີ້"
+      },
+      {
+        "start": 209.0,
+        "end": 211.6,
+        "text": "ບໍ່ມີວັດທະນະທໍາຫຼາຍເຊັ່ນນີ້."
+      },
+      {
+        "start": 211.766,
+        "end": 217.833,
+        "text": "ນັກວິທະຍາສາດດ້ານມະນຸດສາດ Tammy Blumenfield ໄດ້ເດີນທາງໄປທີ່ນີ້ເພື່ອສຶກສາ Mosuo ເປັນເວລາເກືອບ 20 ປີ"
+      },
+      {
+        "start": 217.866,
+        "end": 220.266,
+        "text": "ເຈົ້າຈະອະທິບາຍແນວໃດວ່າມີຢູ່ບ່ອນນີ້?"
+      },
+      {
+        "start": 220.4,
+        "end": 225.666,
+        "text": "ມັນເປັນສັງຄົມ matrilineal, ພໍ່ຂອງເຈົ້າບໍ່ສໍາຄັນຫຼາຍໃນສັງຄົມ matrilineal."
+      },
+      {
+        "start": 225.766,
+        "end": 230.533,
+        "text": "ແມ່ຂອງເຈົ້າແມ່ນຜູ້ທີ່ນັບຢູ່ໃນເງື່ອນໄຂຂອງສະມາຊິກຄອບຄົວຂອງເຈົ້າ."
+      },
+      {
+        "start": 230.533,
+        "end": 236.5,
+        "text": "ຢູ່ທີ່ນີ້, ອ້າຍເອື້ອຍນ້ອງອາໄສຢູ່ໃນບ້ານຂອງແມ່ຂອງພວກເຂົາທີ່ເກີດແລະເຕີບໃຫຍ່,"
+      },
+      {
+        "start": 236.5,
+        "end": 241.0,
+        "text": "ແລະພຽງແຕ່ເດັກນ້ອຍຂອງແມ່ຍິງແມ່ນສ່ວນຫນຶ່ງຂອງຄອບຄົວຂະຫຍາຍນີ້."
+      },
+      {
+        "start": 241.033,
+        "end": 242.466,
+        "text": "ສະເຫມີເດັກນ້ອຍຂອງແມ່ຍິງ? ສິດ!"
+      },
+      {
+        "start": 242.5,
+        "end": 243.6,
+        "text": "ຢູ່ໃນເຮືອນ, ສິດ!"
+      },
+      {
+        "start": 243.6,
+        "end": 246.966,
+        "text": "ຜູ້ຊາຍຈະມີລູກກັບຄົນອື່ນຢູ່ບ່ອນອື່ນ,"
+      },
+      {
+        "start": 246.966,
+        "end": 249.133,
+        "text": "ແລະເດັກນ້ອຍເຫຼົ່ານັ້ນຈະຢູ່ທີ່ນັ້ນ"
+      },
+      {
+        "start": 249.133,
+        "end": 250.233,
+        "text": "ດັ່ງນັ້ນ, ໃນຄອບຄົວຂອງຂ້ອຍ"
+      },
+      {
+        "start": 250.433,
+        "end": 253.633,
+        "text": "ຂ້ອຍ​ຈະ​ຢູ່​ກັບ​ແມ່​ແລະ​ຂ້ອຍ​ຈະ​ຢູ່​ກັບ"
+      },
+      {
+        "start": 253.633,
+        "end": 256.833,
+        "text": "ອ້າຍກັບນ້ອງສາວຂອງຂ້ອຍ ແລະລູກຂອງນ້ອງສາວຂອງຂ້ອຍ, ແມ່ນບໍ?"
+      },
+      {
+        "start": 256.866,
+        "end": 258.133,
+        "text": "ແລະລູກຂອງຂ້ອຍ? ສິດ!"
+      },
+      {
+        "start": 258.333,
+        "end": 260.966,
+        "text": "ຄົງຈະບໍ່ມີຄວາມແຕກຕ່າງຫຼາຍອັນນີ້ຄືລູກຂອງເຈົ້າ ແລະ"
+      },
+      {
+        "start": 260.966,
+        "end": 263.6,
+        "text": "ນັ້ນ​ແມ່ນ​ລູກ​ຂອງ​ເອື້ອຍ​ຂອງ​ເຈົ້າ, ພວກ​ເຂົາ​ເຈົ້າ​ທັງ​ຫມົດ​ໄດ້​ດູ​ແລ​ເຊິ່ງ​ກັນ​ແລະ​ກັນ"
+      },
+      {
+        "start": 263.633,
+        "end": 267.333,
+        "text": "ລວມທັງອ້າຍນ້ອງທີ່ຊ່ວຍເບິ່ງແຍງລູກຂອງນ້ອງສາວ."
+      },
+      {
+        "start": 267.333,
+        "end": 271.033,
+        "text": "ລຸງມີຄວາມຮັບຜິດຊອບຕໍ່ລູກ.ແນ່ນອນ!"
+      },
+      {
+        "start": 271.333,
+        "end": 276.3,
+        "text": "ພວກເຮົາບໍ່ສາມາດຊ່ວຍໄດ້ແຕ່ສັງເກດເຫັນສິ່ງທີ່ຂາດຫາຍໄປຈາກບ້ານ mosuo? ຜົວ!"
+      },
+      {
+        "start": 276.3,
+        "end": 281.266,
+        "text": "ປະເພດຂອງການແຕ່ງງານທີ່ພວກເຮົາມີຢູ່ໃນສະຫະລັດບໍ່ມີຢູ່ທີ່ນີ້ຕາມປະເພນີ"
+      },
+      {
+        "start": 281.4,
+        "end": 284.1,
+        "text": "ແຕ່ພວກເຂົາມີຄວາມສໍາພັນ"
+      },
+      {
+        "start": 284.133,
+        "end": 285.033,
+        "text": "ດັ່ງນັ້ນເຂົາເຈົ້າເຮັດແນວໃດ"
+      },
+      {
+        "start": 285.033,
+        "end": 287.233,
+        "text": "ຫຼັງ​ຈາກ​ນັ້ນ​ການ​ຈັດ​ລຽງ​ຂອງ​ທີ່​ພັກ​"
+      },
+      {
+        "start": 287.5,
+        "end": 290.666,
+        "text": "ຄວາມຕ້ອງການຂອງມະນຸດທີ່ທ່ານຮູ້ຈັກສໍາລັບການໂຕ້ຕອບ, ແມ່ນບໍ?"
+      },
+      {
+        "start": 290.9,
+        "end": 293.1,
+        "text": "ພວກເຂົາເອີ້ນມັນວ່າ \"ການແຕ່ງງານຍ່າງ\""
+      },
+      {
+        "start": 293.1,
+        "end": 298.266,
+        "text": "ການແຕ່ງງານຍ່າງ, ເມື່ອເດັກຍິງ mosuo ມີອາຍຸ, ນາງໄດ້ຮັບຫ້ອງນອນຂອງຕົນເອງ"
+      },
+      {
+        "start": 298.266,
+        "end": 301.4,
+        "text": "overlooking courtyard ກັບ entryway ແຍກຂອງຕົນເອງ"
+      },
+      {
+        "start": 301.4,
+        "end": 305.833,
+        "text": "ຜູ້ຊາຍສາມາດໄປຢ້ຽມຢາມໄດ້ແຕ່ພຽງແຕ່ຖ້ານາງເຊື້ອເຊີນລາວ"
+      },
+      {
+        "start": 305.866,
+        "end": 308.133,
+        "text": "ຜູ້ຊາຍມາຄືນ"
+      },
+      {
+        "start": 308.133,
+        "end": 310.3,
+        "text": "ໃຊ້ເວລາກາງຄືນກັບນາງແມ່ນຄົນຮັກຂອງນາງ"
+      },
+      {
+        "start": 310.466,
+        "end": 313.633,
+        "text": "ແລະລາວອາດຈະເຮັດສິ່ງນັ້ນໄປຕະຫຼອດຊີວິດຂອງເຈົ້າ"
+      },
+      {
+        "start": 313.633,
+        "end": 315.466,
+        "text": "ເຊັ່ນດຽວກັບແມ່ຍິງໂສດນີ້."
+      },
+      {
+        "start": 315.566,
+        "end": 318.7,
+        "text": "ຫຼືລາວອາດຈະເຮັດມັນຄັ້ງດຽວ? ເທື່ອໜຶ່ງ ຫຼືບໍ່ເຄີຍອີກ."
+      },
+      {
+        "start": 318.833,
+        "end": 324.366,
+        "text": "ແຕ່ຫຼັງຈາກນັ້ນລາວມີສາຍເລືອດແມ່ຍິງຂອງຕົນເອງເພື່ອກັບຄືນສູ່ຕອນເຊົ້າ"
+      },
+      {
+        "start": 324.4,
+        "end": 325.733,
+        "text": "ລາວໄປຫາແມ່ຂອງລາວບໍ? ແລ້ວ"
+      },
+      {
+        "start": 325.733,
+        "end": 326.633,
+        "text": "ແລະແມ່ຕູ້ຂອງລາວ"
+      },
+      {
+        "start": 326.633,
+        "end": 329.4,
+        "text": "ແລະເຈົ້າມີຫ້ອງຢູ່ເທິງຊັ້ນທີສອງຢູ່ທີ່ນີ້, ແມ່ນບໍ?"
+      },
+      {
+        "start": 329.466,
+        "end": 330.533,
+        "text": "ແມ່ນຢູ່ບ່ອນນີ້"
+      },
+      {
+        "start": 330.933,
+        "end": 336.5,
+        "text": "ZhuoMa ໄດ້ແຕ່ງງານກັບພໍ່ຂອງລູກສາວຂອງນາງເປັນເວລາເກືອບຫົກປີ"
+      },
+      {
+        "start": 336.866,
+        "end": 339.6,
+        "text": "ສອງຄົນຢູ່ຮ່ວມກັນເພາະວ່າພວກເຂົາມັກເຊິ່ງກັນແລະກັນ"
+      },
+      {
+        "start": 339.6,
+        "end": 340.4,
+        "text": "ແລະຖ້າຫາກວ່າທ່ານບໍ່ມີຕໍ່ໄປອີກແລ້ວ"
+      },
+      {
+        "start": 340.4,
+        "end": 342.166,
+        "text": "ມີຄວາມຮູ້ສຶກສໍາລັບບຸກຄົນນັ້ນ"
+      },
+      {
+        "start": 342.2,
+        "end": 344.133,
+        "text": "ຫຼັງຈາກນັ້ນ, ທ່ານຈະແຕກແຍກໂດຍບໍ່ມີຄໍາຖາມ"
+      },
+      {
+        "start": 344.166,
+        "end": 345.666,
+        "text": "ມັນເປັນການແຍກທໍາມະຊາດ"
+      },
+      {
+        "start": 345.666,
+        "end": 347.733,
+        "text": "ຟັງ​ຄື​ວ່າ​ຜູ້ຍິງ​ຢູ່​ທີ່​ນີ້​ມີ​ເສລີພາບ​ຫຼາຍ"
+      },
+      {
+        "start": 348.0,
+        "end": 350.533,
+        "text": "ແມ່ນແລ້ວ, ເຈົ້າມີທາງເລືອກທີ່ເຈົ້າມັກ"
+      },
+      {
+        "start": 350.866,
+        "end": 355.266,
+        "text": "ພວກ​ເຮົາ​ໄດ້​ຖາມ​ຜູ້​ຊາຍ​ຊື່ Gaxia ກ່ຽວ​ກັບ​ວິ​ທີ​ການ​ທີ່​ຜູ້​ຊາຍ​ໄດ້​ຮັບ​ການ​ເຊື້ອ​ເຊີນ​ຂອງ​ແມ່​ຍິງ​?"
+      },
+      {
+        "start": 355.4,
+        "end": 359.066,
+        "text": "ດຽວນີ້ຄົນສາມາດສົນທະນາຜ່ານແອັບສົ່ງຂໍ້ຄວາມທີ່ເອີ້ນວ່າ Wechat"
+      },
+      {
+        "start": 359.233,
+        "end": 362.033,
+        "text": "ແຕ່ກ່ອນມັນແມ່ນໃນລະຫວ່າງການເຕັ້ນລໍາໃນຕອນກາງຄືນ"
+      },
+      {
+        "start": 362.066,
+        "end": 365.5,
+        "text": "ຖ້າ​ຫາກ​ວ່າ​ຂ້າ​ພະ​ເຈົ້າ​ມັກ​ນາງ​ຂ້າ​ພະ​ເຈົ້າ​ຈະ tickle ຝາ​ມື​ຂອງ​ນາງ​ສາມ​ຄັ້ງ​ແລະ​ຖ້າ​ຫາກ​ວ່າ​ນາງ​ມັກ​ຂ້າ​ພະ​ເຈົ້າ​ເຊັ່ນ​ດຽວ​ກັນ"
+      },
+      {
+        "start": 365.6,
+        "end": 367.733,
+        "text": "ນາງຍັງສັ່ງ tickle ຝາມືຂອງຂ້າພະເຈົ້າສາມເທື່ອ"
+      },
+      {
+        "start": 367.733,
+        "end": 370.0,
+        "text": "ໂອເຄ, ແບບນີ້: ຫນຶ່ງ, ສອງ, ສາມ."
+      },
+      {
+        "start": 370.133,
+        "end": 373.966,
+        "text": "ເຈົ້າ​ຄິດ​ວ່າ​ເຈົ້າ​ມີ​ການ​ແຕ່ງ​ດອງ​ຫຼາຍ​ເທື່ອ?"
+      },
+      {
+        "start": 374.133,
+        "end": 375.033,
+        "text": "ຫຼາຍເກີນໄປ"
+      },
+      {
+        "start": 376.033,
+        "end": 378.033,
+        "text": "ນັບຫຼາຍໂພດ, ໂອເຄ!"
+      },
+      {
+        "start": 378.133,
+        "end": 379.233,
+        "text": "ຈື່ບໍ່ໄດ້"
+      },
+      {
+        "start": 379.466,
+        "end": 385.233,
+        "text": "ສະນັ້ນ ເຮົາ​ຈຶ່ງ​ສົງໄສ​ວ່າ​ອານາຈັກ​ຂອງ​ຜູ້​ຍິງ​ນີ້​ເປັນ​ສັງຄົມ​ແຫ່ງ​ຄວາມ​ຮັກ​ທີ່​ເສລີ​ແລະ​ຄວາມ​ຫຼົງໄຫຼ​ບໍ?"
+      },
+      {
+        "start": 385.233,
+        "end": 387.766,
+        "text": "ມັນບໍ່ໄດ້ຫມາຍຄວາມວ່າ, ບໍ່ແມ່ນທັງຫມົດ."
+      },
+      {
+        "start": 387.866,
+        "end": 392.766,
+        "text": "Blumenfeld ກ່າວວ່າຄູ່ຜົວເມຍ Mosuo ສ່ວນໃຫຍ່ໃນມື້ນີ້ແມ່ນເປັນໂສດ"
+      },
+      {
+        "start": 392.866,
+        "end": 394.633,
+        "text": "ພວກເຂົາພຽງແຕ່ຢູ່ຫ່າງໆ."
+      },
+      {
+        "start": 394.733,
+        "end": 397.166,
+        "text": "ແຕ່ບອກຂ້ອຍວ່າຄວາມຮັກແມ່ນຫຍັງ?"
+      },
+      {
+        "start": 397.166,
+        "end": 400.266,
+        "text": "ແລະແຕ່ງງານ?ແລະສ້າງຄອບຄົວ?"
+      },
+      {
+        "start": 400.333,
+        "end": 403.533,
+        "text": "ສະນັ້ນສິ່ງທີ່ພວກເຂົາເວົ້າວ່າມັນດີກວ່າ,"
+      },
+      {
+        "start": 403.533,
+        "end": 406.733,
+        "text": "ມັນເປັນລະບົບທີ່ດີກວ່າສໍາລັບຄວາມຮັກ, ເພາະວ່າຢູ່ໃນສະຫະລັດ"
+      },
+      {
+        "start": 406.733,
+        "end": 411.5,
+        "text": "ພວກເຮົາສົມທົບທຸກສິ່ງທຸກຢ່າງ, ແລະຫຼັງຈາກນັ້ນທ່ານມີເຮືອນຮ່ວມກັນ, ໃບບິນຄ່າທີ່ຈະຈ່າຍ,"
+      },
+      {
+        "start": 411.566,
+        "end": 415.8,
+        "text": "ຖ້າເຈົ້າແຍກຄວາມກົດດັນທັງໝົດທີ່ພວກເຮົາມີໃນເລື່ອງການດູແລຄອບຄົວ,"
+      },
+      {
+        "start": 416.033,
+        "end": 418.0,
+        "text": "ຫຼັງຈາກນັ້ນ, ມັນເປັນພຽງແຕ່ຄວາມຮັກ"
+      },
+      {
+        "start": 418.5,
+        "end": 421.633,
+        "text": "ໃນຕອນເຊົ້າຂອງທະເລສາບ Lugu, ພວກເຮົາໄດ້ພົບກັບ ErCheMu,"
+      },
+      {
+        "start": 421.633,
+        "end": 424.233,
+        "text": "ຜູ້​ທີ່​ພາ​ນັກ​ທ່ອງ​ທ່ຽວ​ອອກ​ກ່ຽວ​ກັບ​ເຮືອ​ພາຍ​"
+      },
+      {
+        "start": 424.266,
+        "end": 428.3,
+        "text": "ນາງໄດ້ຢູ່ໃນການແຕ່ງງານຍ່າງດຽວກັນສໍາລັບການຫຼາຍກ່ວາ 30 ປີ,"
+      },
+      {
+        "start": 428.5,
+        "end": 433.366,
+        "text": "ສ່ວນທີ່ດີທີ່ສຸດກ່ຽວກັບການແຕ່ງງານຍ່າງແມ່ນຂ້ອຍສາມາດຢູ່ກັບເອື້ອຍນ້ອງຂອງຂ້ອຍໄດ້"
+      },
+      {
+        "start": 434.066,
+        "end": 436.833,
+        "text": "ພວກ​ເຮົາ​ບໍ່​ມີ​ບັນ​ຫາ​ທາງ​ກົດ​ຫມາຍ​ບໍ່​ມີ​ການ​ໂຕ້​ຖຽງ​"
+      },
+      {
+        "start": 437.8,
+        "end": 440.166,
+        "text": "ມັນ turns down,"
+      },
+      {
+        "start": 440.166,
+        "end": 440.8,
+        "text": "ມັນເຮັດ,"
+      },
+      {
+        "start": 440.9,
+        "end": 444.466,
+        "text": "ທຸກສິ່ງທຸກຢ່າງທີ່ພວກເຮົາຊາວອາເມຣິກັນແລະສັງຄົມສ່ວນໃຫຍ່ເຮັດ"
+      },
+      {
+        "start": 444.533,
+        "end": 448.4,
+        "text": "ແລະ​ເຂົາ​ເຈົ້າ​ຈະ​ບອກ​ທ່ານ​ນັບ​ຕັ້ງ​ແຕ່​ພວກ​ເຮົາ​ບໍ່​ມີ​ການ​ແຕ່ງ​ງານ​, ພວກ​ເຮົາ​ບໍ່​ໄດ້​ຢ່າ​ຮ້າງ​"
+      },
+      {
+        "start": 450.166,
+        "end": 453.7,
+        "text": "ເພາະທຸກຄົນເປັນຂອງຄອບຄົວອັນໃຫຍ່ນີ້ທີ່ມີຄວາມສຸກ.ແມ່ນແລ້ວ!"
+      },
+      {
+        "start": 453.766,
+        "end": 455.5,
+        "text": "ພໍ່ໄປຢ້ຽມຢາມບໍ?"
+      },
+      {
+        "start": 455.733,
+        "end": 457.1,
+        "text": "ແມ່ນແລ້ວ, ຖ້າພວກເຂົາເລືອກທີ່ຈະ"
+      },
+      {
+        "start": 457.4,
+        "end": 460.166,
+        "text": "ແຕ່ພວກເຂົາບໍ່ຈໍາເປັນຕ້ອງ? ພວກ​ເຂົາ​ເຈົ້າ​ບໍ່​ຈໍາ​ເປັນ​ຕ້ອງ!"
+      },
+      {
+        "start": 460.166,
+        "end": 462.233,
+        "text": "ພວກເຮົາໄດ້ພົບກັບ Er Che Mu ອີກເທື່ອຫນຶ່ງ"
+      },
+      {
+        "start": 462.5,
+        "end": 464.466,
+        "text": "ຜູ້ທີ່ດື່ມເບຍເປີດຕະຫຼອດຄືນ"
+      },
+      {
+        "start": 464.466,
+        "end": 470.033,
+        "text": "ໃນ​ຂະ​ນະ​ທີ່​ນຸ່ງ​ຊຸດ​ພື້ນ​ເມືອງ​ທີ່​ດີ​ທີ່​ສຸດ​ຂອງ​ນາງ​ພ້ອມ​ກັບ Wai Hong ແລະ​ແຟນ​ບາງ​ຄົນ​"
+      },
+      {
+        "start": 470.033,
+        "end": 474.133,
+        "text": "ພວກ​ເຮົາ​ໄດ້​ເວົ້າ​ລົມ​ກ່ຽວ​ກັບ​ເດັກ​ນ້ອຍ​ແລະ​ຊີ​ວິດ​ເຮືອນ​ຂອງ​ພວກ​ເຮົາ​, ແຕ່​ວ່າ​ໃນ​ຕອນ​ກາງ​ຄືນ​ໄດ້​ດໍາ​ເນີນ​ການ​"
+      },
+      {
+        "start": 474.366,
+        "end": 476.366,
+        "text": "ຂ້ອຍຮູ້ສຶກວ່າພວກເຮົາຄວນເວົ້າກ່ຽວກັບຜູ້ຊາຍ"
+      },
+      {
+        "start": 476.533,
+        "end": 479.133,
+        "text": "ເຊິ່ງເຮັດໃຫ້ເປັນເລື່ອງຕະຫລົກຫຼາຍກ່ຽວກັບຜູ້ຊາຍ"
+      },
+      {
+        "start": 481.433,
+        "end": 485.533,
+        "text": "ນາງພຽງແຕ່ເວົ້າວ່າຜູ້ຊາຍເຮັດວຽກຫນັກແທ້ໆໃນຕອນກາງຄືນ"
+      },
+      {
+        "start": 486.2,
+        "end": 488.166,
+        "text": "ແຕ່ຢູ່ນອກມຸມນ້ອຍໆຂອງໂລກນີ້,"
+      },
+      {
+        "start": 488.2,
+        "end": 492.433,
+        "text": "ບັນຫາທີ່ປະເຊີນ ​​​​ໜ້າ ກັບແມ່ຍິງໃນມື້ນີ້ແມ່ນບໍ່ເປັນເລື່ອງຕະຫລົກ."
+      },
+      {
+        "start": 492.6,
+        "end": 495.6,
+        "text": "ຄົນໃນສັງຄົມນີ້ຄິດວ່າເປັນເລື່ອງແປກແທ້ໆເມື່ອໄດ້ຍິນ"
+      },
+      {
+        "start": 495.6,
+        "end": 497.566,
+        "text": "ບາງ​ບັນ​ຫາ​ທີ່​ແມ່​ຍິງ​ປະ​ເຊີນ​ຢູ່​ໃນ​ສັງ​ຄົມ​ອື່ນໆ"
+      },
+      {
+        "start": 497.866,
+        "end": 499.933,
+        "text": "ຄວາມຮຸນແຮງໃນຄອບຄົວ ແລະການຂົ່ມຂືນ"
+      },
+      {
+        "start": 499.933,
+        "end": 501.766,
+        "text": "ແລະທຸກສິ່ງທຸກຢ່າງເຊັ່ນນັ້ນ .ເຂົາເຈົ້າບໍ່ເຂົ້າໃຈມັນ?"
+      },
+      {
+        "start": 501.833,
+        "end": 503.1,
+        "text": "ເຂົາເຈົ້າບໍ່ເຂົ້າໃຈມັນ,"
+      },
+      {
+        "start": 503.1,
+        "end": 507.366,
+        "text": "ນັກຄົ້ນຄວ້າຈະມາທີ່ນີ້ແລະຖາມເຊັ່ນ: \"ເຈົ້າເຄີຍໄດ້ຍິນເລື່ອງນີ້ບໍ?\" \"ມັນເກີດຂຶ້ນໃນສັງຄົມຂອງເຈົ້າບໍ?\""
+      },
+      {
+        "start": 507.7,
+        "end": 509.9,
+        "text": "ແລະພວກເຂົາພຽງແຕ່ຄິດວ່າຄໍາຖາມແມ່ນຫນ້າກຽດຊັງ"
+      },
+      {
+        "start": 509.966,
+        "end": 517.833,
+        "text": "ແມ່ນແຕ່ພາສາ mosuo ສະແດງໃຫ້ເຫັນເຖິງຄວາມແຕກຕ່າງກັນຢ່າງເລິກເຊິ່ງຂອງສັງຄົມເມື່ອຜູ້ຊາຍບໍ່ມີອຳນາດເໜືອຜູ້ຍິງ"
+      },
+      {
+        "start": 518.1,
+        "end": 519.633,
+        "text": "ບໍ່ມີຄຳວ່າຂົ່ມຂືນ,"
+      },
+      {
+        "start": 519.7,
+        "end": 521.866,
+        "text": "ມັນເປັນພຽງແຕ່ແນວຄວາມຄິດທີ່ບໍ່ມີຢູ່ທີ່ນີ້"
+      },
+      {
+        "start": 521.866,
+        "end": 529.8,
+        "text": "ພວກ​ເຮົາ​ເຄີຍ​ໄດ້​ຍິນ​ວ່າ​ມີ​ແນວ​ຄວາມ​ຄິດ​ທີ່​ພວກ​ເຮົາ​ມີ​ຢູ່​ໃນ​ພາກ​ຕາ​ເວັນ​ຕົກ​, ຄວາມ​ຮຸນ​ແຮງ​ຕໍ່​ແມ່​ຍິງ​ທີ່​ທ່ານ​ບໍ່​ມີ​ຄໍາ​ສັບ​ຕ່າງໆ​ສໍາ​ລັບ​ການ​?"
+      },
+      {
+        "start": 529.933,
+        "end": 531.7,
+        "text": "ບໍ່, ບໍ່! ໃນທີ່ນີ້ພວກເຮົາໃຫ້ຄຸນຄ່າແມ່ຍິງ"
+      },
+      {
+        "start": 532.033,
+        "end": 533.1,
+        "text": "ບໍ່ພຽງແຕ່ແມ່ຂອງເຈົ້າເອງ"
+      },
+      {
+        "start": 533.1,
+        "end": 536.166,
+        "text": "ແຕ່​ແມ່​ຍິງ​ທັງ​ຫມົດ​,"
+      },
+      {
+        "start": 536.166,
+        "end": 539.233,
+        "text": "ສະນັ້ນ ແມ່ຍິງບໍ່ພຽງແຕ່ຜ່ານຊື່ຄອບຄົວ ແລະຊັບສິນທັງໝົດຂອງເຂົາເຈົ້າເທົ່ານັ້ນ"
+      },
+      {
+        "start": 539.266,
+        "end": 542.266,
+        "text": "ແຕ່ແມ່ຍິງໄດ້ຮັບການນະມັດສະການຢູ່ທີ່ນີ້ຢ່າງແທ້ຈິງ"
+      },
+      {
+        "start": 542.266,
+        "end": 546.533,
+        "text": "ມີເທບທິດາຜູ້ຍິງຄົນໜຶ່ງຊື່ວ່າ GeMu, ຂ້ອຍກຳລັງຍ່າງປ່າໄປຫາບ່ອນບູຊາຂອງເຈົ້າ"
+      },
+      {
+        "start": 546.533,
+        "end": 551.866,
+        "text": "ໃນສາສະຫນາທ້ອງຖິ່ນຂອງພວກເຂົາ, ນາງເປັນທີ່ເຄົາລົບນັບຖືທີ່ສຸດໃນບັນດາເທບພະເຈົ້າແລະເທບທິດາຂອງພວກເຂົາ"
+      },
+      {
+        "start": 551.933,
+        "end": 555.766,
+        "text": "ແລະ​ໄດ້​ຂາບ​ໄຫວ້​ພຣະ​ວິນ​ຍານ​ຂອງ​ຜູ້​ຍິງ​ຂອງ​ນາງ,"
+      },
+      {
+        "start": 555.766,
+        "end": 559.6,
+        "text": "ພວກ​ເຂົາ​ເຈົ້າ​ຈັດ​ງານ​ບຸນ​ໃຫຍ່​ໃນ​ທຸກໆ​ປີ​ໃນ​ກຽດ​ສັກ​ສີ​ຂອງ​ນາງ"
+      },
+      {
+        "start": 559.6,
+        "end": 562.766,
+        "text": "ແຕ່ວ່າປະເພນີນັ້ນຈະຄົງຢູ່ດົນປານໃດ?"
+      },
+      {
+        "start": 562.866,
+        "end": 568.066,
+        "text": "ການ​ທ່ອງ​ທ່ຽວ​ເພີ່ມ​ຂຶ້ນ​ແມ່ນ​ການ​ປ່ຽນ​ແປງ​ສັງ​ຄົມ​ທີ່​ເຄີຍ​ໂດດ​ດ່ຽວ​ນີ້"
+      },
+      {
+        "start": 568.1,
+        "end": 569.7,
+        "text": "ດຽວນີ້ມີລົດບັນທຸກ"
+      },
+      {
+        "start": 569.7,
+        "end": 572.033,
+        "text": "ພວກເຂົາມາແລະພວກເຂົາເອົາໂລກພາຍນອກເຂົ້າມາ"
+      },
+      {
+        "start": 572.2,
+        "end": 576.6,
+        "text": "ໂທລະສັບມືຖື, ເຊວຟີ, ສື່ສັງຄົມ, ມັນທັງຫມົດຢູ່ທີ່ນີ້"
+      },
+      {
+        "start": 576.6,
+        "end": 581.1,
+        "text": "ແລະກັບຊາວຫນຸ່ມ mosuo ເຫັນວ່າໂລກພາຍນອກຄູ່ກັນແນວໃດ,"
+      },
+      {
+        "start": 581.166,
+        "end": 584.8,
+        "text": "ຄູ່ຜົວເມຍຫຼາຍຄົນໃນໄວຫນຸ່ມກໍາລັງແຕ່ງງານ"
+      },
+      {
+        "start": 585.1,
+        "end": 587.866,
+        "text": "ຂ້ອຍບໍ່ຮູ້ວ່າຂ້ອຍຄິດວ່າມັນເຢັນຂອງບາງສິ່ງບາງຢ່າງ,"
+      },
+      {
+        "start": 587.933,
+        "end": 589.5,
+        "text": "ມັນ trendy? ແມ່ນ trendy!"
+      },
+      {
+        "start": 589.533,
+        "end": 592.666,
+        "text": "ຍ້ອນວ່າປະຊາຊົນຫຼາຍກວ່າແລະຫຼາຍກໍາລັງເລືອກທີ່ຈະມີພິທີແຕ່ງງານ"
+      },
+      {
+        "start": 592.9,
+        "end": 596.133,
+        "text": "ແລະຫຼັງຈາກນັ້ນເຂົາເຈົ້າກໍາລັງເຊື້ອເຊີນບ້ານທັງຫມົດມາ wedding ຂອງເຂົາເຈົ້າ"
+      },
+      {
+        "start": 596.166,
+        "end": 598.033,
+        "text": "ຫຼັງຈາກນັ້ນ, ຄອບຄົວອື່ນໆຄິດວ່າ, ໂອ້,"
+      },
+      {
+        "start": 598.033,
+        "end": 601.2,
+        "text": "ພວກເຮົາຕ້ອງການໃຫ້ລູກຂອງພວກເຮົາມີພິທີແຕ່ງງານຄືກັນ"
+      },
+      {
+        "start": 601.2,
+        "end": 604.366,
+        "text": "Blumenfield ເວົ້າວ່າວັດທະນະທໍາ mosuo ຍັງຄົງເປັນເອກະລັກ"
+      },
+      {
+        "start": 604.4,
+        "end": 606.0,
+        "text": "ເຖິງແມ່ນວ່າມີການປ່ຽນແປງ"
+      },
+      {
+        "start": 606.0,
+        "end": 607.6,
+        "text": "ແລະມີຄວາມຫວັງອັນຍິ່ງໃຫຍ່"
+      },
+      {
+        "start": 607.6,
+        "end": 615.933,
+        "text": "ວ່າອານາຈັກຂອງແມ່ຍິງບູຮານນີ້ແລະອຸດົມການກ້າວຫນ້າຂອງຕົນຈະຢູ່ລອດໃນໂລກທີ່ທັນສະໄຫມ."
+      },
+      {
+        "start": 615.966,
+        "end": 619.666,
+        "text": "ຖ້າຄວາມຄິດຂອງ mosuo ຕາຍໄປ"
+      },
+      {
+        "start": 620.466,
+        "end": 624.133,
+        "text": "ແລ້ວພວກເຮົາຈະສູນເສຍສິ່ງທີ່ມີຄ່າຫຼາຍໃນມະນຸດ ຂ້າພະເຈົ້າຄິດວ່າ"
+      },
+      {
+        "start": 625.6,
+        "end": 627.766,
+        "text": "ສໍາລັບແມ່ຍິງ"
+      }
+    ],
+    "TH": [
+      {
+        "start": 7.833,
+        "end": 11.466,
+        "text": "เราเดินทางมากกว่าเจ็ดพันไมล์ไปยังจีนตะวันตกเฉียงใต้"
+      },
+      {
+        "start": 11.533,
+        "end": 17.433,
+        "text": "ผ่านสนามบินสี่แห่งที่แตกต่างกันในช่วง 36 ชั่วโมงที่ผ่านมาเพื่อไปยังทะเลสาบที่สวยงามตระการตาแห่งนี้"
+      },
+      {
+        "start": 17.433,
+        "end": 23.466,
+        "text": "ทะเลสาบหลูกู่ที่มีน้ำทะเลสีฟ้าใสและอากาศบนภูเขาที่บริสุทธิ์"
+      },
+      {
+        "start": 27.1,
+        "end": 34.166,
+        "text": "เรามาที่นี่เพื่อสำรวจอีกมุมหนึ่งของประเทศจีนที่ได้ชื่อว่าเป็น \"อาณาจักรแห่งสตรี\""
+      },
+      {
+        "start": 36.866,
+        "end": 42.633,
+        "text": "เป็นบ้านของ Mosuo ซึ่งเป็นชนกลุ่มน้อยทางชาติพันธุ์ที่มีประชากรประมาณ 40,000 คน"
+      },
+      {
+        "start": 42.633,
+        "end": 45.333,
+        "text": "เมฆเหล่านี้ปกคลุมภูเขามานานหลายศตวรรษ"
+      },
+      {
+        "start": 45.466,
+        "end": 50.033,
+        "text": "ปิดผนึกความลับของพวกเขา บทเรียนที่พวกเขาสามารถสอนเราทุกคนได้"
+      },
+      {
+        "start": 50.033,
+        "end": 53.3,
+        "text": "แต่ตอนนี้เมื่อภูมิภาคเข้าถึงได้มากขึ้น"
+      },
+      {
+        "start": 53.3,
+        "end": 57.966,
+        "text": "โลกสมัยใหม่กำลังคุกคามวิถีชีวิตอันเป็นเอกลักษณ์ของพวกเขา"
+      },
+      {
+        "start": 58.2,
+        "end": 61.5,
+        "text": "ฉันบังเอิญไปเจอยูโทเปียผู้หญิงคนนี้"
+      },
+      {
+        "start": 61.5,
+        "end": 63.966,
+        "text": "ยูโทเปีย? ยูโทเปียเป็นคำที่แข็งแกร่ง!"
+      },
+      {
+        "start": 64.233,
+        "end": 70.5,
+        "text": "ทุกสิ่งหมุนรอบสถานที่ของความเป็นผู้หญิง ณ จุดสุดยอด"
+      },
+      {
+        "start": 70.633,
+        "end": 73.366,
+        "text": "เราต้องการคำแนะนำเพื่อช่วยให้เราเข้าใจสังคม"
+      },
+      {
+        "start": 73.533,
+        "end": 75.966,
+        "text": "แตกต่างจากของเรามากเราจึงถาม Wai Hong Chu"
+      },
+      {
+        "start": 75.966,
+        "end": 80.6,
+        "text": "ผู้แต่งหนังสือชื่อ \"อาณาจักรแห่งสตรี\""
+      },
+      {
+        "start": 80.833,
+        "end": 83.666,
+        "text": "ในฐานะทนายความของบริษัทที่ทำงานในสิงคโปร์และลอสแอนเจลิส"
+      },
+      {
+        "start": 83.666,
+        "end": 86.9,
+        "text": "เธอเบื่อหน่ายกับที่ทำงานที่มีผู้ชายครอบงำ"
+      },
+      {
+        "start": 86.9,
+        "end": 91.233,
+        "text": "การมาเยือนที่นี่เมื่อ 10 ปีที่แล้วได้เปลี่ยนชีวิตของเธอไปตลอดกาล"
+      },
+      {
+        "start": 91.333,
+        "end": 94.3,
+        "text": "คุณคิดว่าสถานที่แห่งนี้ไม่เหมือน"
+      },
+      {
+        "start": 94.3,
+        "end": 95.6,
+        "text": "สถานที่มากที่สุดในโลก?"
+      },
+      {
+        "start": 95.6,
+        "end": 100.666,
+        "text": "ใช่! มันคือ! เสียงของผู้หญิงจะดังกว่าผู้ชายเล็กน้อย"
+      },
+      {
+        "start": 100.666,
+        "end": 102.466,
+        "text": "คุณได้ยินหญิงสาวร้องเพลง:"
+      },
+      {
+        "start": 102.8,
+        "end": 107.533,
+        "text": "“เมื่อคุณเกิด คุณแค่รู้สึกว่าคุณมีค่าจริงๆ”"
+      },
+      {
+        "start": 107.533,
+        "end": 109.866,
+        "text": "นั่นไม่ชัดเจนสำหรับเราในตอนแรก"
+      },
+      {
+        "start": 110.0,
+        "end": 111.5,
+        "text": "เราเห็นผู้หญิงโมโซทำ"
+      },
+      {
+        "start": 111.5,
+        "end": 115.166,
+        "text": "ประเภทของงานที่คุณเห็นในประเทศที่พัฒนาน้อยหลายประเทศ:"
+      },
+      {
+        "start": 115.166,
+        "end": 118.833,
+        "text": "การทอ การประกอบอาหาร หรือการเก็บเกี่ยวในทุ่งนา"
+      },
+      {
+        "start": 118.933,
+        "end": 123.533,
+        "text": "แต่เราเริ่มเข้าใจแล้วว่าสถานที่แห่งนี้แตกต่างไปจากเดิมอย่างสิ้นเชิง"
+      },
+      {
+        "start": 123.633,
+        "end": 129.4,
+        "text": "และผู้หญิงมีอำนาจมากเพียงใดเมื่อเราเข้าไปในบ้านโมซูโอะ"
+      },
+      {
+        "start": 129.466,
+        "end": 133.333,
+        "text": "บ้านโมซูโอะทั่วไปจะมีประตูหน้าอันหรูหราแล้วจึงเข้าไปด้านใน"
+      },
+      {
+        "start": 133.333,
+        "end": 137.2,
+        "text": "ลานกว้างใหญ่มากและทุกคนก็อาศัยอยู่รอบๆ ลานนี้"
+      },
+      {
+        "start": 137.366,
+        "end": 141.866,
+        "text": "ทุกห้อง ห้องนอนโดยรอบ ข้าวโพดแห้งเพื่อเลี้ยงสุกร"
+      },
+      {
+        "start": 141.866,
+        "end": 146.366,
+        "text": "เรามาที่นี่เพื่อเยี่ยมเยียนตระกูล Au Lu สี่รุ่นที่อาศัยอยู่ใต้หลังคาเดียวกัน"
+      },
+      {
+        "start": 146.8,
+        "end": 150.233,
+        "text": "คุณเป็นคุณยายเหรอ? คุณเป็นลูกสาวคนโตเหรอ?"
+      },
+      {
+        "start": 150.233,
+        "end": 153.666,
+        "text": "คุณเป็นลูกสาวคนเล็กใช่ไหม? แล้วคุณเป็นลูกสาวของเธอเหรอ?"
+      },
+      {
+        "start": 153.933,
+        "end": 155.9,
+        "text": "ใช่ ใช่ ครอบครัวหนึ่ง"
+      },
+      {
+        "start": 156.233,
+        "end": 160.7,
+        "text": "และครอบครัวของคุณมีโครงสร้างตามสายยายของคุณเหรอ? ใช่!"
+      },
+      {
+        "start": 160.7,
+        "end": 163.533,
+        "text": "ที่นี่คุณย่าเป็นหัวหน้าครอบครัว"
+      },
+      {
+        "start": 163.833,
+        "end": 166.8,
+        "text": "และไฟในห้องของเธอไม่เคยปล่อยให้ดับลง"
+      },
+      {
+        "start": 166.8,
+        "end": 170.433,
+        "text": "ในขณะที่สมาชิกทุกคนในครอบครัวบริจาคเงินให้กับครัวเรือน"
+      },
+      {
+        "start": 170.5,
+        "end": 173.766,
+        "text": "เป็นคุณย่าที่ควบคุมการเงิน"
+      },
+      {
+        "start": 173.766,
+        "end": 179.3,
+        "text": "ในพื้นที่อื่นๆ ของจีน ทรัพย์สินส่งต่อจากพ่อสู่ลูก แต่ไม่ใช่ที่นี่? ใช่!"
+      },
+      {
+        "start": 179.3,
+        "end": 182.1,
+        "text": "ที่นี่ของถูกสืบทอดมาจากแม่"
+      },
+      {
+        "start": 182.333,
+        "end": 185.933,
+        "text": "พวกผู้ชายกำลังเชื่อฟังแผนการของสิ่งต่าง ๆ โอเค"
+      },
+      {
+        "start": 185.933,
+        "end": 189.033,
+        "text": "แผนการของสิ่งที่คุณยายและคุณ"
+      },
+      {
+        "start": 189.033,
+        "end": 191.9,
+        "text": "พี่สาวน้องสาวมีความสำคัญมากกว่าคุณนิดหน่อย"
+      },
+      {
+        "start": 191.9,
+        "end": 194.9,
+        "text": "ZhuoMa ซึ่งมีลูกสาวเป็นรุ่นที่สี่"
+      },
+      {
+        "start": 194.933,
+        "end": 197.833,
+        "text": "หวังว่าสักวันหนึ่งจะเป็นคุณย่าที่รับผิดชอบ"
+      },
+      {
+        "start": 197.866,
+        "end": 200.8,
+        "text": "ในอนาคตใครก็ตามที่ทำเงินได้"
+      },
+      {
+        "start": 200.9,
+        "end": 204.333,
+        "text": "และมีความสามารถสูงสุดในการจัดการงานบ้าน"
+      },
+      {
+        "start": 204.533,
+        "end": 209.0,
+        "text": "ฉันจึงตั้งตาคอยที่จะได้เป็นผู้นำสตรีของครอบครัวนี้จริงๆ"
+      },
+      {
+        "start": 209.0,
+        "end": 211.6,
+        "text": "วัฒนธรรมแบบนี้มีไม่มากนัก"
+      },
+      {
+        "start": 211.766,
+        "end": 217.833,
+        "text": "นักมานุษยวิทยา Tammy Blumenfield เดินทางมาที่นี่เพื่อศึกษา Mosuo มาเกือบ 20 ปีแล้ว"
+      },
+      {
+        "start": 217.866,
+        "end": 220.266,
+        "text": "คุณจะอธิบายสิ่งที่มีอยู่ที่นี่ได้อย่างไร?"
+      },
+      {
+        "start": 220.4,
+        "end": 225.666,
+        "text": "มันเป็นสังคมแม่สามี พ่อของคุณไม่ได้สำคัญอะไรมากเท่ากับสังคมแม่สามี"
+      },
+      {
+        "start": 225.766,
+        "end": 230.533,
+        "text": "แม่ของคุณคือผู้ที่นับในแง่ของสมาชิกในครอบครัวของคุณ"
+      },
+      {
+        "start": 230.533,
+        "end": 236.5,
+        "text": "ที่นี่ พี่น้องใช้ชีวิตทั้งชีวิตในบ้านแม่ที่พวกเขาเกิดและเติบโต"
+      },
+      {
+        "start": 236.5,
+        "end": 241.0,
+        "text": "และมีเพียงลูกของผู้หญิงเท่านั้นที่เป็นส่วนหนึ่งของครอบครัวขยายนี้"
+      },
+      {
+        "start": 241.033,
+        "end": 242.466,
+        "text": "เป็นลูกของผู้หญิงเสมอไปเหรอ? ขวา!"
+      },
+      {
+        "start": 242.5,
+        "end": 243.6,
+        "text": "อยู่บ้านใช่มั๊ย!"
+      },
+      {
+        "start": 243.6,
+        "end": 246.966,
+        "text": "พวกผู้ชายจะไปมีลูกกับคนอื่นที่อื่น"
+      },
+      {
+        "start": 246.966,
+        "end": 249.133,
+        "text": "และเด็กเหล่านั้นก็จะอยู่ที่นั่น"
+      },
+      {
+        "start": 249.133,
+        "end": 250.233,
+        "text": "ดังนั้นในครอบครัวของฉัน"
+      },
+      {
+        "start": 250.433,
+        "end": 253.633,
+        "text": "ฉันจะอยู่กับแม่และฉันจะอยู่กับแม่"
+      },
+      {
+        "start": 253.633,
+        "end": 256.833,
+        "text": "พี่ชายและน้องสาวของฉันและลูก ๆ ของน้องสาวใช่ไหม?"
+      },
+      {
+        "start": 256.866,
+        "end": 258.133,
+        "text": "และลูก ๆ ของฉัน? ขวา!"
+      },
+      {
+        "start": 258.333,
+        "end": 260.966,
+        "text": "คงไม่มีความแตกต่างมากนักในเรื่องนี้คือลูกของคุณและ"
+      },
+      {
+        "start": 260.966,
+        "end": 263.6,
+        "text": "นั่นเป็นลูกของน้องสาวคุณ พวกเขาทุกคนดูแลกัน"
+      },
+      {
+        "start": 263.633,
+        "end": 267.333,
+        "text": "รวมถึงพี่ๆที่ช่วยดูแลลูกๆของน้องสาวด้วย"
+      },
+      {
+        "start": 267.333,
+        "end": 271.033,
+        "text": "ลุงมีความรับผิดชอบต่อลูก เป๊ะ!"
+      },
+      {
+        "start": 271.333,
+        "end": 276.3,
+        "text": "อดไม่ได้ที่จะสังเกตเห็นสิ่งที่หายไปจากบ้านโมซูโอะ? สามี!"
+      },
+      {
+        "start": 276.3,
+        "end": 281.266,
+        "text": "การแต่งงานแบบที่เรามีในสหรัฐอเมริกาไม่มีอยู่จริงที่นี่ตามธรรมเนียม"
+      },
+      {
+        "start": 281.4,
+        "end": 284.1,
+        "text": "แต่พวกเขามีความสัมพันธ์กัน"
+      },
+      {
+        "start": 284.133,
+        "end": 285.033,
+        "text": "แล้วพวกเขาทำอย่างไร"
+      },
+      {
+        "start": 285.033,
+        "end": 287.233,
+        "text": "จากนั้นก็รองรับ"
+      },
+      {
+        "start": 287.5,
+        "end": 290.666,
+        "text": "ความต้องการของมนุษย์ที่คุณรู้สำหรับการมีปฏิสัมพันธ์ใช่ไหม?"
+      },
+      {
+        "start": 290.9,
+        "end": 293.1,
+        "text": "พวกเขาเรียกมันว่า \"การแต่งงานแบบเดิน\""
+      },
+      {
+        "start": 293.1,
+        "end": 298.266,
+        "text": "การแต่งงานแบบเดินดิน เมื่อสาวโมซูโอะโตขึ้น เธอก็จะมีห้องนอนเป็นของตัวเอง"
+      },
+      {
+        "start": 298.266,
+        "end": 301.4,
+        "text": "มองเห็นลานภายในมีทางเข้าแยกเป็นของตัวเอง"
+      },
+      {
+        "start": 301.4,
+        "end": 305.833,
+        "text": "ผู้ชายสามารถไปเยี่ยมได้แต่ถ้าเธอเชิญเขาเท่านั้น"
+      },
+      {
+        "start": 305.866,
+        "end": 308.133,
+        "text": "ผู้ชายมาค้างคืน"
+      },
+      {
+        "start": 308.133,
+        "end": 310.3,
+        "text": "ค้างคืนกับเธอคือคนรักของเธอ"
+      },
+      {
+        "start": 310.466,
+        "end": 313.633,
+        "text": "และเขาอาจจะทำอย่างนั้นไปตลอดชีวิตคุณก็รู้"
+      },
+      {
+        "start": 313.633,
+        "end": 315.466,
+        "text": "เหมือนผู้หญิงโสดคนนี้"
+      },
+      {
+        "start": 315.566,
+        "end": 318.7,
+        "text": "หรือเขาอาจจะทำมันอีกครั้ง? ครั้งเดียวหรือไม่เคยอีกครั้ง"
+      },
+      {
+        "start": 318.833,
+        "end": 324.366,
+        "text": "แต่แล้วเขาก็มีตระกูลสายเลือดหญิงของตัวเองให้กลับมาในตอนเช้า"
+      },
+      {
+        "start": 324.4,
+        "end": 325.733,
+        "text": "เขาไปหาแม่ของเขาเหรอ? ใช่"
+      },
+      {
+        "start": 325.733,
+        "end": 326.633,
+        "text": "และคุณยายของเขา"
+      },
+      {
+        "start": 326.633,
+        "end": 329.4,
+        "text": "แล้วคุณได้ห้องบนชั้นสองที่นี่ใช่ไหม?"
+      },
+      {
+        "start": 329.466,
+        "end": 330.533,
+        "text": "ใช่ที่นี่"
+      },
+      {
+        "start": 330.933,
+        "end": 336.5,
+        "text": "ZhuoMa แต่งงานแบบเดินดินกับพ่อของลูกสาวมาเกือบหกปีแล้ว"
+      },
+      {
+        "start": 336.866,
+        "end": 339.6,
+        "text": "คนสองคนอยู่ด้วยกันเพราะพวกเขาชอบกัน"
+      },
+      {
+        "start": 339.6,
+        "end": 340.4,
+        "text": "และถ้าคุณไม่อีกต่อไป"
+      },
+      {
+        "start": 340.4,
+        "end": 342.166,
+        "text": "มีความรู้สึกต่อบุคคลนั้น"
+      },
+      {
+        "start": 342.2,
+        "end": 344.133,
+        "text": "แล้วคุณก็เลิกกันโดยไม่มีคำถาม"
+      },
+      {
+        "start": 344.166,
+        "end": 345.666,
+        "text": "มันเป็นการแยกทางกันตามธรรมชาติ"
+      },
+      {
+        "start": 345.666,
+        "end": 347.733,
+        "text": "ดูเหมือนผู้หญิงที่นี่จะมีอิสระมาก"
+      },
+      {
+        "start": 348.0,
+        "end": 350.533,
+        "text": "ใช่ คุณมีทางเลือกว่าคุณชอบใคร"
+      },
+      {
+        "start": 350.866,
+        "end": 355.266,
+        "text": "เราถามผู้ชายชื่อ Gaxia ว่าผู้ชายได้รับคำเชิญจากผู้หญิงได้อย่างไร?"
+      },
+      {
+        "start": 355.4,
+        "end": 359.066,
+        "text": "ขณะนี้ผู้คนสามารถแชทผ่านแอปส่งข้อความที่เรียกว่า Wechat"
+      },
+      {
+        "start": 359.233,
+        "end": 362.033,
+        "text": "แต่ก่อนเป็นช่วงเต้นรำตอนกลางคืน"
+      },
+      {
+        "start": 362.066,
+        "end": 365.5,
+        "text": "ถ้าฉันชอบเธอ ฉันจะจั๊กจี้มือเธอสามครั้ง และถ้าเธอก็ชอบฉันเหมือนกัน"
+      },
+      {
+        "start": 365.6,
+        "end": 367.733,
+        "text": "เธอจั๊กจี้ฝ่ามือของฉันสามครั้งด้วย"
+      },
+      {
+        "start": 367.733,
+        "end": 370.0,
+        "text": "โอเค แบบนี้ หนึ่ง สอง สาม"
+      },
+      {
+        "start": 370.133,
+        "end": 373.966,
+        "text": "คุณคิดว่าคุณมีการแต่งงานแบบเดินได้กี่ครั้ง?"
+      },
+      {
+        "start": 374.133,
+        "end": 375.033,
+        "text": "มากเกินไป"
+      },
+      {
+        "start": 376.033,
+        "end": 378.033,
+        "text": "มากเกินไปที่จะนับ โอเค!"
+      },
+      {
+        "start": 378.133,
+        "end": 379.233,
+        "text": "จำไม่ได้"
+      },
+      {
+        "start": 379.466,
+        "end": 385.233,
+        "text": "ดังนั้นเราจึงสงสัยว่าอาณาจักรของผู้หญิงแห่งนี้เป็นสังคมแห่งความรักและความสำส่อนหรือไม่?"
+      },
+      {
+        "start": 385.233,
+        "end": 387.766,
+        "text": "มันไม่ได้หมายความว่าอย่างนั้นเลย"
+      },
+      {
+        "start": 387.866,
+        "end": 392.766,
+        "text": "Blumenfeld กล่าวว่าคู่รัก Mosuo ส่วนใหญ่ในปัจจุบันมีคู่สมรสคนเดียว"
+      },
+      {
+        "start": 392.866,
+        "end": 394.633,
+        "text": "พวกเขาแค่อยู่ห่างกัน"
+      },
+      {
+        "start": 394.733,
+        "end": 397.166,
+        "text": "แต่บอกฉันว่าความรักเป็นอย่างไร?"
+      },
+      {
+        "start": 397.166,
+        "end": 400.266,
+        "text": "และจะแต่งงานและสร้างบ้าน?"
+      },
+      {
+        "start": 400.333,
+        "end": 403.533,
+        "text": "สิ่งที่พวกเขาบอกว่ามันดีกว่าจริงๆ"
+      },
+      {
+        "start": 403.533,
+        "end": 406.733,
+        "text": "เป็นระบบความรักที่ดีกว่าเพราะในประเทศสหรัฐอเมริกา"
+      },
+      {
+        "start": 406.733,
+        "end": 411.5,
+        "text": "เรารวมทุกอย่างเข้าด้วยกัน แล้วคุณก็จะรวมครัวเรือนเข้าด้วยกัน บิลที่ต้องชำระ"
+      },
+      {
+        "start": 411.566,
+        "end": 415.8,
+        "text": "ถ้าคุณแยกความกดดันทั้งหมดที่เรามีในเรื่องการดูแลครอบครัว"
+      },
+      {
+        "start": 416.033,
+        "end": 418.0,
+        "text": "แล้วมันก็เป็นแค่ความรัก"
+      },
+      {
+        "start": 418.5,
+        "end": 421.633,
+        "text": "รุ่งเช้าที่ทะเลสาบหลูกู เราได้พบกับเอ้อเชมู"
+      },
+      {
+        "start": 421.633,
+        "end": 424.233,
+        "text": "ซึ่งนำนักท่องเที่ยวลงเรือพาย"
+      },
+      {
+        "start": 424.266,
+        "end": 428.3,
+        "text": "เธออยู่ในการแต่งงานเดินแบบเดียวกันมานานกว่า 30 ปี"
+      },
+      {
+        "start": 428.5,
+        "end": 433.366,
+        "text": "ส่วนที่ดีที่สุดเกี่ยวกับการแต่งงานแบบเดินได้คือฉันสามารถอยู่กับพี่สาวน้องสาวได้"
+      },
+      {
+        "start": 434.066,
+        "end": 436.833,
+        "text": "เราไม่มีปัญหาทางกฎหมายไม่มีข้อโต้แย้ง"
+      },
+      {
+        "start": 437.8,
+        "end": 440.166,
+        "text": "มันกลับหัวกลับหาง"
+      },
+      {
+        "start": 440.166,
+        "end": 440.8,
+        "text": "มันทำ"
+      },
+      {
+        "start": 440.9,
+        "end": 444.466,
+        "text": "ทุกสิ่งที่เราคนอเมริกันและสังคมส่วนใหญ่ทำ"
+      },
+      {
+        "start": 444.533,
+        "end": 448.4,
+        "text": "แล้วพวกเขาจะบอกคุณเพราะเราไม่มีการแต่งงาน ไม่มีการหย่าร้าง"
+      },
+      {
+        "start": 450.166,
+        "end": 453.7,
+        "text": "เพราะทุกคนอยู่ในครอบครัวขยายที่มีความสุขมาก ใช่แล้ว!"
+      },
+      {
+        "start": 453.766,
+        "end": 455.5,
+        "text": "พ่อมาเยี่ยมเหรอ?"
+      },
+      {
+        "start": 455.733,
+        "end": 457.1,
+        "text": "ใช่ ถ้าพวกเขาเลือกที่จะทำ"
+      },
+      {
+        "start": 457.4,
+        "end": 460.166,
+        "text": "แต่พวกเขาไม่จำเป็นต้องทำเหรอ? พวกเขาไม่จำเป็นต้อง!"
+      },
+      {
+        "start": 460.166,
+        "end": 462.233,
+        "text": "เราได้พบกับเอ้อเชมูอีกครั้ง"
+      },
+      {
+        "start": 462.5,
+        "end": 464.466,
+        "text": "ซึ่งเปิดเบียร์ตลอดทั้งคืน"
+      },
+      {
+        "start": 464.466,
+        "end": 470.033,
+        "text": "ขณะสวมชุดพื้นเมืองที่ดีที่สุดของเธอร่วมกับหวายหงและแฟนสาวบางคน"
+      },
+      {
+        "start": 470.033,
+        "end": 474.133,
+        "text": "เราคุยกันเรื่องลูกๆ และชีวิตในบ้าน แต่เมื่อค่ำคืนผ่านไป"
+      },
+      {
+        "start": 474.366,
+        "end": 476.366,
+        "text": "ฉันรู้สึกว่าเราควรพูดถึงผู้ชาย"
+      },
+      {
+        "start": 476.533,
+        "end": 479.133,
+        "text": "ซึ่งทำให้เกิดเรื่องตลกเกี่ยวกับผู้ชายมากมาย"
+      },
+      {
+        "start": 481.433,
+        "end": 485.533,
+        "text": "เธอแค่บอกว่าผู้ชายทำงานหนักมากในเวลากลางคืน"
+      },
+      {
+        "start": 486.2,
+        "end": 488.166,
+        "text": "แต่นอกมุมเล็กๆ ของโลกนี้"
+      },
+      {
+        "start": 488.2,
+        "end": 492.433,
+        "text": "ปัญหาที่ผู้หญิงต้องเผชิญในปัจจุบันไม่ใช่เรื่องน่าหัวเราะ"
+      },
+      {
+        "start": 492.6,
+        "end": 495.6,
+        "text": "คนในสังคมนี้มักจะคิดว่ามันแปลกมากเมื่อได้ยิน"
+      },
+      {
+        "start": 495.6,
+        "end": 497.566,
+        "text": "ปัญหาบางประการที่ผู้หญิงในสังคมอื่นเผชิญอยู่"
+      },
+      {
+        "start": 497.866,
+        "end": 499.933,
+        "text": "ความรุนแรงในครอบครัวและการข่มขืน"
+      },
+      {
+        "start": 499.933,
+        "end": 501.766,
+        "text": "และทุกอย่างแบบนั้น พวกเขาไม่เข้าใจเหรอ?"
+      },
+      {
+        "start": 501.833,
+        "end": 503.1,
+        "text": "พวกเขาไม่เข้าใจมัน"
+      },
+      {
+        "start": 503.1,
+        "end": 507.366,
+        "text": "นักวิจัยจะมาที่นี่และถามประมาณว่า \"คุณเคยได้ยินเรื่องนี้ไหม\" “สิ่งนี้เกิดขึ้นในสังคมของคุณหรือเปล่า?”"
+      },
+      {
+        "start": 507.7,
+        "end": 509.9,
+        "text": "และพวกเขาคิดว่าคำถามนี้น่าขยะแขยง"
+      },
+      {
+        "start": 509.966,
+        "end": 517.833,
+        "text": "แม้แต่ภาษาโมซูโอะก็แสดงให้เห็นว่าสังคมมีความแตกต่างอย่างลึกซึ้งเมื่อผู้ชายไม่มีอำนาจเหนือผู้หญิง"
+      },
+      {
+        "start": 518.1,
+        "end": 519.633,
+        "text": "ไม่มีคำว่าข่มขืน"
+      },
+      {
+        "start": 519.7,
+        "end": 521.866,
+        "text": "มันเป็นเพียงแนวคิดที่ไม่มีอยู่ที่นี่"
+      },
+      {
+        "start": 521.866,
+        "end": 529.8,
+        "text": "เราได้ยินมาว่ามีแนวคิดแบบตะวันตก ความรุนแรงต่อผู้หญิงที่คุณพูดไม่ออกด้วยซ้ำ ?"
+      },
+      {
+        "start": 529.933,
+        "end": 531.7,
+        "text": "ไม่ ไม่! ที่นี่เราให้ความสำคัญกับผู้หญิง"
+      },
+      {
+        "start": 532.033,
+        "end": 533.1,
+        "text": "ไม่ใช่แค่แม่ของคุณเอง"
+      },
+      {
+        "start": 533.1,
+        "end": 536.166,
+        "text": "แต่ผู้หญิงทุกคน"
+      },
+      {
+        "start": 536.166,
+        "end": 539.233,
+        "text": "ดังนั้นผู้หญิงไม่เพียงส่งต่อนามสกุลและทรัพย์สินทั้งหมดของตนเท่านั้น"
+      },
+      {
+        "start": 539.266,
+        "end": 542.266,
+        "text": "แต่ผู้หญิงได้รับการบูชาที่นี่อย่างแท้จริง"
+      },
+      {
+        "start": 542.266,
+        "end": 546.533,
+        "text": "มีเทพธิดาสาวชื่อเกมู ฉันกำลังเดินขึ้นไปยังศาลเจ้าของเธอ"
+      },
+      {
+        "start": 546.533,
+        "end": 551.866,
+        "text": "ในศาสนาท้องถิ่นของพวกเขา เธอเป็นที่เคารพนับถือมากที่สุดในบรรดาเทพเจ้าและเทพธิดาทั้งหมดของพวกเขา"
+      },
+      {
+        "start": 551.933,
+        "end": 555.766,
+        "text": "และบูชาวิญญาณหญิงอย่างแม่นยำ"
+      },
+      {
+        "start": 555.766,
+        "end": 559.6,
+        "text": "พวกเขาจัดเทศกาลใหญ่ทุกปีเพื่อเป็นเกียรติแก่เธอ"
+      },
+      {
+        "start": 559.6,
+        "end": 562.766,
+        "text": "แต่ประเพณีนั้นจะคงอยู่ได้นานแค่ไหน?"
+      },
+      {
+        "start": 562.866,
+        "end": 568.066,
+        "text": "การท่องเที่ยวกำลังเปลี่ยนแปลงสังคมที่ครั้งหนึ่งเคยโดดเดี่ยวนี้เพิ่มมากขึ้น"
+      },
+      {
+        "start": 568.1,
+        "end": 569.7,
+        "text": "ตอนนี้มีรถบัสอยู่"
+      },
+      {
+        "start": 569.7,
+        "end": 572.033,
+        "text": "พวกเขามาและนำโลกภายนอกเข้ามา"
+      },
+      {
+        "start": 572.2,
+        "end": 576.6,
+        "text": "โทรศัพท์มือถือ เซลฟี่ โซเชียลมีเดีย ทั้งหมดอยู่ที่นี่แล้ว"
+      },
+      {
+        "start": 576.6,
+        "end": 581.1,
+        "text": "และโมซูโอะรุ่นเยาว์ได้เห็นว่าโลกภายนอกจับคู่กันอย่างไร"
+      },
+      {
+        "start": 581.166,
+        "end": 584.8,
+        "text": "คู่รักรุ่นน้องหลายคู่กำลังจะแต่งงานกัน"
+      },
+      {
+        "start": 585.1,
+        "end": 587.866,
+        "text": "ฉันไม่รู้ ฉันคิดว่ามันเจ๋งกับอะไรบางอย่าง"
+      },
+      {
+        "start": 587.933,
+        "end": 589.5,
+        "text": "มันอินเทรนด์เหรอ? กำลังอินเทรนด์!"
+      },
+      {
+        "start": 589.533,
+        "end": 592.666,
+        "text": "เนื่องจากผู้คนเลือกที่จะจัดพิธีแต่งงานกันมากขึ้นเรื่อยๆ"
+      },
+      {
+        "start": 592.9,
+        "end": 596.133,
+        "text": "แล้วพวกเขาก็เชิญคนทั้งหมู่บ้านมางานแต่งงานของพวกเขา"
+      },
+      {
+        "start": 596.166,
+        "end": 598.033,
+        "text": "แล้วครอบครัวอื่นๆก็คิดว่า เอ่อ..."
+      },
+      {
+        "start": 598.033,
+        "end": 601.2,
+        "text": "เราอยากให้ลูกของเรามีพิธีแต่งงานด้วย"
+      },
+      {
+        "start": 601.2,
+        "end": 604.366,
+        "text": "Blumenfield กล่าวว่าวัฒนธรรมโมซูโอะยังคงมีเอกลักษณ์เฉพาะตัว"
+      },
+      {
+        "start": 604.4,
+        "end": 606.0,
+        "text": "แม้จะมีการเปลี่ยนแปลงก็ตาม"
+      },
+      {
+        "start": 606.0,
+        "end": 607.6,
+        "text": "และมีความหวังอันยิ่งใหญ่"
+      },
+      {
+        "start": 607.6,
+        "end": 615.933,
+        "text": "ว่าอาณาจักรสตรีโบราณและอุดมการณ์ที่ก้าวหน้านี้จะดำรงอยู่ในโลกสมัยใหม่"
+      },
+      {
+        "start": 615.966,
+        "end": 619.666,
+        "text": "หากแนวคิดโมซูโอะสูญสิ้นไป"
+      },
+      {
+        "start": 620.466,
+        "end": 624.133,
+        "text": "ถ้าอย่างนั้นเราก็คงจะสูญเสียสิ่งที่มีค่ามากในมนุษยชาติไป ฉันคิดว่า"
+      },
+      {
+        "start": 625.6,
+        "end": 627.766,
+        "text": "สำหรับผู้หญิง"
+      }
+    ],
+    "EN": [
+      {
+        "start": 7.833,
+        "end": 11.466,
+        "text": "We've traveled more than seven thousand miles to southwestern China"
+      },
+      {
+        "start": 11.533,
+        "end": 17.433,
+        "text": "through four different airports over the last 36 hours to get to this beautiful stunning lake"
+      },
+      {
+        "start": 17.433,
+        "end": 23.466,
+        "text": "Lugu lake, with its crystal blue water and sharp clean mountain air"
+      },
+      {
+        "start": 27.1,
+        "end": 34.166,
+        "text": "we're here to explore a corner of China that is known as \"the kingdom of women\""
+      },
+      {
+        "start": 36.866,
+        "end": 42.633,
+        "text": "it's the home of the Mosuo, an ethnic minority group of about 40,000 people"
+      },
+      {
+        "start": 42.633,
+        "end": 45.333,
+        "text": "For centuries,these cloud covered mountains"
+      },
+      {
+        "start": 45.466,
+        "end": 50.033,
+        "text": "sealed off their secrets,the lessons they could teach us all."
+      },
+      {
+        "start": 50.033,
+        "end": 53.3,
+        "text": "But now as the region becomes more accessible"
+      },
+      {
+        "start": 53.3,
+        "end": 57.966,
+        "text": "the modern world is threatening their unique way of life."
+      },
+      {
+        "start": 58.2,
+        "end": 61.5,
+        "text": "I've stumbled across this female Utopia"
+      },
+      {
+        "start": 61.5,
+        "end": 63.966,
+        "text": "Utopia? Utopia is a strong term !"
+      },
+      {
+        "start": 64.233,
+        "end": 70.5,
+        "text": "Everything revolves around the place of womanhood at the pinnacle"
+      },
+      {
+        "start": 70.633,
+        "end": 73.366,
+        "text": "We needed a guide to help us understand a society"
+      },
+      {
+        "start": 73.533,
+        "end": 75.966,
+        "text": "very different from our own ,so we asked Wai Hong Chu,"
+      },
+      {
+        "start": 75.966,
+        "end": 80.6,
+        "text": "author of a book titled \" The Kingdom of women\"，"
+      },
+      {
+        "start": 80.833,
+        "end": 83.666,
+        "text": "As a corporate lawyer working in Singapore and Los Angeles"
+      },
+      {
+        "start": 83.666,
+        "end": 86.9,
+        "text": "she was fed up with her male dominated workplace."
+      },
+      {
+        "start": 86.9,
+        "end": 91.233,
+        "text": "A visit here 10 years ago transformed her life forever"
+      },
+      {
+        "start": 91.333,
+        "end": 94.3,
+        "text": "Do you think this place is unlike"
+      },
+      {
+        "start": 94.3,
+        "end": 95.6,
+        "text": "most places on earth?"
+      },
+      {
+        "start": 95.6,
+        "end": 100.666,
+        "text": "Yeah! It is! The woman's voice counts a bit louder than the men's"
+      },
+      {
+        "start": 100.666,
+        "end": 102.466,
+        "text": "You hear young women sing :"
+      },
+      {
+        "start": 102.8,
+        "end": 107.533,
+        "text": "\"when you're born ,you just feel like you're really treasured\""
+      },
+      {
+        "start": 107.533,
+        "end": 109.866,
+        "text": "That wasn't immediately clear to us at first"
+      },
+      {
+        "start": 110.0,
+        "end": 111.5,
+        "text": "we saw moso women doing"
+      },
+      {
+        "start": 111.5,
+        "end": 115.166,
+        "text": "the kind of work you see in many less developed countries:"
+      },
+      {
+        "start": 115.166,
+        "end": 118.833,
+        "text": "weaving ,cooking, or harvesting in the fields"
+      },
+      {
+        "start": 118.933,
+        "end": 123.533,
+        "text": "But we started to get a sense for how radically different this place is"
+      },
+      {
+        "start": 123.633,
+        "end": 129.4,
+        "text": "and how much power women really have as soon as we went inside a mosuo home"
+      },
+      {
+        "start": 129.466,
+        "end": 133.333,
+        "text": "Typical mosuo homes have an ornate front door and then inside"
+      },
+      {
+        "start": 133.333,
+        "end": 137.2,
+        "text": "a really big courtyard and everyone lives around this courtyard"
+      },
+      {
+        "start": 137.366,
+        "end": 141.866,
+        "text": "all the rooms the bedrooms around the outside, the corn drying out to feed the pigs"
+      },
+      {
+        "start": 141.866,
+        "end": 146.366,
+        "text": "We're here to visit the Au Lu family, four generations living under one roof"
+      },
+      {
+        "start": 146.8,
+        "end": 150.233,
+        "text": "you're the grandmother? you're the eldest daughter?"
+      },
+      {
+        "start": 150.233,
+        "end": 153.666,
+        "text": "you are the youngest daughter? and you are her daughter?"
+      },
+      {
+        "start": 153.933,
+        "end": 155.9,
+        "text": "yes yes ,one family ."
+      },
+      {
+        "start": 156.233,
+        "end": 160.7,
+        "text": "And your family is structured along your grandmother's line? Yes!"
+      },
+      {
+        "start": 160.7,
+        "end": 163.533,
+        "text": "Here grandmother is the head of the family"
+      },
+      {
+        "start": 163.833,
+        "end": 166.8,
+        "text": "and the fire in her room is never allowed to burn out"
+      },
+      {
+        "start": 166.8,
+        "end": 170.433,
+        "text": "while every family member contributes money to the household."
+      },
+      {
+        "start": 170.5,
+        "end": 173.766,
+        "text": "It's the grandmother who controls the finances。"
+      },
+      {
+        "start": 173.766,
+        "end": 179.3,
+        "text": "In the rest of China, property passes from father to son but not here  ？ Yes!"
+      },
+      {
+        "start": 179.3,
+        "end": 182.1,
+        "text": "Here, things are passed down from the mother"
+      },
+      {
+        "start": 182.333,
+        "end": 185.933,
+        "text": "The men are obeding to the scheme of things ,okay."
+      },
+      {
+        "start": 185.933,
+        "end": 189.033,
+        "text": "The scheme of things that grandmother and your"
+      },
+      {
+        "start": 189.033,
+        "end": 191.9,
+        "text": "sisters are a bit more important than you are ."
+      },
+      {
+        "start": 191.9,
+        "end": 194.9,
+        "text": "ZhuoMa,whose daughter is that fourth generation"
+      },
+      {
+        "start": 194.933,
+        "end": 197.833,
+        "text": "hopes to one day be the grandma in charge."
+      },
+      {
+        "start": 197.866,
+        "end": 200.8,
+        "text": "in the future whoever makes money"
+      },
+      {
+        "start": 200.9,
+        "end": 204.333,
+        "text": "and  is the most capable will manage the household affairs."
+      },
+      {
+        "start": 204.533,
+        "end": 209.0,
+        "text": "So i'm really looking forward to becoming the woman leader of this family"
+      },
+      {
+        "start": 209.0,
+        "end": 211.6,
+        "text": "There aren't very many cultures like this one."
+      },
+      {
+        "start": 211.766,
+        "end": 217.833,
+        "text": "Anthropologist Tammy Blumenfield has been traveling here to study the Mosuo for nearly 20 years"
+      },
+      {
+        "start": 217.866,
+        "end": 220.266,
+        "text": "How would you describe what exists here?"
+      },
+      {
+        "start": 220.4,
+        "end": 225.666,
+        "text": "it's a matrilineal society, your father doesn't really matter as much in a matrilineal society."
+      },
+      {
+        "start": 225.766,
+        "end": 230.533,
+        "text": "Your mother is the one who counts in terms of your family membership ."
+      },
+      {
+        "start": 230.533,
+        "end": 236.5,
+        "text": "Here ,brothers and sisters live their entire lives in their mother's home where they were born and raised,"
+      },
+      {
+        "start": 236.5,
+        "end": 241.0,
+        "text": "and only the children of the women are part of this extended family."
+      },
+      {
+        "start": 241.033,
+        "end": 242.466,
+        "text": "Always the children of the women ? Right!"
+      },
+      {
+        "start": 242.5,
+        "end": 243.6,
+        "text": "staying in the home, right!"
+      },
+      {
+        "start": 243.6,
+        "end": 246.966,
+        "text": "the men would be having children with other people somewhere else ，"
+      },
+      {
+        "start": 246.966,
+        "end": 249.133,
+        "text": "and those children would stay over there"
+      },
+      {
+        "start": 249.133,
+        "end": 250.233,
+        "text": "So ,in my family"
+      },
+      {
+        "start": 250.433,
+        "end": 253.633,
+        "text": "I would live with my mother and i would live with"
+      },
+      {
+        "start": 253.633,
+        "end": 256.833,
+        "text": "my brother and my sister and my sister's kids ,right?"
+      },
+      {
+        "start": 256.866,
+        "end": 258.133,
+        "text": "and my kids? Right!"
+      },
+      {
+        "start": 258.333,
+        "end": 260.966,
+        "text": "There wouldn't be so much distinction of this is your child and"
+      },
+      {
+        "start": 260.966,
+        "end": 263.6,
+        "text": "that's your sister's child, they're all taking care of each other"
+      },
+      {
+        "start": 263.633,
+        "end": 267.333,
+        "text": "Including the brothers who help care for their sister's kids."
+      },
+      {
+        "start": 267.333,
+        "end": 271.033,
+        "text": "The uncles have responsibility for the children .Exactly!"
+      },
+      {
+        "start": 271.333,
+        "end": 276.3,
+        "text": "We couldn't help but notice what's missing from mosuo homes? Husbands!"
+      },
+      {
+        "start": 276.3,
+        "end": 281.266,
+        "text": "The kind of marriage we have in the U.S doesn't exist here traditionally"
+      },
+      {
+        "start": 281.4,
+        "end": 284.1,
+        "text": "but they do have relationships"
+      },
+      {
+        "start": 284.133,
+        "end": 285.033,
+        "text": "so how do they"
+      },
+      {
+        "start": 285.033,
+        "end": 287.233,
+        "text": "then sort of accommodate"
+      },
+      {
+        "start": 287.5,
+        "end": 290.666,
+        "text": "the human need you know for interaction ，right？"
+      },
+      {
+        "start": 290.9,
+        "end": 293.1,
+        "text": "they call it the\" Walking Marriage\""
+      },
+      {
+        "start": 293.1,
+        "end": 298.266,
+        "text": "A walking marriage, when a mosuo girl comes of age， she gets her own bedroom"
+      },
+      {
+        "start": 298.266,
+        "end": 301.4,
+        "text": "overlooking the courtyard with its own separate entryway"
+      },
+      {
+        "start": 301.4,
+        "end": 305.833,
+        "text": "a man can visit but only if she invites him"
+      },
+      {
+        "start": 305.866,
+        "end": 308.133,
+        "text": "The man comes overnight"
+      },
+      {
+        "start": 308.133,
+        "end": 310.3,
+        "text": "spends a night with her is her lover"
+      },
+      {
+        "start": 310.466,
+        "end": 313.633,
+        "text": "and he might do that for the rest of his life you know"
+      },
+      {
+        "start": 313.633,
+        "end": 315.466,
+        "text": "like with this single woman."
+      },
+      {
+        "start": 315.566,
+        "end": 318.7,
+        "text": "Or he might do it once ？Once or never again."
+      },
+      {
+        "start": 318.833,
+        "end": 324.366,
+        "text": "But then he has his own female bloodline family to return to in the morning"
+      },
+      {
+        "start": 324.4,
+        "end": 325.733,
+        "text": "He goes on to his mom？yeah"
+      },
+      {
+        "start": 325.733,
+        "end": 326.633,
+        "text": "and his grandma"
+      },
+      {
+        "start": 326.633,
+        "end": 329.4,
+        "text": "and you got a room up on the second floor here, right?"
+      },
+      {
+        "start": 329.466,
+        "end": 330.533,
+        "text": "yes right here"
+      },
+      {
+        "start": 330.933,
+        "end": 336.5,
+        "text": "ZhuoMa has been in a walking marriage with the father of her daughter for nearly six years"
+      },
+      {
+        "start": 336.866,
+        "end": 339.6,
+        "text": "two people are together because they like each other"
+      },
+      {
+        "start": 339.6,
+        "end": 340.4,
+        "text": "and if you no longer"
+      },
+      {
+        "start": 340.4,
+        "end": 342.166,
+        "text": "have feelings for that person"
+      },
+      {
+        "start": 342.2,
+        "end": 344.133,
+        "text": "then you break up without question"
+      },
+      {
+        "start": 344.166,
+        "end": 345.666,
+        "text": "it's a natural separation"
+      },
+      {
+        "start": 345.666,
+        "end": 347.733,
+        "text": "It sounds like women here have a lot of freedom"
+      },
+      {
+        "start": 348.0,
+        "end": 350.533,
+        "text": "yes, you have a choice who you like"
+      },
+      {
+        "start": 350.866,
+        "end": 355.266,
+        "text": "We asked a guy named Gaxia about how a man gets a woman's invite ？"
+      },
+      {
+        "start": 355.4,
+        "end": 359.066,
+        "text": "Now people can chat through a messaging app called Wechat"
+      },
+      {
+        "start": 359.233,
+        "end": 362.033,
+        "text": "but before it was during dances at night"
+      },
+      {
+        "start": 362.066,
+        "end": 365.5,
+        "text": "if i liked her i'd tickle her palm three times and if she liked me too"
+      },
+      {
+        "start": 365.6,
+        "end": 367.733,
+        "text": "she'd also tickle my palm three times"
+      },
+      {
+        "start": 367.733,
+        "end": 370.0,
+        "text": "okay,like this :one, two ,three."
+      },
+      {
+        "start": 370.133,
+        "end": 373.966,
+        "text": "How many times do you think you had a walking marriage？"
+      },
+      {
+        "start": 374.133,
+        "end": 375.033,
+        "text": "too many"
+      },
+      {
+        "start": 376.033,
+        "end": 378.033,
+        "text": "too many to count ,okay!"
+      },
+      {
+        "start": 378.133,
+        "end": 379.233,
+        "text": "can't remember"
+      },
+      {
+        "start": 379.466,
+        "end": 385.233,
+        "text": "So then we wondered is this kingdom of women  a society of free love and promiscuity?"
+      },
+      {
+        "start": 385.233,
+        "end": 387.766,
+        "text": "It doesn't mean that ,not at all。"
+      },
+      {
+        "start": 387.866,
+        "end": 392.766,
+        "text": "Blumenfeld says the vast majority of Mosuo couples these days are monogamous"
+      },
+      {
+        "start": 392.866,
+        "end": 394.633,
+        "text": "They just live apart。"
+      },
+      {
+        "start": 394.733,
+        "end": 397.166,
+        "text": "But tell me what about love ?"
+      },
+      {
+        "start": 397.166,
+        "end": 400.266,
+        "text": "And getting married ?and forming a household?"
+      },
+      {
+        "start": 400.333,
+        "end": 403.533,
+        "text": "so the thing is they actually say it's better,"
+      },
+      {
+        "start": 403.533,
+        "end": 406.733,
+        "text": "it's a better system for love, because in the United States"
+      },
+      {
+        "start": 406.733,
+        "end": 411.5,
+        "text": "we combine everything ,and then you have the household together ,bills to pay,"
+      },
+      {
+        "start": 411.566,
+        "end": 415.8,
+        "text": "if you separate all the pressures that we have in terms of taking care of a family,"
+      },
+      {
+        "start": 416.033,
+        "end": 418.0,
+        "text": "then it's just love"
+      },
+      {
+        "start": 418.5,
+        "end": 421.633,
+        "text": "At daybreak on Lugu lake ,we met up with ErCheMu ,"
+      },
+      {
+        "start": 421.633,
+        "end": 424.233,
+        "text": "who takes tourists out on rowboats"
+      },
+      {
+        "start": 424.266,
+        "end": 428.3,
+        "text": "She's been in the same walking marriage for more than 30 years,"
+      },
+      {
+        "start": 428.5,
+        "end": 433.366,
+        "text": "The best part about a walking marriage is that i can be with my sisters"
+      },
+      {
+        "start": 434.066,
+        "end": 436.833,
+        "text": "we don't have in law problems no arguments"
+      },
+      {
+        "start": 437.8,
+        "end": 440.166,
+        "text": "it turns upside down,"
+      },
+      {
+        "start": 440.166,
+        "end": 440.8,
+        "text": "it does,"
+      },
+      {
+        "start": 440.9,
+        "end": 444.466,
+        "text": "everything that we Americans and most societies do"
+      },
+      {
+        "start": 444.533,
+        "end": 448.4,
+        "text": "And they will tell you since we don't have marriage ,we don't have divorce"
+      },
+      {
+        "start": 450.166,
+        "end": 453.7,
+        "text": "because everybody belongs to this big happy the extended family.YES!"
+      },
+      {
+        "start": 453.766,
+        "end": 455.5,
+        "text": "Do fathers visit?"
+      },
+      {
+        "start": 455.733,
+        "end": 457.1,
+        "text": "yes, if they choose to"
+      },
+      {
+        "start": 457.4,
+        "end": 460.166,
+        "text": "but they don't have to? they don't have to!"
+      },
+      {
+        "start": 460.166,
+        "end": 462.233,
+        "text": "We met up again with Er Che Mu"
+      },
+      {
+        "start": 462.5,
+        "end": 464.466,
+        "text": "who popped open beers all night"
+      },
+      {
+        "start": 464.466,
+        "end": 470.033,
+        "text": "while wearing her finest traditional dress along with Wai Hong and some girlfriends"
+      },
+      {
+        "start": 470.033,
+        "end": 474.133,
+        "text": "We talked about our kids and home life ,but as the night went on"
+      },
+      {
+        "start": 474.366,
+        "end": 476.366,
+        "text": "i feel like we should talk about men"
+      },
+      {
+        "start": 476.533,
+        "end": 479.133,
+        "text": "which led to plenty of jokes about men"
+      },
+      {
+        "start": 481.433,
+        "end": 485.533,
+        "text": "she just said the men work really hard at night"
+      },
+      {
+        "start": 486.2,
+        "end": 488.166,
+        "text": "but outside this tiny corner of the world，"
+      },
+      {
+        "start": 488.2,
+        "end": 492.433,
+        "text": "the problems confronting women today are no laughing matter."
+      },
+      {
+        "start": 492.6,
+        "end": 495.6,
+        "text": "People in this society think it's really weird when they hear"
+      },
+      {
+        "start": 495.6,
+        "end": 497.566,
+        "text": "some of the issues facing women in other societies"
+      },
+      {
+        "start": 497.866,
+        "end": 499.933,
+        "text": "domestic violence and rape"
+      },
+      {
+        "start": 499.933,
+        "end": 501.766,
+        "text": "and everything like that .They don't understand it?"
+      },
+      {
+        "start": 501.833,
+        "end": 503.1,
+        "text": "they don't understand it,"
+      },
+      {
+        "start": 503.1,
+        "end": 507.366,
+        "text": "Researchers would come here and ask like:\" Have you ever heard of this ?\"\"Does this happen in your society?\""
+      },
+      {
+        "start": 507.7,
+        "end": 509.9,
+        "text": "And they just think the question is disgusting"
+      },
+      {
+        "start": 509.966,
+        "end": 517.833,
+        "text": "Even the mosuo language shows how profoundly different a society can be when men don't have power over women"
+      },
+      {
+        "start": 518.1,
+        "end": 519.633,
+        "text": "There's no word for rape,"
+      },
+      {
+        "start": 519.7,
+        "end": 521.866,
+        "text": "it's just a concept that doesn't exist here"
+      },
+      {
+        "start": 521.866,
+        "end": 529.8,
+        "text": "We've heard that there are concepts that we have in the west ,violence toward women that you don't even have a word for ?"
+      },
+      {
+        "start": 529.933,
+        "end": 531.7,
+        "text": "No,no!  Here we value women"
+      },
+      {
+        "start": 532.033,
+        "end": 533.1,
+        "text": "not just your own mother"
+      },
+      {
+        "start": 533.1,
+        "end": 536.166,
+        "text": "but all women,"
+      },
+      {
+        "start": 536.166,
+        "end": 539.233,
+        "text": "so not only do women pass along the family name and all their property"
+      },
+      {
+        "start": 539.266,
+        "end": 542.266,
+        "text": "but women are worshipped here literally"
+      },
+      {
+        "start": 542.266,
+        "end": 546.533,
+        "text": "there's a female goddess named GeMu， i'm hiking up to her shrine"
+      },
+      {
+        "start": 546.533,
+        "end": 551.866,
+        "text": "in their local religion ，she's the most revered among all their gods and goddesses"
+      },
+      {
+        "start": 551.933,
+        "end": 555.766,
+        "text": "and worshipped precisely for her female spirit，"
+      },
+      {
+        "start": 555.766,
+        "end": 559.6,
+        "text": "they hold a huge festival every year in her honor"
+      },
+      {
+        "start": 559.6,
+        "end": 562.766,
+        "text": "but just how long will that tradition last ？"
+      },
+      {
+        "start": 562.866,
+        "end": 568.066,
+        "text": "Increasingly tourism is changing this once isolated society"
+      },
+      {
+        "start": 568.1,
+        "end": 569.7,
+        "text": "There are busloads now"
+      },
+      {
+        "start": 569.7,
+        "end": 572.033,
+        "text": "They come and they bring the outside world in"
+      },
+      {
+        "start": 572.2,
+        "end": 576.6,
+        "text": "the cell phones,the selfies ,social media， it's all here now"
+      },
+      {
+        "start": 576.6,
+        "end": 581.1,
+        "text": "and with young mosuo seeing how the outside world pairs off,"
+      },
+      {
+        "start": 581.166,
+        "end": 584.8,
+        "text": "many couples in the younger generation are getting married"
+      },
+      {
+        "start": 585.1,
+        "end": 587.866,
+        "text": "I don't know i think it's cool of something,"
+      },
+      {
+        "start": 587.933,
+        "end": 589.5,
+        "text": "it's trendy?is trendy !"
+      },
+      {
+        "start": 589.533,
+        "end": 592.666,
+        "text": "As more and more people are choosing to have wedding ceremonies"
+      },
+      {
+        "start": 592.9,
+        "end": 596.133,
+        "text": "and then they're inviting all the village to come to  their wedding"
+      },
+      {
+        "start": 596.166,
+        "end": 598.033,
+        "text": "then the other families think ,oh well,"
+      },
+      {
+        "start": 598.033,
+        "end": 601.2,
+        "text": "we want our child to have a wedding ceremony too"
+      },
+      {
+        "start": 601.2,
+        "end": 604.366,
+        "text": "Blumenfield says mosuo culture is still unique"
+      },
+      {
+        "start": 604.4,
+        "end": 606.0,
+        "text": "even with the changes"
+      },
+      {
+        "start": 606.0,
+        "end": 607.6,
+        "text": "And there's great hope"
+      },
+      {
+        "start": 607.6,
+        "end": 615.933,
+        "text": "that this ancient kingdom of women and its progressive ideals will survive in a modern world."
+      },
+      {
+        "start": 615.966,
+        "end": 619.666,
+        "text": "If the mosuo idea dies off"
+      },
+      {
+        "start": 620.466,
+        "end": 624.133,
+        "text": "then we would have lost a very precious thing in humanity i think"
+      },
+      {
+        "start": 625.6,
+        "end": 627.766,
+        "text": "for womanhood"
+      }
+    ],
+    "FR": [
+      {
+        "start": 7.833,
+        "end": 11.466,
+        "text": "Nous avons parcouru plus de onze mille kilomètres jusqu’au sud-ouest de la Chine."
+      },
+      {
+        "start": 11.533,
+        "end": 17.433,
+        "text": "Trente-six heures et quatre correspondances pour rejoindre ce lac magnifique."
+      },
+      {
+        "start": 17.433,
+        "end": 23.466,
+        "text": "Le lac Lugu scintille sous les montagnes embrumées."
+      },
+      {
+        "start": 23.466,
+        "end": 27.0,
+        "text": "Mais nous ne sommes pas venus seulement admirer le paysage."
+      },
+      {
+        "start": 27.1,
+        "end": 34.166,
+        "text": "Nous explorons un coin de Chine appelé le Royaume des femmes."
+      },
+      {
+        "start": 36.866,
+        "end": 42.633,
+        "text": "Il abrite les Mosuo, une communauté minoritaire d’environ quarante mille personnes."
+      },
+      {
+        "start": 42.633,
+        "end": 45.333,
+        "text": "Pendant des siècles, ces montagnes brumeuses"
+      },
+      {
+        "start": 45.466,
+        "end": 50.033,
+        "text": "ont caché ce monde et un mode de vie qui pourrait profiter à tous."
+      },
+      {
+        "start": 50.033,
+        "end": 53.3,
+        "text": "Mais la région devient plus accessible,"
+      },
+      {
+        "start": 53.3,
+        "end": 57.966,
+        "text": "et le monde moderne menace cette vie singulière."
+      },
+      {
+        "start": 58.2,
+        "end": 61.5,
+        "text": "Je suis tombée par hasard sur cette utopie féminine."
+      },
+      {
+        "start": 61.5,
+        "end": 63.966,
+        "text": "Une utopie ? C’est un mot fort !"
+      },
+      {
+        "start": 64.233,
+        "end": 70.5,
+        "text": "Tout repose sur la place éminente des femmes."
+      },
+      {
+        "start": 70.633,
+        "end": 73.366,
+        "text": "Il nous fallait une guide pour comprendre"
+      },
+      {
+        "start": 73.533,
+        "end": 77.666,
+        "text": "cette société si différente. Nous avons rencontré Choo WaiHong,"
+      },
+      {
+        "start": 77.833,
+        "end": 80.6,
+        "text": "auteure du Royaume des femmes."
+      },
+      {
+        "start": 80.833,
+        "end": 83.666,
+        "text": "Ancienne avocate d’affaires à Singapour et Los Angeles,"
+      },
+      {
+        "start": 83.666,
+        "end": 86.9,
+        "text": "elle en avait assez d’un milieu professionnel dominé par les hommes."
+      },
+      {
+        "start": 86.9,
+        "end": 91.233,
+        "text": "Une visite dix ans plus tôt a changé sa vie."
+      },
+      {
+        "start": 91.333,
+        "end": 94.3,
+        "text": "Diriez-vous que cet endroit diffère"
+      },
+      {
+        "start": 94.3,
+        "end": 95.6,
+        "text": "de la plupart des lieux sur Terre ?"
+      },
+      {
+        "start": 95.6,
+        "end": 100.666,
+        "text": "Oui. Les femmes y ont un statut supérieur aux hommes."
+      },
+      {
+        "start": 100.666,
+        "end": 102.466,
+        "text": "On entend les jeunes femmes dire,"
+      },
+      {
+        "start": 102.8,
+        "end": 107.533,
+        "text": "Dès la naissance, on se sent vraiment précieuse."
+      },
+      {
+        "start": 107.533,
+        "end": 109.866,
+        "text": "Au début, nous n’étions pas convaincus."
+      },
+      {
+        "start": 110.0,
+        "end": 111.5,
+        "text": "Nous voyions des femmes mosuo accomplir"
+      },
+      {
+        "start": 111.5,
+        "end": 115.166,
+        "text": "les tâches courantes dans de nombreux pays moins développés,"
+      },
+      {
+        "start": 115.166,
+        "end": 118.833,
+        "text": "tisser, cuisiner ou récolter."
+      },
+      {
+        "start": 118.933,
+        "end": 123.533,
+        "text": "Nous avons compris la différence"
+      },
+      {
+        "start": 123.633,
+        "end": 129.4,
+        "text": "en entrant dans une maison et en voyant leur autorité."
+      },
+      {
+        "start": 129.466,
+        "end": 133.333,
+        "text": "La maison mosuo typique a un portail orné. À l’intérieur,"
+      },
+      {
+        "start": 133.333,
+        "end": 137.2,
+        "text": "une grande cour rassemble les pièces de toute la famille."
+      },
+      {
+        "start": 137.366,
+        "end": 141.866,
+        "text": "Les chambres la bordent et du maïs sèche pour nourrir les cochons."
+      },
+      {
+        "start": 141.866,
+        "end": 146.366,
+        "text": "Nous rendons visite aux quatre générations de la famille d’Aru."
+      },
+      {
+        "start": 146.8,
+        "end": 150.233,
+        "text": "Vous êtes la grand-mère ? Et vous, la fille aînée ?"
+      },
+      {
+        "start": 150.233,
+        "end": 153.666,
+        "text": "Vous êtes la cadette ? Et vous, sa fille ?"
+      },
+      {
+        "start": 153.933,
+        "end": 155.9,
+        "text": "Oui, une seule famille."
+      },
+      {
+        "start": 156.233,
+        "end": 160.7,
+        "text": "La filiation passe par votre grand-mère ? Oui."
+      },
+      {
+        "start": 160.7,
+        "end": 163.533,
+        "text": "La grand-mère dirige la maisonnée."
+      },
+      {
+        "start": 163.833,
+        "end": 166.8,
+        "text": "Le feu du foyer dans sa pièce ne s’éteint jamais."
+      },
+      {
+        "start": 166.8,
+        "end": 170.433,
+        "text": "Chacun contribue aux ressources familiales,"
+      },
+      {
+        "start": 170.5,
+        "end": 173.766,
+        "text": "gérées par la grand-mère."
+      },
+      {
+        "start": 173.766,
+        "end": 179.3,
+        "text": "Ailleurs en Chine, les biens passent du père au fils. Pas ici ? Exactement."
+      },
+      {
+        "start": 179.3,
+        "end": 182.1,
+        "text": "Ici, ils se transmettent par les mères."
+      },
+      {
+        "start": 182.333,
+        "end": 185.933,
+        "text": "Les hommes suivent l’organisation de la famille élargie."
+      },
+      {
+        "start": 185.933,
+        "end": 189.033,
+        "text": "Votre grand-mère et vos"
+      },
+      {
+        "start": 189.033,
+        "end": 191.9,
+        "text": "sœurs ont un peu plus d’importance que vous."
+      },
+      {
+        "start": 191.9,
+        "end": 194.9,
+        "text": "La fille de Zhuoma est la quatrième génération"
+      },
+      {
+        "start": 194.933,
+        "end": 197.833,
+        "text": "et espère diriger un jour la maisonnée."
+      },
+      {
+        "start": 197.866,
+        "end": 200.8,
+        "text": "À l’avenir, celle qui gagne le plus"
+      },
+      {
+        "start": 200.9,
+        "end": 204.333,
+        "text": "et sait le mieux gérer la maison en prendra la tête."
+      },
+      {
+        "start": 204.533,
+        "end": 209.0,
+        "text": "J’ai hâte de pouvoir diriger cette famille."
+      },
+      {
+        "start": 209.0,
+        "end": 211.6,
+        "text": "Peu de cultures fonctionnent ainsi."
+      },
+      {
+        "start": 211.766,
+        "end": 217.833,
+        "text": "L’anthropologue Tami Blumenfield étudie les Mosuo depuis près de vingt ans."
+      },
+      {
+        "start": 217.866,
+        "end": 220.266,
+        "text": "Comment décririez-vous cette société ?"
+      },
+      {
+        "start": 220.4,
+        "end": 225.666,
+        "text": "Elle est matrilinéaire. Le père ne détermine pas l’appartenance familiale."
+      },
+      {
+        "start": 225.766,
+        "end": 230.533,
+        "text": "L’appartenance passe par la mère. L’essentiel est de savoir qui est votre mère."
+      },
+      {
+        "start": 230.533,
+        "end": 236.5,
+        "text": "Frères et sœurs vivent toute leur vie dans la maison maternelle où ils ont grandi."
+      },
+      {
+        "start": 236.5,
+        "end": 241.0,
+        "text": "Seuls les enfants nés des femmes de la famille appartiennent à cette maisonnée."
+      },
+      {
+        "start": 241.033,
+        "end": 242.466,
+        "text": "Seulement les enfants des femmes de la famille ? Exactement."
+      },
+      {
+        "start": 242.5,
+        "end": 243.6,
+        "text": "Ce sont eux que la maisonnée élève. Exactement."
+      },
+      {
+        "start": 243.6,
+        "end": 246.966,
+        "text": "Les enfants engendrés par les hommes de cette famille ne sont pas élevés ici."
+      },
+      {
+        "start": 246.966,
+        "end": 249.133,
+        "text": "Ils grandissent dans la famille de leur mère."
+      },
+      {
+        "start": 249.133,
+        "end": 250.233,
+        "text": "Donc, chez moi,"
+      },
+      {
+        "start": 250.433,
+        "end": 253.633,
+        "text": "je vivrais avec ma mère,"
+      },
+      {
+        "start": 253.633,
+        "end": 256.833,
+        "text": "mes frères et sœurs et les enfants de mes sœurs ?"
+      },
+      {
+        "start": 256.866,
+        "end": 258.133,
+        "text": "Ainsi que mes propres enfants ? Oui."
+      },
+      {
+        "start": 258.333,
+        "end": 260.966,
+        "text": "On ne distingue pas nettement vos enfants"
+      },
+      {
+        "start": 260.966,
+        "end": 263.6,
+        "text": "de ceux de votre sœur. Tous prennent soin les uns des autres."
+      },
+      {
+        "start": 263.633,
+        "end": 267.333,
+        "text": "Les frères aident à élever les enfants de leurs sœurs."
+      },
+      {
+        "start": 267.333,
+        "end": 271.033,
+        "text": "Les oncles maternels en ont la responsabilité. Exactement."
+      },
+      {
+        "start": 271.333,
+        "end": 276.3,
+        "text": "Un personnage semble absent de la maison mosuo. Le mari !"
+      },
+      {
+        "start": 276.3,
+        "end": 281.266,
+        "text": "Le mariage tel que nous le connaissons aux États-Unis n’existe pas ici."
+      },
+      {
+        "start": 281.4,
+        "end": 284.1,
+        "text": "Mais les gens ont bien des relations amoureuses."
+      },
+      {
+        "start": 284.133,
+        "end": 285.033,
+        "text": "Comment font-ils alors"
+      },
+      {
+        "start": 285.033,
+        "end": 287.233,
+        "text": "pour répondre"
+      },
+      {
+        "start": 287.5,
+        "end": 290.666,
+        "text": "au besoin humain de relations avec l’autre sexe ?"
+      },
+      {
+        "start": 290.9,
+        "end": 293.1,
+        "text": "Ils appellent cela le mariage ambulant."
+      },
+      {
+        "start": 293.1,
+        "end": 298.266,
+        "text": "La femme mosuo adulte dispose alors de sa propre chambre,"
+      },
+      {
+        "start": 298.266,
+        "end": 301.4,
+        "text": "avec une entrée indépendante donnant sur la cour."
+      },
+      {
+        "start": 301.4,
+        "end": 305.833,
+        "text": "Un homme peut venir la voir, uniquement si elle l’invite."
+      },
+      {
+        "start": 305.866,
+        "end": 308.133,
+        "text": "Il vient la nuit,"
+      },
+      {
+        "start": 308.133,
+        "end": 310.3,
+        "text": "en tant qu’amant."
+      },
+      {
+        "start": 310.466,
+        "end": 313.633,
+        "text": "Il peut passer toute sa vie"
+      },
+      {
+        "start": 313.633,
+        "end": 315.466,
+        "text": "à rendre visite à cette seule femme."
+      },
+      {
+        "start": 315.566,
+        "end": 318.7,
+        "text": "Ou ne venir qu’une fois ? Une visite ou toute une vie."
+      },
+      {
+        "start": 318.833,
+        "end": 324.366,
+        "text": "Mais le matin, il rentre dans sa famille maternelle."
+      },
+      {
+        "start": 324.4,
+        "end": 325.733,
+        "text": "Chez sa mère ? Oui."
+      },
+      {
+        "start": 325.733,
+        "end": 326.633,
+        "text": "Et sa grand-mère."
+      },
+      {
+        "start": 326.633,
+        "end": 329.4,
+        "text": "Vous avez une chambre à l’étage ?"
+      },
+      {
+        "start": 329.466,
+        "end": 330.533,
+        "text": "Oui, juste ici."
+      },
+      {
+        "start": 330.933,
+        "end": 336.5,
+        "text": "Zhuoma entretient cette relation avec le père de sa fille depuis presque six ans."
+      },
+      {
+        "start": 336.866,
+        "end": 339.6,
+        "text": "On reste ensemble parce qu’on s’aime bien."
+      },
+      {
+        "start": 339.6,
+        "end": 340.4,
+        "text": "Si l’on n’éprouve plus"
+      },
+      {
+        "start": 340.4,
+        "end": 342.166,
+        "text": "de sentiments pour l’autre,"
+      },
+      {
+        "start": 342.2,
+        "end": 344.133,
+        "text": "on se sépare simplement."
+      },
+      {
+        "start": 344.166,
+        "end": 345.666,
+        "text": "C’est une fin naturelle."
+      },
+      {
+        "start": 345.666,
+        "end": 347.733,
+        "text": "Les femmes semblent avoir beaucoup de liberté."
+      },
+      {
+        "start": 348.0,
+        "end": 350.533,
+        "text": "Oui, on choisit la personne qui nous plaît."
+      },
+      {
+        "start": 350.866,
+        "end": 355.266,
+        "text": "Nous demandons à Jiaxia comment un homme obtient une invitation."
+      },
+      {
+        "start": 355.4,
+        "end": 359.066,
+        "text": "Aujourd’hui, on peut échanger sur WeChat."
+      },
+      {
+        "start": 359.233,
+        "end": 362.033,
+        "text": "Avant, on se rencontrait aux danses du soir."
+      },
+      {
+        "start": 362.066,
+        "end": 365.5,
+        "text": "Si elle me plaît, je gratte trois fois sa paume. Si c’est réciproque,"
+      },
+      {
+        "start": 365.6,
+        "end": 367.733,
+        "text": "elle gratte la mienne trois fois."
+      },
+      {
+        "start": 367.733,
+        "end": 370.0,
+        "text": "Comme ceci. Un, deux, trois."
+      },
+      {
+        "start": 370.133,
+        "end": 373.966,
+        "text": "Combien de relations de ce type avez-vous eues ?"
+      },
+      {
+        "start": 374.133,
+        "end": 375.033,
+        "text": "Beaucoup trop."
+      },
+      {
+        "start": 376.033,
+        "end": 378.033,
+        "text": "Impossible à compter !"
+      },
+      {
+        "start": 378.133,
+        "end": 379.233,
+        "text": "Je ne m’en souviens plus."
+      },
+      {
+        "start": 379.466,
+        "end": 385.233,
+        "text": "Ce royaume serait-il donc une société d’amour libre et de promiscuité ?"
+      },
+      {
+        "start": 385.233,
+        "end": 387.766,
+        "text": "Ce n’est pas ce que cela signifie. Pas du tout."
+      },
+      {
+        "start": 387.866,
+        "end": 392.766,
+        "text": "Selon Blumenfield, la plupart des couples mosuo sont aujourd’hui monogames."
+      },
+      {
+        "start": 392.866,
+        "end": 394.633,
+        "text": "Ils vivent simplement dans des maisons séparées."
+      },
+      {
+        "start": 394.733,
+        "end": 397.166,
+        "text": "Mais qu’en est-il de l’amour ?"
+      },
+      {
+        "start": 397.166,
+        "end": 400.266,
+        "text": "Du mariage ? De la famille ?"
+      },
+      {
+        "start": 400.333,
+        "end": 403.533,
+        "text": "Ils disent en fait que c’est mieux,"
+      },
+      {
+        "start": 403.533,
+        "end": 406.733,
+        "text": "un meilleur système pour l’amour. Aux États-Unis,"
+      },
+      {
+        "start": 406.733,
+        "end": 411.5,
+        "text": "on associe tout, on réunit les foyers et on paie les factures."
+      },
+      {
+        "start": 411.566,
+        "end": 415.8,
+        "text": "Si l’on sépare la relation des pressions familiales,"
+      },
+      {
+        "start": 416.033,
+        "end": 418.0,
+        "text": "il ne reste que l’amour."
+      },
+      {
+        "start": 418.5,
+        "end": 421.633,
+        "text": "À l’aube, sur le lac Lugu, nous rencontrons Erchemu,"
+      },
+      {
+        "start": 421.633,
+        "end": 424.233,
+        "text": "qui emmène les touristes dans des barques traditionnelles en bois."
+      },
+      {
+        "start": 424.266,
+        "end": 428.3,
+        "text": "Elle vit un mariage ambulant depuis trente ans."
+      },
+      {
+        "start": 428.5,
+        "end": 433.366,
+        "text": "Le meilleur, c’est de pouvoir vivre avec mes sœurs."
+      },
+      {
+        "start": 434.066,
+        "end": 436.833,
+        "text": "Nous n’avons pas de problèmes avec la belle-famille, pas de disputes."
+      },
+      {
+        "start": 437.8,
+        "end": 440.166,
+        "text": "Cela renverse complètement les habitudes,"
+      },
+      {
+        "start": 440.166,
+        "end": 440.8,
+        "text": "vraiment,"
+      },
+      {
+        "start": 440.9,
+        "end": 444.466,
+        "text": "par rapport aux États-Unis et à la plupart des sociétés."
+      },
+      {
+        "start": 444.533,
+        "end": 448.4,
+        "text": "Ils disent que, sans mariage, il n’y a pas de divorce."
+      },
+      {
+        "start": 448.4,
+        "end": 449.866,
+        "text": "Nous n’avons pas d’orphelins,"
+      },
+      {
+        "start": 450.166,
+        "end": 453.7,
+        "text": "car chacun appartient à cette grande famille heureuse. Oui."
+      },
+      {
+        "start": 453.766,
+        "end": 455.5,
+        "text": "Les pères rendent-ils visite aux enfants ?"
+      },
+      {
+        "start": 455.733,
+        "end": 457.1,
+        "text": "Oui, s’ils le souhaitent."
+      },
+      {
+        "start": 457.4,
+        "end": 460.166,
+        "text": "Mais ce n’est pas obligatoire ? Non."
+      },
+      {
+        "start": 460.166,
+        "end": 462.233,
+        "text": "Nous retrouvons Erchemu,"
+      },
+      {
+        "start": 462.5,
+        "end": 464.466,
+        "text": "qui ouvre des bières au fil de la soirée,"
+      },
+      {
+        "start": 464.466,
+        "end": 470.033,
+        "text": "dans sa plus belle tenue traditionnelle, avec WaiHong et des amies."
+      },
+      {
+        "start": 470.033,
+        "end": 474.133,
+        "text": "Nous parlons des enfants et de la famille. La soirée avance,"
+      },
+      {
+        "start": 474.366,
+        "end": 476.366,
+        "text": "et je propose de parler des hommes."
+      },
+      {
+        "start": 476.533,
+        "end": 479.133,
+        "text": "Cela suscite beaucoup de plaisanteries."
+      },
+      {
+        "start": 481.433,
+        "end": 485.533,
+        "text": "Elle dit que les hommes travaillent vraiment dur la nuit."
+      },
+      {
+        "start": 486.2,
+        "end": 488.166,
+        "text": "Mais hors de ce petit coin du monde,"
+      },
+      {
+        "start": 488.2,
+        "end": 492.433,
+        "text": "les problèmes actuels des femmes sont moins drôles."
+      },
+      {
+        "start": 492.6,
+        "end": 495.6,
+        "text": "Les habitants trouvent étrange d’entendre parler"
+      },
+      {
+        "start": 495.6,
+        "end": 497.566,
+        "text": "des problèmes vécus par des femmes ailleurs,"
+      },
+      {
+        "start": 497.866,
+        "end": 499.933,
+        "text": "violences conjugales, viols,"
+      },
+      {
+        "start": 499.933,
+        "end": 501.766,
+        "text": "ce genre de choses. Ils ne comprennent pas ?"
+      },
+      {
+        "start": 501.833,
+        "end": 503.1,
+        "text": "Ils ne comprennent pas."
+      },
+      {
+        "start": 503.1,
+        "end": 507.366,
+        "text": "Des chercheurs leur demandent s’ils en ont entendu parler et si cela arrive ici."
+      },
+      {
+        "start": 507.7,
+        "end": 509.9,
+        "text": "La question les trouble."
+      },
+      {
+        "start": 509.966,
+        "end": 517.833,
+        "text": "Même la langue mosuo montre combien la société peut différer quand les hommes n’ont pas de pouvoir sur les femmes."
+      },
+      {
+        "start": 518.1,
+        "end": 519.633,
+        "text": "Il n’y a pas de mot pour le viol,"
+      },
+      {
+        "start": 519.7,
+        "end": 521.866,
+        "text": "un concept présenté comme absent ici."
+      },
+      {
+        "start": 521.866,
+        "end": 529.8,
+        "text": "Nous entendons parler de violences envers les femmes en Occident. Vous n’avez même pas de mot pour cela ?"
+      },
+      {
+        "start": 529.933,
+        "end": 531.7,
+        "text": "Non. Ici, les femmes sont estimées."
+      },
+      {
+        "start": 532.033,
+        "end": 533.1,
+        "text": "Pas seulement votre propre mère,"
+      },
+      {
+        "start": 533.1,
+        "end": 536.166,
+        "text": "mais toutes les femmes."
+      },
+      {
+        "start": 536.166,
+        "end": 539.233,
+        "text": "Elles transmettent la lignée et héritent des biens,"
+      },
+      {
+        "start": 539.266,
+        "end": 542.266,
+        "text": "et sont aussi vénérées."
+      },
+      {
+        "start": 542.266,
+        "end": 546.533,
+        "text": "Une déesse s’appelle Gemu. Je vais à son sanctuaire."
+      },
+      {
+        "start": 546.533,
+        "end": 551.866,
+        "text": "C’est la divinité la plus respectée de la religion locale."
+      },
+      {
+        "start": 551.933,
+        "end": 555.766,
+        "text": "Son esprit féminin est célébré,"
+      },
+      {
+        "start": 555.766,
+        "end": 559.6,
+        "text": "lors d’une grande fête annuelle."
+      },
+      {
+        "start": 559.6,
+        "end": 562.766,
+        "text": "Mais combien de temps cette tradition durera-t-elle ?"
+      },
+      {
+        "start": 562.866,
+        "end": 568.066,
+        "text": "Le tourisme transforme cette société autrefois isolée."
+      },
+      {
+        "start": 568.1,
+        "end": 569.7,
+        "text": "Les autocars sont désormais nombreux,"
+      },
+      {
+        "start": 569.7,
+        "end": 572.033,
+        "text": "amenant le monde extérieur."
+      },
+      {
+        "start": 572.2,
+        "end": 576.6,
+        "text": "Téléphones, selfies et réseaux sociaux sont partout."
+      },
+      {
+        "start": 576.6,
+        "end": 581.1,
+        "text": "Les jeunes Mosuo découvrent les mariages d’ailleurs."
+      },
+      {
+        "start": 581.166,
+        "end": 584.8,
+        "text": "Beaucoup de jeunes couples se marient désormais."
+      },
+      {
+        "start": 585.1,
+        "end": 587.866,
+        "text": "Ils trouvent peut-être cela cool,"
+      },
+      {
+        "start": 587.933,
+        "end": 589.5,
+        "text": "à la mode ? À la mode !"
+      },
+      {
+        "start": 589.533,
+        "end": 592.666,
+        "text": "Quand de plus en plus de gens organisent une noce,"
+      },
+      {
+        "start": 592.9,
+        "end": 596.133,
+        "text": "ils invitent tout le village."
+      },
+      {
+        "start": 596.166,
+        "end": 598.033,
+        "text": "D’autres familles se disent alors,"
+      },
+      {
+        "start": 598.033,
+        "end": 601.2,
+        "text": "nous aussi, nous voulons une noce pour nos enfants."
+      },
+      {
+        "start": 601.2,
+        "end": 604.366,
+        "text": "Selon Blumenfield, la culture mosuo reste unique,"
+      },
+      {
+        "start": 604.4,
+        "end": 606.0,
+        "text": "malgré ses changements."
+      },
+      {
+        "start": 606.0,
+        "end": 607.6,
+        "text": "Il reste de bonnes raisons d’espérer"
+      },
+      {
+        "start": 607.6,
+        "end": 615.933,
+        "text": "que cet ancien Royaume des femmes et ses idées progressistes sur le genre et la famille subsistent dans le monde moderne."
+      },
+      {
+        "start": 615.966,
+        "end": 619.666,
+        "text": "Si les idées centrales de la vie mosuo disparaissent,"
+      },
+      {
+        "start": 620.466,
+        "end": 624.133,
+        "text": "nous perdons quelque chose de précieux pour l’humanité,"
+      },
+      {
+        "start": 625.6,
+        "end": 627.766,
+        "text": "pour les femmes."
+      }
+    ],
+    "UR": [
+      {
+        "start": 7.833,
+        "end": 11.466,
+        "text": "ہم سات ہزار میل سے زیادہ سفر کر کے جنوب مغربی چین آئے۔"
+      },
+      {
+        "start": 11.533,
+        "end": 17.433,
+        "text": "چھتیس گھنٹے اور چار فضائی رابطوں کے بعد اس خوبصورت جھیل پر پہنچے۔"
+      },
+      {
+        "start": 17.433,
+        "end": 23.466,
+        "text": "لوگو جھیل دھندلی پہاڑیوں کے نیچے چمکتی ہے۔"
+      },
+      {
+        "start": 23.466,
+        "end": 27.0,
+        "text": "مگر ہم صرف منظر دیکھنے نہیں آئے۔"
+      },
+      {
+        "start": 27.1,
+        "end": 34.166,
+        "text": "ہم چین کا وہ گوشہ دیکھنے آئے جسے عورتوں کی سلطنت کہتے ہیں۔"
+      },
+      {
+        "start": 36.866,
+        "end": 42.633,
+        "text": "یہ تقریباً چالیس ہزار موسوو لوگوں کا علاقہ ہے۔"
+      },
+      {
+        "start": 42.633,
+        "end": 45.333,
+        "text": "صدیوں سے دھند بھری پہاڑیوں نے،"
+      },
+      {
+        "start": 45.466,
+        "end": 50.033,
+        "text": "اس دنیا اور اس طرزِ زندگی کو چھپائے رکھا جو سب کے لیے مفید ہو سکتا ہے۔"
+      },
+      {
+        "start": 50.033,
+        "end": 53.3,
+        "text": "لیکن اب یہاں پہنچنا آسان ہو رہا ہے،"
+      },
+      {
+        "start": 53.3,
+        "end": 57.966,
+        "text": "اور جدید دنیا ان کے منفرد طرزِ زندگی کو بدل رہی ہے۔"
+      },
+      {
+        "start": 58.2,
+        "end": 61.5,
+        "text": "اتفاقاً مجھے یہ نسوانی مثالی دنیا ملی۔"
+      },
+      {
+        "start": 61.5,
+        "end": 63.966,
+        "text": "مثالی دنیا؟ یہ بہت بڑا لفظ ہے!"
+      },
+      {
+        "start": 64.233,
+        "end": 70.5,
+        "text": "یہ سب عورتوں کے معزز مقام کے گرد ہے۔"
+      },
+      {
+        "start": 70.633,
+        "end": 73.366,
+        "text": "ہمیں سمجھنے کے لیے رہنما چاہیے تھی،"
+      },
+      {
+        "start": 73.533,
+        "end": 77.666,
+        "text": "یہ معاشرہ ہم سے بہت مختلف ہے، اس لیے چو وائی ہونگ سے ملے،"
+      },
+      {
+        "start": 77.833,
+        "end": 80.6,
+        "text": "جو عورتوں کی سلطنت کی مصنفہ ہیں۔"
+      },
+      {
+        "start": 80.833,
+        "end": 83.666,
+        "text": "وہ سنگاپور اور لاس اینجلس میں کمپنیوں کی وکیل رہ چکی تھیں،"
+      },
+      {
+        "start": 83.666,
+        "end": 86.9,
+        "text": "اور مردوں کے غلبے والے کام سے تنگ تھیں۔"
+      },
+      {
+        "start": 86.9,
+        "end": 91.233,
+        "text": "دس سال پہلے یہاں آنے سے زندگی بدل گئی۔"
+      },
+      {
+        "start": 91.333,
+        "end": 94.3,
+        "text": "کیا آپ کہیں گی یہ جگہ مختلف ہے،"
+      },
+      {
+        "start": 94.3,
+        "end": 95.6,
+        "text": "دنیا کی زیادہ تر جگہوں سے؟"
+      },
+      {
+        "start": 95.6,
+        "end": 100.666,
+        "text": "ہاں، عورتوں کا مرتبہ مردوں سے بلند ہے۔"
+      },
+      {
+        "start": 100.666,
+        "end": 102.466,
+        "text": "نوجوان عورتیں کہتی ہیں،"
+      },
+      {
+        "start": 102.8,
+        "end": 107.533,
+        "text": "پیدائش ہی سے خود کو قیمتی محسوس کرتے ہیں۔"
+      },
+      {
+        "start": 107.533,
+        "end": 109.866,
+        "text": "شروع میں ہمیں یقین نہیں آیا۔"
+      },
+      {
+        "start": 110.0,
+        "end": 111.5,
+        "text": "جب ہم نے موسوو عورتوں کو دیکھا،"
+      },
+      {
+        "start": 111.5,
+        "end": 115.166,
+        "text": "وہی کام کرتے جو کئی کم ترقی یافتہ ملکوں میں ہوتے ہیں،"
+      },
+      {
+        "start": 115.166,
+        "end": 118.833,
+        "text": "بُنائی، کھانا پکانا یا کھیت کاٹنا۔"
+      },
+      {
+        "start": 118.933,
+        "end": 123.533,
+        "text": "فرق تب سمجھ میں آیا،"
+      },
+      {
+        "start": 123.633,
+        "end": 129.4,
+        "text": "جب موسوو گھر میں عورتوں کا اختیار دیکھا۔"
+      },
+      {
+        "start": 129.466,
+        "end": 133.333,
+        "text": "عام موسوو گھر کا دروازہ آرائشی ہے۔ اندر،"
+      },
+      {
+        "start": 133.333,
+        "end": 137.2,
+        "text": "بڑا صحن ہے جس کے گرد سب رہتے ہیں۔"
+      },
+      {
+        "start": 137.366,
+        "end": 141.866,
+        "text": "اطراف میں کمرے، اور سوروں کے لیے خشک ہوتی مکئی ہے۔"
+      },
+      {
+        "start": 141.866,
+        "end": 146.366,
+        "text": "ہم آرو کے خاندان کی چار نسلوں سے ملنے آئے ہیں۔"
+      },
+      {
+        "start": 146.8,
+        "end": 150.233,
+        "text": "آپ نانی ہیں؟ اور آپ بڑی بیٹی؟"
+      },
+      {
+        "start": 150.233,
+        "end": 153.666,
+        "text": "آپ چھوٹی بیٹی؟ اور آپ ان کی بیٹی؟"
+      },
+      {
+        "start": 153.933,
+        "end": 155.9,
+        "text": "جی، ایک خاندان۔"
+      },
+      {
+        "start": 156.233,
+        "end": 160.7,
+        "text": "نسب نانی کے ذریعے چلتا ہے؟ جی۔"
+      },
+      {
+        "start": 160.7,
+        "end": 163.533,
+        "text": "یہاں نانی گھر کی سربراہ ہیں۔"
+      },
+      {
+        "start": 163.833,
+        "end": 166.8,
+        "text": "ان کے کمرے کے چولھے کی آگ کبھی نہیں بجھتی۔"
+      },
+      {
+        "start": 166.8,
+        "end": 170.433,
+        "text": "ہر فرد گھر کو پیسہ دیتا ہے،"
+      },
+      {
+        "start": 170.5,
+        "end": 173.766,
+        "text": "اور نانی مالی انتظام سنبھالتی ہیں۔"
+      },
+      {
+        "start": 173.766,
+        "end": 179.3,
+        "text": "چین میں دوسری جگہ جائیداد باپ سے بیٹے کو جاتی ہے، یہاں نہیں؟ جی۔"
+      },
+      {
+        "start": 179.3,
+        "end": 182.1,
+        "text": "یہاں ماؤں کے ذریعے منتقل ہوتی ہے۔"
+      },
+      {
+        "start": 182.333,
+        "end": 185.933,
+        "text": "مرد بڑے خاندان کے انتظام کی پیروی کرتے ہیں۔"
+      },
+      {
+        "start": 185.933,
+        "end": 189.033,
+        "text": "آپ کی نانی اور آپ کی،"
+      },
+      {
+        "start": 189.033,
+        "end": 191.9,
+        "text": "بہنوں کا مقام آپ سے کچھ بڑھ کر ہے۔"
+      },
+      {
+        "start": 191.9,
+        "end": 194.9,
+        "text": "ژوما کی بیٹی چوتھی نسل ہے،"
+      },
+      {
+        "start": 194.933,
+        "end": 197.833,
+        "text": "اور ایک دن گھر کی سربراہ بننا چاہتی ہے۔"
+      },
+      {
+        "start": 197.866,
+        "end": 200.8,
+        "text": "آئندہ جو عورت زیادہ کمائے،"
+      },
+      {
+        "start": 200.9,
+        "end": 204.333,
+        "text": "اور گھر چلانے میں زیادہ اہل ہو، وہ سربراہ ہوگی۔"
+      },
+      {
+        "start": 204.533,
+        "end": 209.0,
+        "text": "میں اس خاندان کی سربراہ بننے کی منتظر ہوں۔"
+      },
+      {
+        "start": 209.0,
+        "end": 211.6,
+        "text": "ایسی ثقافتیں کم ہیں۔"
+      },
+      {
+        "start": 211.766,
+        "end": 217.833,
+        "text": "بشریات کی ماہر ٹامی بلومین فیلڈ تقریباً بیس سال سے موسوو پر تحقیق کرتی ہیں۔"
+      },
+      {
+        "start": 217.866,
+        "end": 220.266,
+        "text": "آپ اس معاشرے کو کیسے بیان کریں گی؟"
+      },
+      {
+        "start": 220.4,
+        "end": 225.666,
+        "text": "یہ مادری نسب کا نظام ہے۔ خاندان کی رکنیت باپ سے طے نہیں ہوتی۔"
+      },
+      {
+        "start": 225.766,
+        "end": 230.533,
+        "text": "تعلق ماں کے ذریعے ہے، اہم یہ ہے کہ آپ کی ماں کون ہے۔"
+      },
+      {
+        "start": 230.533,
+        "end": 236.5,
+        "text": "بہن بھائی ساری زندگی اسی مادری گھر میں رہتے ہیں جہاں پلے بڑھے۔"
+      },
+      {
+        "start": 236.5,
+        "end": 241.0,
+        "text": "گھر کی عورتوں کے بچے ہی اس بڑے خاندان کا حصہ ہوتے ہیں۔"
+      },
+      {
+        "start": 241.033,
+        "end": 242.466,
+        "text": "صرف خاندان کی عورتوں کے بچے؟ بالکل۔"
+      },
+      {
+        "start": 242.5,
+        "end": 243.6,
+        "text": "یہی بچے اس گھر میں پلتے ہیں۔ جی۔"
+      },
+      {
+        "start": 243.6,
+        "end": 246.966,
+        "text": "اس خاندان کے مردوں کے بچے یہاں نہیں پلتے۔"
+      },
+      {
+        "start": 246.966,
+        "end": 249.133,
+        "text": "وہ اپنی ماؤں کے گھر میں بڑے ہوتے ہیں۔"
+      },
+      {
+        "start": 249.133,
+        "end": 250.233,
+        "text": "تو میرے گھر میں،"
+      },
+      {
+        "start": 250.433,
+        "end": 253.633,
+        "text": "میں اپنی ماں کے ساتھ،"
+      },
+      {
+        "start": 253.633,
+        "end": 256.833,
+        "text": "بہن بھائی اور بہنوں کے بچوں کے ساتھ رہوں گی، درست؟"
+      },
+      {
+        "start": 256.866,
+        "end": 258.133,
+        "text": "اور اپنے بچوں کے ساتھ بھی؟ جی۔"
+      },
+      {
+        "start": 258.333,
+        "end": 260.966,
+        "text": "یہ واضح تقسیم نہیں کہ یہ تمہارے بچے ہیں،"
+      },
+      {
+        "start": 260.966,
+        "end": 263.6,
+        "text": "اور وہ بہن کے۔ سب ایک دوسرے کا خیال رکھتے ہیں۔"
+      },
+      {
+        "start": 263.633,
+        "end": 267.333,
+        "text": "عورتوں کے بھائی بھی بہنوں کے بچوں کی پرورش میں مدد کرتے ہیں۔"
+      },
+      {
+        "start": 267.333,
+        "end": 271.033,
+        "text": "ماموں ان بچوں کے ذمہ دار ہوتے ہیں۔ بالکل۔"
+      },
+      {
+        "start": 271.333,
+        "end": 276.3,
+        "text": "موسوو گھر میں کوئی کردار غائب لگتا ہے۔ شوہر!"
+      },
+      {
+        "start": 276.3,
+        "end": 281.266,
+        "text": "امریکہ والا روایتی شادی کا طریقہ یہاں نہیں۔"
+      },
+      {
+        "start": 281.4,
+        "end": 284.1,
+        "text": "لیکن لوگوں کے رومانوی تعلقات تو ہیں۔"
+      },
+      {
+        "start": 284.133,
+        "end": 285.033,
+        "text": "وہ کیسے،"
+      },
+      {
+        "start": 285.033,
+        "end": 287.233,
+        "text": "پورا کرتے ہیں،"
+      },
+      {
+        "start": 287.5,
+        "end": 290.666,
+        "text": "مخالف جنس سے تعلق کی انسانی خواہش؟"
+      },
+      {
+        "start": 290.9,
+        "end": 293.1,
+        "text": "وہ اسے واکنگ میرج کہتے ہیں۔"
+      },
+      {
+        "start": 293.1,
+        "end": 298.266,
+        "text": "اس نظام میں بالغ موسوو عورت کا اپنا کمرہ ہوتا ہے،"
+      },
+      {
+        "start": 298.266,
+        "end": 301.4,
+        "text": "صحن کی طرف کھلنے والے الگ دروازے کے ساتھ۔"
+      },
+      {
+        "start": 301.4,
+        "end": 305.833,
+        "text": "مرد ملنے آ سکتا ہے، مگر عورت کی دعوت پر۔"
+      },
+      {
+        "start": 305.866,
+        "end": 308.133,
+        "text": "وہ رات کو آتا ہے،"
+      },
+      {
+        "start": 308.133,
+        "end": 310.3,
+        "text": "اس کے محبوب کے طور پر۔"
+      },
+      {
+        "start": 310.466,
+        "end": 313.633,
+        "text": "ممکن ہے پوری زندگی،"
+      },
+      {
+        "start": 313.633,
+        "end": 315.466,
+        "text": "صرف اسی عورت کے پاس آتا رہے۔"
+      },
+      {
+        "start": 315.566,
+        "end": 318.7,
+        "text": "یا صرف ایک بار آئے؟ ایک بار یا ساری زندگی۔"
+      },
+      {
+        "start": 318.833,
+        "end": 324.366,
+        "text": "مگر صبح اپنے مادری گھر لوٹتا ہے۔"
+      },
+      {
+        "start": 324.4,
+        "end": 325.733,
+        "text": "اپنی ماں کے پاس؟ جی۔"
+      },
+      {
+        "start": 325.733,
+        "end": 326.633,
+        "text": "اور نانی کے پاس۔"
+      },
+      {
+        "start": 326.633,
+        "end": 329.4,
+        "text": "آپ کا کمرہ اوپر ہے؟"
+      },
+      {
+        "start": 329.466,
+        "end": 330.533,
+        "text": "جی، یہیں۔"
+      },
+      {
+        "start": 330.933,
+        "end": 336.5,
+        "text": "ژوما تقریباً چھ سال سے اپنی بیٹی کے والد کے ساتھ اس تعلق میں ہے۔"
+      },
+      {
+        "start": 336.866,
+        "end": 339.6,
+        "text": "دو لوگ ساتھ ہیں کیونکہ ایک دوسرے کو پسند کرتے ہیں۔"
+      },
+      {
+        "start": 339.6,
+        "end": 340.4,
+        "text": "اگر آپ کو مزید،"
+      },
+      {
+        "start": 340.4,
+        "end": 342.166,
+        "text": "اس شخص کے لیے احساس نہ رہے،"
+      },
+      {
+        "start": 342.2,
+        "end": 344.133,
+        "text": "تو سیدھے الگ ہو جاتے ہیں۔"
+      },
+      {
+        "start": 344.166,
+        "end": 345.666,
+        "text": "یہ فطری جدائی ہے۔"
+      },
+      {
+        "start": 345.666,
+        "end": 347.733,
+        "text": "یہاں عورتوں کو خاصی آزادی لگتی ہے۔"
+      },
+      {
+        "start": 348.0,
+        "end": 350.533,
+        "text": "جی، اپنی پسند کا ساتھی چن سکتی ہیں۔"
+      },
+      {
+        "start": 350.866,
+        "end": 355.266,
+        "text": "ہم جیاشیا سے پوچھتے ہیں کہ مرد کو عورت کی دعوت کیسے ملتی ہے۔"
+      },
+      {
+        "start": 355.4,
+        "end": 359.066,
+        "text": "اب وی چیٹ پر بات ہو سکتی ہے۔"
+      },
+      {
+        "start": 359.233,
+        "end": 362.033,
+        "text": "پہلے رات کی رقص کی محفلوں میں ملتے تھے۔"
+      },
+      {
+        "start": 362.066,
+        "end": 365.5,
+        "text": "وہ پسند آئے تو اس کی ہتھیلی تین بار کھرچتا ہوں۔ اسے بھی میں پسند ہوں تو،"
+      },
+      {
+        "start": 365.6,
+        "end": 367.733,
+        "text": "وہ میری ہتھیلی تین بار کھرچتی ہے۔"
+      },
+      {
+        "start": 367.733,
+        "end": 370.0,
+        "text": "یوں، ایک، دو، تین۔"
+      },
+      {
+        "start": 370.133,
+        "end": 373.966,
+        "text": "آپ کے ایسے کتنے تعلقات رہے ہیں؟"
+      },
+      {
+        "start": 374.133,
+        "end": 375.033,
+        "text": "بہت زیادہ۔"
+      },
+      {
+        "start": 376.033,
+        "end": 378.033,
+        "text": "گن نہیں سکتا!"
+      },
+      {
+        "start": 378.133,
+        "end": 379.233,
+        "text": "یاد نہیں۔"
+      },
+      {
+        "start": 379.466,
+        "end": 385.233,
+        "text": "تو کیا یہ عورتوں کی سلطنت آزاد محبت اور کثرتِ تعلقات کا معاشرہ ہے؟"
+      },
+      {
+        "start": 385.233,
+        "end": 387.766,
+        "text": "اس کا یہ مطلب نہیں۔ بالکل نہیں۔"
+      },
+      {
+        "start": 387.866,
+        "end": 392.766,
+        "text": "بلومین فیلڈ کے مطابق آج اکثر موسوو جوڑے ایک ہی ساتھی سے تعلق رکھتے ہیں۔"
+      },
+      {
+        "start": 392.866,
+        "end": 394.633,
+        "text": "بس الگ گھروں میں رہتے ہیں۔"
+      },
+      {
+        "start": 394.733,
+        "end": 397.166,
+        "text": "لیکن محبت کے بارے میں بتائیں۔"
+      },
+      {
+        "start": 397.166,
+        "end": 400.266,
+        "text": "شادی؟ خاندان بنانا؟"
+      },
+      {
+        "start": 400.333,
+        "end": 403.533,
+        "text": "وہ کہتے ہیں کہ دراصل یہ بہتر ہے،"
+      },
+      {
+        "start": 403.533,
+        "end": 406.733,
+        "text": "محبت کا بہتر طریقہ۔ امریکہ میں،"
+      },
+      {
+        "start": 406.733,
+        "end": 411.5,
+        "text": "ہم سب کچھ جوڑ دیتے، گھر ملاتے اور بل ادا کرتے ہیں۔"
+      },
+      {
+        "start": 411.566,
+        "end": 415.8,
+        "text": "اگر رشتے کو ان خاندانی دباؤ سے الگ رکھیں،"
+      },
+      {
+        "start": 416.033,
+        "end": 418.0,
+        "text": "تو صرف محبت باقی رہتی ہے۔"
+      },
+      {
+        "start": 418.5,
+        "end": 421.633,
+        "text": "صبح لوگو جھیل پر ہم ایرچیمو سے ملتے ہیں،"
+      },
+      {
+        "start": 421.633,
+        "end": 424.233,
+        "text": "جو سیاحوں کو روایتی لکڑی کی کشتی میں گھماتی ہیں۔"
+      },
+      {
+        "start": 424.266,
+        "end": 428.3,
+        "text": "تیس سال سے ان کا واکنگ میرج کا تعلق ہے۔"
+      },
+      {
+        "start": 428.5,
+        "end": 433.366,
+        "text": "سب سے اچھی بات اپنی بہنوں کے ساتھ رہنا ہے۔"
+      },
+      {
+        "start": 434.066,
+        "end": 436.833,
+        "text": "ہمارے ہاں سسرالی رشتوں کے مسائل یا جھگڑے نہیں ہوتے۔"
+      },
+      {
+        "start": 437.8,
+        "end": 440.166,
+        "text": "یہ سب کچھ الٹ دیتا ہے،"
+      },
+      {
+        "start": 440.166,
+        "end": 440.8,
+        "text": "واقعی،"
+      },
+      {
+        "start": 440.9,
+        "end": 444.466,
+        "text": "ہم امریکیوں اور اکثر معاشروں کے طریقے کے مقابلے میں۔"
+      },
+      {
+        "start": 444.533,
+        "end": 448.4,
+        "text": "وہ کہتے ہیں، شادی ہی نہیں تو طلاق بھی نہیں۔"
+      },
+      {
+        "start": 448.4,
+        "end": 449.866,
+        "text": "ہمارے ہاں یتیم نہیں،"
+      },
+      {
+        "start": 450.166,
+        "end": 453.7,
+        "text": "کیونکہ سب اس بڑے خوش خاندان کا حصہ ہیں۔ جی۔"
+      },
+      {
+        "start": 453.766,
+        "end": 455.5,
+        "text": "کیا والد ملنے آتے ہیں؟"
+      },
+      {
+        "start": 455.733,
+        "end": 457.1,
+        "text": "جی، اگر چاہیں۔"
+      },
+      {
+        "start": 457.4,
+        "end": 460.166,
+        "text": "مگر لازم نہیں؟ نہیں، لازم نہیں۔"
+      },
+      {
+        "start": 460.166,
+        "end": 462.233,
+        "text": "ہم ایرچیمو سے دوبارہ ملتے ہیں،"
+      },
+      {
+        "start": 462.5,
+        "end": 464.466,
+        "text": "شام بھر بیئر کھولتے ہوئے،"
+      },
+      {
+        "start": 464.466,
+        "end": 470.033,
+        "text": "اپنے بہترین روایتی لباس میں، وائی ہونگ اور چند سہیلیوں کے ساتھ۔"
+      },
+      {
+        "start": 470.033,
+        "end": 474.133,
+        "text": "بچوں اور گھر کی بات کرتے ہیں۔ شام بڑھتی ہے،"
+      },
+      {
+        "start": 474.366,
+        "end": 476.366,
+        "text": "تو میں کہتی ہوں مردوں کی بات کریں۔"
+      },
+      {
+        "start": 476.533,
+        "end": 479.133,
+        "text": "اس سے مردوں پر بہت لطیفے شروع ہوتے ہیں۔"
+      },
+      {
+        "start": 481.433,
+        "end": 485.533,
+        "text": "وہ کہتی ہیں مرد رات کو واقعی بہت محنت کرتے ہیں۔"
+      },
+      {
+        "start": 486.2,
+        "end": 488.166,
+        "text": "مگر اس چھوٹے گوشے سے باہر،"
+      },
+      {
+        "start": 488.2,
+        "end": 492.433,
+        "text": "آج عورتوں کے مسائل اتنے ہنسی کے نہیں۔"
+      },
+      {
+        "start": 492.6,
+        "end": 495.6,
+        "text": "یہاں کے لوگوں کو عجیب لگتا ہے،"
+      },
+      {
+        "start": 495.6,
+        "end": 497.566,
+        "text": "دوسرے معاشروں کی عورتوں کے مسائل سن کر،"
+      },
+      {
+        "start": 497.866,
+        "end": 499.933,
+        "text": "گھریلو تشدد اور جنسی زیادتی،"
+      },
+      {
+        "start": 499.933,
+        "end": 501.766,
+        "text": "ایسی باتیں۔ وہ نہیں سمجھتے؟"
+      },
+      {
+        "start": 501.833,
+        "end": 503.1,
+        "text": "نہیں سمجھتے۔"
+      },
+      {
+        "start": 503.1,
+        "end": 507.366,
+        "text": "محقق پوچھتے ہیں کہ ایسا سنا ہے یا یہاں ہوتا ہے؟"
+      },
+      {
+        "start": 507.7,
+        "end": 509.9,
+        "text": "انہیں سوال پریشان کن لگتا ہے۔"
+      },
+      {
+        "start": 509.966,
+        "end": 517.833,
+        "text": "موسوو زبان بھی دکھاتی ہے کہ مردوں کا عورتوں پر اقتدار نہ ہو تو معاشرہ کتنا مختلف ہو سکتا ہے۔"
+      },
+      {
+        "start": 518.1,
+        "end": 519.633,
+        "text": "جنسی زیادتی کے لیے کوئی لفظ نہیں،"
+      },
+      {
+        "start": 519.7,
+        "end": 521.866,
+        "text": "ایسا تصور جسے یہاں غیر موجود بتایا جاتا ہے۔"
+      },
+      {
+        "start": 521.866,
+        "end": 529.8,
+        "text": "مغرب میں عورتوں پر تشدد سنتے ہیں۔ کیا آپ کے پاس اس کا لفظ بھی نہیں؟"
+      },
+      {
+        "start": 529.933,
+        "end": 531.7,
+        "text": "نہیں۔ یہاں عورتوں کی قدر ہے۔"
+      },
+      {
+        "start": 532.033,
+        "end": 533.1,
+        "text": "صرف اپنی ماں نہیں،"
+      },
+      {
+        "start": 533.1,
+        "end": 536.166,
+        "text": "بلکہ تمام عورتوں کی۔"
+      },
+      {
+        "start": 536.166,
+        "end": 539.233,
+        "text": "عورتیں خاندان کا نسب اور جائیداد آگے بڑھاتی ہیں،"
+      },
+      {
+        "start": 539.266,
+        "end": 542.266,
+        "text": "اور ان کی تعظیم بھی ہوتی ہے۔"
+      },
+      {
+        "start": 542.266,
+        "end": 546.533,
+        "text": "گیمو نام کی دیوی ہے۔ میں اس کی عبادت گاہ جا رہی ہوں۔"
+      },
+      {
+        "start": 546.533,
+        "end": 551.866,
+        "text": "مقامی مذہب میں وہ سب سے محترم دیوی ہے۔"
+      },
+      {
+        "start": 551.933,
+        "end": 555.766,
+        "text": "اس کی نسوانی روح کی تعظیم ہوتی ہے،"
+      },
+      {
+        "start": 555.766,
+        "end": 559.6,
+        "text": "اور سالانہ بڑا تہوار مناتے ہیں۔"
+      },
+      {
+        "start": 559.6,
+        "end": 562.766,
+        "text": "مگر یہ روایت کب تک رہے گی؟"
+      },
+      {
+        "start": 562.866,
+        "end": 568.066,
+        "text": "سیاحت اس کبھی الگ تھلگ معاشرے کو بدل رہی ہے۔"
+      },
+      {
+        "start": 568.1,
+        "end": 569.7,
+        "text": "اب بہت سی بسیں ہیں،"
+      },
+      {
+        "start": 569.7,
+        "end": 572.033,
+        "text": "جو باہر کی دنیا ساتھ لاتی ہیں۔"
+      },
+      {
+        "start": 572.2,
+        "end": 576.6,
+        "text": "فون، سیلفیاں اور سماجی میڈیا ہر طرف ہیں۔"
+      },
+      {
+        "start": 576.6,
+        "end": 581.1,
+        "text": "نوجوان موسوو دیکھتے ہیں باہر شادیاں کیسے ہوتی ہیں۔"
+      },
+      {
+        "start": 581.166,
+        "end": 584.8,
+        "text": "بہت سے نوجوان جوڑے شادی کرنے لگے ہیں۔"
+      },
+      {
+        "start": 585.1,
+        "end": 587.866,
+        "text": "شاید انہیں یہ اچھا لگتا ہے،"
+      },
+      {
+        "start": 587.933,
+        "end": 589.5,
+        "text": "فیشن ہے؟ ہاں، فیشن!"
+      },
+      {
+        "start": 589.533,
+        "end": 592.666,
+        "text": "زیادہ لوگ شادی کی تقریب کرتے ہیں،"
+      },
+      {
+        "start": 592.9,
+        "end": 596.133,
+        "text": "تو پورے گاؤں کو بلاتے ہیں۔"
+      },
+      {
+        "start": 596.166,
+        "end": 598.033,
+        "text": "پھر دوسرے خاندان سوچتے ہیں،"
+      },
+      {
+        "start": 598.033,
+        "end": 601.2,
+        "text": "ہمارے بچوں کی تقریب بھی ہو۔"
+      },
+      {
+        "start": 601.2,
+        "end": 604.366,
+        "text": "بلومین فیلڈ کے مطابق موسوو ثقافت اب بھی منفرد ہے،"
+      },
+      {
+        "start": 604.4,
+        "end": 606.0,
+        "text": "تبدیلی کے باوجود۔"
+      },
+      {
+        "start": 606.0,
+        "end": 607.6,
+        "text": "اب بھی خاصی امید ہے،"
+      },
+      {
+        "start": 607.6,
+        "end": 615.933,
+        "text": "کہ عورتوں کی یہ قدیم سلطنت اور جنس و خاندان کے بارے میں اس کے ترقی پسند تصورات جدید دنیا میں باقی رہیں گے۔"
+      },
+      {
+        "start": 615.966,
+        "end": 619.666,
+        "text": "اگر موسوو زندگی کے مرکزی تصورات مٹ گئے،"
+      },
+      {
+        "start": 620.466,
+        "end": 624.133,
+        "text": "تو انسانیت کی بہت قیمتی چیز کھو دیں گے،"
+      },
+      {
+        "start": 625.6,
+        "end": 627.766,
+        "text": "عورتوں کے لیے۔"
+      }
+    ]
+  }
+}
