@@ -54,6 +54,7 @@
   };
 
   function translate(element) {
+    if(element.closest(".topbar"))return;
     if (element.closest(protectedText)) return;
     const direct = [...element.childNodes].filter(node => node.nodeType === Node.TEXT_NODE && node.textContent.trim());
     for (const node of direct) {

@@ -1,0 +1,11 @@
+.chapter5-caption-toolbar{display:flex;justify-content:flex-end;align-items:center;flex:0 0 auto;min-width:0;max-width:100%;gap:4px;margin:2px 0 4px;font:500 12px/1.2 Arial,sans-serif!important;color:#153758}
+.chapter5-caption-toolbar label{display:flex;align-items:center;min-width:0;gap:4px;white-space:nowrap}
+.chapter5-caption-toolbar select.c5-captions{width:130px;max-width:100%;height:26px;min-height:0;min-width:0;margin:0;padding:3px 6px!important;color:#153758;background:#f1f7ff;border:1px solid #90adca;border-radius:7px;font:500 12px/1.2 Arial,sans-serif!important}
+.chapter5-caption-toolbar option{background:#fff;color:#153758}
+.chapter5-caption-status{font:11px/1.3 Arial,sans-serif!important;color:#9f1239}
+.chapter5-caption-status[hidden]{display:none!important}
+video[data-caption-json]::cue{background:rgba(0,0,0,.8);color:#fff}
+@media(max-width:600px){.chapter5-caption-toolbar select.c5-captions{width:116px;height:24px;font-size:11px!important}}
+
+/* Keep subtitle controls compact under the chapter-wide 1.15 zoom. */
+.slide:not([data-slide="29"]) .chapter5-caption-toolbar{zoom:.8695652174}

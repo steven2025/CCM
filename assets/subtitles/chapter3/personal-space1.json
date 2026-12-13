@@ -826,12 +826,12 @@
       {
         "startMs": 75000,
         "endMs": 77266,
-        "text": "德国人对相关距离界限通常更严格"
+        "text": "德国人通常更严格地界定"
       },
       {
         "startMs": 77266,
         "endMs": 80733,
-        "text": "在美国，哪些距离会被视为侵入私人空间"
+        "text": "哪些距离构成侵扰。在美国，"
       },
       {
         "startMs": 81200,
@@ -1103,12 +1103,32 @@
     ]
   },
   "reviewStatus": {
-    "en": "source",
-    "zh": "draft-translation",
+    "en": "source-preserved",
+    "zh": "llm-reviewed-against-source-text",
     "th": "llm-reviewed-against-source-text",
     "fr": "llm-reviewed-against-source-text",
     "id": "llm-reviewed-against-source-text",
     "lo": "llm-reviewed-against-source-text",
     "ur": "llm-reviewed-against-source-text"
+  },
+  "translationStatus": "text-review-complete-audio-not-rechecked",
+  "menuAudit": {
+    "date": "2026-12-13",
+    "audioListening": false,
+    "sourceTimingPreserved": true,
+    "corrections": [
+      {
+        "language": "zh",
+        "cue": 8,
+        "before": "德国人对相关距离界限通常更严格",
+        "after": "德国人通常更严格地界定"
+      },
+      {
+        "language": "zh",
+        "cue": 9,
+        "before": "在美国，哪些距离会被视为侵入私人空间",
+        "after": "哪些距离构成侵扰。在美国，"
+      }
+    ]
   }
 }

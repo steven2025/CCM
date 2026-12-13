@@ -1,7 +1,7 @@
 {
   "videoId": "gesture",
   "source": "chapter3/SRT/手势-CN.srt",
-  "translationStatus": "draft-review-needed",
+  "translationStatus": "text-review-complete-audio-not-rechecked",
   "tracks": {
     "zh": [
       {
@@ -2392,6 +2392,14 @@
     "th": "llm-reviewed-against-source-text",
     "id": "llm-reviewed-against-source-text",
     "lo": "llm-reviewed-against-source-text",
-    "ur": "llm-reviewed-against-source-text"
+    "ur": "llm-reviewed-against-source-text",
+    "en": "source-preserved",
+    "zh": "source-preserved"
+  },
+  "menuAudit": {
+    "date": "2026-12-13",
+    "audioListening": false,
+    "sourceTimingPreserved": true,
+    "corrections": []
   }
 }

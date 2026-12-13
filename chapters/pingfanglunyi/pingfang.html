@@ -2158,12 +2158,13 @@ function attachTimedSubtitles(audio, bar, cues, signal) {
     if (signal.aborted) return;
     const now = audio.currentTime;
     const cue = cues.find(([start, end]) => start <= now && now < end);
-    const language = sceneLanguage.value;
+    const language = window.CCMCaseCaptionLanguage || 'none';
     if (cue === lastCue && language === lastLanguage) return;
     lastCue = cue;
     lastLanguage = language;
-    bar.hidden = !cue;
+    bar.hidden = !cue || language === 'none';
     en.textContent = cue?.[2] ?? '';
+    translation.hidden = language === 'en';
     setTranslatedLine(translation, cue?.[3 + caseLanguages.indexOf(language)] ?? '', language);
   }
   function tick() {
@@ -2262,5 +2263,6 @@ function playSegments(segments, done, first=0) {
 }
 </script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+<script>(()=>{const script=document.createElement("script");script.src=new URL("../../assets/chapter3-case-captions.js?v=20261214-single",location.href).href;document.head.append(script);})();</script>
 </body>
 </html>

@@ -11,7 +11,17 @@
       "UR": "اردو"
     },
     "sourceFile": "23-吕宾-EN.srt",
-    "translationStatus": "Draft translations aligned to EN cue times. Audio and language review pending."
+    "translationStatus": "Text review recorded; audio uncertainties retained in review checklist.",
+    "previousTranslationStatus": "Draft translations aligned to EN cue times. Audio and language review pending.",
+    "reviewAudit": {
+      "date": "2026-12-13",
+      "englishChineseTextChecked": true,
+      "otherLanguages": "Prior model text review checked against local review record; translations retained.",
+      "record": "第四五章字幕审校与回听清单.md",
+      "audioListening": false,
+      "timestampsChanged": false,
+      "sourceSrtChanged": false
+    }
   },
   "subtitles": {
     "EN": [

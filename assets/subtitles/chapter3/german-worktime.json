@@ -858,12 +858,19 @@
     ]
   },
   "reviewStatus": {
-    "zh": "source",
-    "en": "draft-translation",
+    "zh": "source-preserved",
+    "en": "llm-reviewed-against-source-text",
     "th": "llm-reviewed-against-source-text",
     "fr": "llm-reviewed-against-source-text",
     "id": "llm-reviewed-against-source-text",
     "lo": "llm-reviewed-against-source-text",
     "ur": "llm-reviewed-against-source-text"
+  },
+  "translationStatus": "text-review-complete-audio-not-rechecked",
+  "menuAudit": {
+    "date": "2026-12-13",
+    "audioListening": false,
+    "sourceTimingPreserved": true,
+    "corrections": []
   }
 }

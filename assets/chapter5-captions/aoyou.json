@@ -16,10 +16,20 @@
       "LAO",
       "TH"
     ],
-    "translationStatus": "Draft translations. Audio review pending.",
+    "translationStatus": "Text review recorded; original audio uncertainties retained in the review checklist.",
     "reviewCues": [
       16
-    ]
+    ],
+    "previousTranslationStatus": "Draft translations. Audio review pending.",
+    "reviewAudit": {
+      "date": "2026-12-13",
+      "record": "第四五章字幕审校与回听清单.md",
+      "englishChineseTextChecked": true,
+      "otherLanguages": "Prior model text review confirmed; existing reviewed translations retained.",
+      "audioListening": false,
+      "timestampsChanged": false,
+      "sourceSrtChanged": false
+    }
   },
   "subtitles": {
     "EN": [

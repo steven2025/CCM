@@ -1,21 +1,53 @@
-(()=>{
+(() => {
+  const directory=new URL('./',document.currentScript.src);
   const labels={EN:'English',ZH:'中文',TH:'ไทย',FR:'Français',ID:'Bahasa Indonesia',LAO:'ລາວ',UR:'اردو'};
-  const time=n=>{const ms=Math.round(n*1000),h=Math.floor(ms/3600000),m=Math.floor(ms%3600000/60000),s=Math.floor(ms%60000/1000),f=ms%1000;return `${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}.${String(f).padStart(3,'0')}`};
-  const vtt=(rows,code)=>`WEBVTT\n\n${rows.map(c=>`${time(c.start)} --> ${time(c.end)} line:8% position:50% align:center\n${code==='UR'?'\u200f':''}${String(c.text).replace(/-->/g,'→')}${code==='UR'?'\u200f':''}`).join('\n\n')}\n`;
-  document.querySelectorAll('video[data-caption-json]').forEach(async video=>{
-    if(video.dataset.ch4CaptionReady)return;video.dataset.ch4CaptionReady='loading';
-    try{
-      const res=await fetch(new URL(video.dataset.captionJson,document.baseURI),{cache:'no-cache'});if(!res.ok)throw Error(`HTTP ${res.status}`);
-      const data=await res.json();const parent=video.parentElement;
-      if(getComputedStyle(parent).position==='static')parent.style.position='relative';
-      const wrap=document.createElement('div');wrap.className='chapter4-caption-toolbar';
-      const label=document.createElement('label');label.textContent='Captions / 字幕';const select=document.createElement('select');select.setAttribute('aria-label','Captions / 字幕');
-      select.add(new Option('No subtitles / 无字幕','none',true,true));const tracks=new Map();
-      for(const [code,rows] of Object.entries(data.subtitles||{})){if(!Array.isArray(rows)||!rows.length)continue;
-        const track=document.createElement('track');track.kind='subtitles';track.label=labels[code]||code;track.srclang=code==='LAO'?'lo':code.toLowerCase();track.default=false;track.src=URL.createObjectURL(new Blob([vtt(rows,code)],{type:'text/vtt;charset=utf-8'}));video.appendChild(track);tracks.set(code,track);select.add(new Option(labels[code]||code,code));
-      }
-      select.addEventListener('change',()=>{for(const t of tracks.values())t.track.mode='disabled';const t=tracks.get(select.value);if(t)t.track.mode='showing'});
-      label.appendChild(select);wrap.appendChild(label);parent.insertBefore(wrap,video);video.dataset.ch4CaptionReady='ready';
-    }catch(e){video.dataset.ch4CaptionReady='error';console.warn('Chapter 4 captions failed to load',e)}
+  const loads=new Map();let localBundle;
+  function localData(){
+    if(!localBundle)localBundle=new Promise((resolve,reject)=>{
+      const script=document.createElement('script');script.src=new URL('chapter4-captions-local.js',directory).href;
+      script.onload=()=>resolve(window.CCMChapter4CaptionBundles);
+      script.onerror=()=>{localBundle=null;reject(new Error('Local subtitles unavailable'));};document.head.append(script);
+    });
+    return localBundle;
+  }
+  function load(url){
+    const name=decodeURIComponent(url.pathname.split('/').pop()).replace(/\.json$/,'');
+    if(!loads.has(name)){
+      const request=url.protocol==='file:'?localData().then(all=>all?.[name]):fetch(url,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Subtitle file unavailable');return r.json();});
+      loads.set(name,request.then(data=>{
+        for(const language of Object.keys(labels)){
+          const cues=data?.subtitles?.[language];if(!cues?.length)throw Error('Incomplete subtitle file');
+          for(const c of cues)if(!Number.isFinite(c.start)||!Number.isFinite(c.end)||c.end<=c.start||!c.text?.trim())throw Error('Invalid subtitle cue');
+        }
+        return data;
+      }).catch(e=>{loads.delete(name);throw e;}));
+    }
+    return loads.get(name);
+  }
+  document.querySelectorAll('video[data-caption-json]').forEach(video=>{
+    if(video.dataset.ch4CaptionReady)return;
+    const parent=video.parentElement;if(getComputedStyle(parent).position==='static')parent.style.position='relative';
+    const toolbar=document.createElement('div');toolbar.className='chapter4-caption-toolbar';toolbar.setAttribute('translate','no');
+    const label=document.createElement('label');label.append(document.createTextNode('CC'));
+    const select=document.createElement('select');select.setAttribute('aria-label','Video subtitle language');select.add(new Option('No subtitles','none',true,true));
+    for(const [code,text]of Object.entries(labels))select.add(new Option(text,code));
+    const status=document.createElement('span');status.className='chapter4-caption-status';status.setAttribute('role','status');status.textContent='Subtitles unavailable. Select again to retry.';status.hidden=true;
+    label.append(select);toolbar.append(label,status);video.before(toolbar);
+    const display=window.CCMCaptionDisplay.attach(video);
+    let revision=0,track;video.dataset.ch4CaptionReady='ready';video.dataset.captionLanguage='none';
+    select.addEventListener('change',async()=>{
+      const current=++revision,language=select.value;status.hidden=true;if(track)track.mode='disabled';
+      if(language==='none'){display.off();video.dataset.captionLanguage='none';delete video.dataset.captionStatus;return;}
+      try{
+        const data=await load(new URL(video.dataset.captionJson,document.baseURI));if(current!==revision)return;
+        if(!track)track=video.addTextTrack('subtitles','Course subtitles','en');
+        track.mode='hidden';for(const cue of Array.from(track.cues||[]))track.removeCue(cue);
+        for(const row of data.subtitles[language]){
+          const text=row.text.replace(/&/g,'&amp;').replace(/</g,'&lt;');const cue=new VTTCue(row.start,row.end,language==='UR'?'\u2067'+text+'\u2069':text);
+          cue.line=8;cue.snapToLines=false;cue.position=50;cue.align='center';cue.size=92;track.addCue(cue);
+        }
+        display.bind(track,({EN:'en',ZH:'zh',TH:'th',FR:'fr',ID:'id',LAO:'lo',UR:'ur'})[language]);video.dataset.captionLanguage=language;delete video.dataset.captionStatus;
+      }catch(error){if(current!==revision)return;display.off();video.dataset.captionStatus='unavailable';status.hidden=false;}
+    });
   });
 })();

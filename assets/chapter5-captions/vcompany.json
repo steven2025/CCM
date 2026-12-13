@@ -13,8 +13,27 @@
     "sourceLanguages": [
       "ZH"
     ],
-    "translationStatus": "Draft translations. Audio review pending.",
-    "reviewCues": []
+    "translationStatus": "Text review recorded; original audio uncertainties retained in the review checklist.",
+    "reviewCues": [],
+    "previousTranslationStatus": "Draft translations. Audio review pending.",
+    "reviewAudit": {
+      "date": "2026-12-13",
+      "record": "第四五章字幕审校与回听清单.md",
+      "englishChineseTextChecked": true,
+      "otherLanguages": "Prior model text review confirmed; existing reviewed translations retained.",
+      "audioListening": false,
+      "timestampsChanged": false,
+      "sourceSrtChanged": false,
+      "corrections": [
+        {
+          "language": "EN",
+          "cue": 106,
+          "before": "The Chinese team largely left hiring to the recruiting department",
+          "after": "The Chinese team largely left hiring decisions to the department with the vacancy",
+          "reason": "用人部门 means the hiring department, not a recruitment department."
+        }
+      ]
+    }
   },
   "subtitles": {
     "EN": [
@@ -546,7 +565,7 @@
       {
         "start": 247.933,
         "end": 250.8,
-        "text": "The Chinese team largely left hiring to the recruiting department"
+        "text": "The Chinese team largely left hiring decisions to the department with the vacancy"
       },
       {
         "start": 250.8,

@@ -13,12 +13,23 @@
     "sourceLanguages": [
       "ZH"
     ],
-    "translationStatus": "Audio-informed draft. Title identifications provisional. Closing song excluded.",
+    "translationStatus": "Text review recorded; original audio uncertainties retained in the review checklist.",
     "reviewCues": [
       51,
       55,
       60
-    ]
+    ],
+    "previousTranslationStatus": "Audio-informed draft. Title identifications provisional. Closing song excluded.",
+    "reviewAudit": {
+      "date": "2026-12-13",
+      "record": "第四五章字幕审校与回听清单.md",
+      "englishChineseTextChecked": true,
+      "otherLanguages": "Prior model text review confirmed; existing reviewed translations retained.",
+      "audioListening": false,
+      "timestampsChanged": false,
+      "sourceSrtChanged": false,
+      "timingBasis": "Preserved previously audio-supplemented 65-cue version; original 61-cue SRT not used to roll back timing."
+    }
   },
   "subtitles": {
     "EN": [

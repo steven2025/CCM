@@ -3324,8 +3324,15 @@ window.addEventListener('message', function(event) {
 <script src="../assets/chapter4-lao-data.js?v=20261213-multilingual"></script>
 <script src="../assets/chapter4-urdu-data.js?v=20261213-multilingual"></script>
 <script src="../assets/chapter4-thai.js?v=20261213-multilingual"></script>
-<link rel="stylesheet" href="../assets/chapter4-captions.css?v=20261213-multilingual">
-<script src="../assets/chapter4-captions.js?v=20261213-multilingual"></script>
+<link rel="stylesheet" href="../assets/chapter4-captions.css?v=20261214-single">
+<script src="../assets/course-caption-display.js?v=20261214"></script>
+<script src="../assets/chapter4-captions.js?v=20261214-single"></script>
+<style id="chapter4-notes-toolbar-offset">
+#ccmNotesLauncher{top:calc(var(--chapter4-toolbar-height,64px) + 6px)!important}
+</style>
+<script>(()=>{const header=document.querySelector('.topbar');if(!header)return;const fit=()=>document.documentElement.style.setProperty('--chapter4-toolbar-height',Math.ceil(header.getBoundingClientRect().height)+'px');new ResizeObserver(fit).observe(header);fit();})();</script>
+<link rel="stylesheet" href="../assets/chapter-compact-toolbar.css?v=20261213">
+<script src="../assets/chapter-compact-toolbar.js?v=20261213" data-chapter="4"></script>
 </body>
 </html>
 

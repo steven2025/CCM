@@ -1,7 +1,7 @@
 {
   "videoId": "japan-shoushi",
   "source": "chapter3/SRT/japan-shoushi1-cn.srt",
-  "translationStatus": "draft-review-needed",
+  "translationStatus": "text-review-complete-audio-not-rechecked",
   "tracks": {
     "zh": [
       {
@@ -1944,11 +1944,18 @@
     ]
   },
   "reviewStatus": {
-    "en": "llm-reviewed-timing-alignment",
+    "en": "llm-reviewed-against-source-text",
     "fr": "llm-reviewed-against-source-text",
     "th": "llm-reviewed-against-source-text",
     "id": "llm-reviewed-against-source-text",
     "lo": "llm-reviewed-against-source-text",
-    "ur": "llm-reviewed-against-source-text"
+    "ur": "llm-reviewed-against-source-text",
+    "zh": "source-preserved"
+  },
+  "menuAudit": {
+    "date": "2026-12-13",
+    "audioListening": false,
+    "sourceTimingPreserved": true,
+    "corrections": []
   }
 }

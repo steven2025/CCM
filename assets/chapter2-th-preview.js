@@ -636,6 +636,7 @@ Hofstede: which values take priority? Trompenaars: how are workplace dilemmas ha
   }
   const isolateLtr = text => text.replace(/[A-Za-z][A-Za-z0-9’'.-]*(?: [A-Za-z][A-Za-z0-9’'.-]*)*|[0-9]+(?:[,.،\/:–-][0-9]+)*(?:%|٪)?/g, run => '\u2066' + run + '\u2069');
   function applyThai(root) {
+    if(root.closest?.(".topbar"))return;
     const secondary = root.querySelectorAll('.en + .zh, .c2-language-line[lang=en] + .c2-language-line[lang="zh-CN"], .slide-subtitle');
     for (const original of secondary) {
       const en = original.previousElementSibling?.textContent.trim();

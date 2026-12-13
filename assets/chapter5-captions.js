@@ -1,46 +1,55 @@
-(()=>{
- const cache=new Map();
- const choice=new Map();
- const players=[];
- function selectTrack(player,lang){
-   player.menu.value=lang;
-   for(const [code,track] of player.tracks) track.mode=code===lang?'showing':'disabled';
- }
- async function setup(video){
-   const url=new URL(video.dataset.captionJson,document.baseURI).href;
-   if(!cache.has(url)) cache.set(url,fetch(url,{cache:'no-cache'}).then(r=>{
-     if(!r.ok) throw Error('Captions HTTP '+r.status);
-     return r.json();
-   }));
-   const data=await cache.get(url);
-   const menu=document.createElement('select');
-   menu.className='c5-captions';
-   menu.setAttribute('aria-label','Captions / 字幕');
-   menu.add(new Option('No subtitles / 无字幕','none',true,true));
-   const tracks=new Map();
-   for(const [code,rows] of Object.entries(data.subtitles)){
-     const label=data.meta.languages[code];
-     const track=video.addTextTrack('subtitles',label,code==='LAO'?'lo':code.toLowerCase());
-     track.mode='disabled';
-     for(const row of rows){
-       const cue=new VTTCue(row.start,row.end,(code==='UR'?'‏':'')+row.text.replaceAll('&','&amp;').replaceAll('<','&lt;'));
-       cue.snapToLines=false;
-       cue.line=6;
-       cue.size=94;
-       cue.align='center';
-       track.addCue(cue);
-     }
-     tracks.set(code,track);
-     menu.add(new Option(label,code));
-   }
-   const player={menu,tracks,url};
-   players.push(player);
-   selectTrack(player,choice.get(url)||'none');
-   menu.onchange=()=>{
-     choice.set(url,menu.value);
-     for(const other of players) if(other.url===url) selectTrack(other,menu.value);
-   };
-   video.before(menu);
- }
- document.querySelectorAll('video[data-caption-json]').forEach(v=>setup(v).catch(e=>console.warn('Chapter 5 captions',e)));
+(() => {
+  const directory=new URL('./',document.currentScript.src);
+  const labels={EN:'English',ZH:'中文',TH:'ไทย',FR:'Français',ID:'Bahasa Indonesia',LAO:'ລາວ',UR:'اردو'};
+  const loads=new Map(),players=[];let localBundle;
+  function localData(){
+    if(!localBundle)localBundle=new Promise((resolve,reject)=>{
+      const script=document.createElement('script');script.src=new URL('chapter5-captions-local.js',directory).href;
+      script.onload=()=>resolve(window.CCMChapter5CaptionBundles);
+      script.onerror=()=>{localBundle=null;reject(new Error('Local subtitles unavailable'));};document.head.append(script);
+    });
+    return localBundle;
+  }
+  function load(url){
+    const name=decodeURIComponent(url.pathname.split('/').pop()).replace(/\.json$/,'');
+    if(!loads.has(name)){
+      const request=url.protocol==='file:'?localData().then(all=>all?.[name]):fetch(url,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Subtitle file unavailable');return r.json();});
+      loads.set(name,request.then(data=>{
+        for(const language of Object.keys(labels)){
+          const cues=data?.subtitles?.[language];if(!cues?.length)throw Error('Incomplete subtitle file');
+          for(const c of cues)if(!Number.isFinite(c.start)||!Number.isFinite(c.end)||c.end<=c.start||!c.text?.trim())throw Error('Invalid subtitle cue');
+        }
+        return data;
+      }).catch(e=>{loads.delete(name);throw e;}));
+    }
+    return loads.get(name);
+  }
+  document.querySelectorAll('video[data-caption-json]').forEach(video=>{
+    if(video.dataset.ch5CaptionReady)return;
+    const toolbar=document.createElement('div');toolbar.className='chapter5-caption-toolbar';toolbar.setAttribute('translate','no');toolbar.setAttribute('data-bilingual-skip','');
+    const label=document.createElement('label');label.append(document.createTextNode('CC'));
+    const select=document.createElement('select');select.className='c5-captions';select.setAttribute('aria-label','Video subtitle language');select.add(new Option('No subtitles','none',true,true));
+    for(const [code,text]of Object.entries(labels))select.add(new Option(text,code));
+    const status=document.createElement('span');status.className='chapter5-caption-status';status.setAttribute('role','status');status.textContent='Subtitles unavailable. Select again to retry.';status.hidden=true;
+    label.append(select);toolbar.append(label,status);video.before(toolbar);
+    const display=window.CCMCaptionDisplay.attach(video);
+    let revision=0,track;video.dataset.ch5CaptionReady='ready';video.dataset.captionLanguage='none';
+    const key=new URL(video.dataset.captionJson,document.baseURI).href;
+    const apply=async language=>{
+      select.value=language;const current=++revision;status.hidden=true;if(track)track.mode='disabled';
+      if(language==='none'){display.off();video.dataset.captionLanguage='none';delete video.dataset.captionStatus;return;}
+      try{
+        const data=await load(new URL(video.dataset.captionJson,document.baseURI));if(current!==revision)return;
+        if(!track)track=video.addTextTrack('subtitles','Course subtitles','en');
+        track.mode='hidden';for(const cue of Array.from(track.cues||[]))track.removeCue(cue);
+        for(const row of data.subtitles[language]){
+          const text=row.text.replace(/&/g,'&amp;').replace(/</g,'&lt;');const cue=new VTTCue(row.start,row.end,language==='UR'?'\u2067'+text+'\u2069':text);
+          cue.line=8;cue.snapToLines=false;cue.position=50;cue.align='center';cue.size=92;track.addCue(cue);
+        }
+        display.bind(track,({EN:'en',ZH:'zh',TH:'th',FR:'fr',ID:'id',LAO:'lo',UR:'ur'})[language]);video.dataset.captionLanguage=language;delete video.dataset.captionStatus;
+      }catch(error){if(current!==revision)return;display.off();video.dataset.captionStatus='unavailable';status.hidden=false;}
+    };
+    players.push({key,apply,select});
+    select.addEventListener('change',()=>{for(const player of players)if(player.key===key)player.apply(select.value);});
+  });
 })();

@@ -4,7 +4,7 @@
   const han = /[\u3400-\u9fff]/;
   const normalize = value => value.trim().replace(/\s+/g, ' ');
   const scope = '.slide,#dlgOverlay,#navLabel';
-  const skip = 'script,style,iframe,video,audio,textarea,select,svg,.ch4-english,.ch4-localized,.ch4-source-zh,[contenteditable]';
+  const skip = '.ccm-video-caption-strip,script,style,iframe,video,audio,textarea,select,svg,.ch4-english,.ch4-localized,.ch4-source-zh,[contenteditable]';
   const headings = {'Lenovo-IBM':'联想—IBM','Walmart-Asda':'沃尔玛—阿斯达','Apple-NeXT':'苹果—NeXT','Geely-Volvo: Which Mode?':'吉利—沃尔沃：属于哪种模式？'};
   const translate = value => {
     const key = normalize(value);

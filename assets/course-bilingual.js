@@ -170,7 +170,7 @@
 
   function options(root) {
     for (const option of root.querySelectorAll?.('select option') || []) {
-      if (option.closest('#course-bilingual-language')) continue;
+      if (option.closest('#course-bilingual-language,[data-bilingual-skip]')) continue;
       if (!option.hasAttribute('value')) option.value = option.value;
       const src = optionText.get(option) || normalized(option.textContent);
       if (!optionText.has(option)) optionText.set(option,src);

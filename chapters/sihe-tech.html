@@ -600,6 +600,7 @@ function renderNav() {
  * ============================================================ */
 function typeSubtitle(text, done) {
   window.__siheActiveSubtitle = text;
+  if(window.CCMSiheCaptions){clearInterval(typeTimer);cursor.style.display='none';window.CCMSiheCaptions.render(text);if(done)done();return;}
   if (window.CCMSiheI18n) text = window.CCMSiheI18n.pairText(text);
   clearInterval(typeTimer);
   cursor.style.display = 'none';
@@ -687,7 +688,7 @@ function showOverlay(text, buttons, cb) {
 window.addEventListener('sihe-language-change', () => {
   if (window.__siheActiveSubtitle && window.CCMSiheI18n) {
     clearInterval(typeTimer);
-    subtitleText.textContent = window.CCMSiheI18n.pairText(window.__siheActiveSubtitle);
+    if(window.CCMSiheCaptions)window.CCMSiheCaptions.render(window.__siheActiveSubtitle);else subtitleText.textContent = window.CCMSiheI18n.pairText(window.__siheActiveSubtitle);
     cursor.style.display = 'none';
   }
   if (window.__siheActiveOverlay && overlay.classList.contains('show') && overlayTextInner.style.display !== 'none' && window.CCMSiheI18n) {
@@ -938,5 +939,5 @@ backBtn.addEventListener('click', () => {
   loadScene(currentSceneIdx - 1);
 });
 </script>
-<script src="../assets/sihe-languages.js?v=20261213-multilingual"></script><script src="../assets/sihe-localization-runtime.js?v=20261213-multilingual"></script><script src="../assets/reflection-cloud.js?v=20261106-3"></script></body>
+<script src="../assets/sihe-languages.js?v=20261213-caption-review"></script><script src="../assets/sihe-localization-runtime.js?v=20261213-caption-menu"></script><script src="../assets/reflection-cloud.js?v=20261106-3"></script><script src="../assets/sihe-captions.js?v=20261214-single"></script></body>
 </html>

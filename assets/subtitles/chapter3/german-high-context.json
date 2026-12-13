@@ -1,7 +1,7 @@
 {
   "videoId": "german-high-context",
   "source": "chapter3/SRT/德国高语境-AI字幕-20240428-223557-cn.srt",
-  "translationStatus": "draft-review-needed",
+  "translationStatus": "text-review-complete-audio-not-rechecked",
   "tracks": {
     "en": [
       {
@@ -1423,6 +1423,14 @@
     "th": "llm-reviewed-against-source-text",
     "id": "llm-reviewed-against-source-text",
     "lo": "llm-reviewed-against-source-text",
-    "ur": "llm-reviewed-against-source-text"
+    "ur": "llm-reviewed-against-source-text",
+    "en": "llm-reviewed-against-source-text",
+    "zh": "source-preserved"
+  },
+  "menuAudit": {
+    "date": "2026-12-13",
+    "audioListening": false,
+    "sourceTimingPreserved": true,
+    "corrections": []
   }
 }

@@ -12,7 +12,7 @@
   const han = /[\u3400-\u9fff]/;
   const latin = /[A-Za-z]{2}/;
   const scope = '.slide,#dlgOverlay,#navLabel';
-  const ignore = 'script,style,video,audio,iframe,svg,select,textarea,[contenteditable],.ch4-english,.ch4-localized,.ch4-source-zh';
+  const ignore = '.ccm-video-caption-strip,script,style,video,audio,iframe,svg,select,textarea,[contenteditable],.ch4-english,.ch4-localized,.ch4-source-zh';
   const normalize = value => value.trim().replace(/\s+/g, ' ');
   const displayLang = () => picker.value;
   const processed = new WeakSet();

@@ -8,7 +8,7 @@
   const selected = () => picker?.value || requested;
 
   const roots = embedded ? 'body' : '.slide,.topbar,#pageFootLabel,[role="dialog"],dialog,#iwaoModal,#moonVideoModal,#tableModal,#readingModal,#caseWorkshopModal,.case-submit-dialog,#ccmNotesPanel,#ccmNotesLauncher';
-  const skipped = 'script,style,video,audio,img,pre,code,noscript,input,textarea,[contenteditable],[data-identity],.case-workshop-cap,.avatar,#chapter3Language,.topbar button,.c3-local-line';
+  const skipped = '[data-bilingual-skip],.chapter3-caption-toolbar,.case-caption-control,.case-caption-output,script,style,video,audio,img,pre,code,noscript,input,textarea,[contenteditable],[data-identity],.case-workshop-cap,.avatar,#chapter3Language,.topbar button,.c3-local-line';
   const chineseLine = '.zh,[lang="zh-CN"],.bi-zh';
   const englishLine = '.en,[lang="en"],.bi-en';
   const normalize = text => text.trim().replace(/\s+/g, ' ');

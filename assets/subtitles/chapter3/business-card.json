@@ -108,7 +108,7 @@
       {
         "startMs": 9866,
         "endMs": 10766,
-        "text": "vont hocher la tête."
+        "text": "vont secouer la tête."
       },
       {
         "startMs": 10766,
@@ -180,7 +180,7 @@
       {
         "startMs": 9866,
         "endMs": 10766,
-        "text": "คงกำลังพยักหน้าอยู่"
+        "text": "คงจะส่ายหน้า"
       },
       {
         "startMs": 10766,
@@ -252,7 +252,7 @@
       {
         "startMs": 9866,
         "endMs": 10766,
-        "text": "akan mengangguk."
+        "text": "akan menggelengkan kepala."
       },
       {
         "startMs": 10766,
@@ -294,72 +294,72 @@
       {
         "startMs": 66,
         "endMs": 1533,
-        "text": "在美国，如果有人递给你一张名片，会发生什么？"
+        "text": "在美国，会发生什么呢？"
       },
       {
         "startMs": 1533,
         "endMs": 2900,
-        "text": "你接过来，然后把它放进钱包，对吗？"
+        "text": "当有人递给你一张名片时，"
       },
       {
         "startMs": 3100,
         "endMs": 5500,
-        "text": "但在中国，"
+        "text": "你接过来放进钱包，对吧？"
       },
       {
         "startMs": 5766,
         "endMs": 6866,
-        "text": "我想你们当中有些人"
+        "text": "但在中国，"
       },
       {
         "startMs": 7166,
         "endMs": 8866,
-        "text": "虽然我看不见你们的表情，"
+        "text": "我想你们当中有些人，"
       },
       {
         "startMs": 8866,
         "endMs": 9866,
-        "text": "会摇头表示不同意。"
+        "text": "虽然我看不到你们的表情，"
       },
       {
         "startMs": 9866,
         "endMs": 10766,
-        "text": "是的，在中国，你应该"
+        "text": "大概会摇头。"
       },
       {
         "startMs": 10766,
         "endMs": 13566,
-        "text": "这样递出名片，"
+        "text": "是的，在中国，你应该这样做："
       },
       {
         "startMs": 13566,
         "endMs": 15466,
-        "text": "递上去后看一看，"
+        "text": "像这样递出名片，"
       },
       {
         "startMs": 16533,
         "endMs": 17666,
-        "text": "再把它放进靠近心口的上衣口袋。"
+        "text": "递上名片，看一看，"
       },
       {
         "startMs": 17666,
         "endMs": 20000,
-        "text": "这是表示尊重的方式。"
+        "text": "再放进靠近心口的上衣口袋。"
       },
       {
         "startMs": 20566,
         "endMs": 22100,
-        "text": "后来我与这些中国商界人士见面时，"
+        "text": "这是表达尊重的方式。"
       },
       {
         "startMs": 23066,
         "endMs": 25600,
-        "text": "我照这样做了，"
+        "text": "而我在与这些"
       },
       {
         "startMs": 25600,
         "endMs": 29966,
-        "text": "然后……"
+        "text": "中国商界人士见面时，也这样做了，然后……"
       }
     ],
     "lo": [
@@ -396,7 +396,7 @@
       {
         "startMs": 9866,
         "endMs": 10766,
-        "text": "ກໍຄົງກຳລັງງຶກຫົວຢູ່."
+        "text": "ກໍຄົງຈະສັ່ນຫົວ."
       },
       {
         "startMs": 10766,
@@ -468,7 +468,7 @@
       {
         "startMs": 9866,
         "endMs": 10766,
-        "text": "اثبات میں سر ہلا رہے ہوں گے۔"
+        "text": "نفی میں سر ہلائیں گے۔"
       },
       {
         "startMs": 10766,
@@ -508,12 +508,134 @@
     ]
   },
   "reviewStatus": {
-    "en": "source",
-    "zh": "draft-translation",
+    "en": "source-preserved",
+    "zh": "llm-reviewed-against-source-text",
     "th": "llm-reviewed-against-source-text",
     "fr": "llm-reviewed-against-source-text",
     "id": "llm-reviewed-against-source-text",
     "lo": "llm-reviewed-against-source-text",
     "ur": "llm-reviewed-against-source-text"
+  },
+  "translationStatus": "text-review-complete-audio-not-rechecked",
+  "menuAudit": {
+    "date": "2026-12-13",
+    "audioListening": false,
+    "sourceTimingPreserved": true,
+    "corrections": [
+      {
+        "language": "zh",
+        "cue": 1,
+        "before": "在美国，如果有人递给你一张名片，会发生什么？",
+        "after": "在美国，会发生什么呢？"
+      },
+      {
+        "language": "zh",
+        "cue": 2,
+        "before": "你接过来，然后把它放进钱包，对吗？",
+        "after": "当有人递给你一张名片时，"
+      },
+      {
+        "language": "zh",
+        "cue": 3,
+        "before": "但在中国，",
+        "after": "你接过来放进钱包，对吧？"
+      },
+      {
+        "language": "zh",
+        "cue": 4,
+        "before": "我想你们当中有些人",
+        "after": "但在中国，"
+      },
+      {
+        "language": "zh",
+        "cue": 5,
+        "before": "虽然我看不见你们的表情，",
+        "after": "我想你们当中有些人，"
+      },
+      {
+        "language": "zh",
+        "cue": 6,
+        "before": "会摇头表示不同意。",
+        "after": "虽然我看不到你们的表情，"
+      },
+      {
+        "language": "zh",
+        "cue": 7,
+        "before": "是的，在中国，你应该",
+        "after": "大概会摇头。"
+      },
+      {
+        "language": "zh",
+        "cue": 8,
+        "before": "这样递出名片，",
+        "after": "是的，在中国，你应该这样做："
+      },
+      {
+        "language": "zh",
+        "cue": 9,
+        "before": "递上去后看一看，",
+        "after": "像这样递出名片，"
+      },
+      {
+        "language": "zh",
+        "cue": 10,
+        "before": "再把它放进靠近心口的上衣口袋。",
+        "after": "递上名片，看一看，"
+      },
+      {
+        "language": "zh",
+        "cue": 11,
+        "before": "这是表示尊重的方式。",
+        "after": "再放进靠近心口的上衣口袋。"
+      },
+      {
+        "language": "zh",
+        "cue": 12,
+        "before": "后来我与这些中国商界人士见面时，",
+        "after": "这是表达尊重的方式。"
+      },
+      {
+        "language": "zh",
+        "cue": 13,
+        "before": "我照这样做了，",
+        "after": "而我在与这些"
+      },
+      {
+        "language": "zh",
+        "cue": 14,
+        "before": "然后……",
+        "after": "中国商界人士见面时，也这样做了，然后……"
+      },
+      {
+        "language": "fr",
+        "cue": 7,
+        "before": "vont hocher la tête.",
+        "after": "vont secouer la tête."
+      },
+      {
+        "language": "th",
+        "cue": 7,
+        "before": "คงกำลังพยักหน้าอยู่",
+        "after": "คงจะส่ายหน้า"
+      },
+      {
+        "language": "id",
+        "cue": 7,
+        "before": "akan mengangguk.",
+        "after": "akan menggelengkan kepala."
+      },
+      {
+        "language": "lo",
+        "cue": 7,
+        "before": "ກໍຄົງກຳລັງງຶກຫົວຢູ່.",
+        "after": "ກໍຄົງຈະສັ່ນຫົວ."
+      },
+      {
+        "language": "ur",
+        "cue": 7,
+        "before": "اثبات میں سر ہلا رہے ہوں گے۔",
+        "after": "نفی میں سر ہلائیں گے۔"
+      }
+    ]
   }
 }

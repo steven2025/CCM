@@ -2,7 +2,7 @@
   const translations = window.CCMChapter3Bilingual;
   if (!translations) return;
   const regions = '.slide, .topbar, #iwaoModal, #moonVideoModal, #tableModal, #readingModal, #caseWorkshopModal, .case-submit-dialog, #ccmNotesPanel, #ccmNotesLauncher';
-  const excluded = 'script,style,video,audio,input,textarea,pre,code,noscript,svg,.c3-pair,.c3-line,[contenteditable],.case-workshop-cap,[data-identity],[data-previous] a';
+  const excluded = '[data-bilingual-skip],.chapter3-caption-toolbar,.case-caption-control,.case-caption-output,script,style,video,audio,input,textarea,pre,code,noscript,svg,.c3-pair,.c3-line,[contenteditable],.case-workshop-cap,[data-identity],[data-previous] a';
   const han = /[\u3400-\u9fff]/u;
   const latin = /[A-Za-z]{2}/;
   const normalize = value => value.trim().replace(/\s+/g, ' ');

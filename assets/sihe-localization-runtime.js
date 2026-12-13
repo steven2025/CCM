@@ -5,7 +5,7 @@
     ['id', 'English / Bahasa Indonesia'], ['lo', 'English / ລາວ'], ['ur', 'English / اردو'],
   ];
   const han = /[\u3400-\u9fff]/;
-  const ignored = 'script,style,option,svg,canvas,video,audio,iframe,code,pre,[contenteditable],.sihe-i18n-pair,.sihe-language-picker,#subtitleText,#overlayTextInner';
+  const ignored = 'script,style,option,svg,canvas,video,audio,iframe,code,pre,[contenteditable],.sihe-i18n-pair,.sihe-language-picker,.sihe-caption-picker,#subtitleText,#overlayTextInner';
   let lang = new URLSearchParams(location.search).get('lang');
   try { if (!languages.some(x => x[0] === lang)) lang = sessionStorage.getItem('ccm-course-bilingual-language'); } catch {}
   if (!languages.some(x => x[0] === lang)) lang = 'zh';

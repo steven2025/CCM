@@ -1,7 +1,7 @@
 {
   "videoId": "japan-latin",
   "source": "chapter3/SRT/japan-latin-en.srt",
-  "translationStatus": "draft-review-needed",
+  "translationStatus": "text-review-complete-audio-not-rechecked",
   "tracks": {
     "en": [
       {
@@ -334,7 +334,7 @@
       {
         "startMs": 8100,
         "endMs": 10800,
-        "text": "还在美国经营过米其林餐厅"
+        "text": "你还曾在美国管理米其林公司"
       },
       {
         "startMs": 10800,
@@ -344,7 +344,7 @@
       {
         "startMs": 12800,
         "endMs": 14466,
-        "text": "他们是最难管理的吗？"
+        "text": "哪一类人最难管理？"
       },
       {
         "startMs": 16466,
@@ -2228,6 +2228,27 @@
     "th": "llm-reviewed-against-source-text",
     "id": "llm-reviewed-against-source-text",
     "lo": "llm-reviewed-against-source-text",
-    "ur": "llm-reviewed-against-source-text"
+    "ur": "llm-reviewed-against-source-text",
+    "en": "source-preserved",
+    "zh": "llm-reviewed-against-source-text"
+  },
+  "menuAudit": {
+    "date": "2026-12-13",
+    "audioListening": false,
+    "sourceTimingPreserved": true,
+    "corrections": [
+      {
+        "language": "zh",
+        "cue": 3,
+        "before": "还在美国经营过米其林餐厅",
+        "after": "你还曾在美国管理米其林公司"
+      },
+      {
+        "language": "zh",
+        "cue": 5,
+        "before": "他们是最难管理的吗？",
+        "after": "哪一类人最难管理？"
+      }
+    ]
   }
 }

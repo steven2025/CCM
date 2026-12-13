@@ -4427,6 +4427,14 @@ const slides = document.querySelectorAll('.slide');
 </script>
 <script src="../assets/chapter-notes.js?v=7"></script>
 <script src="../assets/reflection-cloud.js?v=20261106-3"></script><script src="../assets/course-reference-link.js?v=1"></script><script src="../assets/ch5-languages.js?v=20261213-multilingual"></script>
-<script src="../assets/course-bilingual.js?v=20261213-multilingual"></script>
-<script src="../assets/chapter5-captions.js?v=20261213-multilingual"></script></body>
+<script src="../assets/course-bilingual.js?v=20261213-caption-skip"></script>
+<link rel="stylesheet" href="../assets/chapter5-captions.css?v=20261213-menu">
+<script src="../assets/course-caption-display.js?v=20261214"></script>
+<script src="../assets/chapter5-captions.js?v=20261214-single"></script><style id="chapter5-notes-toolbar-offset">
+#ccmNotesLauncher{top:calc(var(--chapter5-toolbar-height,64px) + 6px)!important}
+</style>
+<script>(()=>{const header=document.querySelector('.topbar');if(!header)return;const fit=()=>document.documentElement.style.setProperty('--chapter5-toolbar-height',Math.ceil(header.getBoundingClientRect().height)+'px');new ResizeObserver(fit).observe(header);fit();})();</script>
+<link rel="stylesheet" href="../assets/chapter-compact-toolbar.css?v=20261213">
+<script src="../assets/chapter-compact-toolbar.js?v=20261213" data-chapter="5"></script>
+</body>
 </html>

@@ -623,122 +623,122 @@
       {
         "startMs": 80466,
         "endMs": 81766,
-        "text": "我认为中英文的逻辑确实有明显差异。"
+        "text": "我认为两者确实存在明显差异，"
       },
       {
         "startMs": 81866,
         "endMs": 83533,
-        "text": "我最近在帮助一位学生完成她的博士项目，"
+        "text": "也就是中文和英文的逻辑差异。"
       },
       {
         "startMs": 83566,
         "endMs": 86266,
-        "text": "有很多次，"
+        "text": "我最近一直在帮助一位学生完成她的博士项目，"
       },
       {
         "startMs": 86466,
         "endMs": 87600,
-        "text": "我们一起读她的文字时，"
+        "text": "有很多次，"
       },
       {
         "startMs": 87600,
         "endMs": 89500,
-        "text": "我会说这里好像少了一个步骤，"
+        "text": "我们一起读她的文字时，"
       },
       {
         "startMs": 89933,
         "endMs": 92533,
-        "text": "或者你没有充分说明这部分为何相关，"
+        "text": "我会说，这里好像少了一个步骤，"
       },
       {
         "startMs": 92533,
         "endMs": 94766,
-        "text": "也没有解释它与下一部分的联系。"
+        "text": "或者你没有充分解释这部分的相关性，"
       },
       {
         "startMs": 94766,
         "endMs": 96866,
-        "text": "她的导师和我经常会说，"
+        "text": "以及它与下一部分的联系。"
       },
       {
         "startMs": 97133,
         "endMs": 98866,
-        "text": "这段内容“含糊”或“不清楚”。"
+        "text": "她的导师和我经常会用"
       },
       {
         "startMs": 98866,
         "endMs": 101300,
-        "text": "但她通常会很惊讶，"
+        "text": "“含糊”或“不清楚”这样的词来评价。"
       },
       {
         "startMs": 101700,
         "endMs": 102933,
-        "text": "她会说：“我觉得已经很清楚了，"
+        "text": "但她通常很惊讶，"
       },
       {
         "startMs": 102966,
         "endMs": 104533,
-        "text": "读者应该完全明白我的意思。”"
+        "text": "她会说：“我觉得已经很清楚了，"
       },
       {
         "startMs": 104533,
         "endMs": 106366,
-        "text": "这让我觉得很有意思，"
+        "text": "读者应该完全明白我的意思。”"
       },
       {
         "startMs": 106466,
         "endMs": 107700,
-        "text": "因为一方面，"
+        "text": "这让我觉得很有意思，"
       },
       {
         "startMs": 107700,
         "endMs": 108800,
-        "text": "我完全能理解她的想法："
+        "text": "因为一方面，"
       },
       {
         "startMs": 108800,
         "endMs": 110266,
-        "text": "这些意思应该是可以推断出来的，"
+        "text": "我完全能理解她的想法："
       },
       {
         "startMs": 110566,
         "endMs": 112300,
-        "text": "或者可能明显到"
+        "text": "这些意思应该能推断出来，"
       },
       {
         "startMs": 112566,
         "endMs": 113933,
-        "text": "根本不值得特意写出来。"
+        "text": "或者它们可能明显到"
       },
       {
         "startMs": 113933,
         "endMs": 115466,
-        "text": "但另一方面，博士论文写作的惯例是，"
+        "text": "不值得专门写出来。"
       },
       {
         "startMs": 115700,
         "endMs": 119466,
-        "text": "你确实需要尽可能具体，并清楚表达自己的意思。"
+        "text": "但另一方面，博士论文写作的惯例是，"
       },
       {
         "startMs": 119466,
         "endMs": 122200,
-        "text": "我想这已经成了一种惯例，可能"
+        "text": "你确实要尽可能具体，意思也要表达清楚。"
       },
       {
         "startMs": 122200,
         "endMs": 125400,
-        "text": "可以追溯到古希腊。尤其写作时，你必须"
+        "text": "我想这已成为一种惯例，可能"
       },
       {
         "startMs": 125400,
         "endMs": 128533,
-        "text": "把所有内容都解释清楚，"
+        "text": "可以追溯到古希腊。尤其在写作中，你必须"
       },
       {
         "startMs": 128533,
         "endMs": 131333,
-        "text": "让读者一目了然。"
+        "text": "把一切解释清楚，让读者一目了然。"
       },
       {
         "startMs": 131700,
@@ -3098,12 +3098,164 @@
     ]
   },
   "reviewStatus": {
-    "en": "source-aligned",
-    "zh": "draft-translation",
+    "en": "source-preserved",
+    "zh": "llm-reviewed-against-source-text",
     "th": "llm-reviewed-against-source-text",
     "fr": "llm-reviewed-against-source-text",
     "id": "llm-reviewed-against-source-text",
     "lo": "llm-reviewed-against-source-text",
     "ur": "llm-reviewed-against-source-text"
+  },
+  "translationStatus": "text-review-complete-audio-not-rechecked",
+  "menuAudit": {
+    "date": "2026-12-13",
+    "audioListening": false,
+    "sourceTimingPreserved": true,
+    "corrections": [
+      {
+        "language": "zh",
+        "cue": 36,
+        "before": "我认为中英文的逻辑确实有明显差异。",
+        "after": "我认为两者确实存在明显差异，"
+      },
+      {
+        "language": "zh",
+        "cue": 37,
+        "before": "我最近在帮助一位学生完成她的博士项目，",
+        "after": "也就是中文和英文的逻辑差异。"
+      },
+      {
+        "language": "zh",
+        "cue": 38,
+        "before": "有很多次，",
+        "after": "我最近一直在帮助一位学生完成她的博士项目，"
+      },
+      {
+        "language": "zh",
+        "cue": 39,
+        "before": "我们一起读她的文字时，",
+        "after": "有很多次，"
+      },
+      {
+        "language": "zh",
+        "cue": 40,
+        "before": "我会说这里好像少了一个步骤，",
+        "after": "我们一起读她的文字时，"
+      },
+      {
+        "language": "zh",
+        "cue": 41,
+        "before": "或者你没有充分说明这部分为何相关，",
+        "after": "我会说，这里好像少了一个步骤，"
+      },
+      {
+        "language": "zh",
+        "cue": 42,
+        "before": "也没有解释它与下一部分的联系。",
+        "after": "或者你没有充分解释这部分的相关性，"
+      },
+      {
+        "language": "zh",
+        "cue": 43,
+        "before": "她的导师和我经常会说，",
+        "after": "以及它与下一部分的联系。"
+      },
+      {
+        "language": "zh",
+        "cue": 44,
+        "before": "这段内容“含糊”或“不清楚”。",
+        "after": "她的导师和我经常会用"
+      },
+      {
+        "language": "zh",
+        "cue": 45,
+        "before": "但她通常会很惊讶，",
+        "after": "“含糊”或“不清楚”这样的词来评价。"
+      },
+      {
+        "language": "zh",
+        "cue": 46,
+        "before": "她会说：“我觉得已经很清楚了，",
+        "after": "但她通常很惊讶，"
+      },
+      {
+        "language": "zh",
+        "cue": 47,
+        "before": "读者应该完全明白我的意思。”",
+        "after": "她会说：“我觉得已经很清楚了，"
+      },
+      {
+        "language": "zh",
+        "cue": 48,
+        "before": "这让我觉得很有意思，",
+        "after": "读者应该完全明白我的意思。”"
+      },
+      {
+        "language": "zh",
+        "cue": 49,
+        "before": "因为一方面，",
+        "after": "这让我觉得很有意思，"
+      },
+      {
+        "language": "zh",
+        "cue": 50,
+        "before": "我完全能理解她的想法：",
+        "after": "因为一方面，"
+      },
+      {
+        "language": "zh",
+        "cue": 51,
+        "before": "这些意思应该是可以推断出来的，",
+        "after": "我完全能理解她的想法："
+      },
+      {
+        "language": "zh",
+        "cue": 52,
+        "before": "或者可能明显到",
+        "after": "这些意思应该能推断出来，"
+      },
+      {
+        "language": "zh",
+        "cue": 53,
+        "before": "根本不值得特意写出来。",
+        "after": "或者它们可能明显到"
+      },
+      {
+        "language": "zh",
+        "cue": 54,
+        "before": "但另一方面，博士论文写作的惯例是，",
+        "after": "不值得专门写出来。"
+      },
+      {
+        "language": "zh",
+        "cue": 55,
+        "before": "你确实需要尽可能具体，并清楚表达自己的意思。",
+        "after": "但另一方面，博士论文写作的惯例是，"
+      },
+      {
+        "language": "zh",
+        "cue": 56,
+        "before": "我想这已经成了一种惯例，可能",
+        "after": "你确实要尽可能具体，意思也要表达清楚。"
+      },
+      {
+        "language": "zh",
+        "cue": 57,
+        "before": "可以追溯到古希腊。尤其写作时，你必须",
+        "after": "我想这已成为一种惯例，可能"
+      },
+      {
+        "language": "zh",
+        "cue": 58,
+        "before": "把所有内容都解释清楚，",
+        "after": "可以追溯到古希腊。尤其在写作中，你必须"
+      },
+      {
+        "language": "zh",
+        "cue": 59,
+        "before": "让读者一目了然。",
+        "after": "把一切解释清楚，让读者一目了然。"
+      }
+    ]
   }
 }
