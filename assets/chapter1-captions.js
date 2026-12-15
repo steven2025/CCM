@@ -69,7 +69,7 @@
     for (const cue of selected) {
       const safe=cue.text.replace(/&/g,'&amp;').replace(/</g,'&lt;');
       const row=new VTTCue(cue.start,cue.end,language==='UR'?'\u2067'+safe+'\u2069':safe);
-      row.line=8;row.snapToLines=false;row.position=50;row.align='center';row.size=92;track.addCue(row);
+      row.line=player.name==='yingsu'?78:8;row.snapToLines=false;row.position=50;row.align='center';row.size=92;track.addCue(row);
     }
     player.video.dataset.captionLanguage = language;
     player.video.dataset.captionLabel = language === 'EN' ? 'English' : labels[language];
@@ -124,7 +124,7 @@
       header.insertBefore(control, header.querySelector('button,.brag-video-head-actions'));
     } else video.before(control);
     player.select = select; player.status = status;
-    player.display=window.CCMCaptionDisplay.attach(video);
+    player.display=window.CCMCaptionDisplay.attach(video,{nativeOverlay:player.name==='yingsu'});
     player.display.strip.classList.add('chapter1-stable-caption');
     player.display.strip.setAttribute('role','region');
     player.display.strip.setAttribute('aria-label','Video subtitles');
