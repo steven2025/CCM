@@ -1,0 +1,41 @@
+/* Compact video controls, independent of the bilingual slide typography. */
+.mosuo-video-head{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:5px!important;padding:7px 9px!important;font-size:14px!important;line-height:1.2!important;min-width:0}
+.mosuo-video-head strong{grid-column:1/-1;min-width:0;font-size:14px!important;line-height:1.25!important}
+.mosuo-video-head>button{grid-column:2;grid-row:2}
+.mosuo-video-head strong *{font-size:inherit!important;line-height:inherit!important}
+.mosuo-video-head button,.brag-video-head-actions button:not(.reading-close){
+ width:auto!important;min-width:55px!important;max-width:125px!important;height:auto!important;min-height:29px!important;
+ padding:4px 7px!important;font-size:11px!important;line-height:1.2!important;letter-spacing:0!important;
+ white-space:pre-line!important;word-break:normal!important;overflow-wrap:normal!important;flex:0 0 auto!important;
+}
+.mosuo-video-head button *,.brag-video-head-actions button:not(.reading-close) *{font-size:11px!important;line-height:1.2!important;white-space:normal!important;letter-spacing:0!important}
+#yingsuVideoHead #yingsuVideoFullscreen,#yingsuVideoHead #yingsuVideoFullscreen *{font-size:11px!important;line-height:1.2!important;width:auto!important;min-width:55px!important;max-width:125px!important;height:auto!important;min-height:29px!important;white-space:pre-line!important}
+.mosuo-video-head .ccm-caption-control{grid-column:1;grid-row:2;font-size:11px!important;line-height:1.2!important;flex:0 1 auto;min-width:0;margin-inline-start:0!important}
+.mosuo-video-head .ccm-caption-control select{font-size:11px!important;line-height:1.2!important;max-width:130px!important;width:130px!important;min-width:0!important;height:28px!important;padding:3px 5px!important}
+.mosuo-video-box:fullscreen,.mosuo-video-box.fullscreen{left:0!important;top:0!important;width:100vw!important;height:100dvh!important;max-width:none!important;max-height:none!important}
+.shock-video-grid{display:grid!important;grid-template-columns:minmax(220px,.8fr) minmax(0,1.5fr);gap:16px!important;align-items:stretch!important;flex-wrap:nowrap!important;margin-top:8px!important;height:clamp(360px,calc(100dvh - var(--reader-top,60px) - 150px),720px)}
+.shock-video-grid>.mosuo-video-zone{box-sizing:border-box;width:100%!important;min-width:0;min-height:0!important;height:100%;margin:0!important}
+.stage [data-slide="20"] .shock-video-grid .mosuo-video-zone:is(:first-child,:last-child){width:100%!important}
+.shock-video-grid .mosuo-video-zone::before{content:none}
+.slide:has(.shock-video-grid) .slide-inner{padding-top:8px!important;padding-bottom:8px!important}
+.slide:has(.shock-video-grid) .slide-title{font-size:26px!important;line-height:1.15!important;margin:0 0 5px!important}
+.slide:has(.shock-video-grid) .slide-subtitle{font-size:16px!important;line-height:1.25!important;margin:0 0 8px!important}
+.slide:has(.shock-video-grid) .slide-subtitle *{font-size:16px!important;line-height:1.25!important}
+@media(max-width:700px){
+ .shock-video-grid{grid-template-columns:minmax(0,1fr);height:auto;gap:12px!important}
+ .shock-video-grid>.mosuo-video-zone{height:460px}
+ .shock-video-grid>.mosuo-video-zone+ .mosuo-video-zone{height:340px}
+ .mosuo-video-head .ccm-caption-control select{width:115px!important;max-width:115px!important}
+}
+
+/* Keep subtitles in their own fixed row, including when switched off. */
+.ccm-video-caption-strip.chapter1-stable-caption{height:clamp(38px,6vh,56px);min-height:0;scrollbar-gutter:stable}
+.ccm-video-caption-strip.chapter1-stable-caption[hidden]{display:block!important;visibility:hidden!important}
+.chapter1-stable-caption:empty{visibility:hidden}
+.chapter1-core-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.72rem}
+.chapter1-core-cards>div{min-width:0;overflow-wrap:anywhere}
+@media(max-width:650px){
+ .chapter1-core-cards{grid-template-columns:minmax(0,1fr);gap:.55rem}
+ .chapter1-core-cards>div{grid-column:auto!important;padding:.65rem .75rem!important}
+ .chapter1-core-cards h4,.chapter1-core-cards p{font-size:1rem!important}
+}

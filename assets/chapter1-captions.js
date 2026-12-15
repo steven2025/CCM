@@ -125,6 +125,9 @@
     } else video.before(control);
     player.select = select; player.status = status;
     player.display=window.CCMCaptionDisplay.attach(video);
+    player.display.strip.classList.add('chapter1-stable-caption');
+    player.display.strip.setAttribute('role','region');
+    player.display.strip.setAttribute('aria-label','Video subtitles');
     select.addEventListener('change', () => { player.language = select.value; refresh(player); });
   }
 

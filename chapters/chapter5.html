@@ -809,7 +809,7 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
     <span class="zh">尽调总表：类别 × 具体内容 × 信息来源</span>
   </h1>
   <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:.5rem 0">
-    <button type="button" class="btn" id="showBuiltInSources">显示内置信息来源 / Show Reference Sources</button>
+    <button type="button" class="btn" id="showBuiltInSources" aria-controls="tblWrap" aria-expanded="false">显示内置信息来源</button>
     <span style="font-size:.85rem;color:#64748b">内置参考来源，供比较讨论；不代表前页所选答案。</span>
   </div>
   <div id="tblWrap"></div>
@@ -912,7 +912,7 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
         <div style="font-size:.8rem;color:var(--c-sub);margin-top:.2rem">译制中心"两地操作" · 尊重当地文化的管理策略 · 配音大赛培养本地人才</div>
       </div>
     </div>
-    <div style="display:flex;align-items:center;justify-content:center">
+    <div class="chapter5-case-video">
       <video data-caption-json="../assets/chapter5-captions/startime.json" src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/startime2.mp4" controls preload="metadata" style="width:100%;max-width:480px;border-radius:10px;box-shadow:0 6px 18px rgba(15,40,80,.18);background:#000"></video>
     </div>
   </div>
@@ -1037,7 +1037,7 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
         <div style="font-size:.8rem;color:var(--c-sub);margin-top:.2rem">解决中方员工"后顾之忧" · 食堂/宿舍/诊所 · "第二故乡" · 社会责任与本地融入</div>
       </div>
     </div>
-    <div style="display:flex;align-items:center;justify-content:center">
+    <div class="chapter5-case-video">
       <video data-caption-json="../assets/chapter5-captions/hisense.json" src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/haixin.mp4" controls preload="metadata" style="width:100%;max-width:480px;border-radius:10px;box-shadow:0 6px 18px rgba(15,40,80,.18);background:#000"></video>
     </div>
   </div>
@@ -4169,7 +4169,7 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
     var sourcesVisible=false;
     function render(){
       var done=sourcesVisible;
-      var html='<table style="width:100%;border-collapse:collapse;font-size:.68rem;table-layout:fixed">';
+      var html='<table class="chapter5-source-table" style="width:100%;border-collapse:collapse;font-size:.68rem;table-layout:fixed">';
       html+='<tr style="background:#162d4d;color:#fff"><th style="border:1px solid #475569;padding:.25rem .4rem;width:110px;text-align:center">尽调类别</th><th style="border:1px solid #475569;padding:.25rem .4rem;width:200px;text-align:left;white-space:nowrap">具体内容</th><th style="border:1px solid #475569;padding:.25rem .4rem;text-align:left">信息来源</th></tr>';
       ROWS.forEach(function(g){
         g.items.forEach(function(it,i){
@@ -4186,7 +4186,8 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
     }
     document.getElementById('showBuiltInSources').addEventListener('click',function(){
       sourcesVisible=!sourcesVisible;
-      this.textContent=sourcesVisible?'收起内置信息来源 / Hide Reference Sources':'显示内置信息来源 / Show Reference Sources';
+      this.setAttribute('aria-expanded', String(sourcesVisible));
+      this.textContent=sourcesVisible?'收起内置信息来源':'显示内置信息来源';
       render();
     });
     var page=wrap.closest('.slide');
@@ -4252,10 +4253,18 @@ const slides = document.querySelectorAll('.slide');
     pageJumpSel.appendChild(opt);
   });
 
+  function pauseSlideVideos(slide) {
+    slide.querySelectorAll('video').forEach(video => video.pause());
+  }
+  window.CCMChapter5PauseMedia = () => slides.forEach(pauseSlideVideos);
+  window.addEventListener('pagehide', window.CCMChapter5PauseMedia);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) window.CCMChapter5PauseMedia();
+  });
+
   function show(i) {
     if (i < 0 || i >= TOTAL) return;
-    // 翻页即停：暂停所有视频
-    document.querySelectorAll('video').forEach(v => { try { v.pause(); } catch (e) {} });
+    if (i !== cur) pauseSlideVideos(slides[cur]);
     slides[cur].classList.remove('active');
     cur = i;
     slides[cur].classList.add('active');
@@ -4292,6 +4301,9 @@ const slides = document.querySelectorAll('.slide');
   pageJumpSel.addEventListener('change', () => { if (pageJumpSel.value !== '-1') show(+pageJumpSel.value); });
 
   document.addEventListener('keydown', (e) => {
+    if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey ||
+        e.target.closest?.('input,textarea,select,button,video,[contenteditable]') ||
+        document.fullscreenElement || document.getElementById('dlgOverlay')?.classList.contains('show')) return;
     if (e.key === 'ArrowRight') show(cur + 1);
     if (e.key === 'ArrowLeft') show(cur - 1);
   });
@@ -4426,11 +4438,11 @@ const slides = document.querySelectorAll('.slide');
   try { if (window.parent !== window) window.parent.postMessage({ type: 'CCM_AUTH_REQUEST' }, '*'); } catch (_) {}
 </script>
 <script src="../assets/chapter-notes.js?v=7"></script>
-<script src="../assets/reflection-cloud.js?v=20261106-3"></script><script src="../assets/course-reference-link.js?v=1"></script><script src="../assets/ch5-languages.js?v=20261213-multilingual"></script>
+<script src="../assets/reflection-cloud.js?v=20261106-3"></script><script src="../assets/course-reference-link.js?v=1"></script><script src="../assets/ch5-languages.js?v=20261215-review"></script>
 <script src="../assets/course-bilingual.js?v=20261213-caption-skip"></script>
-<link rel="stylesheet" href="../assets/chapter5-captions.css?v=20261213-menu">
+<link rel="stylesheet" href="../assets/chapter5-captions.css?v=20261215-stable">
 <script src="../assets/course-caption-display.js?v=20261214"></script>
-<script src="../assets/chapter5-captions.js?v=20261214-single"></script><style id="chapter5-notes-toolbar-offset">
+<script src="../assets/chapter5-captions.js?v=20261215-stable"></script><style id="chapter5-notes-toolbar-offset">
 #ccmNotesLauncher{top:calc(var(--chapter5-toolbar-height,64px) + 6px)!important}
 </style>
 <script>(()=>{const header=document.querySelector('.topbar');if(!header)return;const fit=()=>document.documentElement.style.setProperty('--chapter5-toolbar-height',Math.ceil(header.getBoundingClientRect().height)+'px');new ResizeObserver(fit).observe(header);fit();})();</script>

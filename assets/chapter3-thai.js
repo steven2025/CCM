@@ -4,8 +4,9 @@
   const picker = document.getElementById('chapter3Language');
   const embedded = document.body.hasAttribute('data-c3-aie');
   const requested = new URLSearchParams(location.search).get('lang');
-  if (!locale.th || (!picker && (!embedded || !supports(requested)))) return;
-  const selected = () => picker?.value || requested;
+  if (!locale.th || (!picker && !embedded)) return;
+  const selected = () => picker?.value || (supports(requested) ? requested : 'zh-CN');
+  const embeddedChinese = () => embedded && selected() === 'zh-CN';
 
   const roots = embedded ? 'body' : '.slide,.topbar,#pageFootLabel,[role="dialog"],dialog,#iwaoModal,#moonVideoModal,#tableModal,#readingModal,#caseWorkshopModal,.case-submit-dialog,#ccmNotesPanel,#ccmNotesLauncher';
   const skipped = '[data-bilingual-skip],.chapter3-caption-toolbar,.case-caption-control,.case-caption-output,script,style,video,audio,img,pre,code,noscript,input,textarea,[contenteditable],[data-identity],.case-workshop-cap,.avatar,#chapter3Language,.topbar button,.c3-local-line';
@@ -114,6 +115,45 @@
       if (node.nodeType !== Node.TEXT_NODE) continue;
       const source = normalize(node.data);
       if (!source || thai.test(source) || element.matches('option') || element.matches('.lang')) continue;
+      // Stage controls often already have a Chinese and English label in one text node.
+      if (embedded && element.matches('button:not(.chip),h4,h5,summary,.dz-empty,.hint')) {
+        const parts = source.split(/\s+(?:\/|·)\s+/u);
+        if (parts.length === 2 && han.test(parts[0]) && !han.test(parts[1]) && /[A-Za-z]/.test(parts[1])) {
+          const [chinese,english] = parts;
+          const translated = supports(selected()) && (lookup(chinese) || lookup(english));
+          const pair = document.createElement('span');
+          pair.className = 'c3-pair';
+          const en = document.createElement('span');
+          en.className = 'c3-line';
+          en.lang = 'en';
+          en.textContent = english;
+          const other = document.createElement('span');
+          other.className = 'c3-line';
+          if (translated) updateLocaleLine(other,translated);
+          else {
+            other.lang = 'zh-CN';
+            other.textContent = chinese;
+          }
+          pair.append(en,other);
+          node.replaceWith(pair);
+          continue;
+        }
+      }
+      if (embeddedChinese()) {
+        const english = han.test(source) && lookup(source,'en');
+        if (!english) continue;
+        const pair = document.createElement('span');
+        pair.className = 'c3-pair';
+        for (const [lang,value] of [['en',english],['zh-CN',node.data]]) {
+          const line = document.createElement('span');
+          line.className = 'c3-line';
+          line.lang = lang;
+          line.textContent = value;
+          pair.append(line);
+        }
+        node.replaceWith(pair);
+        continue;
+      }
       const translation = lookup(source);
       if (!translation) continue;
       const bilingual = document.createElement('span');
@@ -167,6 +207,17 @@
     }
   }
 
+  function refreshContextQuizOptions() {
+    for (const option of document.querySelectorAll('#quizA option,#quizB option,#quizC option')) {
+      const source=option.dataset.c3OptionSource;
+      if (!source) continue;
+      const en=locale.en[source] || window.CCMChapter3Bilingual?.en[source];
+      const second=supports(selected()) ? lookup(source) : source;
+      const text=[en,second].filter(Boolean).join(' / ');
+      if (option.textContent!==text) option.textContent=text;
+    }
+  }
+
   function refreshPageJump() {
     const options = document.querySelectorAll('#pageJump option');
     const slides = document.querySelectorAll('.slide');
@@ -197,9 +248,10 @@
 
   function apply() {
     document.documentElement.dataset.c3Language = selected();
-    if (supports(selected())) document.querySelectorAll(roots).forEach(scan);
+    if (supports(selected()) || embeddedChinese()) document.querySelectorAll(roots).forEach(scan);
     else document.querySelectorAll(roots).forEach(refreshPlaceholders);
     refreshGenerated();
+    refreshContextQuizOptions();
     refreshPageJump();
   }
 
@@ -218,7 +270,7 @@
 
   // Course interactions rebuild controls and feedback. Scan only the changed subtrees.
   const observer = new MutationObserver(records => {
-    if (!supports(selected())) return;
+    if (!supports(selected()) && !embeddedChinese()) return;
     const affected = new Set();
     for (const record of records) {
       const target = record.target.nodeType === Node.TEXT_NODE ? record.target.parentElement : record.target;

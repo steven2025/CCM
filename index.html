@@ -1974,12 +1974,12 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
   let catalogAssetLabels = { slides: {}, exercises: {} };
   const pdfJsChapters = new Set([3, 4, 'final']);
   const interactiveChapterUrls = {
-    1: './chapters/chapter1.html?v=20261214-captions-nav',
-    2: './chapters/chapter2.html?v=20261214-captions-nav',
-    3: './chapters/chapter3.html?v=20261214-captions-nav',
-    4: './chapters/chapter4.html?v=20261214-captions-nav',
-    5: './chapters/chapter5.html?v=20261214-captions-nav',
-    6: './chapters/chapter6.html?v=20261214-captions-nav'
+    1: './chapters/chapter1.html?v=20261215-review',
+    2: './chapters/chapter2.html?v=20261215-readability',
+    3: './chapters/chapter3.html?v=20261214-captions-nav-video-pause',
+    4: './chapters/chapter4.html?v=20261215-review',
+    5: './chapters/chapter5.html?v=20261215-review',
+    6: './chapters/chapter6.html?v=20261215-panels'
   };
   const aiProviderDefaults = {
     chatgpt: { baseUrl: 'https://api.openai.com/v1', model: 'gpt-4.1-mini' },
@@ -6272,6 +6272,15 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
   }
 
   /* 更新课件视图：第3/4/5/6章及期末任务使用 pdf.js 单页翻页模式，其余保持原有 iframe 模式 */
+  function pauseEmbeddedChapterVideos() {
+    const lesson = pdfIframe.contentDocument?.defaultView;
+    lesson?.CCMChapter1PauseMedia?.();
+    lesson?.CCMChapter3PauseVideos?.();
+    lesson?.CCMChapter4PauseMedia?.();
+    lesson?.CCMChapter5PauseMedia?.();
+    lesson?.CCMChapter6PauseMedia?.();
+  }
+
   async function updatePptView() {
     const interactiveUrl = interactiveChapterUrls[currentChapter];
     if (interactiveUrl) {
@@ -6284,6 +6293,7 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
       btnAiGlossary.style.display = 'none'; pdfGlossaryBtn.style.display = 'none';
       pdfjsToolbar.classList.remove('active'); pdfjsCanvasWrap.classList.remove('active');
       if (!isResourceAllowed('slides', getModuleKeyFromChapter(currentChapter))) {
+        pauseEmbeddedChapterVideos();
         pdfIframe.style.display = 'none'; pptPlaceholderBody.style.display = 'block';
         pptPlaceholderBody.innerHTML = '<p>本章互动课件暂未开放。<br>Interactive lesson is currently unavailable.</p>';
         return;
@@ -6477,6 +6487,7 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
     localStorage.removeItem('ccm_invite_code');
     localStorage.removeItem('ccm_student_name');
     closeAllFloatingWindows();
+    pauseEmbeddedChapterVideos();
     chapterView.style.display = 'none';
     chapterView.classList.remove('final-opc-mode');
     chapterView.querySelector('.opc-final-host')?.remove();
@@ -6543,6 +6554,7 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
   });
 
   btnResetView.addEventListener('click', () => {
+    pauseEmbeddedChapterVideos();
     chapterView.style.display = 'none';
     chapterView.classList.remove('final-opc-mode');
     chapterView.querySelector('.opc-final-host')?.remove();
@@ -6571,7 +6583,7 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
     host.appendChild(toolbar);
     const frame = document.createElement('iframe');
     frame.title = '跨文化 AI 应用项目库';
-    frame.src = './ccm-opc-project-library.html?v=20261025-3';
+    frame.src = './ccm-opc-project-library.html?v=20261214-review';
     frame.loading = 'eager';
     frame.allow = 'clipboard-write';
     host.appendChild(frame);
@@ -6582,6 +6594,7 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
     if (event.data?.type !== 'CCM_OPC_RETURN_MAIN_MENU') return;
     const frame = chapterView.querySelector('.opc-final-host iframe');
     if (frame && event.source !== frame.contentWindow) return;
+    pauseEmbeddedChapterVideos();
     chapterView.style.display = 'none';
     chapterView.classList.remove('final-opc-mode');
     chapterView.querySelector('.opc-final-host')?.remove();

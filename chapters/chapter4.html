@@ -285,7 +285,7 @@
     </p>
     <div style="max-width:1200px;margin:.8rem auto">
       <div style="border-radius:14px;overflow:hidden;box-shadow:0 10px 34px rgba(15,27,45,0.18);border:1px solid rgba(203,213,225,0.6)">
-        <video src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter4/img/cover.mp4" poster="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter4/img/cover-poster.jpg" autoplay muted loop playsinline preload="auto" style="display:block;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;background:#162d4d"></video>
+        <video src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter4/img/cover.mp4" poster="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter4/img/cover-poster.jpg" data-chapter4-cover muted loop playsinline preload="auto" style="display:block;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;background:#162d4d"></video>
       </div>
     </div>
   </div>
@@ -2439,11 +2439,29 @@
     pageJumpSel.appendChild(opt);
   });
 
+  const coverVideo = document.querySelector('[data-chapter4-cover]');
+  function pauseSlideVideos(slide) {
+    slide.querySelectorAll('video').forEach(video => video.pause());
+  }
+  function playVisibleCover() {
+    if (!document.hidden && coverVideo?.closest('.slide') === slides[cur]) {
+      coverVideo.play().catch(() => {});
+    }
+  }
+  window.CCMChapter4PauseMedia = () => slides.forEach(pauseSlideVideos);
+  window.addEventListener('pagehide', window.CCMChapter4PauseMedia);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) window.CCMChapter4PauseMedia();
+    else playVisibleCover();
+  });
+
   function show(i) {
     if (i < 0 || i >= TOTAL) return;
+    if (i !== cur) pauseSlideVideos(slides[cur]);
     slides[cur].classList.remove('active');
     cur = i;
     slides[cur].classList.add('active');
+    playVisibleCover();
     pageNumEl.textContent = `${cur + 1} / ${TOTAL}`;
     const nav = navLabels[cur] ? navLabels[cur][1] : '第四章';
     navLabelEl.textContent = nav;
@@ -2479,6 +2497,9 @@
 
   // 键盘翻页
   document.addEventListener('keydown', (e) => {
+    if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey ||
+        e.target.closest?.('input,textarea,select,button,video,[contenteditable]') ||
+        document.fullscreenElement || document.getElementById('dlgOverlay')?.classList.contains('show')) return;
     if (e.key === 'ArrowRight') show(cur + 1);
     if (e.key === 'ArrowLeft') show(cur - 1);
   });
@@ -3316,17 +3337,17 @@ window.addEventListener('message', function(event) {
 <link rel="stylesheet" href="../assets/chapter-notes.css?v=5">
 <script src="../assets/chapter-notes.js?v=7"></script>
 <script src="../assets/chapter4-work-five.js?v=20261024-14"></script>
-<script src="../assets/chapter4-english.js?v=20261213-multilingual"></script>
+<script src="../assets/chapter4-english.js?v=20261215-review"></script>
 <script src="../assets/chapter4-bilingual.js?v=20261213-multilingual"></script>
-<script src="../assets/chapter4-thai-data.js?v=20261213-multilingual"></script>
-<script src="../assets/chapter4-french-data.js?v=20261213-multilingual"></script>
-<script src="../assets/chapter4-indonesian-data.js?v=20261213-multilingual"></script>
-<script src="../assets/chapter4-lao-data.js?v=20261213-multilingual"></script>
-<script src="../assets/chapter4-urdu-data.js?v=20261213-multilingual"></script>
+<script src="../assets/chapter4-thai-data.js?v=20261215-review"></script>
+<script src="../assets/chapter4-french-data.js?v=20261215-review"></script>
+<script src="../assets/chapter4-indonesian-data.js?v=20261215-review"></script>
+<script src="../assets/chapter4-lao-data.js?v=20261215-review"></script>
+<script src="../assets/chapter4-urdu-data.js?v=20261215-review"></script>
 <script src="../assets/chapter4-thai.js?v=20261213-multilingual"></script>
-<link rel="stylesheet" href="../assets/chapter4-captions.css?v=20261214-single">
+<link rel="stylesheet" href="../assets/chapter4-captions.css?v=20261215-review">
 <script src="../assets/course-caption-display.js?v=20261214"></script>
-<script src="../assets/chapter4-captions.js?v=20261214-single"></script>
+<script src="../assets/chapter4-captions.js?v=20261215-review"></script>
 <style id="chapter4-notes-toolbar-offset">
 #ccmNotesLauncher{top:calc(var(--chapter4-toolbar-height,64px) + 6px)!important}
 </style>

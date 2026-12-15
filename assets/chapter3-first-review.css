@@ -1,0 +1,75 @@
+[data-c3-first-review] .c3-review-pair {
+  display: grid;
+  gap: .12em;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  line-height: 1.32;
+}
+
+[data-c3-first-review] .c3-review-pair > span {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+[data-c3-first-review] .c3-review-pair > span + span {
+  font-size: .93em;
+}
+
+[data-c3-first-review] .c3-review-inline {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: .55em;
+}
+
+[data-c3-first-review] .c3-review-pair [dir="rtl"] {
+  unicode-bidi: isolate;
+}
+
+.slide[data-c3-first-review] :is(.choice-q,.match-game) {
+  padding: .55rem .7rem;
+}
+
+.slide[data-c3-first-review] :is(.choice-opt,.match-item) {
+  padding: .35rem .6rem;
+}
+
+.slide[data-c3-first-review] .choice-fb.show > :first-child,
+.slide[data-c3-first-review] .match-feedback.show > .c3-review-inline {
+  font-weight: 700;
+  margin-inline-end: .4em;
+}
+
+.slide[data-c3-first-review] .match-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem .65rem;
+}
+
+.slide[data-c3-first-review] .match-stats > span:last-child {
+  margin-inline-start: 0 !important;
+}
+
+.slide[data-c3-first-review] .match-feedback li + li {
+  margin-block-start: .3rem;
+}
+
+.slide[data-c3-first-review] [data-order="4"]:has(#cnSuggest) {
+  margin-top: .55rem !important;
+  padding-top: .4rem !important;
+}
+
+#tableModal[data-c3-first-review] table {
+  table-layout: fixed;
+}
+
+#tableModal[data-c3-first-review] :is(th,td):first-child {
+  width: 23%;
+}
+
+@media (max-width: 540px) {
+  #tableModal[data-c3-first-review] :is(th,td) {
+    padding: .25rem !important;
+  }
+}

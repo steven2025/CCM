@@ -642,8 +642,11 @@ Hofstede: which values take priority? Trompenaars: how are workplace dilemmas ha
       const en = original.previousElementSibling?.textContent.trim();
       const raw = lookup(en || '');
       const translated = picker.value === 'ur' ? isolateLtr(raw) : raw;
+      // Pair the translation with the authored secondary line's foreground.
+      const foreground = getComputedStyle(original).color;
       const existing = original.nextElementSibling;
       if (existing?.classList.contains('chapter2-th')) {
+        if (existing.style.color !== foreground) existing.style.color = foreground;
         if (existing.lang !== picker.value) existing.lang = picker.value;
         existing.dir = picker.value === 'ur' ? 'rtl' : 'ltr';
         if (existing.textContent !== translated) existing.textContent = translated;
@@ -653,6 +656,7 @@ Hofstede: which values take priority? Trompenaars: how are workplace dilemmas ha
       if (!translated) continue;
       const line = document.createElement('span');
       line.className = 'chapter2-th';
+      line.style.color = foreground;
       line.lang = picker.value;
       line.dir = picker.value === 'ur' ? 'rtl' : 'ltr';
       line.textContent = translated;

@@ -9,3 +9,19 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.8);color:#fff}
 
 /* Keep subtitle controls compact under the chapter-wide 1.15 zoom. */
 .slide:not([data-slide="29"]) .chapter5-caption-toolbar{zoom:.8695652174}
+
+/* Keep the subtitle and picture aligned within each player. */
+.chapter5-case-video{display:grid;grid-template-columns:minmax(0,1fr);width:100%;max-width:480px;min-width:0;justify-self:center}
+.chapter5-case-video>video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+.ccm-video-caption-strip.chapter5-stable-caption{height:clamp(48px,7vh,66px);min-height:0;scrollbar-gutter:stable}
+.ccm-video-caption-strip.chapter5-stable-caption[hidden]{display:block!important;visibility:hidden!important}
+.chapter5-stable-caption:empty{visibility:hidden}
+.chapter5-source-table :is(th,td){overflow-wrap:anywhere}
+@media(max-width:850px){
+  .slide:is([data-slide="20"],[data-slide="22"]) .media-stage{grid-template-columns:minmax(0,1fr)!important}
+}
+@media(max-width:600px){
+  .chapter5-source-table th:nth-child(1){width:24%!important}
+  .chapter5-source-table th:nth-child(2){width:36%!important;white-space:normal!important}
+  body .slide:not([data-slide="29"]){padding-inline:.72rem}
+}

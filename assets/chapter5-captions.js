@@ -33,6 +33,9 @@
     const status=document.createElement('span');status.className='chapter5-caption-status';status.setAttribute('role','status');status.textContent='Subtitles unavailable. Select again to retry.';status.hidden=true;
     label.append(select);toolbar.append(label,status);video.before(toolbar);
     const display=window.CCMCaptionDisplay.attach(video);
+    display.strip.classList.add('chapter5-stable-caption');
+    display.strip.setAttribute('role','region');
+    display.strip.setAttribute('aria-label','Video subtitles');
     let revision=0,track;video.dataset.ch5CaptionReady='ready';video.dataset.captionLanguage='none';
     const key=new URL(video.dataset.captionJson,document.baseURI).href;
     const apply=async language=>{

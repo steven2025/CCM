@@ -1,0 +1,40 @@
+/* Chapter 3, page 28: each caption menu/strip/video stays in its own vertical card. */
+.slide[data-slide="22"] .c3-context-media-grid{--context-video-height:clamp(360px,52dvh,520px);display:grid;grid-template-columns:calc(var(--context-video-height)*.5625 + 22px) minmax(0,1fr);gap:16px;margin-top:10px;align-items:start;min-width:0}
+.slide[data-slide="22"] .c3-context-media-card{box-sizing:border-box;min-width:0;padding:10px;background:#f7fafc;border:1px solid #d8e1ec;border-radius:12px;box-shadow:0 4px 16px #233e6310}
+.slide[data-slide="22"] .c3-context-media-title{height:72px;box-sizing:border-box;overflow:auto;overscroll-behavior:contain;color:#234564;font-size:16px!important;font-weight:700;line-height:1.35!important;margin-bottom:5px}
+.slide[data-slide="22"] .c3-context-media-title *{font-size:inherit!important;line-height:inherit!important}
+.slide[data-slide="22"] .c3-context-media-stack{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;min-width:0;width:100%;gap:0}
+.slide[data-slide="22"] .c3-context-media-stack .chapter3-caption-toolbar{flex:0 0 30px;min-height:30px;margin:0 0 5px!important;align-items:center}
+.slide[data-slide="22"] .c3-context-caption-slot{box-sizing:border-box;height:112px;min-height:112px;flex:0 0 112px;width:100%;margin:0 0 8px;overflow:hidden;min-width:0}
+.slide[data-slide="22"] .c3-context-caption-slot .ccm-video-caption-strip{box-sizing:border-box;height:100%!important;min-height:0!important;max-height:100%!important;margin:0!important;width:100%!important;overflow:auto;scrollbar-gutter:stable;font-size:15px!important;line-height:1.4!important;overscroll-behavior:contain}
+.slide[data-slide="22"] .c3-context-media-stack video{box-sizing:border-box;display:block!important;position:static!important;flex:0 0 auto!important;width:100%!important;max-width:100%!important;height:var(--context-video-height)!important;max-height:none!important;margin:0!important;aspect-ratio:auto!important;object-fit:contain!important;background:#000;border-radius:8px}
+@media(max-width:700px){
+ .slide[data-slide="22"] .c3-context-media-grid{grid-template-columns:minmax(0,1fr);--context-video-height:clamp(400px,62dvh,560px);gap:14px}
+ .slide[data-slide="22"] .c3-context-media-title{height:62px;font-size:15px!important}
+ .slide[data-slide="22"] .c3-context-caption-slot{height:96px;min-height:96px;flex-basis:96px}
+ .slide[data-slide="22"] .c3-context-media-card:last-child video{height:auto!important;aspect-ratio:16/9!important;min-height:180px}
+}
+.slide[data-slide="22"] .c3-context-media-stack video:fullscreen{width:100vw!important;height:100dvh!important;max-width:none!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important}
+
+/* Keep the right-hand clip in a slightly smaller landscape frame. */
+.slide[data-slide="22"] .c3-context-media-grid{transform:none!important;transition:opacity .15s!important}
+.slide[data-slide="22"] .c3-context-media-card:last-child{width:100%;max-width:680px;justify-self:start}
+.slide[data-slide="22"] .c3-context-media-card:last-child .c3-context-media-stack video{height:auto!important;aspect-ratio:16/9!important;max-height:370px!important;min-height:0}
+.slide[data-slide="22"] .c3-context-media-card:last-child .c3-context-media-stack video:fullscreen{height:100dvh!important;max-height:none!important;aspect-ratio:auto!important}
+
+/* Page 37: two enlarged portrait clips, each with its own aligned caption slot. */
+.slide:is([data-slide="30b"],[data-slide="30c"]) .c3-time-media-grid{--time-video-height:clamp(440px,60dvh,600px);display:grid;grid-template-columns:repeat(2,minmax(0,calc(var(--time-video-height)*.5625 + 22px)));justify-content:center;align-items:start;gap:18px;margin-top:10px;transform:none!important;transition:opacity .15s!important}
+.slide:is([data-slide="30b"],[data-slide="30c"]) .c3-context-media-card{box-sizing:border-box;min-width:0;padding:10px;background:#f7fafc;border:1px solid #d8e1ec;border-radius:12px;box-shadow:0 4px 16px #233e6310}
+.slide:is([data-slide="30b"],[data-slide="30c"]) .c3-context-media-title{height:72px;box-sizing:border-box;overflow:auto;overscroll-behavior:contain;font-size:16px!important;line-height:1.35!important;font-weight:700;color:#234564;margin-bottom:5px}
+.slide:is([data-slide="30b"],[data-slide="30c"]) .c3-context-media-title *{font-size:inherit!important;line-height:inherit!important}
+.slide:is([data-slide="30b"],[data-slide="30c"]) .c3-context-media-stack{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;min-width:0;width:100%;gap:0}
+.slide:is([data-slide="30b"],[data-slide="30c"]) .chapter3-caption-toolbar{flex:0 0 30px;min-height:30px;margin:0 0 5px!important;align-items:center}
+.slide:is([data-slide="30b"],[data-slide="30c"]) .c3-context-caption-slot{box-sizing:border-box;height:112px;min-height:112px;flex:0 0 112px;width:100%;margin:0 0 8px;overflow:hidden;min-width:0}
+.slide:is([data-slide="30b"],[data-slide="30c"]) .c3-context-caption-slot .ccm-video-caption-strip{box-sizing:border-box;height:100%!important;min-height:0!important;max-height:100%!important;margin:0!important;width:100%!important;overflow:auto;scrollbar-gutter:stable;font-size:15px!important;line-height:1.4!important;overscroll-behavior:contain}
+.slide:is([data-slide="30b"],[data-slide="30c"]) .c3-context-media-stack video{box-sizing:border-box;display:block!important;position:static!important;flex:0 0 auto!important;width:100%!important;max-width:100%!important;height:var(--time-video-height)!important;max-height:none!important;margin:0!important;aspect-ratio:auto!important;object-fit:contain!important;background:#000;border-radius:8px}
+@media(max-width:650px){
+ .slide:is([data-slide="30b"],[data-slide="30c"]) .c3-time-media-grid{grid-template-columns:minmax(0,1fr);gap:14px;--time-video-height:clamp(440px,60dvh,560px)}
+ .slide:is([data-slide="30b"],[data-slide="30c"]) .c3-context-media-title{height:60px;font-size:15px!important}
+ .slide:is([data-slide="30b"],[data-slide="30c"]) .c3-context-caption-slot{height:96px;min-height:96px;flex-basis:96px}
+}
+.slide:is([data-slide="30b"],[data-slide="30c"]) .c3-context-media-stack video:fullscreen{width:100vw!important;height:100dvh!important;max-width:none!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important}

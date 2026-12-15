@@ -1,0 +1,64 @@
+.c3-late-pair {
+  display: grid;
+  gap: .1em;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  line-height: 1.35;
+}
+.c3-late-pair > span {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  unicode-bidi: isolate;
+}
+.c3-late-pair > span + span { font-size: .94em; }
+.c3-late-inline {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: .48em;
+}
+.slide:is([data-slide="34"],[data-slide="35"],[data-slide="36"],[data-slide="37"],[data-slide="38"],[data-slide="39"],[data-slide="41"],[data-slide="42"],[data-slide="43"],[data-slide="46"],[data-slide="47"],[data-slide="50"],[data-slide="55"],[data-slide="56"]) .card {
+  min-inline-size: 0;
+  padding: .5rem .65rem !important;
+}
+.slide[data-slide="35"] #toneText {
+  line-height: 1.35 !important;
+  padding: .5rem .65rem !important;
+}
+.slide[data-slide="35"] #toneText > div + div { margin-block-start: .35rem; }
+.slide[data-slide="35"] [data-speaker-btn] ~ div { min-inline-size: 0; }
+.slide[data-slide="35"] [data-speaker-btn] ~ div:has(.tone-opt) {
+  display: flex;
+  flex-wrap: wrap;
+}
+.slide[data-slide="35"] .tone-opt {
+  flex: 1 1 6.5rem;
+  min-inline-size: 0;
+  padding: .28rem .4rem !important;
+}
+.slide[data-slide="35"] .c3-tone-answer-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem .7rem;
+}
+@media (max-width: 820px) {
+  .slide:is([data-slide="35"],[data-slide="36"],[data-slide="37"],[data-slide="38"],[data-slide="39"],[data-slide="43"]) > [data-order="2"],
+  .slide[data-slide="35"] > [data-order="4"] {
+    grid-template-columns: minmax(0,1fr) !important;
+  }
+}
+@media (max-width: 520px) {
+  .slide[data-slide="34"] > [data-order="3"] { grid-template-columns:minmax(0,1fr) !important; }
+  .slide[data-slide="35"] [data-speaker-btn] ~ div:has(.tone-opt) { flex-basis: 100% !important; }
+  .slide[data-slide="35"] [data-order="4"] [data-speaker-btn] { width: 40px !important; height: 40px !important; }
+  .slide[data-slide="35"] [data-order="4"] div:has(> [data-speaker-btn]) { flex-wrap: wrap; }
+  .slide[data-slide="36"] .card img { width: 72px !important; height: 58px !important; }
+}
+.c3-late-measure {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .15rem .45rem;
+  margin-block: .1rem;
+}

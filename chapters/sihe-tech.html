@@ -545,6 +545,24 @@ const overlay = $('overlay');
 const overlayTextInner = $('overlayTextInner');
 const overlayBtns = $('overlayBtns');
 const backBtn = $('backBtn');
+function pauseNarration() {
+  audio.pause();
+  isPlaying = false;
+  playToggle.textContent = '▶';
+}
+window.CCMSihePauseNarration = pauseNarration;
+window.addEventListener('pagehide', pauseNarration);
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) pauseNarration();
+});
+audio.addEventListener('playing', () => {
+  isPlaying = true;
+  playToggle.textContent = '⏸';
+});
+audio.addEventListener('pause', () => {
+  isPlaying = false;
+  playToggle.textContent = '▶';
+});
 
 /* ============================================================
  *  云函数 / SID
@@ -619,23 +637,24 @@ function playSegment(seg, onEnd) {
 
   audio.src = MEDIA_BASE + seg.audio;
   audio.currentTime = 0;
+  typeSubtitle('', null);
+  audio.onplaying = () => {
+    if (gen === playGen && window.__siheActiveSubtitle !== sub) typeSubtitle(sub, null);
+  };
   audio.play().catch(()=>{});
-  isPlaying = true;
-  playToggle.textContent = '⏸';
-
-  // 字幕与音频同步开始
-  typeSubtitle(sub, null);
 
   audio.onended = () => {
     if (gen !== playGen) return;
     isPlaying = false;
     playToggle.textContent = '▶';
+    typeSubtitle('', null);
     if (onEnd) onEnd();
   };
   audio.onerror = () => {
     if (gen !== playGen) return;
     isPlaying = false;
     playToggle.textContent = '▶';
+    typeSubtitle('', null);
     if (onEnd) onEnd();
   };
 }
@@ -918,13 +937,9 @@ $('backToSceneBtn').addEventListener('click', () => {
 playToggle.addEventListener('click', () => {
   if (!audio.src) return;
   if (audio.paused) {
-    audio.play();
-    isPlaying = true;
-    playToggle.textContent = '⏸';
+    audio.play().catch(()=>{});
   } else {
-    audio.pause();
-    isPlaying = false;
-    playToggle.textContent = '▶';
+    pauseNarration();
   }
 });
 
@@ -939,5 +954,5 @@ backBtn.addEventListener('click', () => {
   loadScene(currentSceneIdx - 1);
 });
 </script>
-<script src="../assets/sihe-languages.js?v=20261213-caption-review"></script><script src="../assets/sihe-localization-runtime.js?v=20261213-caption-menu"></script><script src="../assets/reflection-cloud.js?v=20261106-3"></script><script src="../assets/sihe-captions.js?v=20261214-single"></script></body>
+<script src="../assets/sihe-languages.js?v=20261213-caption-review"></script><script src="../assets/sihe-localization-runtime.js?v=20261213-caption-menu"></script><script src="../assets/reflection-cloud.js?v=20261106-3"></script><script src="../assets/sihe-captions.js?v=20261215-stable"></script></body>
 </html>

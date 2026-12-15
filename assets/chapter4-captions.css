@@ -11,3 +11,17 @@ video::cue{background:rgba(10,18,32,.84);color:#fff;font-size:clamp(14px,2vw,24p
 .slide:not([data-slide="20"]) .chapter4-caption-toolbar{zoom:.8695652174}
 
 .chapter4-caption-toolbar{position:relative!important;inset:auto!important;justify-content:flex-end;max-width:100%;margin:0 0 4px}
+
+/* Keep the picture in the same position as captions appear or change language. */
+.chapter4-video-frame{min-width:0}
+.chapter4-video-frame:has(>video[data-caption-json$="/belbin.json"]){aspect-ratio:auto!important}
+.chapter4-video-frame>video[data-caption-json$="/belbin.json"]{display:block;height:auto!important;aspect-ratio:16/9;object-fit:contain!important}
+.chapter4-video-frame>video[data-caption-json$="/ibm.json"]{object-fit:contain!important;background:#000}
+.ccm-video-caption-strip.chapter4-stable-caption{height:clamp(46px,7vh,66px);min-height:0;scrollbar-gutter:stable}
+.ccm-video-caption-strip.chapter4-stable-caption[hidden]{display:block!important;visibility:hidden!important}
+.chapter4-stable-caption:empty{visibility:hidden}
+@media(max-width:650px){
+  body .slide{padding-inline:.72rem}
+  .slide:not([data-work5])>div:has(.chapter4-video-frame){flex-wrap:wrap;gap:.65rem!important}
+  .slide:not([data-work5])>div:has(.chapter4-video-frame)>div{min-width:0;flex-basis:100%!important}
+}

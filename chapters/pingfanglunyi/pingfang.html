@@ -193,7 +193,7 @@
         <textarea style="width:100%;height:50px;background:#0f0f23;color:#eee;border:1px solid #333;border-radius:6px;padding:8px;font-size:13px;box-sizing:border-box;" placeholder="Optional / 选填"></textarea>
       </div>
     </div>
-    <button class="btn" style="margin-top:24px;" onclick="alert('Thank you for completing the case. Bring your reflections to class.\n感谢完成案例！请带着你的思考参与课堂讨论。')"><span class="bi-en" lang="en">Finish the Case</span><span class="bi-zh" lang="zh-CN" data-static-key="完成案例">完成案例</span></button>
+    <button class="btn" style="margin-top:24px;" onclick="finishReflection()"><span class="bi-en" lang="en">Finish the Case</span><span class="bi-zh" lang="zh-CN" data-static-key="完成案例">完成案例</span></button>
   </div>
 </div>
 <script>
@@ -384,50 +384,50 @@ const caseCues = {
   ],
   "s2_shot1": [
     [
-      0,
-      3.753,
-      "In 2019, at a teahouse in Tongli, a historic town in Suzhou.",
-      "2019年，苏州同里古镇的一家茶馆。",
-      "ปี 2019 ในร้านน้ำชาที่เมืองเก่าถงหลี่ ซูโจว",
-      "En 2019, dans une maison de thé de Tongli, à Suzhou.",
-      "Tahun 2019, di sebuah kedai teh di kota tua Tongli, Suzhou.",
-      "ປີ 2019 ຮ້ານຊາທີ່ເມືອງເກົ່າຖົງຫຼີ ຊູໂຈວ.",
-      "2019، سوژو کے قدیم قصبے تونگ لی کا چائے خانہ۔"
+      0.08,
+      7.22,
+      "Spring 2019. A steady spring rain falls on Tongli, an old town in Suzhou.",
+      "2019年春天，苏州同里古镇，春雨绵绵。",
+      "ฤดูใบไม้ผลิปี 2019 ฝนโปรยลงมาไม่ขาดสายในเมืองโบราณถงหลี่ ซูโจว",
+      "Au printemps 2019, une pluie fine et continue tombe sur Tongli, un bourg ancien de Suzhou.",
+      "Musim semi 2019. Hujan rintik terus turun di Tongli, kota tua di Suzhou.",
+      "ລະດູບານໃໝ່ປີ 2019 ຝົນຕົກປອຍໆ ຢູ່ເມືອງບູຮານຖົງຫຼີ່ ໃນຊູໂຈວ.",
+      "2019 کے موسمِ بہار میں سوجو کے قدیم قصبے تونگ لی میں مسلسل بوندا باندی ہو رہی تھی۔"
     ],
     [
-      4.156,
-      12,
-      "Jack, a French trader, sits opposite Zhu Jian. They are already on their third round of tea.",
-      "法国贸易商杰克坐在朱剑对面，茶已经换了三道。",
-      "แจ็ค นักค้าชาวฝรั่งเศสนั่งตรงข้ามจู น้ำชาเปลี่ยนไปสามรอบแล้ว",
-      "Jack, négociant français, est assis face à Zhu. Le thé a déjà été renouvelé trois fois.",
-      "Pedagang Prancis bernama Jack duduk di depan Zhu. Tehnya sudah diganti tiga kali.",
-      "Jack ພໍ່ຄ້າຝຣັ່ງນັ່ງກົງຂ້າມ ປ່ຽນຊາສາມຮອບແລ້ວ.",
-      "فرانسیسی تاجر جیک سامنے بیٹھے تھے۔ چائے تین بار بدلی جا چکی تھی۔"
+      7.76,
+      12.0,
+      "Zhu Jian invited a French client named Jack to tea.",
+      "朱剑约了一位叫杰克的法国客户喝茶。",
+      "จูเจี้ยนนัดดื่มชากับลูกค้าชาวฝรั่งเศสชื่อแจ็ค",
+      "Zhu Jian invite Jack, un client français, à prendre le thé.",
+      "Zhu Jian mengundang seorang klien Prancis bernama Jack untuk minum teh.",
+      "ຈູຈ້ຽນນັດລູກຄ້າຝຣັ່ງຊື່ແຈັກໃຫ້ມາດື່ມຊາ.",
+      "ژو جیان نے جیک نامی ایک فرانسیسی گاہک کو چائے پر بلایا۔"
     ]
   ],
   "s2_shot2": [
     [
-      0,
-      7.413,
-      "About sixty, with neatly combed white hair, Jack has traded with China since the 1990s.",
-      "杰克六十岁上下，白发梳得一丝不苟，是那种九十年代就开始往中国跑的老牌贸易商。",
-      "แจ็คอายุราวหกสิบ ผมขาวหวีเรียบ เป็นพ่อค้าเก่าที่มาจีนตั้งแต่ยุคเก้าศูนย์",
-      "La soixantaine, cheveux blancs impeccables, Jack commerce avec la Chine depuis les années 1990.",
-      "Usianya sekitar enam puluh tahun, rambut putih tersisir rapi. Ia sudah berbisnis dengan Tiongkok sejak 1990-an.",
-      "ອາຍຸປະມານຫົກສິບ ຜົມຂາວຫວີຮຽບ ຄ້າຂາຍກັບຈີນຕັ້ງແຕ່ຊຸມປີ 1990.",
-      "ساٹھ کے قریب عمر، سفید بال قرینے سے سنورے، وہ 1990 کی دہائی سے چین آتے تھے۔"
+      0.0,
+      3.99,
+      "Jack was a veteran trader who had been travelling to China since the 1990s.",
+      "杰克是九十年代就开始往中国跑的老牌贸易商。",
+      "แจ็คเป็นพ่อค้ามากประสบการณ์ที่เดินทางมาจีนตั้งแต่ทศวรรษ 1990",
+      "Jack était un négociant expérimenté qui venait en Chine depuis les années 1990.",
+      "Jack adalah pedagang berpengalaman yang sudah sering datang ke Tiongkok sejak 1990-an.",
+      "ແຈັກເປັນພໍ່ຄ້າທີ່ມີປະສົບການ ແລະໄປຈີນມາຕັ້ງແຕ່ທົດສະວັດ 1990.",
+      "جیک ایک تجربہ کار تاجر تھا جو 1990 کی دہائی سے چین آتا رہا تھا۔"
     ],
     [
-      7.89,
-      11,
-      "He slowly turns his teacup and leaves Zhu’s product catalogue untouched.",
+      4.3,
+      11.0,
+      "At the table, Jack slowly turned his teacup, leaving Zhu’s product catalogue untouched for quite a while.",
       "桌上，杰克慢悠悠地转着茶杯，半天没碰朱剑递过去的样品图册。",
-      "เขาหมุนถ้วยชาช้า ๆ ไม่แตะสมุดตัวอย่างที่จูส่งให้",
-      "Il tourne lentement sa tasse sans toucher au catalogue d’échantillons de Zhu.",
-      "Ia memutar cangkir perlahan dan lama tidak menyentuh katalog sampel Zhu.",
-      "ລາວໝຸນຖ້ວຍຊາຊ້າໆ ບໍ່ແຕະປຶ້ມຕົວຢ່າງສິນຄ້າຂອງຈູ.",
-      "جیک پیالی گھماتے رہے اور ژو کے نمونوں کے کیٹلاگ کو ہاتھ نہ لگایا۔"
+      "ที่โต๊ะ แจ็คค่อย ๆ หมุนถ้วยชา ไม่หยิบแค็ตตาล็อกสินค้าที่จูเจี้ยนยื่นให้เป็นเวลานาน",
+      "À table, Jack fait lentement tourner sa tasse sans toucher, pendant un long moment, au catalogue que lui tend Zhu.",
+      "Di meja, Jack perlahan memutar cangkir tehnya. Ia lama tidak menyentuh katalog produk yang disodorkan Zhu.",
+      "ຢູ່ໂຕະ ແຈັກຄ່ອຍໆ ໝູນຈອກຊາ ໂດຍບໍ່ແຕະປຶ້ມລາຍການສິນຄ້າທີ່ຈູຈ້ຽນຍື່ນໃຫ້ຢູ່ດົນ.",
+      "میز پر جیک آہستہ آہستہ چائے کی پیالی گھماتا رہا اور دیر تک ژو کے بھیجے ہوئے کیٹلاگ کو ہاتھ نہ لگایا۔"
     ]
   ],
   "s2_shot3": [
@@ -481,7 +481,7 @@ const caseCues = {
   "s2a_2": [
     [
       0,
-      4.123,
+      5.34,
       "Jack smiles and lifts his cup. “Mr. Zhu, you’re a shrewd businessman.”",
       "杰克听完，笑了笑，端起茶杯：朱先生，你很精明。",
       "แจ็คยิ้ม ยกถ้วยชา คุณจู คุณฉลาดมาก",
@@ -491,7 +491,7 @@ const caseCues = {
       "جیک مسکرائے اور پیالی اٹھائی۔ آپ بہت ہوشیار ہیں۔"
     ],
     [
-      4.385,
+      5.52,
       9.849,
       "“At that price, I’d still have unsold stock in my Lyon warehouse after three years.”",
       "但这个数字，我在里昂仓库里压了三年都没卖完。",
@@ -669,17 +669,17 @@ const caseCues = {
     ],
     [
       3.707,
-      9.013,
+      7.99,
       "“I’ll leave you half the margin on the ex-factory price, but I’m not asking for exclusivity.”",
       "我把出厂价让给您一半的利润空间，但我不要独家。",
-      "ผมแบ่งส่วนต่างกำไรจากราคาโรงงานให้ครึ่งหนึ่ง แต่ไม่ให้สิทธิ์ผูกขาด",
+      "ผมแบ่งส่วนต่างกำไรจากราคาโรงงานให้ครึ่งหนึ่ง แต่ผมไม่ได้ขอสิทธิ์แต่เพียงผู้เดียว",
       "Je vous cède la moitié de ma marge sur le prix départ usine, mais sans exclusivité.",
       "Saya berikan separuh ruang margin dari harga pabrik, tetapi tanpa hak eksklusif.",
-      "ຂ້ອຍແບ່ງກຳໄລຈາກລາຄາໜ້າໂຮງງານໃຫ້ເຄິ່ງໜຶ່ງ ແຕ່ບໍ່ໃຫ້ຜູກຂາດ.",
-      "میں فیکٹری قیمت میں اپنا آدھا منافع آپ کو دیتا ہوں، مگر خصوصی حق نہیں۔"
+      "ຂ້ອຍແບ່ງກຳໄລຈາກລາຄາໜ້າໂຮງງານໃຫ້ເຄິ່ງໜຶ່ງ ແຕ່ຂ້ອຍບໍ່ໄດ້ຂໍສິດຜູກຂາດ.",
+      "میں فیکٹری قیمت میں اپنا آدھا منافع آپ کو دیتا ہوں، مگر میں خصوصی حق نہیں مانگتا۔"
     ],
     [
-      9.217,
+      8.0,
       15.036,
       "Three months later, Jack calls from Lyon. “Zhu, all three rehab centers kept your wheelchairs.”",
       "三个月后，杰克从里昂打来电话：朱，你的轮椅在三家康复中心都留下了。",
@@ -703,28 +703,61 @@ const caseCues = {
   ],
   "s3_shot1": [
     [
-      0,
-      12,
-      "Zhu arrives in Europe with samples, expecting his price advantage to make the sale.",
-      "朱剑带着样品到欧洲，以为价格优势是杀手锏。",
-      "จูนำตัวอย่างไปยุโรป คิดว่าราคาต่ำคือไม้ตาย",
-      "Zhu apporte des échantillons en Europe, convaincu que son avantage de prix sera décisif.",
-      "Zhu membawa sampel ke Eropa dan mengira keunggulan harga adalah senjata utamanya.",
-      "ຈູນຳຕົວຢ່າງໄປເອີຣົບ ຄິດວ່າລາຄາຕ່ຳແມ່ນໄມ້ຕາຍ.",
-      "ژو نمونے لے کر یورپ گئے، سمجھتے تھے کم قیمت فیصلہ کن فائدہ ہے۔"
+      0.0,
+      2.54,
+      "Pricing was Zhu Jian’s toughest challenge overseas.",
+      "价格之争是朱剑出海最头疼的一仗。",
+      "การตั้งราคาเป็นโจทย์ที่หนักที่สุดของจูเจี้ยนในการบุกตลาดต่างประเทศ",
+      "Fixer le prix était le plus grand défi de Zhu Jian à l’étranger.",
+      "Penetapan harga menjadi tantangan terberat Zhu Jian di luar negeri.",
+      "ການຕັ້ງລາຄາເປັນບັນຫາໜັກທີ່ສຸດໃນການເຂົ້າຕະຫຼາດຕ່າງປະເທດຂອງຈູຈ້ຽນ.",
+      "بیرونِ ملک دوڑ میں قیمت طے کرنا ژو جیان کا سب سے بڑا چیلنج تھا۔"
+    ],
+    [
+      2.54,
+      7.55,
+      "His electric wheelchair sold for 3,000 in China, while European competitors charged 12,000. He figured he would charge 8,000.",
+      "他的电动轮椅在国内卖三千，欧洲同行卖一万二。他本来想定八千。",
+      "รถเข็นไฟฟ้าของเขาขายในจีน 3,000 คู่แข่งในยุโรปขาย 12,000 เขาจึงคิดจะตั้งราคา 8,000",
+      "Son fauteuil roulant électrique se vendait 3 000 en Chine, contre 12 000 chez ses concurrents européens. Il comptait le vendre 8 000.",
+      "Kursi roda listriknya dijual seharga 3.000 di Tiongkok, sedangkan pesaing Eropa memasang harga 12.000. Ia semula ingin menetapkan harga 8.000.",
+      "ລົດເຂັນໄຟຟ້າຂອງລາວຂາຍ 3,000 ຢູ່ຈີນ ສ່ວນຄູ່ແຂ່ງຢູໂຣບຂາຍ 12,000. ລາວຄິດຈະຕັ້ງລາຄາ 8,000.",
+      "چین میں ان کی برقی وہیل چیئر 3,000 کی بکتی تھی، یورپی حریف 12,000 لیتے تھے۔ انہوں نے 8,000 کی قیمت سوچی۔"
+    ],
+    [
+      7.55,
+      12.0,
+      "The buyer said, “You’re cheaper in China. In Europe, a low price raises doubts.”",
+      "客户说：“在中国你们的便宜。在欧洲，便宜不是优势，是嫌疑。”",
+      "ลูกค้าบอกว่า “ในจีนสินค้าของคุณถูกกว่า แต่ในยุโรปราคาถูกทำให้คนสงสัย”",
+      "Le client lui dit : « En Chine, vous êtes moins chers. En Europe, un prix bas suscite des doutes. »",
+      "Pembeli berkata, “Di Tiongkok produk Anda lebih murah. Di Eropa, harga murah justru menimbulkan kecurigaan.”",
+      "ລູກຄ້າເວົ້າວ່າ “ຢູ່ຈີນ ສິນຄ້າທ່ານຖືກກວ່າ. ຢູ່ຢູໂຣບ ລາຄາຖືກເຮັດໃຫ້ຄົນສົງໄສ.”",
+      "خریدار نے کہا، ”چین میں آپ کی چیز سستی ہے۔ یورپ میں کم قیمت شک پیدا کرتی ہے۔“"
     ]
   ],
   "s3_shot2": [
     [
-      0,
-      12,
-      "A customer looks at the price list, frowns, and shakes their head.",
-      "客户拿着价格单，皱着眉摇头。",
-      "ลูกค้ามองใบราคาแล้วขมวดคิ้วส่ายหน้า",
-      "Les clients froncent les sourcils devant son tarif.",
-      "Pelanggan mengerutkan kening dan menggeleng melihat daftar harga.",
-      "ລູກຄ້າເບິ່ງໃບລາຄາແລ້ວຂົມວດຄິ້ວສັ່ນຫົວ.",
-      "گاہک قیمت نامہ دیکھ کر تیوری چڑھاتے اور سر ہلاتے۔"
+      0.0,
+      5.16,
+      "Zhu protested, “Is offering a low price a crime?” The buyer shook his head. “It makes people suspicious.”",
+      "朱剑不服气：“便宜还犯法了？”客户摇头：“不是犯法，是怀疑。”",
+      "จูเจี้ยนแย้งว่า “ขายถูกผิดกฎหมายหรือ” ลูกค้าส่ายหน้า “ไม่ผิด แต่ทำให้คนสงสัย”",
+      "Zhu proteste : « Un prix bas, c’est un crime ? » Le client secoue la tête : « Ça éveille des soupçons. »",
+      "Zhu menyanggah, “Apa menjual murah itu melanggar hukum?” Pembeli menggeleng. “Harganya membuat orang curiga.”",
+      "ຈູຈ້ຽນໂຕ້ວ່າ “ຂາຍຖືກມັນຜິດກົດໝາຍບໍ?” ລູກຄ້າສັ່ນຫົວ “ບໍ່ຜິດ ແຕ່ເຮັດໃຫ້ຄົນສົງໄສ.”",
+      "ژو نے کہا، ”سستی چیز بیچنا کوئی جرم ہے؟“ خریدار نے سر ہلایا، ”جرم نہیں، شک کی بات ہے۔“"
+    ],
+    [
+      5.16,
+      12.0,
+      "“At that price, are you cutting corners? Will you disappear in two years? People here won’t risk buying cheap goods from an unknown brand.”",
+      "“这么便宜，是不是偷工减料？是不是过两年就跑路？我们这的人不敢买没名气的便宜货。”",
+      "“ถูกขนาดนี้ ลดต้นทุนจนคุณภาพตกหรือเปล่า อีกสองปีจะหายไปไหม คนที่นี่ไม่กล้าเสี่ยงซื้อของถูกจากแบรนด์ที่ไม่รู้จัก”",
+      "« À ce prix-là, rognez-vous sur la qualité ? Aurez-vous disparu dans deux ans ? Ici, personne ne veut risquer d’acheter bon marché auprès d’une marque inconnue. »",
+      "“Semurah itu, apa Anda memangkas mutu? Apa dua tahun lagi perusahaan Anda menghilang? Orang di sini tidak berani mengambil risiko membeli barang murah dari merek tak dikenal.”",
+      "“ຖືກຂະໜາດນີ້ ຫຼຸດຄຸນນະພາບບໍ? ອີກສອງປີຈະຫາຍໄປບໍ? ຄົນຢູ່ນີ້ບໍ່ກ້າສ່ຽງຊື້ຂອງຖືກຈາກຍີ່ຫໍ້ທີ່ບໍ່ຮູ້ຈັກ.”",
+      "”اتنی کم قیمت میں کہیں معیار تو نہیں گرایا؟ دو سال بعد غائب تو نہیں ہو جائیں گے؟ یہاں لوگ کسی نامعلوم برانڈ کا سستا سامان خریدنے کا خطرہ نہیں لیتے۔“"
     ]
   ],
   "s3_intro_new": [
@@ -775,106 +808,216 @@ const caseCues = {
   ],
   "s3_shot3": [
     [
-      0,
-      12,
-      "Zhu sits in a café, puzzled by the response.",
-      "朱剑在咖啡馆里困惑。",
-      "จูนั่งครุ่นคิดในร้านกาแฟ",
-      "Au café, Zhu reste perplexe.",
-      "Zhu termenung di kafe.",
-      "ຈູນັ່ງຄິດໃນຮ້ານກາເຟ.",
-      "ژو کیفے میں پریشان بیٹھے تھے۔"
+      0.0,
+      6.22,
+      "It was the reverse of China. There, value for money mattered most. In Europe, a low price made buyers less confident.",
+      "这和国内完全反过来了。在国内，性价比是王道。在欧洲，低价反而成了信任赤字。",
+      "ตรงข้ามกับในจีน ที่นั่นความคุ้มค่าสำคัญที่สุด แต่ในยุโรปราคาต่ำกลับทำให้ลูกค้าเชื่อถือน้อยลง",
+      "C’était l’inverse de la Chine. Là-bas, le rapport qualité-prix primait. En Europe, un prix bas érodait la confiance.",
+      "Ini kebalikan dari di Tiongkok. Di sana, nilai yang didapat dibanding harga paling penting. Di Eropa, harga rendah justru mengikis kepercayaan.",
+      "ມັນກົງກັນຂ້າມກັບຢູ່ຈີນ. ຢູ່ຈີນຄວາມຄຸ້ມຄ່າສຳຄັນທີ່ສຸດ. ຢູ່ຢູໂຣບ ລາຄາຕ່ຳກັບຫຼຸດຄວາມໄວ້ໃຈ.",
+      "معاملہ چین کے بالکل الٹ تھا۔ وہاں قیمت کے مقابلے میں معیار اہم تھا۔ یورپ میں کم قیمت سے اعتماد گھٹ گیا۔"
+    ],
+    [
+      6.48,
+      12.0,
+      "For the first time, Zhu realized that going abroad meant earning trust as well as selling a product.",
+      "朱剑第一次意识到，出海不是把便宜货卖出去，而是要把信任卖出去。",
+      "จูเจี้ยนเพิ่งตระหนักว่า การไปขายในต่างประเทศต้องทำให้ลูกค้าไว้วางใจ ไม่ใช่แค่ขายของราคาถูก",
+      "Zhu comprend pour la première fois qu’à l’export, il faut gagner la confiance du client, pas simplement vendre à bas prix.",
+      "Untuk pertama kalinya, Zhu sadar bahwa ekspansi ke luar negeri menuntut kepercayaan pelanggan, bukan sekadar menjual barang murah.",
+      "ຈູຈ້ຽນເຂົ້າໃຈເປັນຄັ້ງທຳອິດວ່າ ການໄປຂາຍຕ່າງປະເທດຕ້ອງສ້າງຄວາມໄວ້ໃຈ ບໍ່ແມ່ນພຽງຂາຍຂອງຖືກ.",
+      "ژو کو پہلی بار احساس ہوا کہ بیرونِ ملک صرف سستا سامان بیچنے سے کام نہیں چلے گا، اعتماد بھی کمانا ہوگا۔"
     ]
   ],
   "s3a_1": [
     [
-      0,
-      12,
-      "Zhu decides to raise prices to match established German manufacturers.",
-      "朱剑决定涨价，对标德国品牌。",
-      "จูตัดสินใจขึ้นราคาเทียบแบรนด์เยอรมัน",
-      "Il décide d’augmenter ses prix au niveau des marques allemandes.",
-      "Ia memutuskan menaikkan harga mengikuti merek Jerman.",
-      "ຈູຕັດສິນໃຈຂຶ້ນລາຄາທຽບຍີ່ຫໍ້ເຢຍລະມັນ.",
-      "انہوں نے قیمت جرمن برانڈ کے برابر بڑھانے کا فیصلہ کیا۔"
+      0.0,
+      4.41,
+      "Zhu took the buyer’s point. He raised the price to 10,000 and added a two-year warranty.",
+      "朱剑觉得客户说得有道理，就涨到一万，还配了两年质保。",
+      "จูเจี้ยนเห็นว่าลูกค้าพูดมีเหตุผล จึงขึ้นราคาเป็น 10,000 พร้อมรับประกันสองปี",
+      "Zhu trouve l’objection fondée. Il porte le prix à 10 000 et ajoute une garantie de deux ans.",
+      "Zhu menganggap keberatan pembeli masuk akal. Ia menaikkan harga menjadi 10.000 dan memberi garansi dua tahun.",
+      "ຈູຈ້ຽນເຫັນວ່າລູກຄ້າເວົ້າມີເຫດຜົນ. ລາວຂຶ້ນລາຄາເປັນ 10,000 ແລະເພີ່ມປະກັນສອງປີ.",
+      "ژو کو خریدار کی بات معقول لگی۔ انہوں نے قیمت 10,000 کر دی اور دو سال کی ضمانت بھی دی۔"
+    ],
+    [
+      4.41,
+      12.0,
+      "The buyer fell silent over the quote. “Mr. Zhu, that’s what an established German brand charges for its entry-level model. It has forty years of reputation. What do you have?”",
+      "客户看完报价沉默了半天：“朱先生，您这价和德国老厂家的入门款一样。人家有四十年口碑，您有什么？”",
+      "ลูกค้าเงียบไปพักใหญ่เมื่อเห็นราคา “คุณจู ราคาเท่ากับรุ่นเริ่มต้นของแบรนด์เยอรมันเก่าแก่ เขามีชื่อเสียงมาสี่สิบปี แล้วคุณมีอะไร”",
+      "Le client lit le devis et se tait un long moment. « M. Zhu, c’est le prix du modèle d’entrée de gamme d’une marque allemande qui a quarante ans de réputation. Que pouvez-vous offrir ? »",
+      "Pembeli lama terdiam melihat penawaran itu. “Pak Zhu, harganya sama dengan model termurah merek Jerman yang sudah punya reputasi empat puluh tahun. Apa yang Anda punya?”",
+      "ລູກຄ້າງຽບໄປດົນຫຼັງເຫັນໃບສະເໜີລາຄາ. “ທ່ານຈູ ລາຄາເທົ່າລຸ້ນພື້ນຖານຂອງຍີ່ຫໍ້ເຢຍລະມັນ. ເຂົາມີຊື່ສຽງມາ 40 ປີ. ທ່ານມີຫຍັງ?”",
+      "خریدار قیمت دیکھ کر دیر تک خاموش رہا۔ ”جناب ژو، اتنے میں پرانے جرمن برانڈ کا بنیادی ماڈل ملتا ہے۔ ان کی چالیس سال کی ساکھ ہے۔ آپ کے پاس کیا ہے؟“"
     ]
   ],
   "s3a_2": [
     [
-      0,
-      12,
-      "The higher quote makes the customer even more doubtful.",
-      "客户收到高价单，更怀疑了。",
-      "ลูกค้าได้ใบราคาแพงยิ่งสงสัย",
-      "Le nouveau tarif rend les clients encore plus méfiants.",
-      "Daftar harga tinggi membuat pelanggan semakin curiga.",
-      "ລູກຄ້າໄດ້ໃບລາຄາແພງ ຍິ່ງສົງໄສ.",
-      "نئی مہنگی فہرست سے گاہک مزید شکی ہوئے۔"
+      0.0,
+      5.42,
+      "Zhu dropped the price back to 8,000. “We can offer instalment payments and training.”",
+      "朱剑又把价格降回八千：“我们可以分期，可以培训。”",
+      "จูเจี้ยนลดราคากลับไปที่ 8,000 “ผ่อนชำระได้และเราจัดอบรมให้ได้”",
+      "Zhu revient à 8 000. « Nous pouvons proposer un paiement échelonné et une formation. »",
+      "Zhu menurunkan harganya kembali menjadi 8.000. “Pembayaran bisa dicicil dan kami bisa memberikan pelatihan.”",
+      "ຈູຈ້ຽນຫຼຸດລາຄາຄືນເປັນ 8,000. “ຈ່າຍເປັນງວດໄດ້ ແລະພວກເຮົາຈັດຝຶກອົບຮົມໃຫ້ໄດ້.”",
+      "ژو نے قیمت پھر 8,000 کر دی۔ ”قسطوں پر ادائیگی ہو سکتی ہے اور ہم تربیت بھی دے سکتے ہیں۔“"
+    ],
+    [
+      5.68,
+      12.0,
+      "The buyer politely said, “We’ll consider it.” Zhu never heard back.",
+      "客户客气地说：“我们再研究研究。”此后就没了下文。",
+      "ลูกค้าตอบสุภาพว่า “เราขอพิจารณาอีกที” แล้วก็เงียบหายไป",
+      "Le client répond poliment : « Nous allons y réfléchir. » Zhu n’a plus jamais de nouvelles.",
+      "Pembeli menjawab dengan sopan, “Kami akan mempertimbangkannya.” Setelah itu, tidak ada kabar lagi.",
+      "ລູກຄ້າຕອບຢ່າງສຸພາບ “ຂໍພິຈາລະນາອີກກ່ອນ.” ແລ້ວກໍບໍ່ມີຂ່າວອີກ.",
+      "خریدار نے شائستگی سے کہا، ”ہم غور کریں گے۔“ پھر کوئی جواب نہیں آیا۔"
     ]
   ],
   "s3a_3": [
     [
-      0,
-      12,
-      "The customer walks over to a competitor’s booth.",
-      "客户走向竞品展位。",
-      "ลูกค้าเดินไปบูธคู่แข่ง",
-      "Ils se dirigent vers les stands concurrents.",
-      "Mereka menuju stan pesaing.",
-      "ລູກຄ້າໄປຫາບູດຄູ່ແຂ່ງ.",
-      "وہ حریف کے اسٹال پر چلے گئے۔"
+      0.0,
+      7.2,
+      "Six months later, Zhu heard that the buyer had paid 2,000 more for a German brand because he trusted it.",
+      "半年后，朱剑听同行说，客户最后买了德国牌子，贵两千，但买得放心。",
+      "หกเดือนต่อมาจูเจี้ยนทราบว่าลูกค้าจ่ายเพิ่ม 2,000 เพื่อซื้อแบรนด์เยอรมันที่เขาไว้ใจ",
+      "Six mois plus tard, Zhu apprend que le client a payé 2 000 de plus pour une marque allemande qui lui inspirait confiance.",
+      "Enam bulan kemudian, Zhu mendengar bahwa pembeli membayar 2.000 lebih mahal untuk merek Jerman yang ia percayai.",
+      "ຫົກເດືອນຕໍ່ມາ ຈູຈ້ຽນໄດ້ຍິນວ່າລູກຄ້າຈ່າຍເພີ່ມ 2,000 ເພື່ອຊື້ຍີ່ຫໍ້ເຢຍລະມັນທີ່ເຂົາໄວ້ໃຈ.",
+      "چھ ماہ بعد ژو کو پتا چلا کہ خریدار نے ایک جرمن برانڈ کے لیے 2,000 زیادہ دیے کیونکہ اسے اس پر اعتماد تھا۔"
+    ],
+    [
+      7.52,
+      12.0,
+      "Only then did Zhu realize how much easier it was to raise a price than to build trust.",
+      "朱剑这才明白，价格涨上去容易，信任涨上去难。",
+      "จูเจี้ยนจึงเข้าใจว่า ขึ้นราคาง่ายกว่าสร้างความไว้ใจ",
+      "Zhu comprend alors qu’il est bien plus facile d’augmenter un prix que de gagner la confiance.",
+      "Baru saat itu Zhu sadar bahwa menaikkan harga jauh lebih mudah daripada membangun kepercayaan.",
+      "ຕອນນັ້ນຈູຈ້ຽນຈຶ່ງເຂົ້າໃຈວ່າ ຂຶ້ນລາຄາງ່າຍກວ່າສ້າງຄວາມໄວ້ໃຈ.",
+      "تب ژو کو سمجھ آیا کہ قیمت بڑھانا اعتماد بنانے سے کہیں آسان ہے۔"
     ]
   ],
   "s3b_1": [
     [
-      0,
-      12,
-      "Zhu invites the customer to tour the factory.",
-      "朱剑邀请客户参观工厂。",
-      "จูเชิญลูกค้าเยี่ยมโรงงาน",
-      "Zhu invite les clients à visiter son usine.",
-      "Zhu mengundang pelanggan mengunjungi pabrik.",
-      "ຈູເຊີນລູກຄ້າຢ້ຽມໂຮງງານ.",
-      "ژو نے گاہکوں کو فیکٹری بلایا۔"
+      0.0,
+      3.9,
+      "Zhu tried a different approach. Instead of quoting a price, he invited the buyer to tour the factory.",
+      "朱剑换了个思路。他不报价了，先请客户来看工厂。",
+      "จูเจี้ยนเปลี่ยนวิธี เขายังไม่เสนอราคา แต่ชวนลูกค้ามาดูโรงงานก่อน",
+      "Zhu change d’approche. Avant de parler prix, il invite le client à visiter l’usine.",
+      "Zhu mengubah pendekatan. Ia mengajak pembeli mengunjungi pabrik sebelum memberikan penawaran harga.",
+      "ຈູຈ້ຽນປ່ຽນວິທີ. ລາວຍັງບໍ່ສະເໜີລາຄາ ແຕ່ເຊີນລູກຄ້າໄປເບິ່ງໂຮງງານກ່ອນ.",
+      "ژو نے طریقہ بدلا۔ انہوں نے قیمت بتانے سے پہلے خریدار کو کارخانہ دکھانے کی دعوت دی۔"
+    ],
+    [
+      4.13,
+      8.53,
+      "Over three days, the buyer saw everything from raw materials to assembly and quality inspection.",
+      "三天工厂考察，从原材料到组装到质检，全程开放。",
+      "ตลอดสามวันลูกค้าได้ดูทุกขั้นตอน ตั้งแต่วัตถุดิบ การประกอบ จนถึงการตรวจคุณภาพ",
+      "Pendant trois jours, le client voit toutes les étapes, des matières premières au montage et au contrôle qualité.",
+      "Selama tiga hari, pembeli melihat semua tahap dari bahan baku hingga perakitan dan pemeriksaan mutu.",
+      "ໃນສາມມື້ ລູກຄ້າໄດ້ເບິ່ງທຸກຂັ້ນຕອນ ຈາກວັດຖຸດິບ ການປະກອບ ເຖິງການກວດຄຸນນະພາບ.",
+      "تین دن میں خریدار نے خام مال سے لے کر پرزے جوڑنے اور معیار جانچنے تک ہر مرحلہ دیکھا۔"
+    ],
+    [
+      8.78,
+      12.0,
+      "Zhu also introduced the buyer to three patients in China who already used his wheelchairs.",
+      "他还请客户见了三个已经在用他轮椅的中国患者。",
+      "เขายังพาลูกค้าไปพบผู้ป่วยชาวจีนสามคนที่ใช้รถเข็นของเขาอยู่แล้ว",
+      "Zhu lui présente aussi trois patients chinois qui utilisent déjà ses fauteuils roulants.",
+      "Zhu juga mempertemukan pembeli dengan tiga pasien di Tiongkok yang sudah memakai kursi rodanya.",
+      "ລາວຍັງພາລູກຄ້າໄປພົບຄົນເຈັບຈີນສາມຄົນທີ່ໃຊ້ລົດເຂັນຂອງລາວຢູ່ແລ້ວ.",
+      "ژو نے خریدار کو چین کے تین مریضوں سے بھی ملوایا جو پہلے سے ان کی وہیل چیئر استعمال کرتے تھے۔"
     ]
   ],
   "s3b_2": [
     [
-      0,
-      12,
-      "The customer is impressed by the production line.",
-      "客户参观生产线，印象深刻。",
-      "ลูกค้าประทับใจสายการผลิต",
-      "La chaîne de production leur fait forte impression.",
-      "Lini produksi membuat mereka terkesan.",
-      "ລູກຄ້າປະທັບໃຈສາຍຜະລິດ.",
-      "پیداوار کی لائن دیکھ کر وہ متاثر ہوئے۔"
+      0.0,
+      4.86,
+      "After the tour, the buyer said, “I trust your quality now, but I still need to think about the price.”",
+      "考察结束，客户说：“我现在相信你的质量了，但价格我还是要再看看。”",
+      "หลังเยี่ยมชม ลูกค้าบอกว่า “ตอนนี้ผมเชื่อในคุณภาพของคุณแล้ว แต่ขอพิจารณาราคาอีกที”",
+      "Après la visite, le client dit : « Je suis convaincu par la qualité, mais je dois encore réfléchir au prix. »",
+      "Setelah kunjungan, pembeli berkata, “Sekarang saya percaya pada mutunya, tetapi soal harga masih perlu saya pertimbangkan.”",
+      "ຫຼັງຢ້ຽມຊົມ ລູກຄ້າເວົ້າວ່າ “ຕອນນີ້ຂ້ອຍໝັ້ນໃຈໃນຄຸນນະພາບແລ້ວ ແຕ່ຂໍຄິດເລື່ອງລາຄາອີກ.”",
+      "دورے کے بعد خریدار نے کہا، ”اب مجھے معیار پر اعتماد ہے، مگر قیمت پر مزید غور کرنا ہے۔“"
+    ],
+    [
+      4.86,
+      9.35,
+      "Zhu smiled. “Of course. Take a sample chair and let your patients try it for a month.”",
+      "朱剑笑了：“没关系，我给您一台样机，您回去给患者试一个月。”",
+      "จูเจี้ยนยิ้ม “ได้เลย ผมให้รถเข็นตัวอย่างหนึ่งคัน เอาไปให้ผู้ป่วยลองใช้สักเดือน”",
+      "Zhu sourit : « Bien sûr. Prenez un fauteuil de démonstration et faites-le essayer à vos patients pendant un mois. »",
+      "Zhu tersenyum. “Tentu. Bawa satu unit contoh dan biarkan pasien Anda mencobanya selama sebulan.”",
+      "ຈູຈ້ຽນຍິ້ມ. “ບໍ່ເປັນຫຍັງ ເອົາລົດເຂັນຕົວຢ່າງໄປໃຫ້ຄົນເຈັບລອງໃຊ້ໜຶ່ງເດືອນ.”",
+      "ژو مسکرائے۔ ”کوئی بات نہیں۔ ایک نمونہ لے جائیں اور مریضوں سے ایک ماہ آزما کر دیکھیں۔“"
+    ],
+    [
+      9.35,
+      12.0,
+      "“If it works well, we’ll discuss the price. If it doesn’t, keep the sample.”",
+      "“好用您再谈价格，不好用，样机您留着。”",
+      "“ถ้าใช้ดีค่อยคุยเรื่องราคา ถ้าใช้ไม่ดีก็เก็บตัวอย่างไว้ได้”",
+      "« S’il vous convient, parlons du prix. Sinon, gardez le fauteuil. »",
+      "“Jika cocok, kita bicarakan harganya. Jika tidak, simpan saja unit contoh itu.”",
+      "“ຖ້າໃຊ້ດີ ຄ່ອຍລົມເລື່ອງລາຄາ. ຖ້າໃຊ້ບໍ່ດີ ກໍເກັບຕົວຢ່າງໄວ້.”",
+      "”اچھا چلے تو قیمت پر بات کر لیں گے۔ ورنہ نمونہ آپ ہی رکھیں۔“"
     ]
   ],
   "s3b_3": [
     [
-      0,
-      12,
-      "Zhu introduces the customer to people who use his wheelchairs.",
-      "带客户见真实用户。",
-      "พาไปพบผู้ใช้งานจริง",
-      "Il les présente à de véritables utilisateurs.",
-      "Ia mempertemukan mereka dengan pengguna nyata.",
-      "ລາວພາໄປພົບຜູ້ໃຊ້ຈິງ.",
-      "انہیں حقیقی صارفین سے ملوایا۔"
+      0.0,
+      4.46,
+      "A month later, the buyer called Zhu. “Let’s talk about the price.”",
+      "一个月后，客户主动来电：“朱，我们谈价格吧。”",
+      "หนึ่งเดือนต่อมาลูกค้าโทรมาหาจู “มาคุยเรื่องราคากันเถอะ”",
+      "Un mois plus tard, le client appelle Zhu : « Parlons prix. »",
+      "Sebulan kemudian pembeli menelepon Zhu. “Mari kita bahas harganya.”",
+      "ໜຶ່ງເດືອນຕໍ່ມາ ລູກຄ້າໂທຫາຈູ. “ມາລົມເລື່ອງລາຄາກັນ.”",
+      "ایک ماہ بعد خریدار نے خود فون کیا۔ ”ژو، قیمت کی بات کر لیتے ہیں۔“"
+    ],
+    [
+      4.74,
+      12.0,
+      "Zhu quoted 9,000, a thousand more than he had originally planned. The buyer didn’t haggle.",
+      "朱剑这次定价九千，比原先的八千高一千。客户没还价。",
+      "ครั้งนี้จูเจี้ยนเสนอ 9,000 สูงกว่าที่คิดไว้เดิม 1,000 ลูกค้าไม่ต่อราคา",
+      "Zhu annonce 9 000, soit 1 000 de plus que prévu initialement. Le client ne marchande pas.",
+      "Zhu menawarkan harga 9.000, seribu lebih tinggi dari rencana awal. Pembeli tidak menawar.",
+      "ຈູຈ້ຽນຕັ້ງລາຄາ 9,000 ສູງກວ່າແຜນເດີມ 1,000. ລູກຄ້າບໍ່ຕໍ່ລາຄາ.",
+      "ژو نے اس بار 9,000 بتائے، ابتدائی قیمت سے ایک ہزار زیادہ۔ خریدار نے بھاؤ تاؤ نہیں کیا۔"
     ]
   ],
   "s3b_4": [
     [
-      0,
-      12,
-      "They shake hands and close the deal.",
-      "握手成交。",
-      "จับมือตกลงซื้อขาย",
-      "Une poignée de main conclut l’affaire.",
-      "Mereka berjabat tangan dan sepakat.",
-      "ຈັບມືຕົກລົງຊື້ຂາຍ.",
-      "مصافحے کے ساتھ سودا طے ہوا۔"
+      0.0,
+      4.83,
+      "Zhu later concluded that price alone would not win trust in Europe.",
+      "后来朱剑总结，在欧洲，信任不是靠价格换来的。",
+      "ต่อมาจูเจี้ยนสรุปว่า ในยุโรปราคาอย่างเดียวสร้างความไว้วางใจไม่ได้",
+      "Zhu en conclut qu’en Europe, le prix seul ne suffit pas à gagner la confiance.",
+      "Zhu kemudian menyimpulkan bahwa harga saja tidak cukup untuk memperoleh kepercayaan di Eropa.",
+      "ຕໍ່ມາຈູຈ້ຽນສະຫຼຸບວ່າ ຢູ່ຢູໂຣບ ລາຄາຢ່າງດຽວສ້າງຄວາມໄວ້ໃຈບໍ່ໄດ້.",
+      "ژو نے بعد میں نتیجہ نکالا کہ یورپ میں صرف قیمت سے اعتماد نہیں ملتا۔"
+    ],
+    [
+      4.84,
+      12.0,
+      "Trust builds through things buyers can see. The factory, the patients and the sample chair did more than any price cut.",
+      "信任是靠看得见的东西一点点累起来的。工厂、患者、样机，比任何降价都管用。",
+      "ความไว้ใจค่อย ๆ สะสมจากสิ่งที่ลูกค้าเห็นได้ โรงงาน ผู้ป่วย และรถเข็นตัวอย่างได้ผลกว่าการลดราคา",
+      "La confiance se construit peu à peu avec des preuves concrètes. L’usine, les patients et le fauteuil d’essai ont été plus convaincants que toute remise.",
+      "Kepercayaan dibangun sedikit demi sedikit lewat bukti nyata. Pabrik, pasien, dan unit contoh lebih meyakinkan daripada potongan harga apa pun.",
+      "ຄວາມໄວ້ໃຈສ້າງຂຶ້ນເທື່ອລະໜ້ອຍຈາກສິ່ງທີ່ເຫັນໄດ້. ໂຮງງານ ຄົນເຈັບ ແລະລົດເຂັນຕົວຢ່າງ ມີຜົນກວ່າການຫຼຸດລາຄາ.",
+      "اعتماد ان چیزوں سے رفتہ رفتہ بنتا ہے جو خریدار دیکھ سکے۔ کارخانہ، مریض اور نمونہ، کسی بھی رعایت سے زیادہ مؤثر ثابت ہوئے۔"
     ]
   ],
   "s4_shot1": [
@@ -976,7 +1119,7 @@ const caseCues = {
   "s4a_2": [
     [
       1.072,
-      5.588,
+      7.86,
       "On the third morning, Uejima knocks on Zhu’s door. “I enjoyed yesterday. Let’s discuss working together.”",
       "第三天早上，上岛主动敲开朱剑的房门：朱先生，昨天聊得好。我们谈合作吧。",
       "เช้าวันที่สามอูเอจิมะเคาะประตู คุณจู เมื่อวานคุยดี มาคุยเรื่องร่วมมือกัน",
@@ -986,7 +1129,7 @@ const caseCues = {
       "تیسری صبح اوئیجیما نے دروازہ کھٹکھٹایا۔ کل اچھی بات ہوئی، اب شراکت پر بات کریں۔"
     ],
     [
-      6.961,
+      8.01,
       13.154,
       "They settle every term that morning, including price, exclusivity, and after-sales service.",
       "那天上午，价格、独家、售后，所有条款一个上午全部敲定。",
@@ -1259,6 +1402,7 @@ const caseCues = {
   ]
 };
 const caseTranslations = {
+  "正确选项": ["คำตอบที่ถูกต้อง: ", "Bonnes réponses : ", "Pilihan yang benar: ", "ຄຳຕອບທີ່ຖືກ: ", "درست اختیارات: "],
   "场景进度": [
     "ความคืบหน้าของฉาก",
     "Progression des scènes",
@@ -1463,11 +1607,11 @@ const caseTranslations = {
     "جیک، ایک تجربہ کار فرانسیسی تاجر، سوال کرتا ہے کہ وہیل چیئر کی قیمت کیسے ہے."
   ],
   "判断杰克嫌贵，直接报个高价再让几个点": [
-    "สมมุติว่าแจ็คคิดว่ามันแพงเกินไป บอกราคาสูง แล้วเสนอส่วนลด",
-    "Supposons que Jack pense que c'est trop cher, citer un prix élevé, puis offrir une réduction.",
-    "Misalkan Jack berpikir itu terlalu mahal, mengutip harga tinggi, lalu menawarkan diskon.",
-    "ສົມມຸດວ່າ ແຈັກ ຄິດວ່າມັນແພງເກີນໄປ, ອ້າງລາຄາສູງ, ແລ້ວສະເຫນີສ່ວນຫຼຸດ.",
-    "فرض کریں جیک لگتا ہے کہ یہ بہت مہنگا ہے، ایک اعلی قیمت کا حوالہ دیتے ہیں، پھر ایک رعایت پیش کرتے ہیں."
+    "คิดว่าแจ็กเห็นว่าราคาแพงเกินไป เสนอราคาสูงก่อนแล้วลดลงอีกไม่กี่เปอร์เซ็นต์",
+    "Supposer que Jack trouve le fauteuil trop cher. Annoncer un prix élevé, puis l’abaisser de quelques points de pourcentage.",
+    "Anggap Jack merasa harganya terlalu mahal. Ajukan harga tinggi, lalu turunkan beberapa persen.",
+    "ຄິດວ່າ Jack ເຫັນວ່າລາຄາແພງເກີນໄປ. ສະເໜີລາຄາສູງກ່ອນ ແລ້ວຫຼຸດລົງສອງສາມເປີເຊັນ.",
+    "سمجھیں کہ جیک کو قیمت زیادہ لگتی ہے۔ پہلے اونچی قیمت بتائیں، پھر کچھ فیصد کم کریں۔"
   ],
   "不急着报价，先问清楚欧洲市场的分销链条": [
     "ไม่รีบเสนอราคา ถามห่วงโซ่การจัดจำหน่ายในยุโรปให้ชัดก่อน",
@@ -1512,11 +1656,11 @@ const caseTranslations = {
     "قیمتوں میں اضافہ کریں، گارنٹی پیش کریں، اور قائم جرمن مینوفیکچررز کے مقابلے میں ریفرنس کریں."
   ],
   "不报价，先请客户看工厂、见用户、试样机": [
-    "ยังไม่เสนอราคา เชิญดูโรงงาน พบผู้ใช้ และทดลองรถเข็นก่อน",
-    "Avant de proposer un prix, inviter le client à visiter l’usine, rencontrer des utilisateurs et essayer un modèle.",
-    "Tunda penawaran harga. Undang pelanggan melihat pabrik, menemui pengguna dan mencoba produk.",
-    "ຍັງບໍ່ບອກລາຄາ ເຊີນເບິ່ງໂຮງງານ ພົບຜູ້ໃຊ້ ແລະລອງຕົວຢ່າງ.",
-    "ابھی قیمت نہ دیں۔ گاہک کو فیکٹری، صارفین اور نمونہ دکھائیں۔"
+    "ชะลอการเสนอราคาไว้ก่อน เชิญลูกค้าเยี่ยมชมโรงงาน พบผู้ใช้ และทดลองรถเข็นสาธิต",
+    "Différer le devis. Inviter les clients à visiter l’usine, à rencontrer des utilisateurs et à essayer un fauteuil de démonstration.",
+    "Tunda penawaran harga. Ajak calon pembeli berkeliling pabrik, menemui pengguna, dan mencoba kursi roda demonstrasi.",
+    "ຍັງບໍ່ສະເໜີລາຄາ. ເຊີນລູກຄ້າຢ້ຽມໂຮງງານ, ພົບຜູ້ໃຊ້ ແລະທົດລອງລົດເຂັນສາທິດ.",
+    "قیمت بتانے میں جلدی نہ کریں۔ خریداروں کو کارخانہ دیکھنے، صارفین سے ملنے اور نمائشی وہیل چیئر آزمانے کی دعوت دیں۔"
   ],
   "在本案例中，为什么过低的价格可能使客户失去信任？（多选）": [
     "ทําไมราคาต่ํามาก จะทําให้ลูกค้าไม่ไว้วางใจในกรณีนี้ (เลือกทุกข้อที่เหมาะสม)",
@@ -1575,11 +1719,11 @@ const caseTranslations = {
     "جاپانی تقسیم کار اوئیجیما کہتے ہیں کہ یہاں کاروبار یوں نہیں ہوتا۔"
   ],
   "配合上岛的节奏，先逛两天再谈生意": [
-    "ตามจังหวะอูเอจิมะ ไปเที่ยวด้วยกันสองวันแล้วค่อยคุยธุรกิจ",
-    "Suivre le rythme de Uejima, passer deux jours ensemble avant de parler affaires.",
-    "Ikuti tempo Uejima, berjalan-jalan bersama dua hari sebelum membahas bisnis.",
-    "ຕາມຈັງຫວະ Uejima ໄປຍ່າງຫຼິ້ນສອງມື້ກ່ອນລົມທຸລະກິດ.",
-    "اوئیجیما کی رفتار اپنائیں، دو دن ساتھ گزار کر پھر کاروبار کی بات کریں۔"
+    "ปรับตามจังหวะของอุเอจิมะ ใช้เวลาสองวันทำความรู้จักกันก่อนคุยธุรกิจ",
+    "Suivre le rythme d’Uejima. Passer deux jours à faire connaissance avant de parler affaires.",
+    "Ikuti ritme Uejima. Luangkan dua hari untuk saling mengenal sebelum membahas bisnis.",
+    "ປັບຕາມຈັງຫວະຂອງ Uejima. ໃຊ້ສອງມື້ເພື່ອຮູ້ຈັກກັນກ່ອນລົມທຸລະກິດ.",
+    "اویجیما کی رفتار کے مطابق چلیں۔ کاروبار پر گفتگو سے پہلے دو دن ایک دوسرے کو جاننے میں گزاریں۔"
   ],
   "直接在桌上摆合同，问三个关键问题就签": [
     "กางสัญญาบนโต๊ะ ตกลงสามประเด็นสำคัญแล้วเซ็นทันที",
@@ -1659,11 +1803,11 @@ const caseTranslations = {
     "نیک نیتی دکھانے کے لیے پہلے رعایت ضروری سمجھ کر فی یونٹ قیمت کم کریں۔"
   ],
   "林先生所说的“格局”具体指什么？请和搭档讨论，并把他的顾虑与其他四个场景的问题作比较。": [
-    "คุณหลินหมายถึงอะไรเมื่อพูดเรื่องวิสัยทัศน์ทางธุรกิจ อภิปรายกับคู่ แล้วเปรียบเทียบข้อกังวลของเขากับอีกสี่ฉาก",
-    "Que signifie la vision d’ensemble évoquée par M. Lin ? Discutez à deux et comparez ses préoccupations aux quatre autres scènes.",
-    "Apa maksud wawasan bisnis Pak Lin? Diskusikan dengan pasangan dan bandingkan kekhawatirannya dengan empat adegan lain.",
-    "ທ່ານຫຼິນໝາຍຫຍັງເຖິງວິໄສທັດທຸລະກິດ? ສົນທະນາກັບຄູ່ແລ້ວທຽບກັບອີກສີ່ສາກ.",
-    "جناب لن کی وسعتِ نظر سے کیا مراد ہے؟ ساتھی سے بات کر کے ان کے خدشات دوسرے چار مناظر سے ملائیں۔"
+    "คุณหลินหมายถึงอะไรเมื่อพูดถึงโอกาสทางธุรกิจในภาพใหญ่? อภิปรายกับคู่ของคุณ และเปรียบเทียบความกังวลของเขากับอีกสี่ฉาก",
+    "Qu’entend M. Lin par une perspective commerciale plus large ? Discutez-en avec un partenaire et comparez ses préoccupations à celles des quatre autres scènes.",
+    "Apa yang dimaksud Tuan Lin dengan peluang bisnis yang lebih luas? Diskusikan dengan rekan dan bandingkan kekhawatirannya dengan empat adegan lain.",
+    "ທ່ານ Lin ໝາຍເຖິງຫຍັງເມື່ອເວົ້າເຖິງໂອກາດທຸລະກິດໃນພາບກວ້າງ? ສົນທະນາກັບຄູ່ ແລະປຽບທຽບຂໍ້ກັງວົນກັບອີກສີ່ສາກ.",
+    "مسٹر لِن وسیع کاروباری موقع سے کیا مراد لیتے ہیں؟ ساتھی کے ساتھ بحث کریں اور ان کے خدشات کا باقی چار مناظر سے موازنہ کریں۔"
   ],
   "在本案例中，先了解分销链条更能回应杰克的顾虑。康复中心面临压价压力，还要承担售后。先试用样品可以验证患者需求，降低杰克的库存和资金压力，单纯让价解决不了这些问题。": [
     "การทำความเข้าใจช่องทางจัดจำหน่ายตอบโจทย์แจ็กได้ตรงกว่า ศูนย์ฟื้นฟูต้องรับแรงกดดันด้านราคาและรับผิดชอบบริการหลังการขาย การให้ทดลองตัวอย่างช่วยวัดความต้องการของผู้ป่วยและลดความเสี่ยงด้านสต็อกและเงินทุนของแจ็ก การลดราคาอย่างเดียวไม่แก้ปัญหาเหล่านี้",
@@ -1832,6 +1976,13 @@ const caseTranslations = {
     "Selesaikan kasus",
     "ຈົບກໍລະນີສຶກສາ",
     "کیس مکمل کریں"
+  ],
+  "感谢完成案例！请带着你的思考参与课堂讨论。": [
+    "ขอบคุณที่เรียนกรณีศึกษาจนจบ นำข้อคิดของคุณไปอภิปรายในชั้นเรียน",
+    "Merci d’avoir terminé le cas. Apportez vos réflexions à la discussion en classe.",
+    "Terima kasih telah menyelesaikan kasus. Bawalah refleksi Anda ke diskusi kelas.",
+    "ຂອບໃຈທີ່ຮຽນກໍລະນີຈົນຈົບ. ນຳຂໍ້ຄິດໄປສົນທະນາໃນຫ້ອງຮຽນ.",
+    "کیس مکمل کرنے کا شکریہ۔ اپنی سوچ کلاس کی گفتگو میں ساتھ لائیں۔"
   ]
 };
 
@@ -1865,14 +2016,14 @@ const english = {
   "苏州 · 茶馆报价": "Suzhou · Pricing over Tea",
   "场景二：苏州 · 茶馆报价": "Scene 2: Suzhou · Pricing over Tea",
   "法国老牌贸易商杰克对轮椅价格提出质疑。": "Jack, an experienced French trader, questions how the wheelchair is priced.",
-  "判断杰克嫌贵，直接报个高价再让几个点": "Assume Jack thinks it is too expensive, quote a high price, then offer a discount.",
+  "判断杰克嫌贵，直接报个高价再让几个点": "Assume Jack thinks the chair is overpriced. Quote high and then reduce the price by a few percentage points.",
   "不急着报价，先问清楚欧洲市场的分销链条": "Hold off on quoting and ask how wheelchair distribution works in Europe.",
   "两种报价策略，哪一种更能回应本案例中杰克的顾虑？请和搭档讨论各方承担的风险，并记下你的立场。": "Which pricing approach better addresses Jack’s concerns in this case? Discuss what each party risks and record your position.",
   "欧洲 · 价格之惑": "Europe · When a Low Price Raises Doubts",
   "场景三：欧洲 · 价格之惑": "Scene 3: Europe · When a Low Price Raises Doubts",
   "朱剑原以为低价是优势，却发现他遇到的欧洲客户对低价心存疑虑。": "Zhu expects a low price to be an advantage, but the customers he meets question what it signals.",
   "涨价配质保，对标德国老牌厂家": "Raise the price, offer a warranty, and benchmark against established German manufacturers.",
-  "不报价，先请客户看工厂、见用户、试样机": "Hold off on quoting. Invite customers to see the factory, meet users, and try a sample.",
+  "不报价，先请客户看工厂、见用户、试样机": "Hold off on quoting. Invite buyers to tour the factory, meet users and try a demonstration wheelchair.",
   "在本案例中，为什么过低的价格可能使客户失去信任？（多选）": "Why might a very low price undermine trust among the customers in this case? (Select all that apply.)",
   "欧洲消费者只买贵的，便宜没好货": "European consumers only buy expensive products because cheap products are always poor quality.",
   "异常低价可能让客户质疑品牌可信度或售后保障": "An unusually low price may lead buyers to question the brand’s credibility or after-sales support.",
@@ -1881,7 +2032,7 @@ const english = {
   "东京 · 关系入场券": "Tokyo · Building a Business Relationship",
   "场景四：东京 · 关系入场券": "Scene 4: Tokyo · Building a Business Relationship",
   "日本代理商上岛先生说：\"我们这里，不这样做生意。\"": "The Japanese agent, Mr. Uejima, says, “That is not how we do business here.”",
-  "配合上岛的节奏，先逛两天再谈生意": "Follow Uejima’s lead and spend time together in Tokyo before discussing business.",
+  "配合上岛的节奏，先逛两天再谈生意": "Follow Uejima’s pace. Spend two days getting acquainted before discussing business.",
   "直接在桌上摆合同，问三个关键问题就签": "Put the contract on the table and ask to sign as soon as three key points are settled.",
   "在朱剑和上岛的会面中，你如何理解谈生意前花时间相互了解？（多选）": "In Zhu’s meeting with Uejima, how should he understand the time spent getting to know each other before discussing business? (Select all that apply.)",
   "效率太低，但这是日本的规矩，任何情况下都必须遵守": "It is inefficient, but it is a rule in Japan and must always be followed.",
@@ -1893,7 +2044,7 @@ const english = {
   "林先生说：\"你这个价，做不下去。\"——但他不是在砍价。": "Mr. Lin says, “This deal won’t work at that price,” but his concern goes beyond the unit price.",
   "把新加坡作为东南亚总部，和林先生谈大格局": "Propose Singapore as the Southeast Asian headquarters and discuss the regional opportunity with Lin.",
   "以为先让一步才能表示诚意，于是降低单价": "Assume an initial concession is expected and cut the price as a gesture of goodwill.",
-  "林先生所说的“格局”具体指什么？请和搭档讨论，并把他的顾虑与其他四个场景的问题作比较。": "What does Mr. Lin mean by thinking on a regional scale? Compare his concern with the issues in the other four scenarios, then discuss with a partner.",
+  "林先生所说的“格局”具体指什么？请和搭档讨论，并把他的顾虑与其他四个场景的问题作比较。": "What does Mr. Lin mean by the broader business opportunity? Discuss it with a partner and compare his concerns with those in the other four scenes.",
   "莫斯科，冬夜。朱剑走进一家老牌餐厅，俄罗斯代理商安德烈已经在等他了。窗外飘着雪，壁炉烧得正旺。": "On a snowy winter night in Moscow, Zhu Jian enters an old restaurant where his Russian agent, Andrei, is waiting by a roaring fire.",
   "安德烈高大魁梧，一杯伏特加下去，话匣子就开了。从莫斯科的冬天聊到他孙子的芭蕾课，从卫国战争聊到朱剑的老家。": "After a glass of vodka, Andrei opens up. They talk about Moscow winters, his grandson’s ballet lessons, the Great Patriotic War, and Zhu’s hometown.",
   "酒过三巡，两个人已经称兄道弟。朱剑心想：俄罗斯人真热情，这事儿成了。": "After several rounds, they are talking like brothers. Zhu takes Andrei’s warmth as a sign that the deal is all but done.",
@@ -1938,7 +2089,8 @@ const english = {
   "朱剑没有急着让价。他问林先生：如果我把新加坡作为东南亚总部，你能覆盖多少个国家？林先生眼睛亮了：我可以帮你覆盖马来西亚、泰国、印尼、菲律宾，四个国家的渠道。": "Instead of discounting, Zhu asks what markets Lin could cover if Singapore were their Southeast Asian headquarters. Lin names Malaysia, Thailand, Indonesia, and the Philippines.",
   "朱剑拍了板：价格我不让，但我给你东南亚五国的独家，利润空间我让出来一半。林先生站起来，伸出手：朱总，这才是做生意的格局。": "Zhu holds the price, offers exclusivity in five Southeast Asian countries, and shares half the margin. Lin stands up, shakes his hand, and welcomes the broader strategy.",
   "朱剑以为林先生在砍价。他当场表态：一台轮椅，我再让五块钱。林先生脸上的笑淡了：朱总，我不是在跟你算一台轮椅的账，我是在跟你算一个市场的账。": "Zhu mistakes Lin’s concern for bargaining and offers five yuan off each chair. Lin says he is talking about an entire market, not the numbers on a single chair.",
-  "那次会面不欢而散。林先生最后说了一句：朱总，你把新加坡当一个小市场在做，我只能把你当一个小供应商来看。": "The meeting ends badly. Lin tells Zhu that if he treats Singapore as a small standalone market, Lin can only see him as a small supplier."
+  "那次会面不欢而散。林先生最后说了一句：朱总，你把新加坡当一个小市场在做，我只能把你当一个小供应商来看。": "The meeting ends badly. Lin tells Zhu that if he treats Singapore as a small standalone market, Lin can only see him as a small supplier.",
+  "感谢完成案例！请带着你的思考参与课堂讨论。": "Thank you for completing the case. Bring your reflections to the class discussion."
 };
 const discussionNotes = {
   "s2": [
@@ -1957,10 +2109,10 @@ const staticLines = [...document.querySelectorAll('[data-static-key]')]
 function escapeText(text) {
   return String(text ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 }
-function bilingual(zh, en = english[zh], key = zh, prefix = '') {
+function bilingual(zh, en = english[zh], key = zh, prefix = '', suffix = '') {
   return '<span class="bi-en" lang="en">'+escapeText(en)+'</span>'
     +'<span class="bi-zh" lang="zh-CN" data-translation-key="'+escapeText(key)
-    +'" data-translation-prefix="'+escapeText(prefix)+'" data-original="'+escapeText(zh)+'">'
+    +'" data-translation-prefix="'+escapeText(prefix)+'" data-translation-suffix="'+escapeText(suffix)+'" data-original="'+escapeText(zh)+'">'
     +escapeText(zh)+'</span>';
 }
 function setTranslatedLine(line,text,lang) {
@@ -1973,7 +2125,7 @@ function refreshCaseTranslations(root) {
   const index=caseLanguages.indexOf(language)-1;
   for(const line of root.querySelectorAll('[data-translation-key]')) {
     const translated=caseTranslations[line.dataset.translationKey]?.[index];
-    setTranslatedLine(line, translated ? line.dataset.translationPrefix+translated : line.dataset.original,
+    setTranslatedLine(line, translated ? line.dataset.translationPrefix+translated + (line.dataset.translationSuffix || '') : line.dataset.original,
       translated ? language : 'zh-CN');
   }
 }
@@ -1995,6 +2147,11 @@ sceneLanguage.addEventListener('change', () => {
   refreshCaseTranslations(document);
   refreshActiveSubtitle?.();
 });
+function finishReflection() {
+  const key = '感谢完成案例！请带着你的思考参与课堂讨论。';
+  const index = caseLanguages.indexOf(sceneLanguage.value) - 1;
+  alert(english[key] + '\n' + (caseTranslations[key][index] || key));
+}
 function reflectionNextLabel() {
   return bilingual(currentScene === scenes.length - 1 ? '查看总体反思' : '进入下一场景');
 }
@@ -2105,7 +2262,7 @@ function submitReflect(btn){
   if(isRight){
     feedback='<div style="margin-top:16px;padding:14px;background:rgba(82,196,26,0.15);border-radius:10px;border-left:4px solid #52c41a;"><strong style="color:#52c41a;">'+bilingual('✓ 理解正确')+'</strong><br><br><span style="font-size:14px;line-height:1.7;color:#ccc;">'+bilingual(s.reflect.explanation)+'</span></div>';
   }else{
-    feedback='<div style="margin-top:16px;padding:14px;background:rgba(250,84,28,0.15);border-radius:10px;border-left:4px solid #fa541c;"><strong style="color:#fa541c;">'+bilingual('✗ 再想想')+'</strong><br><br><span style="font-size:14px;line-height:1.7;color:#ccc;">'+bilingual('正确答案是第'+correct.map(i=>i+1).join('、')+'项。','Correct options: '+correct.map(i=>i+1).join(', ')+'.')+bilingual(s.reflect.explanation)+'</span></div>';
+    feedback='<div style="margin-top:16px;padding:14px;background:rgba(250,84,28,0.15);border-radius:10px;border-left:4px solid #fa541c;"><strong style="color:#fa541c;">'+bilingual('✗ 再想想')+'</strong><br><br><span style="font-size:14px;line-height:1.7;color:#ccc;">'+bilingual('正确选项：'+correct.map(i=>i+1).join('、'),'Correct options: '+correct.map(i=>i+1).join(', '),'正确选项','',correct.map(i=>i+1).join(', '))+bilingual(s.reflect.explanation)+'</span></div>';
   }
   feedback+='<button class=\"choice-3d choice-neutral\" style=\"margin-top:14px;\" onclick=\"saveScreenshot()">'+bilingual('📸 截图并下载学习记录')+'</button>';
   feedback+='<button class="choice-3d choice-success" style="margin-top:14px;" onclick="nextScene()">'+reflectionNextLabel()+'</button>';
@@ -2263,6 +2420,7 @@ function playSegments(segments, done, first=0) {
 }
 </script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
-<script>(()=>{const script=document.createElement("script");script.src=new URL("../../assets/chapter3-case-captions.js?v=20261214-single",location.href).href;document.head.append(script);})();</script>
+<script>(()=>{const script=document.createElement("script");script.src=new URL("../../assets/chapter3-case-captions.js?v=20261215-aie-sync",location.href).href;document.head.append(script);})();</script>
+<script>(()=>{const script=document.createElement("script");script.src=new URL("../../assets/chapter3-case-navigation.js?v=20261214",location.href).href;document.head.append(script);})();</script>
 </body>
 </html>

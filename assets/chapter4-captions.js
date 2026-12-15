@@ -26,14 +26,17 @@
   }
   document.querySelectorAll('video[data-caption-json]').forEach(video=>{
     if(video.dataset.ch4CaptionReady)return;
-    const parent=video.parentElement;if(getComputedStyle(parent).position==='static')parent.style.position='relative';
-    const toolbar=document.createElement('div');toolbar.className='chapter4-caption-toolbar';toolbar.setAttribute('translate','no');
+    video.parentElement.classList.add('chapter4-video-frame');
+    const toolbar=document.createElement('div');toolbar.className='chapter4-caption-toolbar';toolbar.setAttribute('translate','no');toolbar.setAttribute('data-bilingual-skip','');
     const label=document.createElement('label');label.append(document.createTextNode('CC'));
     const select=document.createElement('select');select.setAttribute('aria-label','Video subtitle language');select.add(new Option('No subtitles','none',true,true));
     for(const [code,text]of Object.entries(labels))select.add(new Option(text,code));
     const status=document.createElement('span');status.className='chapter4-caption-status';status.setAttribute('role','status');status.textContent='Subtitles unavailable. Select again to retry.';status.hidden=true;
     label.append(select);toolbar.append(label,status);video.before(toolbar);
     const display=window.CCMCaptionDisplay.attach(video);
+    display.strip.classList.add('chapter4-stable-caption');
+    display.strip.setAttribute('role','region');
+    display.strip.setAttribute('aria-label','Video subtitles');
     let revision=0,track;video.dataset.ch4CaptionReady='ready';video.dataset.captionLanguage='none';
     select.addEventListener('change',async()=>{
       const current=++revision,language=select.value;status.hidden=true;if(track)track.mode='disabled';

@@ -1,0 +1,56 @@
+/* Scope every rule to page 4; other slides and chapter-note components are unchanged. */
+.slide[data-slide="4"] .slide-inner{padding:8px 18px 12px!important;max-width:1440px;margin:auto}
+#workplaceInquiry{font-family:inherit;color:#20354c;width:100%;min-width:0}
+#workplaceInquiry *{box-sizing:border-box}
+#workplaceInquiry .wp-pair{display:flex!important;flex-direction:column;gap:2px;min-width:0;white-space:normal!important;overflow-wrap:anywhere;font-size:inherit!important;line-height:inherit!important}
+#workplaceInquiry .wp-en,#workplaceInquiry .wp-local{display:block!important;font-size:inherit!important;line-height:inherit!important;white-space:normal!important;word-break:normal;overflow-wrap:anywhere}
+#workplaceInquiry .wp-local{color:#466078}
+#workplaceInquiry [lang="th"],#workplaceInquiry [lang="lo"]{line-height:1.5!important;word-break:normal;overflow-wrap:anywhere}
+#workplaceInquiry [lang="ur"]{line-height:1.65!important;text-align:right;unicode-bidi:isolate;font-family:"Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}
+#workplaceInquiry .wp-header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 7px}
+#workplaceInquiry .wp-title{font-size:clamp(19px,1.7vw,25px)!important;line-height:1.15!important;margin:0!important;color:#175e94;font-weight:800}
+#workplaceInquiry .wp-title .wp-local{font-size:.7em!important}
+#workplaceInquiry #openWorkVideo{position:static!important;transform:none!important;font-size:12px!important;line-height:1.2!important;padding:7px 13px!important;border-radius:11px;flex-shrink:0;margin:0 48px 0 0!important;width:auto!important;min-width:0!important;max-width:42%}
+#workplaceInquiry #openWorkVideo .wp-local{color:inherit}
+#workplaceInquiry .wp-scenes,#workplaceInquiry .wp-steps{display:flex;gap:7px;margin:0 0 7px}
+#workplaceInquiry .wp-button{font:inherit;font-size:13px!important;line-height:1.22!important;min-width:0;padding:6px 13px!important;border:1px solid #b7ccdf;border-radius:10px;background:linear-gradient(160deg,#fff,#e8f1fb);color:#294966;box-shadow:0 3px 0 #c4d6e8;cursor:pointer;white-space:normal;text-align:left}
+#workplaceInquiry .wp-scenes .wp-button{flex:1}
+#workplaceInquiry .wp-button[aria-pressed="true"],#workplaceInquiry .wp-primary{background:linear-gradient(135deg,#2158b5,#087f9b);color:#fff;border-color:#216ba4;box-shadow:0 3px 0 #174980}
+#workplaceInquiry .wp-button[aria-pressed="true"] .wp-local,#workplaceInquiry .wp-primary .wp-local{color:#e4f7ff}
+#workplaceInquiry .wp-button:focus-visible,#workplaceInquiry input:focus-visible,#workplaceInquiry #openWorkVideo:focus-visible{outline:3px solid #dc9600;outline-offset:3px}
+#workplaceInquiry .wp-card{background:#ffffffed;border:1px solid #c9dbea;border-radius:15px;padding:11px 13px;box-shadow:0 5px 17px #274a7710}
+#workplaceInquiry .wp-question{font-size:15px!important;line-height:1.28!important;margin:0 0 8px!important;color:#173f65;font-weight:700}
+#workplaceInquiry .wp-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#workplaceInquiry .wp-option{display:grid;grid-template-columns:18px 18px minmax(0,1fr);align-content:start;align-items:start;gap:5px;padding:9px 10px;border:1px solid #d6e0ec;border-radius:10px;background:#f6f9fd;font-size:14px!important;line-height:1.32!important;cursor:pointer;text-align:left;min-width:0}
+#workplaceInquiry .wp-option:has(input:checked){border-color:#3780be;background:#eaf5ff;box-shadow:inset 3px 0 #2781bb}
+#workplaceInquiry input[type="checkbox"]{appearance:auto;width:17px;height:17px;min-width:17px;margin:2px 0;accent-color:#176fa6;cursor:pointer}
+#workplaceInquiry .wp-letter{color:#30628f;font-size:13px;line-height:1.5}
+#workplaceInquiry .wp-option.wp-supported{border-color:#52a98d;background:#f0fbf6}
+#workplaceInquiry .wp-badge{grid-column:3;color:#31674f;font-size:10px!important;line-height:1.2!important;margin-top:2px}
+#workplaceInquiry .wp-badge .wp-local{color:inherit}
+#workplaceInquiry .wp-unsupported .wp-badge{color:#846047}
+#workplaceInquiry .wp-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:9px}
+#workplaceInquiry .wp-feedback,#workplaceInquiry .wp-warning{margin-top:8px;padding:8px 11px;border-radius:9px;background:#edf6ff;border-left:3px solid #277dbb;font-size:12px!important;line-height:1.3!important}
+#workplaceInquiry .wp-feedback>.wp-pair+.wp-pair{margin-top:4px}
+#workplaceInquiry .wp-warning{color:#8b4823;background:#fff4df;border-left-color:#c77d13}
+@media(min-width:1000px) and (max-height:800px){
+ #workplaceInquiry [lang="ur"]{line-height:1.45!important}
+ #workplaceInquiry .wp-option{font-size:13px!important;padding:7px 8px;line-height:1.25!important}
+ #workplaceInquiry .wp-question{font-size:14px!important;margin-bottom:6px!important}
+ #workplaceInquiry .wp-card{padding:9px 11px}
+ #workplaceInquiry .wp-button{font-size:12px!important;padding:5px 11px!important}
+ #workplaceInquiry .wp-feedback{font-size:11px!important}
+}
+@media(max-width:700px){
+ .slide[data-slide="4"] .slide-inner{padding:8px!important}
+ #workplaceInquiry .wp-header{gap:7px}
+ #workplaceInquiry .wp-title{font-size:19px!important}
+ #workplaceInquiry #openWorkVideo{font-size:11px!important;padding:6px 8px!important}
+ #workplaceInquiry .wp-button{font-size:12px!important;padding:6px 8px!important}
+ #workplaceInquiry .wp-steps .wp-button{flex:1}
+ #workplaceInquiry .wp-options{grid-template-columns:minmax(0,1fr);gap:7px}
+ #workplaceInquiry .wp-card{padding:9px}
+ #workplaceInquiry .wp-option{font-size:14px!important;padding:9px 8px}
+ #workplaceInquiry .wp-question{font-size:14px!important}
+ #workplaceInquiry .wp-feedback{font-size:12px!important}
+}

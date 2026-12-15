@@ -350,7 +350,17 @@
     .c6-ev-card.cat-a{border-left:4px solid #3b82f6;background:#eff6ff}
     .c6-ev-card.cat-b{border-left:4px solid #ef4444;background:#fef2f2}
     .c6-ev-card.cat-c{border-left:4px solid #f59e0b;background:#fffbeb}
-    .c6-ev-card .ev-text{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+    .c6-ev-card .ev-text{flex:1;min-width:0;overflow-wrap:anywhere}
+    @media(max-width:700px){
+      body .slide:not([data-slide="1"]){padding:.65rem .75rem 1rem}
+      .c6-bigtab{padding:.42rem .62rem;font-size:.83rem}
+      #c7-cats,#c7-tenure,#c7-employer{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+      #c7-pay-table{table-layout:fixed;overflow-wrap:anywhere}
+      #c7-pay-table select{max-width:100%}
+    }
+    @media(max-width:440px){
+      #c7-cats,#c7-tenure,#c7-employer{grid-template-columns:minmax(0,1fr)!important}
+    }
     .c6-ev-card .dd{position:static;flex-shrink:0}
     .c6-ev-card .badge{display:inline-block;font-size:.7rem;padding:.05rem .35rem;border-radius:4px;margin-right:.3rem;font-weight:700}
     .c6-cat-card{background:#fff;border:1.5px solid #e2e8f0;border-radius:8px;padding:.5rem .65rem;font-size:.88rem;line-height:1.45;color:#162d4d;position:relative;display:flex;align-items:center;gap:.5rem;min-height:70px}
@@ -563,15 +573,15 @@
   </h1>
   <!-- 本地调试：指向本地思和 index.html；部署到 GitHub 后改成 src="sihe/index.html" -->
   <div style="position:relative">
-    <iframe id="siheFrame" src="./sihe-tech.html?v=20261213-caption-menu"
+    <button onclick="var f=document.getElementById('siheFrame'); if(f.requestFullscreen) f.requestFullscreen(); else if(f.webkitRequestFullscreen) f.webkitRequestFullscreen();"
+            title="Full screen" data-bilingual-skip
+            style="display:block;margin:0 0 .3rem auto;background:rgba(0,0,0,.55);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:6px 12px;font-size:13px;cursor:pointer">
+      ⛶ Full screen
+    </button>
+    <iframe id="siheFrame" src="./sihe-tech.html?v=20261215-media-review"
             style="width:100%;height:calc(100vh - 11rem);border:0;border-radius:10px;background:#0b1020;display:block"
             allow="autoplay; fullscreen; microphone"
             title="思和科技薪酬整合互动案例"></iframe>
-    <button onclick="var f=document.getElementById('siheFrame'); if(f.requestFullscreen) f.requestFullscreen(); else if(f.webkitRequestFullscreen) f.webkitRequestFullscreen();"
-            title="全屏"
-            style="position:absolute;top:10px;right:10px;z-index:5;background:rgba(0,0,0,.55);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:6px 12px;font-size:13px;cursor:pointer">
-      ⛶ 全屏
-    </button>
   </div>
 </section>
 
@@ -623,17 +633,18 @@
     <span class="zh">同一个人，从三个维度切一刀，薪酬设计完全不同</span>
   </h1>
 
-  <div style="display:flex;gap:.5rem;margin:.3rem 0 .6rem;flex-wrap:wrap">
-    <button class="c6-bigtab active" data-c7tab="t1" style="background:linear-gradient(145deg,#3b82f6,#1e40af);box-shadow:0 3px 0 #1e3a8a">🌍 维度1 · 国籍</button>
-    <button class="c6-bigtab" data-c7tab="t2" style="background:linear-gradient(145deg,#10b981,#065f46);box-shadow:0 3px 0 #064e3b">⏱️ 维度2 · 任期</button>
-    <button class="c6-bigtab" data-c7tab="t3" style="background:linear-gradient(145deg,#f59e0b,#b45309);box-shadow:0 3px 0 #92400e">🏢 维度3 · 雇主</button>
-    <button class="c6-bigtab" data-c7tab="t4" style="background:linear-gradient(145deg,#a855f7,#6b21a8);box-shadow:0 3px 0 #581c87">🎯 三维度定位练习</button>
-    <button class="c6-bigtab" data-c7tab="t5" style="background:linear-gradient(145deg,#0ea5e9,#0c4a6e);box-shadow:0 3px 0 #082f49">🗺️ 全景图</button>
-    <button class="c6-bigtab" data-c7tab="t6" style="background:linear-gradient(145deg,#64748b,#1e293b);box-shadow:0 3px 0 #0f172a">💰 薪酬项目对照</button>
+  <div class="c6-panel-tabs" role="group" aria-label="Section navigation">
+    <button class="c6-bigtab active" data-c7tab="t1" style="background:linear-gradient(145deg,#3b82f6,#1e40af);box-shadow:0 3px 0 #1e3a8a">国籍</button>
+    <button class="c6-bigtab" data-c7tab="t2" style="background:linear-gradient(145deg,#10b981,#065f46);box-shadow:0 3px 0 #064e3b">任期</button>
+    <button class="c6-bigtab" data-c7tab="t3" style="background:linear-gradient(145deg,#f59e0b,#b45309);box-shadow:0 3px 0 #92400e">雇主</button>
+    <button class="c6-bigtab" data-c7tab="t4" style="background:linear-gradient(145deg,#a855f7,#6b21a8);box-shadow:0 3px 0 #581c87">定位练习</button>
+    <button class="c6-bigtab" data-c7tab="t5" style="background:linear-gradient(145deg,#0ea5e9,#0c4a6e);box-shadow:0 3px 0 #082f49">全景图</button>
+    <button class="c6-bigtab" data-c7tab="t6" style="background:linear-gradient(145deg,#64748b,#1e293b);box-shadow:0 3px 0 #0f172a">薪酬对照</button>
   </div>
 
   <!-- Pane 1: 国籍轴 -->
   <div class="c6-pane" data-c7pane="t1">
+    <details class="c7-axis-reference" open><summary>查看分类说明</summary>
     <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:.5rem;margin-bottom:.6rem">
       <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;padding:.55rem .7rem;font-size:.82rem;line-height:1.55;color:#1e3a8a">
         <b>PCN 母国员工</b><br><span style="color:#475569">Parent Country National<br>持有母国国籍（中国籍），无论在哪工作</span>
@@ -645,13 +656,16 @@
         <b>TCN 第三国员工</b><br><span style="color:#475569">Third Country National<br>既非母国也非东道国国籍（希腊籍）</span>
       </div>
     </div>
+    </details>
     <div style="font-size:.82rem;color:#475569;margin-bottom:.3rem">💡 热身：下列 9 张卡片，哪些是<b>真正按国籍划分的雇员类别</b>？</div>
+    <div id="c7-cats-nav" class="c7-review-nav" role="group" aria-label="Exercise group / 练习分组"></div>
     <div id="c7-cats" style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:.4rem"></div>
     <div id="c7-cats-fb" style="margin-top:.4rem;padding:.4rem .7rem;background:#eff6ff;border-left:3px solid #1e40af;border-radius:4px;font-size:.82rem;color:#162d4d;display:none"></div>
   </div>
 
   <!-- Pane 2: 任期轴 -->
-  <div class="c6-pane" data-c7pane="t2" style="display:none">
+  <div class="c6-pane" data-c7pane="t2" hidden>
+    <details class="c7-axis-reference" open><summary>查看分类说明</summary>
     <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:.4rem;margin-bottom:.5rem;font-size:.78rem">
       <div style="background:#fff;border:1px solid #e2e8f0;border-radius:6px;padding:.4rem .5rem;line-height:1.45"><b style="color:#1e40af">LTA 长期外派</b><br><span style="color:#64748b">2-5 年，举家搬迁</span></div>
       <div style="background:#fff;border:1px solid #e2e8f0;border-radius:6px;padding:.4rem .5rem;line-height:1.45"><b style="color:#1e40af">STA 短期外派</b><br><span style="color:#64748b">3-12 月，单人赴任</span></div>
@@ -662,33 +676,39 @@
       <div style="background:#fff;border:1px solid #e2e8f0;border-radius:6px;padding:.4rem .5rem;line-height:1.45"><b style="color:#b45309">回任 Repatriate</b><br><span style="color:#64748b">外派结束回母国</span></div>
       <div style="background:#fef3c7;border:1px dashed #fde68a;border-radius:6px;padding:.4rem .5rem;line-height:1.45"><b style="color:#b45309">内派 Inpatriate</b><br><span style="color:#64748b">HCN/TCN 派到母国总部</span></div>
     </div>
+    </details>
     <div style="font-size:.82rem;color:#475569;margin-bottom:.3rem">💡 练习：下列场景属于哪种任期？</div>
+    <div id="c7-tenure-nav" class="c7-review-nav" role="group" aria-label="Exercise group / 练习分组"></div>
     <div id="c7-tenure" style="display:grid;grid-template-columns:1fr 1fr;gap:.4rem"></div>
     <div id="c7-tenure-fb" style="margin-top:.4rem;padding:.4rem .7rem;background:#ecfdf5;border-left:3px solid #065f46;border-radius:4px;font-size:.82rem;color:#064e3b;display:none"></div>
   </div>
 
   <!-- Pane 3: 雇主轴 -->
-  <div class="c6-pane" data-c7pane="t3" style="display:none">
+  <div class="c6-pane" data-c7pane="t3" hidden>
+    <details class="c7-axis-reference" open><summary>查看分类说明</summary>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-bottom:.5rem;font-size:.82rem">
       <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;padding:.5rem .7rem;line-height:1.5"><b>① 母公司直接雇佣</b><br><span style="color:#475569">中国总部签合同、发工资、交社保。典型：总部招的中国籍员工。</span></div>
       <div style="background:#ecfdf5;border:1px solid #a7f3d0;border-radius:8px;padding:.5rem .7rem;line-height:1.5"><b>② 东道国子公司直接雇佣</b><br><span style="color:#475569">德国子公司自己招、自己签当地合同。典型：德国 Olaf。</span></div>
       <div style="background:#fef3c7;border:1px solid #fde68a;border-radius:8px;padding:.5rem .7rem;line-height:1.5"><b>③ 集团内部跨境派遣 Secondment</b><br><span style="color:#475569">合同在 A 国实体，人派到 B 国；工资 A 发 B 补，社保走双边协议。</span></div>
       <div style="background:#fce7f3;border:1px solid #fbcfe8;border-radius:8px;padding:.5rem .7rem;line-height:1.5"><b>④ 第三方名义雇主 EOR / PEO</b><br><span style="color:#475569">法律上雇佣你的是第三方，实际干活在本公司；常见于新市场没设子公司。</span></div>
     </div>
+    </details>
     <div style="font-size:.82rem;color:#475569;margin-bottom:.3rem">💡 练习：下列棘手场景，法律上该用哪种雇主关系？</div>
+    <div id="c7-employer-nav" class="c7-review-nav" role="group" aria-label="Exercise group / 练习分组"></div>
     <div id="c7-employer" style="display:grid;grid-template-columns:1fr 1fr;gap:.4rem"></div>
     <div id="c7-employer-fb" style="margin-top:.4rem;padding:.4rem .7rem;background:#fef3c7;border-left:3px solid #b45309;border-radius:4px;font-size:.82rem;color:#78350f;display:none"></div>
   </div>
 
   <!-- Pane 4: 三轴综合定位 -->
-  <div class="c6-pane" data-c7pane="t4" style="display:none">
+  <div class="c6-pane" data-c7pane="t4" hidden>
     <div style="font-size:.85rem;color:#475569;margin-bottom:.4rem">💡 给每个真实场景，在三个维度上各选一个值（下拉菜单）。选完自动判分。</div>
-    <div id="c7-tri" style="display:flex;flex-direction:column;gap:.4rem"></div>
+    <div id="c7-tri-nav" class="c7-review-nav" role="group" aria-label="Scenario / 案例"></div>
+    <div id="c7-tri"></div>
     <div id="c7-tri-fb" style="margin-top:.5rem;padding:.5rem .8rem;background:#faf5ff;border-left:3px solid #6b21a8;border-radius:4px;font-size:.85rem;color:#581c87;display:none"></div>
   </div>
 
   <!-- Pane 5: 全景图 -->
-  <div class="c6-pane" data-c7pane="t5" style="display:none">
+  <div class="c6-pane" data-c7pane="t5" hidden>
     <div style="display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:.5rem;align-items:stretch">
       <!-- 列1 国籍 -->
       <div style="background:linear-gradient(180deg,#eff6ff,#dbeafe);border-radius:10px;padding:.5rem .6rem;border:1px solid #bfdbfe">
@@ -741,8 +761,10 @@
   </div>
 
   <!-- Pane 6: 薪酬项目对照表 -->
-  <div class="c6-pane" data-c7pane="t6" style="display:none">
+  <div class="c6-pane" data-c7pane="t6" hidden>
     <div style="font-size:.85rem;color:#475569;margin-bottom:.4rem">💡 示范列：PCN长期外派、HCN当地员工、虚拟外派，直接显示参考答案。练习列：PCN短期外派、TCN第三国员工、EOR雇佣，请选择 ✓/△/—，再点“对照答案”。仅练习列计分。<br>情境约定：TCN为集团跨境派驻的第三国员工；EOR为通过第三方名义雇主在当地招聘的员工。答案是本题情境下的教学参考，具体待遇仍取决于派遣及企业政策。</div>
+    <div id="c7-pay-nav" class="c7-review-nav" role="group" aria-label="Pay items / 薪酬项目"></div>
+    <div class="c7-table-scroll" tabindex="0" role="region" aria-label="Pay items comparison">
     <table id="c7-pay-table" style="width:100%;border-collapse:collapse;font-size:.85rem;color:#162d4d">
       <thead>
         <tr style="background:#162d4d;color:#fff">
@@ -757,13 +779,14 @@
       </thead>
       <tbody id="c7-pay-body"></tbody>
     </table>
+    </div>
     <div style="margin-top:.4rem;display:flex;gap:.5rem;align-items:center">
       <button id="c7-pay-check" style="padding:.4rem 1.1rem;background:#162d4d;color:#fff;border:none;border-radius:18px;cursor:pointer;font-weight:700">对照答案</button>
       <button id="c7-pay-clear" style="padding:.4rem 1rem;background:#fff;color:#162d4d;border:1.5px solid #162d4d;border-radius:18px;cursor:pointer">清空</button>
       <span id="c7-pay-fb" style="font-size:.85rem;color:#162d4d"></span>
     </div>
-    <div style="margin-top:.5rem;background:#f1f5f9;border-radius:8px;padding:.5rem .7rem;font-size:.8rem;line-height:1.65;color:#334155">
-      <b>📖 术语解释</b>
+    <details class="c7-pay-terms">
+      <summary>术语解释</summary>
       <div style="margin-top:.25rem;display:grid;grid-template-columns:1fr 1fr;gap:.15rem .8rem">
         <div><b>COLA</b>（Cost of Living Adjustment）：生活成本调整补贴。派驻国物价比母国高时，公司补差，保证外派员工实际购买力不下滑。</div>
         <div><b>税务平衡</b>（Tax Equalization）：员工在母国本来该交多少税，公司就补到那个数；东道国多退少补都由公司承担，员工不因外派变穷或变富。</div>
@@ -772,10 +795,10 @@
         <div><b>回任安置费</b>（Repatriation）：外派结束回国时给的一次性费用，用于重新找房、孩子转学、岗位衔接——很多公司漏这块导致回任流失。</div>
         <div><b>EOR</b>（Employer of Record）：名义雇主。公司在新市场还没设子公司，通过第三方合规雇佣当地员工，工资社保由 EOR 代发，本公司实际管理。</div>
       </div>
-    </div>
     <div style="margin-top:.4rem;font-size:.8rem;color:#475569">
       📌 规律：<b>PCN 长期外派最贵</b>（平衡表法，一堆补贴）；<b>HCN 最便宜</b>（纯当地市场）；<b>TCN 最麻烦</b>（按哪国基准吵不清）；<b>EOR 是用钱买入场速度</b>。
     </div>
+    </details>
   </div>
 </section>
 
@@ -824,9 +847,9 @@
     <span class="zh">整门课脑图 · 课程感悟视频作业</span>
   </h1>
 
-  <div style="display:flex;gap:.5rem;margin:.3rem 0 .6rem;flex-wrap:wrap">
-    <button class="c6-bigtab active" data-rvtap="t1" style="background:linear-gradient(145deg,#3b82f6,#1e40af);box-shadow:0 3px 0 #1e3a8a">🗺️ 课程知识图谱</button>
-    <button class="c6-bigtab" data-rvtap="t2" style="background:linear-gradient(145deg,#f59e0b,#b45309);box-shadow:0 3px 0 #92400e">🎥 课程感悟视频</button>
+  <div class="c6-panel-tabs" role="group" aria-label="Section navigation">
+    <button class="c6-bigtab active" data-rvtap="t1" style="background:linear-gradient(145deg,#3b82f6,#1e40af);box-shadow:0 3px 0 #1e3a8a">课程知识图谱</button>
+    <button class="c6-bigtab" data-rvtap="t2" style="background:linear-gradient(145deg,#f59e0b,#b45309);box-shadow:0 3px 0 #92400e">课程感悟视频</button>
   </div>
 
   <!-- Pane 1: 脑图 -->
@@ -1052,13 +1075,13 @@
   </div>
 
   <!-- Pane 2: 感悟视频 -->
-  <div class="c6-pane" data-rvpane="t2" style="display:none">
-    <div style="display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:.8rem;align-items:start">
-      <!-- 左：提示上半 -->
-      <div style="background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:.8rem .9rem;font-size:.95rem;line-height:1.75;color:#78350f">
+  <div class="c6-pane" data-rvpane="t2" hidden>
+    <div class="rv-layout">
+      <aside class="rv-guide">
+      <div class="rv-copy-card" style="background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:.8rem .9rem;font-size:.95rem;line-height:1.75;color:#78350f">
         <div style="font-size:1.1rem;font-weight:700;color:#92400e;margin-bottom:.4rem">💡 请录制视频回顾本门课程</div>
         <div style="margin-bottom:.5rem">作为平时作业环节，视频将展示在课程平台。</div>
-        <div style="font-weight:700;color:#92400e;margin:.3rem 0 .2rem">录前想想：</div>
+        <details class="rv-before-recording"><summary>录前想想：</summary>
         <ol style="margin:0;padding-left:1.2rem">
           <li>这门课和你想象中的"跨文化管理"有什么不同？</li>
           <li>这门课和其它课程的学习方式有何不同？</li>
@@ -1066,11 +1089,25 @@
           <li>哪个理论 / 工具 / 观点 / 案例对你触动最大？为什么？</li>
           <li>本门课的 AI 实训部分对你有没有帮助？</li>
         </ol>
+        </details>
       </div>
-
-      <!-- 中：录制区（居中，顶部对齐标题） -->
-      <div style="background:#0f172a;border-radius:10px;padding:.7rem;display:flex;flex-direction:column;gap:.5rem;align-items:center;margin-top:-7.5rem">
-        <div style="position:relative;background:#000;border-radius:8px;width:100%;height:420px;overflow:hidden">
+        <details class="rv-tip-details"><summary>录制提示</summary><div class="rv-tips">
+        <div style="background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:.7rem .9rem;font-size:.95rem;line-height:1.7;color:#78350f">
+          <div style="font-weight:700;color:#92400e;margin-bottom:.25rem">⏱️ 时长</div>
+          <div>建议 <b>3-5 分钟</b>，不用写稿，像跟同事聊天一样说就行。</div>
+        </div>
+        <div style="background:#fef3c7;border:1px solid #fde68a;border-left:4px solid #d97706;border-radius:10px;padding:.7rem .9rem;font-size:.95rem;line-height:1.7">
+          <div style="font-weight:700;color:#92400e;margin-bottom:.25rem">开头话术</div>
+          <div style="color:#b45309;font-weight:700;font-size:1rem">"大家好，我是重庆工商大学 XX 班级的 XXX（你的姓名）……"</div>
+        </div>
+        <div style="background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:.7rem .9rem;font-size:.9rem;line-height:1.65;color:#92400e">
+          💡 注意光线和音量；录完可预览、可重录，确认后提交。
+        </div>
+        </div></details>
+      </aside>
+      <div class="rv-workspace">
+      <div class="rv-recorder">
+        <div class="rv-preview">
           <video id="rvVideo" autoplay playsinline muted style="width:100%;height:100%;object-fit:contain;display:block"></video>
           <video id="rvRaw" autoplay playsinline muted style="display:none"></video>
           <canvas id="rvCanvas" width="1280" height="720" style="display:none"></canvas>
@@ -1093,10 +1130,7 @@
           <span id="rvStatus" style="color:#94a3b8;font-size:.82rem"></span>
         </div>
       </div>
-
-      <!-- 右：提示下半 -->
-      <div style="display:flex;flex-direction:column;gap:.6rem">
-        <div style="order:1;background:#eff6ff;border:2px solid #38bdf8;border-radius:12px;padding:16px;color:#164e63">
+        <div class="rv-upload" style="background:#eff6ff;border:2px solid #38bdf8;border-radius:12px;padding:16px;color:#164e63">
           <b>上传已有视频 / Upload video</b>
           <p>建议3—5分钟，MP4或WebM，最大100MB。推荐720p。录制和上传任选一种。</p>
           <input id="rvFile" type="file" accept="video/mp4,video/webm,.mp4,.webm">
@@ -1105,17 +1139,6 @@
           <button id="rvFileSubmit" disabled style="padding:10px 18px;background:#0369a1;color:white;border:0;border-radius:12px">确认提交上传视频</button>
           <progress id="rvUploadProgress" max="100" value="0" style="display:none;width:100%;margin-top:10px"></progress>
           <p id="rvFileStatus" role="status" style="overflow-wrap:anywhere"></p>
-        </div>
-        <div style="background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:.7rem .9rem;font-size:.95rem;line-height:1.7;color:#78350f">
-          <div style="font-weight:700;color:#92400e;margin-bottom:.25rem">⏱️ 时长</div>
-          <div>建议 <b>3-5 分钟</b>，不用写稿，像跟同事聊天一样说就行。</div>
-        </div>
-        <div style="background:#fef3c7;border:1px solid #fde68a;border-left:4px solid #d97706;border-radius:10px;padding:.7rem .9rem;font-size:.95rem;line-height:1.7">
-          <div style="font-weight:700;color:#92400e;margin-bottom:.25rem">开头话术</div>
-          <div style="color:#b45309;font-weight:700;font-size:1rem">"大家好，我是重庆工商大学 XX 班级的 XXX（你的姓名）……"</div>
-        </div>
-        <div style="background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:.7rem .9rem;font-size:.9rem;line-height:1.65;color:#92400e">
-          💡 注意光线和音量；录完可预览、可重录，确认后提交。
         </div>
       </div>
     </div>
@@ -1156,9 +1179,21 @@
     const zh=s.querySelector('.slide-title .zh');
     const o=document.createElement('option');o.value=i;o.textContent=(i+1)+'. '+(zh?zh.textContent.trim():'页面');pageJump.appendChild(o);
   });
+  function pauseSlideMedia(slide){
+    slide.querySelectorAll('video').forEach(video => {
+      if (!video.srcObject) video.pause();
+    });
+    const sihe = slide.querySelector('#siheFrame');
+    sihe?.contentDocument?.defaultView?.CCMSihePauseNarration?.();
+  }
+  window.CCMChapter6PauseMedia = () => slides.forEach(pauseSlideMedia);
+  window.addEventListener('pagehide', window.CCMChapter6PauseMedia);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) window.CCMChapter6PauseMedia();
+  });
   function show(i){
     if(i<0||i>=TOTAL) return;
-    document.querySelectorAll('video').forEach(v=>{try{v.pause()}catch(e){}});
+    if(cur!==i) pauseSlideMedia(slides[cur]);
     slides[cur].classList.remove('active');cur=i;slides[cur].classList.add('active');
     pageNumEl.textContent=(cur+1)+' / '+TOTAL;
     navLabelEl.textContent=navLabels[cur];
@@ -1168,7 +1203,13 @@
   document.getElementById('btnPrev').onclick=()=>show(cur-1);
   document.getElementById('btnNext').onclick=()=>show(cur+1);
   pageJump.onchange=()=>{if(pageJump.value!=='-1') show(+pageJump.value);};
-  document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1);});
+  document.addEventListener('keydown', e => {
+    if(e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey ||
+       e.target.closest?.('input,textarea,select,button,video,[contenteditable]') ||
+       document.fullscreenElement) return;
+    if(e.key==='ArrowRight') show(cur+1);
+    if(e.key==='ArrowLeft') show(cur-1);
+  });
 
   // ===== slide 4: 阶段切换 + "我读完这段了"解锁题板 =====
   (function(){
@@ -1298,21 +1339,52 @@
 
   })();
 
-  // ===== slide 6: 顶部 3D 大 tab 切换 =====
-  (function(){
-    var tabs=document.querySelectorAll('.c6-bigtab');
-    tabs.forEach(function(t){
-      t.addEventListener('click',function(){
-        var target=t.dataset.c6tab;
-        tabs.forEach(function(x){x.classList.remove('active');});
-        t.classList.add('active');
-        document.querySelectorAll('.c6-pane').forEach(function(p){
-          if(p.dataset.c6pane===target){ p.classList.add('active'); p.style.display='block'; }
-          else { p.classList.remove('active'); p.style.display='none'; }
-        });
+  function bindChapter6Panels(page, tabData, paneData) {
+    const scope = document.querySelector('.slide[data-slide="'+page+'"]');
+    const tabs = [...scope.querySelectorAll('[data-'+tabData+']')];
+    const panes = [...scope.querySelectorAll('[data-'+paneData+']')];
+    function select(active) {
+      const key = active.dataset[tabData];
+      tabs.forEach(tab => {
+        tab.classList.toggle('active', tab === active);
+        tab.setAttribute('aria-pressed', String(tab === active));
       });
-    });
-  })();
+      panes.forEach(pane => {
+        const visible = pane.dataset[paneData] === key;
+        pane.hidden = !visible;
+        // Slide 6 uses legacy inline display declarations.
+        pane.style.display = visible ? 'block' : 'none';
+      });
+      if (page === 9 && key !== 't2') pauseSlideMedia(scope);
+    }
+    tabs.forEach(tab => tab.addEventListener('click', () => select(tab)));
+    select(tabs.find(tab => tab.classList.contains('active')) || tabs[0]);
+  }
+  bindChapter6Panels(6, 'c6tab', 'c6pane');
+  bindChapter6Panels(7, 'c7tab', 'c7pane');
+  bindChapter6Panels(9, 'rvtap', 'rvpane');
+  if (matchMedia('(max-width:700px)').matches) {
+    document.querySelectorAll('.c7-axis-reference').forEach(reference => { reference.open = false; });
+  }
+
+  function paginateChapter6Items(nav, items, size) {
+    const buttons = [];
+    function select(page) {
+      items.forEach((item, i) => { item.hidden = Math.floor(i / size) !== page; });
+      buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === page)));
+    }
+    for (let first = 0; first < items.length; first += size) {
+      const page = buttons.length;
+      const last = Math.min(first + size, items.length);
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = size === 1 ? String(first + 1) : (first + 1) + '–' + last;
+      button.addEventListener('click', () => select(page));
+      buttons.push(button);
+      nav.append(button);
+    }
+    select(0);
+  }
 
   // ===== slide 6 Pane 1: 后果证据归类 =====
   (function(){
@@ -1379,19 +1451,6 @@
   // ===== slide 7: 三轴分类 =====
   (function(){
     // tab 切换
-    var tabs=document.querySelectorAll('.c6-bigtab[data-c7tab]');
-    tabs.forEach(function(t){
-      t.addEventListener('click',function(){
-        var target=t.dataset.c7tab;
-        tabs.forEach(function(x){x.classList.remove('active');});
-        t.classList.add('active');
-        document.querySelectorAll('[data-c7pane]').forEach(function(p){
-          if(p.dataset.c7pane===target){ p.style.display='block'; }
-          else { p.style.display='none'; }
-        });
-      });
-    });
-
     // --- Tab1: 国籍 9 卡 ---
     var cats=[
       {t:'母公司外派员工（PCN）',h:'如思和王岩、海尔派往三洋的中方干部',ans:true},
@@ -1401,7 +1460,7 @@
       {t:'母公司雇佣、派驻第三国的 TCN',h:'中国总部派到德国公司管厂',ans:true},
       {t:'被收购后留用的退休返聘日本老专家',h:'用工形式，非国籍类别',ans:false},
       {t:'东道国子公司自雇的第三国员工',h:'德国公司在当地招的希腊籍工程师',ans:true},
-      {t:'持德国绿卡、原是中国籍的研发组长',h:'法律身份已是 HCN',ans:false},
+      {t:'持德国绿卡、原是中国籍的研发组长',h:'仅凭永久居留不能判定为 HCN',ans:false},
       {t:'合资方派驻的董事',h:'治理层，非雇员',ans:false}
     ];
     var cwrap=document.getElementById('c7-cats');
@@ -1430,6 +1489,7 @@
       });
       cwrap.appendChild(d);
     });
+    paginateChapter6Items(document.getElementById('c7-cats-nav'), [...document.getElementById('c7-cats').children], 3);
     function check1(){
       var done=Object.keys(pick1).filter(function(k){return pick1[k]!=='';}).length;
       if(done===cats.length){
@@ -1477,6 +1537,7 @@
       });
       twrap.appendChild(d);
     });
+    paginateChapter6Items(document.getElementById('c7-tenure-nav'), [...document.getElementById('c7-tenure').children], 2);
     function check2(){
       var done=Object.keys(pick2).filter(function(k){return pick2[k];}).length;
       if(done===ten.length){
@@ -1522,6 +1583,7 @@
       });
       ewrap.appendChild(d);
     });
+    paginateChapter6Items(document.getElementById('c7-employer-nav'), [...document.getElementById('c7-employer').children], 2);
     function check3(){
       var done=Object.keys(pick3).filter(function(k){return pick3[k];}).length;
       if(done===emp.length){
@@ -1567,6 +1629,7 @@
       });
       tw.appendChild(row);
     });
+    paginateChapter6Items(document.getElementById('c7-tri-nav'), [...tw.children], 1);
     function check4(){
       var all=tri.every(function(s,i){
         var p=pick4[i];
@@ -1635,6 +1698,7 @@
           sel.style.borderColor=(v===sel.dataset.ans)?'#10b981':(v?'#ef4444':'#cbd5e1');
         });
       });
+      paginateChapter6Items(document.getElementById('c7-pay-nav'), [...body.rows], 3);
       // 对照答案
       document.getElementById('c7-pay-check').addEventListener('click',function(){
         var right=0,total=0;
@@ -1668,19 +1732,6 @@
 
     // --- 课程回顾：tab 切换 + 视频录制 ---
     (function(){
-      var tabs=document.querySelectorAll('[data-rvtap]');
-      if(!tabs.length) return;
-      tabs.forEach(function(btn){
-        btn.addEventListener('click',function(){
-          var k=btn.dataset.rvtap;
-          tabs.forEach(function(b){b.classList.remove('active');});
-          btn.classList.add('active');
-          document.querySelectorAll('[data-rvpane]').forEach(function(p){
-            p.style.display=(p.dataset.rvpane===k)?'block':'none';
-          });
-        });
-      });
-
       // 知识脑图：章节切换
       var mmBtns=document.querySelectorAll('.mm-chbtn');
       if(mmBtns.length){
@@ -1914,11 +1965,86 @@
 
   show(0);
 </script>
-<script src="../assets/chapter6-integration.js?v=20261213-multilingual"></script><link rel="stylesheet" href="../assets/chapter-notes.css?v=7"><script src="../assets/chapter-notes.js?v=7"></script><script src="../assets/course-reference-link.js?v=1"></script><script src="../assets/ch6-languages.js?v=20261213-multilingual"></script>
+<script src="../assets/chapter6-integration.js?v=20261213-multilingual"></script><link rel="stylesheet" href="../assets/chapter-notes.css?v=7"><script src="../assets/chapter-notes.js?v=7"></script><script src="../assets/course-reference-link.js?v=1"></script><script src="../assets/ch6-languages.js?v=20261215-panels"></script>
 <script src="../assets/course-bilingual.js?v=20261213-multilingual"></script>
 <link rel="stylesheet" href="../assets/chapter-compact-toolbar.css?v=20261213">
 <script src="../assets/chapter-compact-toolbar.js?v=20261213" data-chapter="6"></script>
 <link rel="stylesheet" href="../assets/chapter6-hero-compact.css?v=20261214">
 <script src="../assets/chapter6-hero-compact.js?v=20261214"></script>
+
+<style id="chapter6-page-seven-nine-compact">
+.slide:is([data-slide="7"],[data-slide="9"]){padding:clamp(8px,1.4vw,18px) clamp(12px,2vw,28px) 12px}
+.slide:is([data-slide="7"],[data-slide="9"]) .section-label{font-size:12px;line-height:1.23;margin:0 0 4px;padding:0}
+.slide:is([data-slide="7"],[data-slide="9"]) .slide-title{font-size:clamp(17px,1.65vw,23px)!important;line-height:1.22;margin:0 0 7px}
+.slide:is([data-slide="7"],[data-slide="9"]) .slide-title :is(.ccm-translation,.zh){font-size:.82em!important;line-height:1.3;margin:2px 0 0}
+.c6-panel-tabs{position:relative;z-index:2;display:flex;flex-wrap:nowrap;gap:5px;overflow-x:auto;padding:1px 1px 5px;margin:0 0 5px;min-width:0;overscroll-behavior-inline:contain}
+.c6-panel-tabs>.c6-bigtab{flex:0 0 auto;text-align:center;min-width:0;min-height:32px;padding:3px 9px;font-size:clamp(11px,1.05vw,14px);line-height:1.12;letter-spacing:0;border-radius:7px;opacity:.78}
+.c6-panel-tabs>.c6-bigtab.active{transform:none;opacity:1;outline:2px solid #162d4d;outline-offset:-2px}
+.c6-panel-tabs .c6-bigtab .ccm-translation{font-size:inherit!important;line-height:1.14;margin:1px 0 0}
+[data-c7pane][hidden],[data-rvpane][hidden],#c7-tri>[hidden],#c7-pay-body>[hidden]{display:none!important}
+.slide[data-slide="7"] [data-c7pane]{font-size:clamp(13px,1.05vw,15px);line-height:1.34;min-width:0;overflow-wrap:anywhere}
+.slide[data-slide="7"] [data-c7pane] :is(.ccm-translation,.ccm-original){font-size:inherit;line-height:1.3;margin-block:0}
+.slide[data-slide="7"] [data-c7pane] :is(.c6-cat-card,.cat-text,.c6-dd-menu button){font-size:inherit;line-height:1.32}
+.slide[data-slide="7"] [data-c7pane] .c6-cat-card{padding:4px 6px;gap:5px;min-height:0}
+.slide[data-slide="7"] [data-c7pane] .cat-text :is(b,span){font-size:inherit!important}
+.slide[data-slide="7"] #c7-tri>:not([hidden]){display:grid!important;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,.8fr));padding:7px 8px!important;gap:6px!important;font-size:inherit!important;min-height:0!important}
+.slide[data-slide="7"] #c7-tri select{min-width:0!important;width:100%;font-size:inherit!important;padding:4px!important}
+.c7-review-nav{display:flex;gap:5px;margin:3px 0 5px}
+.c7-review-nav button{min-width:34px;min-height:27px;padding:3px 6px;border-radius:7px;border:1px solid #a8bfd5;background:#edf4fa;color:#173653;font:inherit;font-weight:700}
+.c7-review-nav button[aria-pressed=true]{color:#fff;background:#20517b;border-color:#20517b}
+.c7-table-scroll{overflow-x:auto;min-width:0;max-width:100%}
+.slide[data-slide="7"] #c7-pay-table{min-width:640px;table-layout:fixed!important;font-size:clamp(12px,1vw,14px)!important}
+.slide[data-slide="7"] #c7-pay-table :is(th,td){padding:.22rem .32rem!important;line-height:1.25}
+.slide[data-slide="7"] #c7-pay-table select{max-width:100%;font-size:.9em!important}
+.c7-pay-terms{margin:.3rem 0;padding:.3rem .45rem;border-radius:7px;background:#f1f5f9;font-size:inherit;line-height:1.3;color:#334155}
+.c7-pay-terms summary,.rv-before-recording summary{cursor:pointer;font-weight:700}
+.rv-layout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,2.3fr);gap:8px;align-items:start}
+.rv-guide,.rv-tips,.rv-workspace{display:grid;gap:6px;min-width:0}
+.rv-workspace{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);align-items:start}
+.rv-layout :is(.rv-copy-card,.rv-tips>div,.rv-upload){padding:6px 8px!important;font-size:clamp(13px,1vw,14px)!important;line-height:1.34!important;min-width:0;overflow-wrap:anywhere}
+.rv-layout :is(.rv-copy-card,.rv-tips,.rv-upload) :is(.ccm-translation,.ccm-original){font-size:inherit;line-height:1.3;margin-block:0}
+.rv-layout :is(.rv-copy-card,.rv-tips>div)>div{font-size:inherit!important;line-height:1.34;margin:0 0 3px!important}
+.rv-copy-card ol{padding-inline-start:1rem;display:grid;gap:2px}
+.rv-recorder{display:grid;gap:5px;min-width:0;padding:6px;background:#0f172a;border-radius:9px}
+.rv-preview{position:relative;width:100%;aspect-ratio:16/9;max-height:clamp(170px,38vh,320px);overflow:hidden;border-radius:6px;background:#000}
+.rv-preview #rvPlaceholder{font-size:13px!important;line-height:1.35!important;color:#cbd5e1!important;padding:8px!important}
+.rv-recorder :is(button,.rv-filter),.rv-upload button{font-size:13px!important;line-height:1.25!important;padding:5px 7px!important}
+.rv-upload p{margin:3px 0}
+.rv-upload input{max-width:100%;font-size:12px}
+@media(max-width:950px){
+  .rv-layout{grid-template-columns:minmax(0,1fr)}
+  .rv-workspace{grid-row:1}
+}
+@media(max-width:600px){
+  .slide[data-slide="7"] #c7-tri>*{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .slide[data-slide="7"] #c7-tri>*>div{grid-column:1/-1}
+  .slide[data-slide="7"] [data-c7pane] div[style*="grid-template-columns:repeat(8"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .slide[data-slide="7"] [data-c7pane]>div[style*="grid-template-columns"]:not(#c7-cats,#c7-tenure,#c7-employer){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .rv-workspace{grid-template-columns:minmax(0,1fr)}
+}
+
+#c7-cats>[hidden],#c7-tenure>[hidden],#c7-employer>[hidden]{display:none!important}
+.slide[data-slide="7"] [data-c7pane="t5"] :is(.ccm-translation,.ccm-original){line-height:1.18}
+.slide[data-slide="7"] [data-c7pane="t5"]>div{padding-block:.22rem!important}
+.slide[data-slide="7"] [data-c7pane="t5"]>div:nth-child(2) div[style*="font-size:.72rem"]{line-height:1.18}
+.slide[data-slide="7"] #c7-pay-table [data-bilingual-skip]{font-size:.84em}
+.rv-tip-details{padding:6px 8px;border:1px solid #fde68a;border-radius:9px;background:#fffbeb;color:#78350f;font-size:14px;line-height:1.3}
+.rv-tip-details summary{cursor:pointer;font-weight:700}
+.rv-tip-details[open] .rv-tips{margin-top:5px}
+.c7-axis-reference{margin:0 0 4px}
+.c7-axis-reference summary{cursor:pointer;color:#20435b;font-weight:700;padding:2px 0;margin-bottom:3px}
+.slide[data-slide="7"] [data-c7pane="t5"] .ccm-pair{line-height:1.14}
+.slide[data-slide="7"] [data-c7pane="t5"] div[style*="font-size:2rem"]{font-size:1.15rem!important;margin-bottom:0!important}
+.slide[data-slide="7"] [data-c7pane="t5"] div[style*="flex-direction:column"]{gap:.16rem!important}
+.slide[data-slide="7"] [data-c7pane="t5"] div[style*="border-radius:5px"]{padding:.14rem .38rem!important}
+@media(max-width:600px){
+ .slide[data-slide="7"] .c7-axis-reference[open]>div[style*="grid-template-columns"]{grid-template-columns:minmax(0,1fr)!important}
+}
+@media(max-width:700px){
+ .rv-layout{display:flex;flex-direction:column}
+ .rv-workspace{order:-1;width:100%}
+ .rv-guide{width:100%}
+}
+</style>
 </body>
 </html>
