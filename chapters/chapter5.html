@@ -322,7 +322,8 @@
 select.c5-captions{display:block;flex:0 0 auto;margin:2px 0 4px auto;width:fit-content;max-width:100%;font:600 13px/1.3 system-ui,sans-serif;padding:4px 8px;color:#153758;background:#f1f7ff;border:1px solid #90adca;border-radius:8px;cursor:pointer}
 video[data-caption-json]{object-fit:contain}
 video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
-</style></head>
+</style><script src="../assets/course-media-on-demand.js?v=1"></script>
+</head>
 <body data-reflection-chapter="chapter-5-reflections">
 <div class="topbar">
 <!-- CCM bilingual controls --><select id="course-bilingual-language" aria-label="Bilingual language"><option value="zh">English / 中文</option><option value="th">English / ไทย</option><option value="fr">English / Français</option><option value="id">English / Bahasa Indonesia</option><option value="lo">English / ລາວ</option><option value="ur">English / اردو</option></select><!-- /CCM bilingual controls -->
@@ -461,7 +462,7 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
   <div id="c1Watch">
     <div class="c1-stage">
       <div class="c1-video-col">
-        <video data-caption-json="../assets/chapter5-captions/aoyou.json" id="c1FullVid" class="c1-video" src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/Aoyou.mp4" controls playsinline preload="metadata" aria-label="Video Case 1 · 全片播放（约 12 分 14 秒）"></video>
+        <video data-ccm-waiting data-caption-json="../assets/chapter5-captions/aoyou.json" id="c1FullVid" class="c1-video" data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/Aoyou.mp4" controls playsinline preload="none" aria-label="Video Case 1 · 全片播放（约 12 分 14 秒）"></video>
         <button class="c1-enter-btn" id="c1EnterPractice" style="display:none">进入答题模式 →</button>
         <button class="c1-demo-btn" id="c1DemoDone" style="display:none">视频加载失败？进入演示模式 →</button>
       </div>
@@ -480,7 +481,7 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
     <div class="c1-stage">
       <div class="c1-video-col">
         <div class="c1-segbar" id="c1Segbar"></div>
-        <video data-caption-json="../assets/chapter5-captions/aoyou.json" id="c1SegVid" class="c1-video" src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/Aoyou.mp4" controls playsinline preload="metadata" aria-label="分段视频"></video>
+        <video data-ccm-waiting data-caption-json="../assets/chapter5-captions/aoyou.json" id="c1SegVid" class="c1-video" data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/Aoyou.mp4" controls playsinline preload="none" aria-label="分段视频"></video>
         <div class="c1-seg-vid-note" id="c1SegVideoLabel">分段视频 · 本段范围内可拖动回看，段尾自动暂停</div>
       </div>
       <div class="c1-qpanel">
@@ -531,7 +532,7 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
   <div id="c2Watch">
     <div class="c1-stage">
       <div class="c1-video-col">
-        <video data-caption-json="../assets/chapter5-captions/tcl.json" id="c2FullVid" class="c1-video" src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/TCL.mp4" controls playsinline preload="metadata" aria-label="Video Case 2 · 全片播放（约 7 分 32 秒）"></video>
+        <video data-ccm-waiting data-caption-json="../assets/chapter5-captions/tcl.json" id="c2FullVid" class="c1-video" data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/TCL.mp4" controls playsinline preload="none" aria-label="Video Case 2 · 全片播放（约 7 分 32 秒）"></video>
         <button class="c1-enter-btn" id="c2EnterPractice" style="display:none">进入答题模式 →</button>
         <button class="c1-demo-btn" id="c2DemoDone" style="display:none">视频加载失败？进入演示模式 →</button>
       </div>
@@ -551,7 +552,7 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
       <div class="c1-video-col">
         <div class="c1-segbar" id="c2Segbar"></div>
         <div class="c1-vidwrap">
-          <video data-caption-json="../assets/chapter5-captions/tcl.json" id="c2SegVid" class="c1-video" src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/TCL.mp4" controls playsinline preload="metadata" aria-label="分段视频"></video>
+          <video data-ccm-waiting data-caption-json="../assets/chapter5-captions/tcl.json" id="c2SegVid" class="c1-video" data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/TCL.mp4" controls playsinline preload="none" aria-label="分段视频"></video>
           <div class="c1-reflect-overlay" id="c2ReflectOverlay">
             <div class="ro-title">总体反思 · Overarching Reflection</div>
             <div class="ro-note">本阶段无分段视频。请结合前面四段视频内容，就 TCL 的困境与三个失败案例进行总体反思后作答。</div>
@@ -607,7 +608,7 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
     <div class="c1-stage">
       <div class="c1-video-col">
         <div class="c1-segbar" id="c3Segbar"></div>
-        <video data-caption-json="../assets/chapter5-captions/vcompany.json" id="c3SegVid" class="c1-video" src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/V%2BT.mp4" controls playsinline preload="metadata" aria-label="分段视频"></video>
+        <video data-ccm-waiting data-caption-json="../assets/chapter5-captions/vcompany.json" id="c3SegVid" class="c1-video" data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/V%2BT.mp4" controls playsinline preload="none" aria-label="分段视频"></video>
         <div class="c1-seg-vid-note" id="c3SegVideoLabel">分段视频 · 本段范围内可拖动回看，段尾自动暂停</div>
       </div>
       <div class="c1-qpanel">
@@ -913,7 +914,7 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
       </div>
     </div>
     <div class="chapter5-case-video">
-      <video data-caption-json="../assets/chapter5-captions/startime.json" src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/startime2.mp4" controls preload="metadata" style="width:100%;max-width:480px;border-radius:10px;box-shadow:0 6px 18px rgba(15,40,80,.18);background:#000"></video>
+      <video data-ccm-waiting data-caption-json="../assets/chapter5-captions/startime.json" data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/startime2.mp4" controls preload="none" style="width:100%;max-width:480px;border-radius:10px;box-shadow:0 6px 18px rgba(15,40,80,.18);background:#000"></video>
     </div>
   </div>
 </section>
@@ -1038,7 +1039,7 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
       </div>
     </div>
     <div class="chapter5-case-video">
-      <video data-caption-json="../assets/chapter5-captions/hisense.json" src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/haixin.mp4" controls preload="metadata" style="width:100%;max-width:480px;border-radius:10px;box-shadow:0 6px 18px rgba(15,40,80,.18);background:#000"></video>
+      <video data-ccm-waiting data-caption-json="../assets/chapter5-captions/hisense.json" data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/haixin.mp4" controls preload="none" style="width:100%;max-width:480px;border-radius:10px;box-shadow:0 6px 18px rgba(15,40,80,.18);background:#000"></video>
     </div>
   </div>
 </section>
@@ -1730,6 +1731,7 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
       });
     }
 
+    segVid?.addEventListener('loadedmetadata', () => playSeg(cur));
     function playSeg(si) {
       const v = segVid;
       if (!v || !v.duration || isNaN(v.duration)) return;
@@ -2285,6 +2287,7 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
       });
     }
 
+    segVid?.addEventListener('loadedmetadata', () => playSeg(cur));
     function playSeg(si) {
       const v = segVid;
       if (si === totalSegs - 1) { v.pause(); return; } // S5 反思段不播放视频
@@ -2861,6 +2864,7 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
         segbar.appendChild(b);
       });
     }
+    segVid?.addEventListener('loadedmetadata', () => playSeg(cur));
     function playSeg(si) {
       const v = segVid;
       if (!v || !v.duration || isNaN(v.duration)) return;
@@ -4254,7 +4258,7 @@ const slides = document.querySelectorAll('.slide');
   });
 
   function pauseSlideVideos(slide) {
-    slide.querySelectorAll('video').forEach(video => video.pause());
+    slide.querySelectorAll('video').forEach(video => window.CCMOnDemandMedia.stop(video));
   }
   window.CCMChapter5PauseMedia = () => slides.forEach(pauseSlideVideos);
   window.addEventListener('pagehide', window.CCMChapter5PauseMedia);

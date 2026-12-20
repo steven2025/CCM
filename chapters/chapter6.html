@@ -1107,10 +1107,17 @@
       </aside>
       <div class="rv-workspace">
       <div class="rv-recorder">
-        <div class="rv-preview">
+        <label class="rv-format" for="rvFormat" data-bilingual-skip>
+          录制画幅 / Recording format
+          <select id="rvFormat">
+            <option value="portrait" selected>9:16 竖屏 / Portrait</option>
+            <option value="landscape">16:9 横屏 / Landscape</option>
+          </select>
+        </label>
+        <div class="rv-preview" id="rvPreview" data-format="portrait">
           <video id="rvVideo" autoplay playsinline muted style="width:100%;height:100%;object-fit:contain;display:block"></video>
           <video id="rvRaw" autoplay playsinline muted style="display:none"></video>
-          <canvas id="rvCanvas" width="1280" height="720" style="display:none"></canvas>
+          <canvas id="rvCanvas" width="720" height="1280" style="display:none"></canvas>
           <div id="rvPlaceholder" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#64748b;font-size:.9rem;text-align:center;padding:1rem">
             点击下方"开始录制"按钮<br>浏览器会请求摄像头和麦克风权限
           </div>
@@ -1752,6 +1759,23 @@
       var raw=document.getElementById('rvRaw');         // 隐藏的原始摄像头
       var canvas=document.getElementById('rvCanvas');
       var ctx=canvas.getContext('2d');
+      var formatSelect=document.getElementById('rvFormat');
+      var preview=document.getElementById('rvPreview');
+      var formats={
+        portrait:{width:720,height:1280,label:'9:16 · 720 × 1280'},
+        landscape:{width:1280,height:720,label:'16:9 · 1280 × 720'}
+      };
+      var recordingFormat=formats.portrait;
+
+      function applyFormat(){
+        var format=formats[formatSelect.value];
+        canvas.width=format.width;
+        canvas.height=format.height;
+        preview.dataset.format=formatSelect.value;
+        return format;
+      }
+      formatSelect.addEventListener('change',applyFormat);
+      applyFormat();
       var ph=document.getElementById('rvPlaceholder');
       var timerEl=document.getElementById('rvTimer');
       var startBtn=document.getElementById('rvStart');
@@ -1762,7 +1786,7 @@
       if(!startBtn) return;
 
       var mediaStream=null, recorder=null, chunks=[], timerId=null, seconds=0, recordedBlob=null;
-      var rafId=null, currentFilter='none';
+      var rafId=null, canvasStream=null, currentFilter='none';
 
       var FILTERS={
         none:   'none',
@@ -1775,7 +1799,7 @@
 
       function drawLoop(){
         if(!raw.videoWidth){ rafId=requestAnimationFrame(drawLoop); return; }
-        // 保持比例画到 1280x720 canvas
+        // 按所选画幅居中裁切，预览和录制共用这张画布。
         var cw=canvas.width, ch=canvas.height;
         var vr=raw.videoWidth/raw.videoHeight, cr=cw/ch;
         var dw,dh,dx,dy;
@@ -1800,9 +1824,12 @@
       });
 
       startBtn.addEventListener('click',async function(){
+        startBtn.disabled=true;
+        formatSelect.disabled=true;
+        recordingFormat=applyFormat();
         try{
           mediaStream=await navigator.mediaDevices.getUserMedia({
-            video:{width:{ideal:1280},height:{ideal:720},frameRate:{ideal:30}},
+            video:{width:{ideal:recordingFormat.width},height:{ideal:recordingFormat.height},frameRate:{ideal:30}},
             audio:{echoCancellation:true,noiseSuppression:true}
           });
           raw.srcObject=mediaStream;
@@ -1815,7 +1842,7 @@
           cancelAnimationFrame(rafId);
           drawLoop();
           // 录制流 = canvas 视频轨 + 原始音频轨
-          var canvasStream=canvas.captureStream(30);
+          canvasStream=canvas.captureStream(30);
           var audioTracks=mediaStream.getAudioTracks();
           var recStream=new MediaStream();
           canvasStream.getVideoTracks().forEach(function(t){recStream.addTrack(t);});
@@ -1833,10 +1860,13 @@
           recorder.ondataavailable=function(e){ if(e.data.size>0) chunks.push(e.data); };
           recorder.onstop=function(){
             cancelAnimationFrame(rafId);
-            recordedBlob=new Blob(chunks,{type:'video/webm'});
+            var mime=(chunks[0]?.type || recorder.mimeType || 'video/webm').split(';')[0];
+            recordedBlob=new Blob(chunks,{type:mime});
             var url=URL.createObjectURL(recordedBlob);
             // 关键：先清掉实时流，再挂回放 URL，否则 video 仍走 srcObject 不显示回放
             video.srcObject=null;
+            canvasStream?.getTracks().forEach(function(track){track.stop();});
+            canvasStream=null;
             video.pause();
             video.removeAttribute('src');
             video.load();
@@ -1848,7 +1878,7 @@
             retakeBtn.style.display='inline-block';
             submitBtn.style.display='inline-block';
             startBtn.style.display='none';
-            status.textContent='已录制 '+fmt(seconds)+'，大小 '+(recordedBlob.size/1024/1024).toFixed(1)+'MB（720p）';
+            status.textContent='已录制 '+fmt(seconds)+'，大小 '+(recordedBlob.size/1024/1024).toFixed(1)+'MB（'+recordingFormat.label+'）';
           };
           recorder.start(2000); // 每2秒分片，防崩溃丢段
           seconds=0;
@@ -1858,16 +1888,26 @@
           stopBtn.style.display='inline-block';
           retakeBtn.style.display='none';
           submitBtn.style.display='none';
-          status.textContent='录制中… 720p · 建议 3-5 分钟';
+          status.textContent='录制中… '+recordingFormat.label+' · 建议 3–5 分钟';
           timerId=setInterval(tick,1000);
         }catch(err){
-          status.textContent='❌ 无法访问摄像头/麦克风：'+err.message;
+          cancelAnimationFrame(rafId);
+          mediaStream?.getTracks().forEach(function(track){track.stop();});
+          canvasStream?.getTracks().forEach(function(track){track.stop();});
+          raw.srcObject=null;
+          video.srcObject=null;
+          canvasStream=null;
+          ph.style.display='block';
+          formatSelect.disabled=false;
+          startBtn.disabled=false;
+          status.textContent='❌ 无法开始录制：'+err.message;
         }
       });
 
       function stopRec(){
         if(recorder&&recorder.state!=='inactive') recorder.stop();
         if(mediaStream){ mediaStream.getTracks().forEach(function(t){t.stop();}); }
+        raw.srcObject=null;
         clearInterval(timerId);
         timerEl.style.display='none';
       }
@@ -1882,6 +1922,9 @@
         video.controls=false;
         video.muted=true;
         recordedBlob=null;
+        formatSelect.disabled=false;
+        startBtn.disabled=false;
+        applyFormat();
         ph.style.display='block';
         startBtn.style.display='inline-block';
         stopBtn.style.display='none';
@@ -1895,7 +1938,7 @@
         if(recordedBlob.size>100*1024*1024){status.textContent='视频超过100MB，请缩短时长后重新录制。';return;}
         var sid=localStorage.getItem('c6_sid')||'anonymous';
         var ts=new Date().toISOString().replace(/[:.]/g,'-').slice(0,19);
-        var filename='c6_reflect_'+sid+'_'+ts+'.webm';
+        var filename='c6_reflect_'+sid+'_'+ts+(recordedBlob.type==='video/mp4'?'.mp4':'.webm');
         submitBtn.disabled=true;
         status.textContent='上传中…';
         // TODO: 接入主程序的 COS 上传通道。
@@ -2006,7 +2049,10 @@
 .rv-layout :is(.rv-copy-card,.rv-tips>div)>div{font-size:inherit!important;line-height:1.34;margin:0 0 3px!important}
 .rv-copy-card ol{padding-inline-start:1rem;display:grid;gap:2px}
 .rv-recorder{display:grid;gap:5px;min-width:0;padding:6px;background:#0f172a;border-radius:9px}
-.rv-preview{position:relative;width:100%;aspect-ratio:16/9;max-height:clamp(170px,38vh,320px);overflow:hidden;border-radius:6px;background:#000}
+.rv-format{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.35rem;color:#e2e8f0;font-size:.85rem}
+.rv-format select{max-width:100%;padding:.25rem .4rem;border:1px solid #64748b;border-radius:6px;background:#f8fafc;color:#0f172a}
+.rv-preview{position:relative;justify-self:center;width:min(100%,29vh,225px);aspect-ratio:9/16;overflow:hidden;border-radius:6px;background:#000}
+.rv-preview[data-format="landscape"]{width:min(100%,68vh,570px);aspect-ratio:16/9}
 .rv-preview #rvPlaceholder{font-size:13px!important;line-height:1.35!important;color:#cbd5e1!important;padding:8px!important}
 .rv-recorder :is(button,.rv-filter),.rv-upload button{font-size:13px!important;line-height:1.25!important;padding:5px 7px!important}
 .rv-upload p{margin:3px 0}

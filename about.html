@@ -541,6 +541,7 @@
     .course-design-frame { border:0;width:100%;height:100%;flex:1;min-height:0;background:#f4f7fb; }
     .course-design-window .floating-footer { padding:5px 12px;font-size:11px;flex:none; }
   </style>
+<script src="./assets/course-media-on-demand.js?v=1"></script>
 </head>
 
 <body>
@@ -1724,10 +1725,10 @@
     }
 
     function openVideo(video) {
-      openFloatingWindow({
+      const playerWindow = openFloatingWindow({
         title: `${video.titleZh}｜${video.titleEn}`,
         bodyHtml: `
-          <video class="video-player" src="${video.videoUrl}" controls playsinline preload="metadata"></video>
+          <video class="video-player" data-ccm-src="${video.videoUrl}" controls playsinline preload="none"></video>
           <div class="content-section" style="margin-top:14px;">
             <h3>${video.titleZh}｜${video.titleEn}</h3>
             <p>${video.description}</p>
@@ -1737,6 +1738,7 @@
         `,
         footer: "学生视频字幕已内置在视频中。"
       });
+      window.CCMOnDemandMedia.prepare(playerWindow.querySelector('video'));
     }
 
     document.querySelectorAll("[data-open]").forEach(el => {
@@ -1752,6 +1754,6 @@
     langSelect.addEventListener("change", () => applyLanguage(getLang()));
     applyLanguage("zh");
   </script>
-<script src="assets/course-reflections.js?v=20261106-1"></script>
+<script src="assets/course-reflections.js?v=20261216-media"></script>
 </body>
 </html>

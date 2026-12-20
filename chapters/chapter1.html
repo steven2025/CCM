@@ -927,7 +927,8 @@ html[data-course-language=enUr] #cultureReading .reading-zh{display:none}
 [data-topic-localized] .ass-page{white-space:nowrap}
 [data-topic-localized] :is(.ass-act button,.ass-nav button){min-width:0;white-space:normal}
 [data-topic-localized] .ass-head .ass-title{min-width:0}
-</style></head><body data-reader-version="1" data-chapter-id="chapter-1">
+</style><script src="../assets/course-media-on-demand.js?v=1"></script>
+</head><body data-reader-version="1" data-chapter-id="chapter-1">
 <header class="topbar"><div class="topbar-title" id="topbarTitle">第一章 · Cross-cultural Management</div><div class="topbar-nav"><button class="nav-btn" id="prevBtn">← Previous</button><label class="page-picker">Page <select id="pageSelect" aria-label="Go to page"></select></label><button class="nav-btn primary" id="nextBtn">Next Step →</button><span id="stepStatus" role="status" aria-live="polite"></span></div><div class="reader-actions"><button id="picturesBtn">Page Images <span id="pictureCount">0</span></button><button id="fullscreenBtn">Fullscreen</button><button id="editBtn" aria-pressed="false">Edit Locally</button><button id="exportBtn" hidden>Export HTML</button></div></header>
 <main class="stage" id="stage">
 
@@ -968,8 +969,8 @@ html[data-course-language=enUr] #cultureReading .reading-zh{display:none}
             <button id="yingsuVideoFullscreen" type="button" aria-pressed="false" title="全屏 / Fullscreen" aria-label="全屏播放">全屏</button>
           </div>
           <div class="mosuo-video-body">
-            <video id="yingsuVideo" controls playsinline preload="metadata" aria-label="盈塑工业案例">
-              <source src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter1/yingsu.mp4" type="video/mp4">
+            <video data-ccm-waiting id="yingsuVideo" controls playsinline preload="none" aria-label="盈塑工业案例">
+              <source data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter1/yingsu.mp4" type="video/mp4">
               您的浏览器不支持视频播放。
             </video>
           </div>
@@ -1266,8 +1267,8 @@ html[data-course-language=enUr] #cultureReading .reading-zh{display:none}
             <button id="mosuoVideoFullscreen" type="button" aria-pressed="false" title="全屏 / Fullscreen" aria-label="全屏播放">全屏</button>
           </div>
           <div class="mosuo-video-body">
-            <video id="mosuoVideo" controls playsinline preload="metadata" aria-label="摩梭文化（中英双语）">
-              <source src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter1/Mosuo%20Culture.mp4" type="video/mp4">
+            <video data-ccm-waiting id="mosuoVideo" controls playsinline preload="none" aria-label="摩梭文化（中英双语）">
+              <source data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter1/Mosuo%20Culture.mp4" type="video/mp4">
               您的浏览器不支持视频播放。
             </video>
           </div>
@@ -1728,14 +1729,14 @@ html[data-course-language=enUr] #cultureReading .reading-zh{display:none}
       <div class="mosuo-video-zone anim" data-order="1" style="width:min(300px,42vw);min-height:600px" aria-label="American in Korea 视频区">
         <div class="mosuo-video-box" id="koreaVideoBox">
           <div class="mosuo-video-head" id="koreaVideoHead"><strong>American in Korea</strong><button id="koreaVideoFullscreen" type="button" aria-pressed="false" title="全屏 / Fullscreen" aria-label="全屏播放">全屏</button></div>
-          <div class="mosuo-video-body" style="aspect-ratio:9/16"><video id="koreaVideo" controls playsinline preload="metadata" aria-label="American in Korea"><source src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter1/1.5-American%20in%20Korea.mp4" type="video/mp4">您的浏览器不支持视频播放。</video></div>
+          <div class="mosuo-video-body" style="aspect-ratio:9/16"><video data-ccm-waiting id="koreaVideo" controls playsinline preload="none" aria-label="American in Korea"><source data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter1/1.5-American%20in%20Korea.mp4" type="video/mp4">您的浏览器不支持视频播放。</video></div>
           <div class="mosuo-resize-handle" id="koreaResizeHandle" title="拖拽调整大小（保持 9:16）" aria-hidden="true"></div>
         </div>
       </div>
       <div class="mosuo-video-zone anim" data-order="2" style="width:min(480px,52vw);min-height:340px" aria-label="Culture shock in the US 视频区">
         <div class="mosuo-video-box" id="usShockVideoBox">
           <div class="mosuo-video-head" id="usShockVideoHead"><strong>Culture shock in the US</strong><button id="usShockVideoFullscreen" type="button" aria-pressed="false" title="全屏 / Fullscreen" aria-label="全屏播放">全屏</button></div>
-          <div class="mosuo-video-body"><video id="usShockVideo" controls playsinline preload="metadata" aria-label="Culture shock in the US"><source src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter1/culture%20shock-study%20in%20US.mp4" type="video/mp4">您的浏览器不支持视频播放。</video></div>
+          <div class="mosuo-video-body"><video data-ccm-waiting id="usShockVideo" controls playsinline preload="none" aria-label="Culture shock in the US"><source data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter1/culture%20shock-study%20in%20US.mp4" type="video/mp4">您的浏览器不支持视频播放。</video></div>
           <div class="mosuo-resize-handle" id="usShockResizeHandle" title="拖拽调整大小（保持 16:9）" aria-hidden="true"></div>
         </div>
       </div>
@@ -2135,15 +2136,15 @@ html[data-course-language=enUr] #cultureReading .reading-zh{display:none}
 <dialog id="readerZoom" aria-label="放大查看"><button id="zoomClose" aria-label="关闭放大">×</button><div id="zoomContent"></div><p>按 Esc 或点击空白处关闭</p></dialog>
 <aside class="reading-win brag-video-window" id="bragVideoWindow" role="dialog" aria-modal="true" aria-labelledby="bragVideoTitle" aria-hidden="true">
   <div class="reading-head" id="bragVideoHead"><strong id="bragVideoTitle">🎬 BRAG</strong><div class="brag-video-head-actions"><button id="bragVideoFullscreen" type="button" aria-pressed="false">全屏</button><button class="reading-close" id="closeBragVideo" type="button" aria-label="关闭">×</button></div></div>
-  <div class="brag-video-body"><div class="brag-video-frame"><video id="bragVideo" controls playsinline preload="metadata" aria-label="BRAG 视频案例"><source src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter1/1.1brag.mp4" type="video/mp4">您的浏览器不支持视频播放。</video></div></div>
+  <div class="brag-video-body"><div class="brag-video-frame"><video data-ccm-waiting id="bragVideo" controls playsinline preload="none" aria-label="BRAG 视频案例"><source data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter1/1.1brag.mp4" type="video/mp4">您的浏览器不支持视频播放。</video></div></div>
 </aside>
 <aside class="reading-win work-video-window" id="workVideoWindow" role="dialog" aria-modal="true" aria-labelledby="workVideoTitle" aria-hidden="true">
   <div class="reading-head" id="workVideoHead"><strong id="workVideoTitle">🎬 中欧职场对比</strong><div class="brag-video-head-actions"><button id="workVideoFullscreen" type="button" aria-pressed="false">全屏</button><button class="reading-close" id="closeWorkVideo" type="button" aria-label="关闭">×</button></div></div>
-  <div class="brag-video-body"><div class="work-video-frame"><video id="workVideo" controls playsinline preload="metadata" aria-label="中欧职场对比视频"><source src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter1/1.3-work%20place-china-vs-europe.mp4" type="video/mp4">您的浏览器不支持视频播放。</video></div></div>
+  <div class="brag-video-body"><div class="work-video-frame"><video data-ccm-waiting id="workVideo" controls playsinline preload="none" aria-label="中欧职场对比视频"><source data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter1/1.3-work%20place-china-vs-europe.mp4" type="video/mp4">您的浏览器不支持视频播放。</video></div></div>
 </aside>
 <aside class="reading-win brag-video-window" id="interpreterVideoWindow" role="dialog" aria-modal="true" aria-labelledby="interpreterVideoTitle" aria-hidden="true">
   <div class="reading-head" id="interpreterVideoHead"><strong id="interpreterVideoTitle">🎬 文化翻译官</strong><div class="brag-video-head-actions"><button id="interpreterVideoFullscreen" type="button" aria-pressed="false">全屏</button><button class="reading-close" id="closeInterpreterVideo" type="button" aria-label="关闭">×</button></div></div>
-  <div class="brag-video-body"><div class="brag-video-frame"><video id="interpreterVideo" controls playsinline preload="metadata" aria-label="文化翻译官视频案例"><source src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter1/1.2%20culture%20interpretor.mp4" type="video/mp4">您的浏览器不支持视频播放。</video></div></div>
+  <div class="brag-video-body"><div class="brag-video-frame"><video data-ccm-waiting id="interpreterVideo" controls playsinline preload="none" aria-label="文化翻译官视频案例"><source data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter1/1.2%20culture%20interpretor.mp4" type="video/mp4">您的浏览器不支持视频播放。</video></div></div>
 </aside>
 <aside class="reading-win" id="cultureReading" data-reading-bilingual role="dialog" aria-modal="true" aria-labelledby="cultureReadingTitle" aria-hidden="true">
   <div class="reading-head" id="cultureReadingHead"><strong id="cultureReadingTitle"><span class="reading-en" lang="en">📖 Further Reading</span><span class="reading-zh" lang="zh-CN">延伸阅读</span><span class="reading-th" lang="th">อ่านเพิ่มเติม</span><span class="reading-fr" lang="fr">📖 Pour aller plus loin</span><span class="reading-id" lang="id">📖 Bacaan Lanjutan</span><span class="reading-lo" lang="lo">📖 ອ່ານເພີ່ມເຕີມ</span><span class="reading-ur" lang="ur" dir="rtl">📖 مزید مطالعہ</span></strong><button class="reading-close" id="closeCultureReading" type="button" aria-label="Close / 关闭">×</button></div>
@@ -2262,7 +2263,7 @@ html[data-course-language=enUr] #cultureReading .reading-zh{display:none}
     renderImages();
   }
   function pauseChapterMedia() {
-    document.querySelectorAll('video').forEach(video => video.pause());
+    document.querySelectorAll('video').forEach(video => window.CCMOnDemandMedia.stop(video));
   }
   window.CCMChapter1PauseMedia = pauseChapterMedia;
   window.addEventListener('pagehide', pauseChapterMedia);
@@ -2465,7 +2466,7 @@ html[data-course-language=enUr] #cultureReading .reading-zh{display:none}
     bragFullscreen.setAttribute('aria-pressed', String(enabled));
   }
   const closeBragVideo = () => {
-    bragVideo.pause(); setBragFullscreen(false); bragWindow.classList.remove('open'); bragWindow.setAttribute('aria-hidden','true'); $('openBragVideo').focus();
+    window.CCMOnDemandMedia.stop(bragVideo); setBragFullscreen(false); bragWindow.classList.remove('open'); bragWindow.setAttribute('aria-hidden','true'); $('openBragVideo').focus();
   };
   $('openBragVideo').onclick = () => { bragWindow.classList.add('open'); bragWindow.setAttribute('aria-hidden','false'); $('closeBragVideo').focus(); };
   $('closeBragVideo').onclick = closeBragVideo;
@@ -2721,7 +2722,7 @@ html[data-course-language=enUr] #cultureReading .reading-zh{display:none}
     }
 
     function close() {
-      video.pause();
+      window.CCMOnDemandMedia.stop(video);
       setFullscreen(false);
       win.classList.remove('open');
       win.setAttribute('aria-hidden', 'true');

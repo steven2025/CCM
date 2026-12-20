@@ -1668,6 +1668,7 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
 })();
 
 </script>
+<script src="./assets/course-media-on-demand.js?v=1"></script>
 </head>
 <body>
 
@@ -1974,12 +1975,12 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
   let catalogAssetLabels = { slides: {}, exercises: {} };
   const pdfJsChapters = new Set([3, 4, 'final']);
   const interactiveChapterUrls = {
-    1: './chapters/chapter1.html?v=20261215-review',
+    1: './chapters/chapter1.html?v=20261216-media',
     2: './chapters/chapter2.html?v=20261215-readability',
-    3: './chapters/chapter3.html?v=20261214-captions-nav-video-pause',
-    4: './chapters/chapter4.html?v=20261215-review',
-    5: './chapters/chapter5.html?v=20261215-review',
-    6: './chapters/chapter6.html?v=20261215-panels'
+    3: './chapters/chapter3.html?v=20261216-media',
+    4: './chapters/chapter4.html?v=20261216-media',
+    5: './chapters/chapter5.html?v=20261216-media',
+    6: './chapters/chapter6.html?v=reflection-format-v1'
   };
   const aiProviderDefaults = {
     chatgpt: { baseUrl: 'https://api.openai.com/v1', model: 'gpt-4.1-mini' },
@@ -4049,7 +4050,7 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
         const article=document.createElement('article');article.className='gallery-item';
         article.innerHTML='<h3>'+escapeHtml(item.name)+'</h3><p>'+escapeHtml(item.appName || item.fileName)+' · '+new Date(item.submittedAt).toLocaleString()+'</p>';
         if(item.assignmentId==='chapter3-interactive-case-video'||String(item.assignmentId||'').startsWith('opc-project-')){const note=document.createElement('p');note.className='material-tree-note';note.textContent='作品链接可能需要登录或不允许嵌入；无法显示时请使用“新窗口打开”。临时链接失效后请联系作者更新。';article.appendChild(note);}
-        if(item.contentType==='video/mp4'){const v=document.createElement('video');v.controls=true;v.preload='metadata';v.src=item.fileUrl;article.appendChild(v);}else if(item.contentType==='text/html'||/\.html?(?:$|[?#])/i.test(item.fileName||'')){const wrap=document.createElement('div');wrap.className='html-work-preview';const tools=document.createElement('div');tools.className='gallery-preview-tools';const frame=document.createElement('iframe');frame.className='file-preview-iframe';frame.setAttribute('sandbox','allow-scripts allow-forms');frame.setAttribute('allowfullscreen','');frame.src=item.fileUrl;const full=document.createElement('button');full.className='btn-ghost';full.textContent='全屏 / Full screen';full.onclick=()=>{if(frame.requestFullscreen)frame.requestFullscreen().catch(()=>{frame.classList.toggle('preview-expanded');});else frame.classList.toggle('preview-expanded');};const open=document.createElement('a');open.className='btn-ghost';open.target='_blank';open.rel='noopener';open.href=item.fileUrl;open.textContent='新窗口打开 / Open';tools.append(full,open);wrap.append(tools,frame);article.appendChild(wrap);}else{const a=document.createElement('a');a.className='btn-ghost';a.target='_blank';a.rel='noopener';a.href=item.fileUrl;a.textContent='预览或下载 / Preview or download';article.appendChild(a);}
+        if(item.contentType==='video/mp4'){const v=document.createElement('video');v.controls=true;v.playsInline=true;article.appendChild(v);window.CCMOnDemandMedia.prepare(v,item.fileUrl);}else if(item.contentType==='text/html'||/\.html?(?:$|[?#])/i.test(item.fileName||'')){const wrap=document.createElement('div');wrap.className='html-work-preview';const tools=document.createElement('div');tools.className='gallery-preview-tools';const frame=document.createElement('iframe');frame.className='file-preview-iframe';frame.setAttribute('sandbox','allow-scripts allow-forms');frame.setAttribute('allowfullscreen','');const preview=document.createElement('button');preview.type='button';preview.className='btn-ghost';preview.textContent='加载作品预览 / Load preview';frame.hidden=true;preview.onclick=()=>{frame.src=item.fileUrl;frame.hidden=false;preview.remove();};tools.append(preview);const full=document.createElement('button');full.className='btn-ghost';full.textContent='全屏 / Full screen';full.onclick=()=>{if(!frame.hasAttribute('src'))preview.click();if(frame.requestFullscreen)frame.requestFullscreen().catch(()=>{frame.classList.toggle('preview-expanded');});else frame.classList.toggle('preview-expanded');};const open=document.createElement('a');open.className='btn-ghost';open.target='_blank';open.rel='noopener';open.href=item.fileUrl;open.textContent='新窗口打开 / Open';tools.append(full,open);wrap.append(tools,frame);article.appendChild(wrap);}else{const a=document.createElement('a');a.className='btn-ghost';a.target='_blank';a.rel='noopener';a.href=item.fileUrl;a.textContent='预览或下载 / Preview or download';article.appendChild(a);}
         const bar=document.createElement('div');bar.className='gallery-interactions';bar.innerHTML='<button type="button" class="btn-ghost" data-like>👍 <span>'+(item.likeCount||0)+'</span></button><span data-view>👁️ '+(item.viewCount||0)+'</span><button type="button" class="btn-ghost" data-comment-toggle>💬 <span>'+(item.commentCount||0)+'</span></button><div class="gallery-comments" hidden><div data-comments></div><input maxlength="500" placeholder="写评论 / Add a comment"><button type="button" class="btn-ghost" data-comment-send>发送 / Post</button></div>';article.appendChild(bar);body.querySelector('.gallery-list').appendChild(article);
         const update=data=>{bar.querySelector('[data-like] span').textContent=data.likeCount;bar.querySelector('[data-like]').classList.toggle('active',!!data.likedByMe);bar.querySelector('[data-comment-toggle] span').textContent=data.commentCount;bar.querySelector('[data-view]').textContent='👁️ '+data.viewCount;bar.querySelector('[data-comments]').innerHTML=(data.comments||[]).map(c=>'<p><b>'+escapeHtml(c.name)+'</b>：'+escapeHtml(c.text)+'</p>').join('');};
         update(item);api({action:'assignment-gallery-interaction',type:'view',assignmentId:item.assignmentId,studentId:item.studentId}).then(update).catch(()=>{});bar.querySelector('[data-like]').onclick=()=>api({action:'assignment-gallery-interaction',type:'like',assignmentId:item.assignmentId,studentId:item.studentId}).then(update);bar.querySelector('[data-comment-toggle]').onclick=()=>{bar.querySelector('.gallery-comments').hidden=!bar.querySelector('.gallery-comments').hidden;};bar.querySelector('[data-comment-send]').onclick=()=>{const input=bar.querySelector('input');if(!input.value.trim())return;api({action:'assignment-gallery-interaction',type:'comment',assignmentId:item.assignmentId,studentId:item.studentId,text:input.value}).then(data=>{input.value='';update(data);bar.querySelector('.gallery-comments').hidden=false;});};
@@ -6475,7 +6476,7 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
   }
 
   function openAboutCoursePage() {
-    window.location.href = './about.html?v=20261016-5';
+    window.location.href = './about.html?v=20261216-media';
   }
 
   function closeAllFloatingWindows() {
@@ -7149,9 +7150,10 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
         const videoEl = document.createElement('video');
         videoEl.controls = true;
         videoEl.playsInline = true;
-        videoEl.src = meta.videoUrl;
-        videoEl.preload = 'metadata';
+        videoEl.dataset.ccmSrc = meta.videoUrl;
+        videoEl.preload = 'none';
         videoWrapper.appendChild(videoEl);
+        window.CCMOnDemandMedia.prepare(videoEl);
         body.appendChild(videoWrapper);
 
         const subtitleOverlay = document.createElement('div');
