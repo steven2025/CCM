@@ -323,6 +323,7 @@ select.c5-captions{display:block;flex:0 0 auto;margin:2px 0 4px auto;width:fit-c
 video[data-caption-json]{object-fit:contain}
 video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
 </style><script src="../assets/course-media-on-demand.js?v=1"></script>
+<style>.c1-vidwrap.ccm-text-reflection{min-height:10rem}.c1-vidwrap.ccm-text-reflection .ccm-media-launch,.c1-vidwrap.ccm-text-reflection .chapter5-caption-toolbar,.c1-vidwrap.ccm-text-reflection .chapter5-stable-caption{display:none!important}</style>
 </head>
 <body data-reflection-chapter="chapter-5-reflections">
 <div class="topbar">
@@ -455,23 +456,23 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
   <div class="section-label"><span class="round-tag l1">VIDEO CASE 1</span> 分段研习 · Watch · Think · Answer</div>
   <h1 class="slide-title">
     <span class="en">Ausnutria Dairy acquires Hyproca — segment-based study</span>
-    <span class="zh">澳优乳业并购荷兰海普诺凯 · 先看全片，再分段作答</span>
+    <span class="zh">澳优乳业并购荷兰海普诺凯 · 按段观看与作答</span>
   </h1>
 
-  <!-- 阶段 A · 观看模式（第一遍全片，不允许跳过） -->
+  <!-- 阶段 A · 选看全片或直接进入分段研习 -->
   <div id="c1Watch">
     <div class="c1-stage">
       <div class="c1-video-col">
         <video data-ccm-waiting data-caption-json="../assets/chapter5-captions/aoyou.json" id="c1FullVid" class="c1-video" data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/Aoyou.mp4" controls playsinline preload="none" aria-label="Video Case 1 · 全片播放（约 12 分 14 秒）"></video>
-        <button class="c1-enter-btn" id="c1EnterPractice" style="display:none">进入答题模式 →</button>
+        <button class="c1-enter-btn" id="c1EnterPractice">直接进入分段研习 / Start segment study →</button>
         <button class="c1-demo-btn" id="c1DemoDone" style="display:none">视频加载失败？进入演示模式 →</button>
       </div>
       <div class="c1-prompt">
         <div class="c1-big-hint">
-          <span class="en">Watch the full video first, then answer questions</span>
-          <span class="zh">先观看完整视频，再回答问题</span>
+          <span class="en">Choose the full video or start segment study</span>
+          <span class="zh">可选看全片，也可直接进入分段研习</span>
         </div>
-        <div class="c1-watch-note">第一遍观看时右侧不出现任何题目。视频可快进、可拖动回看；完整看完后解锁"答题模式"。</div>
+        <div class="c1-watch-note">进入分段研习后，点播放只加载当前片段。完成本段题目后解锁下一段。</div>
       </div>
     </div>
   </div>
@@ -481,7 +482,7 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
     <div class="c1-stage">
       <div class="c1-video-col">
         <div class="c1-segbar" id="c1Segbar"></div>
-        <video data-ccm-waiting data-caption-json="../assets/chapter5-captions/aoyou.json" id="c1SegVid" class="c1-video" data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/Aoyou.mp4" controls playsinline preload="none" aria-label="分段视频"></video>
+        <video data-ccm-waiting data-caption-json="../assets/chapter5-captions/aoyou.json" id="c1SegVid" class="c1-video" data-cue-offset="0" data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/aoyou-segments-v1/s1.mp4" controls playsinline preload="none" aria-label="分段视频"></video>
         <div class="c1-seg-vid-note" id="c1SegVideoLabel">分段视频 · 本段范围内可拖动回看，段尾自动暂停</div>
       </div>
       <div class="c1-qpanel">
@@ -525,23 +526,23 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
   <div class="section-label"><span class="round-tag l2">VIDEO CASE 2</span> 分段研习 · Watch · Think · Answer</div>
   <h1 class="slide-title">
     <span class="en">TCL acquires Thomson — segment-based study</span>
-    <span class="zh">TCL 并购法国汤姆逊 · 先看全片，再分段作答</span>
+    <span class="zh">TCL 并购法国汤姆逊 · 按段观看与作答</span>
   </h1>
 
-  <!-- 阶段 A · 观看模式（第一遍全片，不允许跳过） -->
+  <!-- 阶段 A · 选看全片或直接进入分段研习 -->
   <div id="c2Watch">
     <div class="c1-stage">
       <div class="c1-video-col">
         <video data-ccm-waiting data-caption-json="../assets/chapter5-captions/tcl.json" id="c2FullVid" class="c1-video" data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/TCL.mp4" controls playsinline preload="none" aria-label="Video Case 2 · 全片播放（约 7 分 32 秒）"></video>
-        <button class="c1-enter-btn" id="c2EnterPractice" style="display:none">进入答题模式 →</button>
+        <button class="c1-enter-btn" id="c2EnterPractice">直接进入分段研习 / Start segment study →</button>
         <button class="c1-demo-btn" id="c2DemoDone" style="display:none">视频加载失败？进入演示模式 →</button>
       </div>
       <div class="c1-prompt">
         <div class="c1-big-hint">
-          <span class="en">Watch the full video first, then answer questions</span>
-          <span class="zh">先观看完整视频，再回答问题</span>
+          <span class="en">Choose the full video or start segment study</span>
+          <span class="zh">可选看全片，也可直接进入分段研习</span>
         </div>
-        <div class="c1-watch-note">第一遍观看时右侧不出现任何题目。视频可快进、可拖动回看；完整看完后解锁"答题模式"。本案例共五个阶段：四段视频研习 + 一段总体反思。</div>
+        <div class="c1-watch-note">点播放只加载当前片段。完成本段题目后解锁下一段。前四段为视频研习，第五段为总体反思。</div>
       </div>
     </div>
   </div>
@@ -552,7 +553,7 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
       <div class="c1-video-col">
         <div class="c1-segbar" id="c2Segbar"></div>
         <div class="c1-vidwrap">
-          <video data-ccm-waiting data-caption-json="../assets/chapter5-captions/tcl.json" id="c2SegVid" class="c1-video" data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/TCL.mp4" controls playsinline preload="none" aria-label="分段视频"></video>
+          <video data-ccm-waiting data-caption-json="../assets/chapter5-captions/tcl.json" id="c2SegVid" class="c1-video" data-cue-offset="0" data-ccm-src="https://ccm2025-1311686407.cos.ap-chongqing.myqcloud.com/chapter5/tcl-segments-v1/s1.mp4" controls playsinline preload="none" aria-label="分段视频"></video>
           <div class="c1-reflect-overlay" id="c2ReflectOverlay">
             <div class="ro-title">总体反思 · Overarching Reflection</div>
             <div class="ro-note">本阶段无分段视频。请结合前面四段视频内容，就 TCL 的困境与三个失败案例进行总体反思后作答。</div>
@@ -1731,31 +1732,29 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
       });
     }
 
-    segVid?.addEventListener('loadedmetadata', () => playSeg(cur));
-    function playSeg(si) {
-      const v = segVid;
-      if (!v || !v.duration || isNaN(v.duration)) return;
-      const start = Math.max(0, segs[si].start);
-      const end = Math.min(segs[si].end, v.duration);
-      v.dataset.seg = si;
-      let target = start;
+    segVid.addEventListener('loadedmetadata', () => {
+      const key = 'c5vid_c1SegVid_clip_s' + cur;
       try {
-        const saved = parseFloat(localStorage.getItem('c5vid_' + v.id + '_s' + si));
-        if (isFinite(saved)) { target = Math.min(Math.max(saved, start), Math.max(start, end - 0.05)); }
+        const old = localStorage.getItem('c5vid_c1SegVid_s' + cur);
+        const saved = localStorage.getItem(key);
+        const target = saved !== null ? Number(saved) : old === null ? 0 : Number(old) - segs[cur].start;
+        if (Number.isFinite(target) && target > 0 && target < segVid.duration - 1) segVid.currentTime = target;
       } catch (e) {}
-      v.pause();
-      v.currentTime = target;
-      v.play().catch(function () {});
-    }
+    });
 
     function openSeg(si) {
       if (!st[si].unlocked) return;
+      window.CCMOnDemandMedia.stop(segVid);
       cur = si;
-      segVideoLabel.textContent = '分段视频 · ' + segs[si].label + '（' + segs[si].range + '，本段范围内可拖动回看，段尾自动暂停）';
+      segVid.dataset.seg = String(si);
+      segVid.dataset.ccmSrc = segVid.dataset.ccmSrc.replace(/s[1-4]\.mp4$/, 's' + (si + 1) + '.mp4');
+      segVid.dataset.cueOffset = String(segs[si].start);
+      segVid.dataset.cueLength = String(segs[si].end - segs[si].start);
+      segVid.dispatchEvent(new Event('ccm:caption-window'));
+      segVideoLabel.textContent = '分段视频 · ' + segs[si].label + '（原片 ' + segs[si].range + '，点击播放加载本段）';
       renderSegbar();
       renderItems();
       updateNext();
-      playSeg(si);
     }
 
     function renderItems(expandBi) {
@@ -1966,27 +1965,11 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
       setTimeout(function () { t.remove(); }, 2200);
     }
 
-    // 观看模式：第一遍完整看完（ended）后解锁答题模式入口；不允许跳过观看
-    fullVid.addEventListener('ended', function () {
-      enterPractice.style.display = 'block';
-    });
     enterPractice.addEventListener('click', function () {
+      window.CCMOnDemandMedia.stop(fullVid);
       watchBox.style.display = 'none';
       practiceBox.style.display = 'block';
       openSeg(0);
-    });
-    // 分段视频：段尾自动暂停；进度条仅限本段范围内拖动（越界拉回段尾/段首）
-    segVid.addEventListener('timeupdate', function () {
-      if (!segVid.duration || st[cur].unlocked === undefined) return;
-      if (segVid.currentTime >= segs[cur].end - 0.05) {
-        segVid.pause();
-        segVid.currentTime = Math.min(segs[cur].end, segVid.duration);
-      }
-    });
-    segVid.addEventListener('seeked', function () {
-      if (!segVid.duration) return;
-      if (segVid.currentTime < segs[cur].start) { segVid.currentTime = segs[cur].start; }
-      if (segVid.currentTime > segs[cur].end) { segVid.currentTime = Math.min(segs[cur].end, segVid.duration); }
     });
     // 视频加载失败兜底：显示演示入口
     function onVidError() { demoDone.style.display = 'block'; }
@@ -2001,8 +1984,9 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
     // 重置研习进度：清除本浏览器全部进度记录，重新开始（换人/重做/状态异常时使用）
     const resetBtn = document.getElementById('c1Reset');
     resetBtn.addEventListener('click', function () {
+      window.CCMOnDemandMedia.stop(segVid);
       Object.keys(localStorage).forEach(function (k) {
-        if (k.indexOf('c5c1_') === 0) { localStorage.removeItem(k); }
+        if (k.indexOf('c5c1_') === 0 || k.indexOf('c5vid_c1SegVid_') === 0) { localStorage.removeItem(k); }
       });
       st = buildState();
       cur = 0;
@@ -2287,36 +2271,37 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
       });
     }
 
-    segVid?.addEventListener('loadedmetadata', () => playSeg(cur));
-    function playSeg(si) {
-      const v = segVid;
-      if (si === totalSegs - 1) { v.pause(); return; } // S5 反思段不播放视频
-      if (!v || !v.duration || isNaN(v.duration)) return;
-      const start = Math.max(0, segs[si].start);
-      const end = Math.min(segs[si].end, v.duration);
-      v.dataset.seg = si;
-      let target = start;
+    segVid.addEventListener('loadedmetadata', () => {
+      if (cur >= totalSegs - 1) return;
+      const key = 'c5vid_c2SegVid_clip_s' + cur;
       try {
-        const saved = parseFloat(localStorage.getItem('c5vid_' + v.id + '_s' + si));
-        if (isFinite(saved)) { target = Math.min(Math.max(saved, start), Math.max(start, end - 0.05)); }
+        const old = localStorage.getItem('c5vid_c2SegVid_s' + cur);
+        const saved = localStorage.getItem(key);
+        const target = saved !== null ? Number(saved) : old === null ? 0 : Number(old) - segs[cur].start;
+        if (Number.isFinite(target) && target > 0 && target < segVid.duration - 1) segVid.currentTime = target;
       } catch (e) {}
-      v.pause();
-      v.currentTime = target;
-      v.play().catch(function () {});
-    }
+    });
 
     function openSeg(si) {
       if (!st[si].unlocked) return;
+      window.CCMOnDemandMedia.stop(segVid);
       cur = si;
-      const isReflect = (si === totalSegs - 1);
+      const isReflect = si === totalSegs - 1;
       reflectOverlay.classList.toggle('show', isReflect);
+      reflectOverlay.parentElement.classList.toggle('ccm-text-reflection', isReflect);
+      if (!isReflect) {
+        segVid.dataset.seg = String(si);
+        segVid.dataset.ccmSrc = segVid.dataset.ccmSrc.replace(/s[1-4]\.mp4$/, 's' + (si + 1) + '.mp4');
+        segVid.dataset.cueOffset = String(segs[si].start);
+        segVid.dataset.cueLength = String(segs[si].end - segs[si].start);
+        segVid.dispatchEvent(new Event('ccm:caption-window'));
+      }
       segVideoLabel.textContent = isReflect
         ? '总体反思 · 无分段视频，请结合前面四段内容思考'
-        : '分段视频 · ' + segs[si].label + '（' + segs[si].range + '，本段范围内可拖动回看，段尾自动暂停）';
+        : '分段视频 · ' + segs[si].label + '（原片 ' + segs[si].range + '，点击播放加载本段）';
       renderSegbar();
       renderItems();
       updateNext();
-      playSeg(si);
     }
 
     function renderItems(expandBi) {
@@ -2538,29 +2523,11 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
       setTimeout(function () { t.remove(); }, 2200);
     }
 
-    // 观看模式：第一遍完整看完（ended）后解锁答题模式入口
-    fullVid.addEventListener('ended', function () {
-      enterPractice.style.display = 'block';
-    });
     enterPractice.addEventListener('click', function () {
+      window.CCMOnDemandMedia.stop(fullVid);
       watchBox.style.display = 'none';
       practiceBox.style.display = 'block';
       openSeg(0);
-    });
-    // 分段视频：段尾自动暂停；进度条仅限本段范围内拖动（越界拉回段尾/段首）
-    segVid.addEventListener('timeupdate', function () {
-      if (!segVid.duration) return;
-      if (cur === totalSegs - 1) return;
-      if (segVid.currentTime >= segs[cur].end) {
-        segVid.pause();
-        segVid.currentTime = Math.min(segs[cur].end, segVid.duration - 0.05);
-      }
-    });
-    segVid.addEventListener('seeked', function () {
-      if (!segVid.duration) return;
-      if (cur === totalSegs - 1) return;
-      if (segVid.currentTime < segs[cur].start) { segVid.currentTime = segs[cur].start; }
-      if (segVid.currentTime > segs[cur].end) { segVid.currentTime = Math.min(segs[cur].end, segVid.duration); }
     });
     // 视频加载失败兜底：显示演示入口
     function onVidError() { demoDone.style.display = 'block'; }
@@ -2575,8 +2542,9 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
     // 重置研习进度
     const resetBtn = document.getElementById('c2Reset');
     resetBtn.addEventListener('click', function () {
+      window.CCMOnDemandMedia.stop(segVid);
       Object.keys(localStorage).forEach(function (k) {
-        if (k.indexOf('c5c2_') === 0) { localStorage.removeItem(k); }
+        if (k.indexOf('c5c2_') === 0 || k.indexOf('c5vid_c2SegVid_') === 0) { localStorage.removeItem(k); }
       });
       st = buildState();
       cur = 0;
@@ -2602,15 +2570,19 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
   (function () {
     const VKEY = 'c5vid_';
     const lastSaved = {};
+    function progressKey(v) {
+      const seg = v.dataset.seg || '';
+      if (v.id === 'c1SegVid' || v.id === 'c2SegVid') return VKEY + v.id + '_clip_s' + seg;
+      return VKEY + v.id + (seg ? '_s' + seg : '');
+    }
     function save(v) {
       if (!v || !v.duration || isNaN(v.duration)) return;
       const t = Math.floor(v.currentTime);
       const id = v.id;
       if (!id) return;
-      if (lastSaved[id] === t) return;
-      lastSaved[id] = t;
-      const seg = v.dataset.seg || '';
-      const key = VKEY + id + (seg ? '_s' + seg : '');
+      const key = progressKey(v);
+      if (lastSaved[key] === t) return;
+      lastSaved[key] = t;
       try { localStorage.setItem(key, String(t)); } catch (e) {}
     }
     [].slice.call(document.querySelectorAll('video')).forEach(function (v) {
@@ -2618,8 +2590,8 @@ video[data-caption-json]::cue{background:rgba(0,0,0,.78);color:white}
       v.addEventListener('pause', function () { save(v); });
       // 完整看完后清除该视频的进度记录（避免下次恢复在片尾）
       v.addEventListener('ended', function () {
-        const seg = v.dataset.seg || '';
-        const key = VKEY + v.id + (seg ? '_s' + seg : '');
+        const key = progressKey(v);
+        delete lastSaved[key];
         try { localStorage.removeItem(key); } catch (e) {}
       });
       // 全片视频（id 以 FullVid 结尾）：刷新页面后恢复上次进度（不自动播放）
@@ -4446,7 +4418,7 @@ const slides = document.querySelectorAll('.slide');
 <script src="../assets/course-bilingual.js?v=20261213-caption-skip"></script>
 <link rel="stylesheet" href="../assets/chapter5-captions.css?v=20261215-stable">
 <script src="../assets/course-caption-display.js?v=20261214"></script>
-<script src="../assets/chapter5-captions.js?v=20261215-stable"></script><style id="chapter5-notes-toolbar-offset">
+<script src="../assets/chapter5-captions.js?v=aoyou-clips-v1"></script><style id="chapter5-notes-toolbar-offset">
 #ccmNotesLauncher{top:calc(var(--chapter5-toolbar-height,64px) + 6px)!important}
 </style>
 <script>(()=>{const header=document.querySelector('.topbar');if(!header)return;const fit=()=>document.documentElement.style.setProperty('--chapter5-toolbar-height',Math.ceil(header.getBoundingClientRect().height)+'px');new ResizeObserver(fit).observe(header);fit();})();</script>

@@ -1,5 +1,5 @@
 (() => {
-  const directory=new URL('./',document.currentScript.src);
+  const directory=new URL('./',document.currentScript.dataset.resourceBase || document.currentScript.src);
   const labels={EN:'English',ZH:'中文',TH:'ไทย',FR:'Français',ID:'Bahasa Indonesia',LAO:'ລາວ',UR:'اردو'};
   const loads=new Map(),players=[];let localBundle;
   function localData(){
@@ -45,13 +45,19 @@
         const data=await load(new URL(video.dataset.captionJson,document.baseURI));if(current!==revision)return;
         if(!track)track=video.addTextTrack('subtitles','Course subtitles','en');
         track.mode='hidden';for(const cue of Array.from(track.cues||[]))track.removeCue(cue);
+        const offset=Number(video.dataset.cueOffset || 0);
+        const length=Number(video.dataset.cueLength || Infinity);
         for(const row of data.subtitles[language]){
-          const text=row.text.replace(/&/g,'&amp;').replace(/</g,'&lt;');const cue=new VTTCue(row.start,row.end,language==='UR'?'\u2067'+text+'\u2069':text);
+          const start=Math.max(0,row.start-offset);
+          const end=Math.min(length,row.end-offset);
+          if(end<=start)continue;
+          const text=row.text.replace(/&/g,'&amp;').replace(/</g,'&lt;');const cue=new VTTCue(start,end,language==='UR'?'\u2067'+text+'\u2069':text);
           cue.line=8;cue.snapToLines=false;cue.position=50;cue.align='center';cue.size=92;track.addCue(cue);
         }
         display.bind(track,({EN:'en',ZH:'zh',TH:'th',FR:'fr',ID:'id',LAO:'lo',UR:'ur'})[language]);video.dataset.captionLanguage=language;delete video.dataset.captionStatus;
       }catch(error){if(current!==revision)return;display.off();video.dataset.captionStatus='unavailable';status.hidden=false;}
     };
+    video.addEventListener('ccm:caption-window',()=>apply(select.value));
     players.push({key,apply,select});
     select.addEventListener('change',()=>{for(const player of players)if(player.key===key)player.apply(select.value);});
   });
