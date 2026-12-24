@@ -1636,7 +1636,7 @@
   </style>
 <script id="observer-mode-runtime">
 (()=>{'use strict';
-const reads=new Set(['track-event','observer-settings-get','login','get-materials-admin','get-analytics','students-list','assignments-list','assignments-admin-list','assignment-download-url','assignment-gallery','assignment-my-submission','teacher-showcase-list','topic-choice-list','topic-choice-mine','topic-choice-admin-list','chapter-images-list','chapter-notes-list','get-quiz-progress','opc-list','opc-record','opc-gallery','opc-download','submit-quiz-answer']);
+const reads=new Set(['track-event','observer-settings-get','course-ai-catalog-list','login','get-materials-admin','get-analytics','students-list','assignments-list','assignments-admin-list','assignment-download-url','assignment-gallery','assignment-my-submission','teacher-showcase-list','topic-choice-list','topic-choice-mine','topic-choice-admin-list','chapter-images-list','chapter-notes-list','get-quiz-progress','opc-list','opc-record','opc-gallery','opc-download','submit-quiz-answer']);
 function observer(){try{const auth=window.parent===window?JSON.parse(localStorage.getItem('ccm_auth_user_v2')||'{}'):(window.CCMHostAuth||window.CCMAuth||JSON.parse(localStorage.getItem('ccm_auth_user_v2')||'{}'));return auth.role==='observer'||auth.readOnly===true||String(auth.id||'').trim()==='stest';}catch{return false;}}
 const checkedState=new WeakMap();
 function lockedInput(input){return !!input&&input.matches('input:not([data-search]),textarea')&&!!input.closest('[data-tool="system-settings"]');}
@@ -1669,6 +1669,7 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
 
 </script>
 <script src="./assets/course-media-on-demand.js?v=1"></script>
+<script src="./assets/course-ai-catalog.js?v=1"></script>
 </head>
 <body>
 
@@ -7061,20 +7062,24 @@ window.CCMObserverSettings={mount(container,api,readOnly){let account=null,busy=
       grid.appendChild(btn);
     });
 
-    const note = document.createElement('div');
-    note.className = 'about-apps-note';
-    note.innerHTML = '点击按钮后将打开全屏程序页面；未提供的网址先保留占位。';
-
-    body.appendChild(grid);
-    body.appendChild(note);
-
-    const footer = document.createElement('div');
-    footer.className = 'floating-footer';
-    footer.textContent = '可点击各按钮进入对应程序页面，并通过右上角关闭按钮退出。';
+    window.CCMCourseAiCatalog.mount(body, {
+      builtInGrid: grid,
+      openApp: openExternalAppWindow,
+      canManage: isTeacher(),
+      request: async data => {
+        const auth = getCurrentAuth();
+        const response = await fetch(TEACHER_SETTINGS_API_URL, {
+          method: 'POST', headers: {'Content-Type':'application/json'}, cache:'no-store',
+          body: JSON.stringify({...data, id:auth.id || '', inviteCode:localStorage.getItem('ccm_invite_code') || ''})
+        });
+        const result = await response.json().catch(() => null);
+        if (!response.ok || !result?.ok) throw Error(result?.message || '目录暂时无法读取，请重试');
+        return result;
+      }
+    });
 
     win.appendChild(header);
     win.appendChild(body);
-    win.appendChild(footer);
     document.body.appendChild(win);
 
     btnClose.addEventListener('click', () => win.remove());
