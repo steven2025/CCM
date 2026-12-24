@@ -86,6 +86,12 @@
           video.setAttribute('aria-label', entry.name);
           card.append(video);
           window.CCMOnDemandMedia.prepare(video, entry.url);
+          card.addEventListener('click', event => {
+            if (!event.target.closest('.ccm-media-launch')) return;
+            list.querySelectorAll('video').forEach(other => {
+              if (other !== video) window.CCMOnDemandMedia.stop(other);
+            });
+          }, true);
         } else {
           const state = document.createElement('p');
           state.textContent = '已下架';
