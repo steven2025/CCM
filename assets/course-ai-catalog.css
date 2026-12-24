@@ -1,0 +1,108 @@
+.floating-window[data-external-app="about-apps-menu"] { min-width: 0; }
+
+.course-ai-catalog-home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  align-content: center;
+  flex: 1 0 auto;
+  gap: clamp(18px, 5vw, 64px);
+  padding: clamp(18px, 4vw, 48px) 12px;
+}
+
+button.course-ai-category-card {
+  --accent: #a5f3fc;
+  --surface: #164e63;
+  --shadow: #062c3a;
+  --edge: #67e8f9;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-rows: 1fr auto auto;
+  align-items: center;
+  justify-items: center;
+  gap: 12px;
+  width: clamp(190px, 25vw, 250px);
+  max-width: 100%;
+  aspect-ratio: 5 / 7;
+  padding: 28px 16px 23px;
+  overflow: hidden;
+  border: 1px solid var(--edge);
+  border-radius: 21px;
+  background: linear-gradient(150deg, var(--surface), var(--shadow) 76%);
+  color: #fff;
+  text-align: center;
+  font: inherit;
+  cursor: pointer;
+  box-shadow: 0 5px 0 var(--shadow), 0 7px 0 var(--edge), 0 24px 42px #0007;
+  transform: perspective(850px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+  transition: transform 180ms ease-out, box-shadow 180ms ease-out;
+}
+
+button.course-ai-category-card[data-category="video"] {
+  --accent: #fbcfe8;
+  --surface: #702f87;
+  --shadow: #38154d;
+  --edge: #f0abfc;
+}
+
+.course-ai-category-card::before,
+.course-ai-category-card::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.course-ai-category-card::before {
+  inset: 0;
+  background: radial-gradient(circle at var(--light-x, 36%) var(--light-y, 24%), color-mix(in srgb, var(--accent) 37%, transparent), transparent 62%);
+}
+
+.course-ai-category-card::after {
+  inset: 8px;
+  border: 1px solid color-mix(in srgb, var(--accent) 37%, transparent);
+  border-radius: 14px;
+}
+
+button.course-ai-category-card:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 5px;
+}
+
+.course-ai-category-icon {
+  display: grid;
+  place-items: center;
+  width: 80px;
+  aspect-ratio: 1;
+  border-radius: 20px;
+  border: 1px solid var(--edge);
+  background: linear-gradient(150deg, color-mix(in srgb, var(--accent) 34%, var(--surface)), var(--surface));
+  box-shadow: 0 6px 0 var(--shadow), 0 13px 24px #0005;
+  color: #fff;
+  font-size: 36px;
+  line-height: 1;
+}
+
+.course-ai-category-title {
+  color: #fff;
+  font-size: clamp(18px, 2vw, 22px);
+  font-weight: 750;
+  line-height: 1.35;
+}
+
+.course-ai-category-arrow {
+  color: var(--accent);
+  font-size: 21px;
+  line-height: 1;
+}
+
+@media (max-width: 480px) {
+  .course-ai-catalog-home { min-height: 0; gap: 26px; }
+  button.course-ai-category-card { width: min(100%, 196px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button.course-ai-category-card { transition: none; transform: none; }
+}

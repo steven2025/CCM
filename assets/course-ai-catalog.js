@@ -16,9 +16,38 @@
       container.replaceChildren();
       if (!category) {
         const grid = document.createElement('div');
-        grid.className = 'about-apps-grid';
+        grid.className = 'course-ai-catalog-home';
         for (const [type, title] of Object.entries(categories)) {
-          grid.append(button(title, () => { category = type; render(); if (!loaded) load(); }, 'about-app-btn'));
+          const card = button(title, () => { category = type; render(); if (!loaded) load(); }, 'course-ai-category-card');
+          card.dataset.category = type;
+          const icon = document.createElement('span');
+          icon.className = 'course-ai-category-icon';
+          icon.setAttribute('aria-hidden', 'true');
+          icon.textContent = type === 'app' ? '▦' : '▶';
+          const label = document.createElement('span');
+          label.className = 'course-ai-category-title';
+          label.textContent = title;
+          const arrow = document.createElement('span');
+          arrow.className = 'course-ai-category-arrow';
+          arrow.setAttribute('aria-hidden', 'true');
+          arrow.textContent = '→';
+          card.replaceChildren(icon, label, arrow);
+          card.addEventListener('pointermove', event => {
+            if (event.pointerType !== 'mouse' || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            const rect = card.getBoundingClientRect();
+            const x = Math.max(0, Math.min(1, (event.clientX - rect.left) / rect.width));
+            const y = Math.max(0, Math.min(1, (event.clientY - rect.top) / rect.height));
+            card.style.setProperty('--light-x', x * 100 + '%');
+            card.style.setProperty('--light-y', y * 100 + '%');
+            card.style.setProperty('--tilt-x', (0.5 - y) * 14 + 'deg');
+            card.style.setProperty('--tilt-y', (x - 0.5) * 14 + 'deg');
+          });
+          const reset = () => {
+            ['--light-x','--light-y','--tilt-x','--tilt-y'].forEach(name => card.style.removeProperty(name));
+          };
+          card.addEventListener('pointerleave', reset);
+          card.addEventListener('pointercancel', reset);
+          grid.append(card);
         }
         container.append(grid);
         return;
