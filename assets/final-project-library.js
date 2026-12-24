@@ -26,11 +26,60 @@ function submission(){if(auth?.role!=='student'){$('submission').innerHTML=auth?
 function existingZIP(selected=[]){const box=$('existing-zip'),rows=(record?.attachments||[]).filter(a=>a.projectId===record.selected&&a.contentType==='application/zip');box.hidden=!rows.length;box.querySelector('div').innerHTML=rows.map(a=>`<label><input type="checkbox" name="attachmentIds" value="${esc(a.id)}" ${selected.includes(a.id)?'checked':''}> ${esc(a.fileName)} · ${esc(new Date(a.uploadedAt).toLocaleString())}</label>`).join('');}
 async function downloadAttachment(id,studentId){const r=await request('opc-download',{attachmentId:id,...(studentId?{studentId}:{})});window.open(r.url,'_blank','noopener');}
 function render(){account();navigation();if(custom)customView();else detail();submission();if(auth?.role==='teacher'){ $('teacher').hidden=false;renderTeacher();}else $('teacher').hidden=true;paintDisabled();if($('choose')&&record?.selected===current)$('choose').disabled=true;if($('open-submit')&&!record?.selected)$('open-submit').disabled=true;}
-function renderTeacher(){const panel=$('teacher');panel.innerHTML=`<div class="section-box"><h2>教师选题与作品审核</h2><label>班级<select id="teacher-class">${(listing?.classes||[]).map(c=>`<option value="${esc(c.classId)}" ${c.classId===listing.classId?'selected':''}>${esc(c.name)}</option>`).join('')}<option value="" ${!listing?.classId?'selected':''}>未分班</option></select></label><div class="table-scroll"><table><thead><tr><th>学生</th><th>当前选题</th><th>提交版本</th><th>记录</th></tr></thead><tbody>${(listing?.rows||[]).map(r=>`<tr><td>${esc(r.name)}</td><td>${esc(r.customTitle||projectName(r.projectId))}</td><td>${r.submitted||0}</td><td><button data-student="${esc(r.studentId)}">查看/审核</button></td></tr>`).join('')}</tbody></table></div><div id="teacher-record"></div></div>`;$('teacher-class').onchange=e=>run(async()=>{listing=await request('opc-list',{classId:e.target.value});teacherRecord=null;teacherStudent='';renderTeacher()});panel.querySelectorAll('[data-student]').forEach(b=>b.onclick=()=>run(async()=>{teacherStudent=b.dataset.student;teacherRecord=(await request('opc-record',{studentId:teacherStudent})).record;renderTeacherRecord()}));if(teacherRecord)renderTeacherRecord();}
+function renderTeacher(){const panel=$('teacher');panel.innerHTML=`<div class="section-box"><h2>教师选题与作品审核</h2><label>班级<select id="teacher-class">${(listing?.classes||[]).map(c=>`<option value="${esc(c.classId)}" ${c.classId===listing.classId?'selected':''}>${esc(c.name)}</option>`).join('')}<option value="" ${!listing?.classId?'selected':''}>未分班</option></select></label><div class="table-scroll"><table><thead><tr><th>学生</th><th>当前选题</th><th>提交版本</th><th>记录</th></tr></thead><tbody>${(listing?.rows||[]).map(r=>`<tr><td>${esc(r.name)}</td><td>${esc(r.customTitle||projectName(r.projectId))}</td><td>${r.submitted||0}</td><td><button data-student="${esc(r.studentId)}">查看/审核</button></td></tr>`).join('')}</tbody></table></div><div id="teacher-record" aria-live="polite"></div></div>`;$('teacher-class').onchange=e=>run(async()=>{listing=await request('opc-list',{classId:e.target.value});teacherRecord=null;teacherStudent='';renderTeacher()});panel.querySelectorAll('[data-student]').forEach(b=>b.onclick=()=>run(async()=>{const id=b.dataset.student,box=$('teacher-record');
+ box.textContent='正在读取学生记录… / Loading student record…';box.scrollIntoView({block:'nearest'});
+ try{const result=await request('opc-record',{studentId:id});if(!result.record)throw Error('未找到学生记录 / Student record unavailable');teacherStudent=id;teacherRecord=result.record;renderTeacherRecord();box.scrollIntoView({block:'start'});}
+ catch(error){box.textContent=error.message;throw error;}}));if(teacherRecord)renderTeacherRecord();}
 function renderTeacherRecord(){const r=teacherRecord,box=$('teacher-record');if(!box||!r)return;box.innerHTML=`<div class="student-record"><h3>${esc(listing?.rows.find(s=>s.studentId===teacherStudent)?.name||teacherStudent)} · 个人记录</h3>${(r.customTopics||[]).slice().reverse().map(t=>`<div class="history-row"><strong>自拟题目：${esc(t.title)}</strong> · ${esc({pending:'待确认',approved:'已确认','needs-revision':'需修改',superseded:'已被新申请替代'}[t.status]||t.status)}<p>${esc(t.scene)}／${esc(t.pain)}</p><p>${esc(t.solution)}</p><p>使用对象：${esc(t.audience||'未填写')}；功能：${esc(t.features||'按旧方案')}</p><div class="actions"><button data-teacher-md="${t.id}">下载需求MD</button>${t.status==='pending'?`<button data-custom-review="approved" data-id="${t.id}">确认自拟题目</button><button data-custom-review="needs-revision" data-id="${t.id}">退回修改</button>`:''}</div></div>`).join('')}${(r.submissions||[]).slice().reverse().map(s=>`<div class="history-row"><h3>${esc(s.appName)}</h3><p>${esc(projectName(s.projectId))} · ${esc({submitted:'待审核',approved:'已公开','needs-revision':'需修改',hidden:'未公开'}[s.status]||s.status)} · ${esc(new Date(s.submittedAt).toLocaleString())}</p>${link(s.appUrl,'打开预览链接')}<p>${esc(s.notes)}</p>${s.feedback?'<p>教师反馈：'+esc(s.feedback)+'</p>':''}<div class="actions">${(s.attachmentIds||[]).map(id=>`<button data-teacher-download="${esc(id)}">下载私有原件</button>`).join('')}<button data-review="approved" data-id="${esc(s.id)}">公开展示</button><button data-review="needs-revision" data-id="${esc(s.id)}">退回修改</button><button data-review="hidden" data-id="${esc(s.id)}">取消公开</button></div></div>`).join('')}<details><summary>历史选题/草稿/附件记录</summary><p class="muted">原记录保留，可下载JSON核查；未将历史附件自动挂到新题目。</p><button id="export-record">下载完整历史记录JSON</button></details></div>`;
  box.querySelectorAll('[data-teacher-md]').forEach(b=>b.onclick=()=>downloadMD(customProject(r.customTopics.find(t=>t.id===+b.dataset.teacherMd))));box.querySelectorAll('[data-teacher-download]').forEach(b=>b.onclick=()=>run(()=>downloadAttachment(b.dataset.teacherDownload,teacherStudent)));
- box.querySelectorAll('[data-custom-review]').forEach(b=>b.onclick=()=>run(async()=>{const feedback=prompt(window.CCMFinalLocale?.message('教师反馈（可留空）')||'Teacher feedback','');if(feedback===null)return;teacherRecord=(await request('opc-custom-review',{studentId:teacherStudent,projectId:+b.dataset.id,status:b.dataset.customReview,feedback,version:r.version})).record;listing=await request('opc-list',{classId:listing.classId});renderTeacher()}));
- box.querySelectorAll('[data-review]').forEach(b=>b.onclick=()=>run(async()=>{const sub=r.submissions.find(s=>s.id===b.dataset.id),extra={};if(b.dataset.review==='approved'){const url=prompt(window.CCMFinalLocale?.message('确认可公开的HTTP/HTTPS预览链接；仅ZIP请先部署后填写。')||'Public preview URL',sub.appUrl||'');if(url===null)return;extra.appUrl=url;}const feedback=prompt(window.CCMFinalLocale?.message('教师反馈（可留空）')||'Teacher feedback',sub.feedback||'');if(feedback===null)return;teacherRecord=(await request('opc-review',{studentId:teacherStudent,submissionId:sub.id,status:b.dataset.review,feedback,version:r.version,...extra})).record;renderTeacherRecord()}));$('export-record').onclick=()=>{const a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify(r,null,2)],{type:'application/json'}));a.href=u;a.download=teacherStudent+'-期末历史.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};}
+ box.querySelectorAll('[data-custom-review]').forEach(b=>b.onclick=()=>openTeacherReview(r,b,true));
+ box.querySelectorAll('[data-review]').forEach(b=>b.onclick=()=>openTeacherReview(r,b,false));$('export-record').onclick=()=>{const a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify(r,null,2)],{type:'application/json'}));a.href=u;a.download=teacherStudent+'-期末历史.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};}
+const reviewDialog=$('teacher-review-dialog'),reviewForm=$('teacher-review-form');
+function openTeacherReview(r,button,isCustom){
+  if(busy||auth?.role!=='teacher'||auth.readOnly)return;
+  const status=button.dataset.customReview||button.dataset.review;
+  const id=button.dataset.id, studentId=teacherStudent, epoch=generation;
+  const submission=isCustom?null:r.submissions.find(item=>String(item.id)===id);
+  if(!isCustom&&!submission){notice('未找到对应的提交版本 / Submission unavailable',true);return;}
+  const title={approved:isCustom?'确认自拟题目 / Approve topic':'公开展示 / Publish work','needs-revision':'退回修改 / Request revision',hidden:'取消公开 / Unpublish work'};
+  $('teacher-review-title').textContent=title[status];
+  const needsUrl=!isCustom&&status==='approved',fields=reviewForm.elements;
+  $('teacher-review-url').hidden=!needsUrl;
+  fields.appUrl.required=needsUrl;
+  fields.appUrl.disabled=!needsUrl;
+  fields.appUrl.value=needsUrl?submission.appUrl||'':'';
+  fields.feedback.value=submission?.feedback||'';
+  const feedback=$('teacher-review-status'),confirm=reviewForm.querySelector('[type=submit]');
+  feedback.textContent='';confirm.disabled=false;
+  reviewForm.onsubmit=event=>{
+    event.preventDefault();
+    if(busy||confirm.disabled)return;
+    if(epoch!==generation||studentId!==teacherStudent||r.version!==teacherRecord?.version){
+      feedback.textContent='记录已变化，请重新打开审核 / Record changed; reopen this review';return;
+    }
+    const appUrl=needsUrl?safeURL(fields.appUrl.value.trim()):'';
+    if(needsUrl&&!appUrl){feedback.textContent='请填写有效的 HTTP/HTTPS 预览链接 / Enter a valid HTTP(S) link';return;}
+    confirm.disabled=true;feedback.textContent='正在保存… / Saving…';
+    run(async()=>{
+      try{
+        const result=await request(isCustom?'opc-custom-review':'opc-review',{
+          studentId,version:r.version,status,feedback:fields.feedback.value,
+          ...(isCustom?{projectId:Number(id)}:{submissionId:id,...(needsUrl?{appUrl}:{})})
+        });
+        teacherRecord=result.record;
+        reviewDialog.close();
+        renderTeacherRecord();
+        notice('审核已保存 / Review saved');
+        if(isCustom){listing=await request('opc-list',{classId:listing.classId});renderTeacher();}
+        $('teacher-record').scrollIntoView({block:'start'});
+      }catch(error){feedback.textContent=error.message;throw error;}
+      finally{confirm.disabled=false;}
+    });
+  };
+  reviewDialog.showModal();
+}
+reviewDialog.querySelectorAll('[data-review-close]').forEach(button=>button.onclick=()=>{if(!busy)reviewDialog.close()});
+reviewDialog.addEventListener('cancel',event=>{if(busy)event.preventDefault();});
 form.onsubmit=async e=>{e.preventDefault();if(busy)return;const out=$('submit-status'),f=form.elements,owner=auth?.id,epoch=generation,projectId=+dialog.dataset.project;if(owner!==dialog.dataset.owner||record?.selected!==projectId){out.textContent='账号或选题已变化，请重新打开提交窗口';return;}const appName=f.appName.value.trim(),appUrl=f.appUrl.value.trim(),notes=f.notes.value.trim(),file=f.zip.files[0],kept=[...form.querySelectorAll('[name=attachmentIds]:checked')].map(x=>x.value);if(!appName||(!appUrl&&!file&&!kept.length)){out.textContent='请手动填写作品名称，并提供链接或ZIP';return;}if(appUrl&&!safeURL(appUrl)){out.textContent='请填写有效HTTP/HTTPS链接';return;}if(file&&(!/\.zip$/i.test(file.name)||file.size<1||file.size>300*1024*1024)){out.textContent='请选择300MB内ZIP';return;}if(file){const h=new Uint8Array(await file.slice(0,4).arrayBuffer());if(h[0]!==80||h[1]!==75||!((h[2]===3&&h[3]===4)||(h[2]===5&&h[3]===6))){out.textContent='不是有效ZIP作品包';return;}}if(busy)return;busy=true;paintDisabled();form.querySelector('[type=submit]').disabled=true;out.className='';out.textContent='正在提交，请勿关闭窗口…';try{let attachmentIds=kept;if(file){const init=await request('opc-upload-init',{projectId,fileName:file.name,size:file.size});const bar=form.querySelector('progress');bar.hidden=false;bar.value=0;await new Promise((resolve,reject)=>{const x=new XMLHttpRequest();x.open('PUT',init.uploadUrl);Object.entries(init.requiredHeaders||{}).forEach(([k,v])=>x.setRequestHeader(k,v));x.upload.onprogress=e=>{if(e.lengthComputable)bar.value=e.loaded/e.total*100};x.onload=()=>x.status>=200&&x.status<300?resolve():reject(Error('ZIP上传失败 HTTP '+x.status));x.onerror=()=>reject(Error('ZIP上传网络失败'));x.send(file)});if(epoch!==generation)throw Error('账号已变化');record=(await request('opc-upload-complete',{uploadId:init.uploadId,version:record.version})).record;attachmentIds=[...kept,init.uploadId];f.zip.value='';existingZIP(attachmentIds);}
  record=(await request('opc-submit',{projectId,appName,appUrl,notes,attachmentIds,version:record.version})).record;out.className='status-good';out.textContent='✓ 提交成功！等待教师审核；请另将全部文件打包企业微信私信给老师。';f.zip.value='';submission();}catch(err){out.className='status-error';out.textContent='提交未完成：'+err.message+'。可刷新记录后重试，已留存附件不会丢失。';}finally{busy=false;paintDisabled();form.querySelector('[type=submit]').disabled=false;}};
 dialog.querySelector('[data-close]').onclick=()=>{if(!busy)dialog.close()};dialog.addEventListener('cancel',e=>{if(busy)e.preventDefault()});
