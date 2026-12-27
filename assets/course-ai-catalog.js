@@ -1,6 +1,7 @@
 (() => {
-  const categories = {app:'师生自研APP展示', video:'AI应用开发培训视频'};
+  const categories = {app:'师生自研APP展示', video:'AI应用开发培训视频', practice:'AI应用开发实践育人小分队'};
   function mount(container, {builtInGrid, openApp, request, canManage}) {
+    let filter = 'all';
     let category = null, entries = [], loaded = false, error = '', sequence = 0;
 
     const button = (label, action, className = 'btn-ghost') => {
@@ -12,21 +13,35 @@
       return element;
     };
 
+    function stopVideos() {
+      container.querySelectorAll('video').forEach(video => window.CCMOnDemandMedia.stop(video));
+    }
+
     function render() {
+      stopVideos();
       container.replaceChildren();
       if (!category) {
         const grid = document.createElement('div');
         grid.className = 'course-ai-catalog-home';
         for (const [type, title] of Object.entries(categories)) {
-          const card = button(title, () => { category = type; render(); if (!loaded) load(); }, 'course-ai-category-card');
+          const card = button(title, () => { category = type; filter = 'all'; render(); if (!loaded) load(); }, 'course-ai-category-card');
           card.dataset.category = type;
           const icon = document.createElement('span');
           icon.className = 'course-ai-category-icon';
           icon.setAttribute('aria-hidden', 'true');
-          icon.textContent = type === 'app' ? '▦' : '▶';
+          icon.textContent = {app:'▦', video:'▶', practice:'◈'}[type];
           const label = document.createElement('span');
           label.className = 'course-ai-category-title';
-          label.textContent = title;
+          if (type === 'practice') {
+            card.setAttribute('aria-label', title);
+            for (const line of ['AI应用开发', '实践育人小分队']) {
+              const segment = document.createElement('span');
+              segment.textContent = line;
+              label.append(segment);
+            }
+          } else {
+            label.textContent = title;
+          }
           const arrow = document.createElement('span');
           arrow.className = 'course-ai-category-arrow';
           arrow.setAttribute('aria-hidden', 'true');
@@ -67,9 +82,20 @@
         container.append(status);
         if (error) container.append(button('重试', load));
       }
+      if (category === 'practice') {
+        const filters = document.createElement('div');
+        filters.className = 'gallery-preview-tools';
+        for (const [value, label] of [['all','全部'], ['photo','照片'], ['video','视频']]) {
+          const option = button(label, () => { filter = value; render(); });
+          option.setAttribute('aria-pressed', String(filter === value));
+          filters.append(option);
+        }
+        container.append(filters);
+      }
       const list = document.createElement('div');
       list.className = 'about-apps-grid';
-      const rows = entries.filter(entry => entry.type === category);
+      const rows = entries.filter(entry => entry.type === category && (canManage || entry.active)
+        && (category !== 'practice' || filter === 'all' || entry.mediaType === filter));
       for (const entry of rows) {
         const card = document.createElement('article');
         card.className = 'gallery-item';
@@ -78,7 +104,20 @@
         card.append(heading);
         if (entry.active && entry.type === 'app') {
           card.append(button('打开应用', () => openApp({id:'course-catalog-'+entry.id, title:entry.name, url:entry.url})));
-        } else if (entry.active && entry.type === 'video') {
+        } else if (entry.active && entry.mediaType === 'photo') {
+          const photo = document.createElement('img');
+          photo.className = 'course-ai-practice-photo';
+          photo.alt = entry.name;
+          photo.loading = 'lazy';
+          photo.decoding = 'async';
+          photo.src = entry.url;
+          const link = document.createElement('a');
+          link.href = entry.url;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.append(photo);
+          card.append(link);
+        } else if (entry.active && (entry.type === 'video' || entry.mediaType === 'video')) {
           const video = document.createElement('video');
           video.controls = true;
           video.playsInline = true;
@@ -103,9 +142,9 @@
         }
         list.append(card);
       }
-      if (loaded && category === 'video' && !rows.length) {
+      if (loaded && category !== 'app' && !rows.length) {
         const empty = document.createElement('p');
-        empty.textContent = '暂无培训视频';
+        empty.textContent = category === 'video' ? '暂无培训视频' : '暂无符合条件的照片或视频';
         list.append(empty);
       }
       container.append(list);
@@ -138,6 +177,17 @@
       form.append(heading);
       const fields = {};
       if (!unpublish) {
+        if (type === 'practice') {
+          const label = document.createElement('label');
+          label.textContent = '内容类型 ';
+          const select = document.createElement('select');
+          select.add(new Option('照片', 'photo'));
+          select.add(new Option('视频', 'video'));
+          select.value = entry?.mediaType || 'photo';
+          label.append(select);
+          form.append(label);
+          fields.mediaType = select;
+        }
         for (const [key, label, max] of [['name','名称',120],['url','HTTPS 链接',2048]]) {
           const wrapper = document.createElement('label');
           wrapper.style.cssText = 'display:block;margin:.8rem 0;';
@@ -161,6 +211,7 @@
       const status = document.createElement('p');
       status.setAttribute('role', 'status');
       form.append(submit, cancel, status);
+      stopVideos();
       container.replaceChildren(form);
       form.onsubmit = async event => {
         event.preventDefault();
@@ -171,7 +222,10 @@
           const {entry: saved} = await request({
             action: unpublish ? 'course-ai-catalog-unpublish' : 'course-ai-catalog-save',
             entryId, revision:entry?.revision || 0, type,
-            ...(unpublish ? {} : {name:fields.name.value, url:fields.url.value})
+            ...(unpublish ? {} : {
+              name:fields.name.value, url:fields.url.value,
+              ...(fields.mediaType ? {mediaType:fields.mediaType.value} : {})
+            })
           });
           entries = [saved, ...entries.filter(item => item.id !== saved.id)];
           render();

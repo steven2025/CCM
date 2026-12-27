@@ -106,3 +106,26 @@ button.course-ai-category-card:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   button.course-ai-category-card { transition: none; transform: none; }
 }
+button.course-ai-category-card[data-category="practice"] {
+  --accent: #fde68a;
+  --surface: #854619;
+  --shadow: #452108;
+  --edge: #fbbf24;
+}
+
+[data-category="practice"] .course-ai-category-title > span {
+  display: block;
+  white-space: nowrap;
+}
+
+.course-ai-practice-photo {
+  display: block;
+  width: 100%;
+  max-height: 48vh;
+  object-fit: contain;
+}
+
+.gallery-preview-tools [aria-pressed="true"] {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
